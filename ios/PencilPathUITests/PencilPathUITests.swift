@@ -1,0 +1,111 @@
+import XCTest
+
+/// End-to-end: create a writer, play one full lesson, and finish one writing challenge.
+/// The app starts from an empty progress file when launched with -uiTesting.
+final class PencilPathUITests: XCTestCase {
+    private var app: XCUIApplication!
+
+    override func setUp() {
+        continueAfterFailure = false
+        app = XCUIApplication()
+        app.launchArguments = ["-uiTesting"]
+        app.launch()
+        createWriter()
+    }
+
+    private func createWriter() {
+        app.buttons["addWriter"].tap()
+        let name = app.textFields["profileName"]
+        XCTAssertTrue(name.waitForExistence(timeout: 5))
+        name.tap()
+        name.typeText("Robin")
+        app.buttons["saveProfile"].tap()
+        XCTAssertTrue(app.staticTexts["Hi, Robin!"].waitForExistence(timeout: 5))
+    }
+
+    /// Finds an element by accessibility identifier whatever its type.
+    private func any(_ id: String) -> XCUIElement {
+        app.descendants(matching: .any).matching(identifier: id).firstMatch
+    }
+
+    private func tapOption(_ label: String) {
+        let button = app.buttons[label]
+        XCTAssertTrue(button.waitForExistence(timeout: 5), "missing option \(label)")
+        button.tap()
+    }
+
+    private func next() {
+        let next = app.buttons["nextQuestion"]
+        XCTAssertTrue(next.waitForExistence(timeout: 5))
+        next.tap()
+    }
+
+    /// Week 1, Day 1 "Capital Letters": 4 right (mc, tap, mc, mc) and 2 wrong (both fix questions left unfixed).
+    func testFullLesson() {
+        app.buttons["nextLesson"].tap()
+        XCTAssertTrue(app.buttons["startQuestions"].waitForExistence(timeout: 5))
+        app.buttons["startQuestions"].tap()
+
+        // Q1 mc
+        tapOption("My dog likes to run.")
+        XCTAssertTrue(any("feedbackRight").waitForExistence(timeout: 5), "first answer should be right")
+        next()
+
+        // Q2 fix: check without fixing -> wrong
+        app.buttons["check"].tap()
+        XCTAssertTrue(any("feedbackWrong").waitForExistence(timeout: 5))
+        next()
+
+        // Q3 tap: yesterday, sam, i
+        for word in ["yesterday", "sam", "i"] { tapOption(word) }
+        app.buttons["check"].tap()
+        next()
+
+        // Q4 mc
+        tapOption("I")
+        next()
+
+        // Q5 fix: wrong
+        app.buttons["check"].tap()
+        next()
+
+        // Q6 mc
+        tapOption("Max the cat")
+        let seeStars = app.buttons["nextQuestion"]
+        XCTAssertTrue(seeStars.waitForExistence(timeout: 5))
+        XCTAssertEqual(seeStars.label, "See my stars")
+        seeStars.tap()
+
+        let summary = app.staticTexts["resultSummary"]
+        XCTAssertTrue(summary.waitForExistence(timeout: 5))
+        XCTAssertEqual(summary.label, "You got 4 of 6 right on the first try.")
+        XCTAssertTrue(app.staticTexts["Great work, Robin!"].exists)
+        XCTAssertTrue(app.buttons["nextStep"].label.contains("End Marks"))
+    }
+
+    func testWritingChallenge() {
+        let card = app.buttons["g3.u1.w1.write"]
+        XCTAssertTrue(card.waitForExistence(timeout: 5))
+        card.tap()
+
+        let editor = app.textViews["writingEditor"]
+        XCTAssertTrue(editor.waitForExistence(timeout: 5))
+        let finish = app.buttons["finishWriting"]
+        XCTAssertFalse(finish.isEnabled, "too short to finish")
+
+        editor.tap()
+        editor.typeText("On Sunday I baked bread with Dad. Have you ever made bread? It was so good!")
+        XCTAssertTrue(any("autoChecks").exists)
+
+        // Leave and come back: the draft is saved.
+        app.navigationBars.buttons.element(boundBy: 0).tap()
+        XCTAssertTrue(card.waitForExistence(timeout: 5))
+        card.tap()
+        XCTAssertTrue(editor.waitForExistence(timeout: 5))
+        XCTAssertTrue((editor.value as? String)?.contains("baked bread") == true)
+
+        if !finish.isHittable { app.swipeUp() }
+        finish.tap()
+        XCTAssertTrue(any("writingSaved").waitForExistence(timeout: 5))
+    }
+}
