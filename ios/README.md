@@ -1,0 +1,79 @@
+# Pencil Path for iPhone and iPad
+
+A native SwiftUI app for grades 3–5 writing practice. It works fully offline: no accounts, no network calls, no ads, no analytics, and no third-party code.
+
+- **Minimum iOS:** 15.0 (iPhone 6s and SE 1st gen and later; iPad Air 2, iPad mini 4 and iPad 5th gen and later)
+- **Built with:** Xcode 26.6
+- **Bundle ID:** `com.example.pencilpath` (placeholder: change it before submitting)
+- **Signing:** automatic, with `DEVELOPMENT_TEAM` left blank. Pick your team under Signing & Capabilities.
+
+## Build and run
+
+Open `ios/PencilPath.xcodeproj` in Xcode, choose a simulator and press Run. From the command line:
+
+```sh
+cd ios
+xcodebuild -project PencilPath.xcodeproj -scheme PencilPath \
+  -destination 'platform=iOS Simulator,name=iPhone 17' test
+```
+
+That runs the unit tests (answer checking, scoring, progress saving, writing checks, content validator) and the UI tests (one full lesson, one writing challenge).
+
+Launch arguments, useful for testing:
+
+| Argument | Effect |
+|---|---|
+| `-uiTesting` | Starts from an empty, temporary progress file and turns off animations. |
+| `-seedDemo` | Debug builds only. Adds a sample writer with a few stars, for screenshots. |
+
+## Code layout
+
+Code is organized by feature:
+
+```
+PencilPath/
+  App/            app entry, root view (profile picker or home)
+  Content/        Codable lesson models, ContentLibrary, AnswerChecker, Scoring,
+                  WritingChecker, ContentValidator
+  Persistence/    ProgressStore: JSON in Application Support, keyed by content IDs
+  Speech/         "Read to me" with AVSpeechSynthesizer
+  Design/         colors (light + dark), notebook paper, buttons, flow layout, avatars
+  Features/
+    Profiles/     pick or add a writer (up to 6)
+    Home/         stars, streak, next lesson, every week of the grade
+    Practice/     StepView, the lesson flow, one view per question type, unit celebration
+    Writing/      writing challenge: plan step, editor, live checks, self-check list
+  Resources/      lesson JSON, asset catalog, PrivacyInfo.xcprivacy
+```
+
+The Xcode project uses folder-synced groups. A new Swift or JSON file added to these folders is built automatically; no project-file edits needed.
+
+### iOS 15 rules
+
+The compiler blocks newer APIs unless they're wrapped in `#available`. Beyond that:
+
+- Use `NavigationView` with `.navigationViewStyle(.stack)`, not `NavigationStack`.
+- Use `ObservableObject` and `@Published`, not SwiftData or `@Observable`.
+- Use `FlowLayout` (alignment guides), not the `Layout` protocol.
+
+## Adding lessons
+
+1. Read [`docs/content-schema.md`](docs/content-schema.md).
+2. Copy an existing unit file in `PencilPath/Resources/Content/` and name it `g<grade>-u<NN>.json`, for example `g3-u02.json`.
+3. Fill in 4 weeks. Each week has 3 practice days with exactly 6 questions each, plus a writing challenge. Week 4 also gets a 6-question unit review.
+4. Run the validator and fix anything it reports:
+   ```sh
+   ios/scripts/validate-content.sh
+   ```
+5. Run the app. The new unit appears on the home screen for its grade.
+
+Writing tips (to keep the web app's voice):
+
+- Use short sentences, kind feedback, and a clear "why" for every answer.
+- Use varied, everyday names and places. No brands, real public figures or copyrighted text.
+- Add 1–2 spiral review questions per practice day from Unit 2 on, with `reviewOf` set to the earlier lesson.
+- Never change an ID once it has shipped. Saved progress points to it.
+
+## Progress and privacy
+
+Progress is saved to `Application Support/PencilPath/progress-v1.json`. It holds profiles (name, grade, avatar), best stars per lesson, writing drafts and active days. Nothing leaves the device. Records are keyed by content IDs, so iCloud sync can be added later without changing the format.
