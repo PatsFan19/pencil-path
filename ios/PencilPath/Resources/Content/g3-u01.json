@@ -1,0 +1,1373 @@
+{
+  "schemaVersion": 1,
+  "grade": 3,
+  "unit": 1,
+  "id": "g3.u1",
+  "title": "Sentence Basics",
+  "weeks": [
+    {
+      "id": "g3.u1.w1",
+      "number": 1,
+      "theme": "Capitals & End Marks",
+      "lessons": [
+        {
+          "id": "g3.u1.w1.d1",
+          "kind": "practice",
+          "title": "Capital Letters",
+          "standards": [
+            "L.3.2"
+          ],
+          "rule": "Every sentence starts with a capital letter. The word I is always a capital. Names of people and pets get capitals too.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Sam and I like tacos."
+            },
+            {
+              "ok": false,
+              "text": "sam and i like tacos."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u1.w1.d1.q1",
+              "type": "mc",
+              "prompt": "Which sentence is written correctly?",
+              "options": [
+                "my dog likes to run.",
+                "My dog likes to run.",
+                "My Dog likes to run."
+              ],
+              "answer": 1,
+              "why": "Start with a capital. 'dog' is not a name, so it stays small."
+            },
+            {
+              "id": "g3.u1.w1.d1.q2",
+              "type": "fix",
+              "prompt": "Fix the sentence. Change the letter that needs a capital.",
+              "sentence": "the bus was late today.",
+              "answers": [
+                "The bus was late today."
+              ],
+              "why": "A sentence always starts with a capital letter."
+            },
+            {
+              "id": "g3.u1.w1.d1.q3",
+              "type": "tap",
+              "prompt": "Tap every word that needs a capital letter.",
+              "sentence": "yesterday sam and i went to the park.",
+              "answer": [
+                0,
+                1,
+                3
+              ],
+              "why": "'Yesterday' starts the sentence, 'Sam' is a name, and 'I' is always a capital."
+            },
+            {
+              "id": "g3.u1.w1.d1.q4",
+              "type": "mc",
+              "prompt": "Which word is ALWAYS a capital, even in the middle of a sentence?",
+              "options": [
+                "me",
+                "I",
+                "my",
+                "we"
+              ],
+              "answer": 1,
+              "why": "When you write about yourself as 'I', it is always a capital."
+            },
+            {
+              "id": "g3.u1.w1.d1.q5",
+              "type": "fix",
+              "prompt": "Fix the sentence. Two words need capitals.",
+              "sentence": "can maria come over?",
+              "answers": [
+                "Can Maria come over?"
+              ],
+              "why": "'Can' starts the sentence and 'Maria' is a name."
+            },
+            {
+              "id": "g3.u1.w1.d1.q6",
+              "type": "mc",
+              "prompt": "Which pet name is written correctly?",
+              "options": [
+                "max the cat",
+                "Max the cat",
+                "max The Cat"
+              ],
+              "answer": 1,
+              "why": "Only the name 'Max' gets a capital."
+            }
+          ]
+        },
+        {
+          "id": "g3.u1.w1.d2",
+          "kind": "practice",
+          "title": "End Marks",
+          "standards": [
+            "L.3.2"
+          ],
+          "rule": "A telling sentence ends with a period (.). An asking sentence ends with a question mark (?). A sentence with strong feeling ends with an exclamation point (!).",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Where is my hat?"
+            },
+            {
+              "ok": false,
+              "text": "Where is my hat."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u1.w1.d2.q1",
+              "type": "mc",
+              "prompt": "Which mark goes at the end?",
+              "sentence": "Where is my backpack ___",
+              "options": [
+                ".",
+                "?",
+                "!"
+              ],
+              "answer": 1,
+              "why": "It asks something, so it needs a question mark."
+            },
+            {
+              "id": "g3.u1.w1.d2.q2",
+              "type": "mc",
+              "prompt": "Which mark goes at the end?",
+              "sentence": "Watch out for that bee ___",
+              "options": [
+                ".",
+                "?",
+                "!"
+              ],
+              "answer": 2,
+              "why": "It shows strong feeling. Use an exclamation point."
+            },
+            {
+              "id": "g3.u1.w1.d2.q3",
+              "type": "mc",
+              "prompt": "Which mark goes at the end?",
+              "sentence": "The sun sets in the west ___",
+              "options": [
+                ".",
+                "?",
+                "!"
+              ],
+              "answer": 0,
+              "why": "It tells a fact, so it ends with a period."
+            },
+            {
+              "id": "g3.u1.w1.d2.q4",
+              "type": "fix",
+              "prompt": "Fix the capital and the end mark.",
+              "sentence": "do you like to swim.",
+              "answers": [
+                "Do you like to swim?"
+              ],
+              "why": "It asks a question, so it needs a question mark. And it starts with a capital."
+            },
+            {
+              "id": "g3.u1.w1.d2.q5",
+              "type": "mc",
+              "prompt": "Which sentence is a question?",
+              "options": [
+                "I have a red bike.",
+                "Can I ride your bike?",
+                "Wow, that bike is fast!"
+              ],
+              "answer": 1,
+              "why": "It asks something and ends with a question mark."
+            },
+            {
+              "id": "g3.u1.w1.d2.q6",
+              "type": "fix",
+              "prompt": "Add a capital and an end mark.",
+              "sentence": "we won the game",
+              "answers": [
+                "We won the game!",
+                "We won the game."
+              ],
+              "why": "Start with a capital. A period or an exclamation point both work here."
+            }
+          ]
+        },
+        {
+          "id": "g3.u1.w1.d3",
+          "kind": "practice",
+          "title": "Special Names",
+          "standards": [
+            "L.3.2"
+          ],
+          "rule": "Days, months, holidays, streets, cities and states get capital letters. Seasons like summer and winter do not.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "On Friday we go to Atlanta."
+            },
+            {
+              "ok": false,
+              "text": "On friday we go to atlanta."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u1.w1.d3.q1",
+              "type": "tap",
+              "prompt": "Tap every word that needs a capital letter.",
+              "sentence": "on monday we will visit atlanta.",
+              "answer": [
+                0,
+                1,
+                5
+              ],
+              "why": "'On' starts the sentence. Monday is a day. Atlanta is a city."
+            },
+            {
+              "id": "g3.u1.w1.d3.q2",
+              "type": "mc",
+              "prompt": "Which word needs a capital letter?",
+              "options": [
+                "summer",
+                "july",
+                "school",
+                "morning"
+              ],
+              "answer": 1,
+              "why": "July is a month. Months always get capitals."
+            },
+            {
+              "id": "g3.u1.w1.d3.q3",
+              "type": "mc",
+              "prompt": "Which sentence is correct?",
+              "options": [
+                "My birthday is in April.",
+                "My birthday is in april.",
+                "My Birthday is in April."
+              ],
+              "answer": 0,
+              "why": "April is a month, so it is a capital. 'birthday' stays small."
+            },
+            {
+              "id": "g3.u1.w1.d3.q4",
+              "type": "fix",
+              "prompt": "Fix the sentence. Four words need capitals.",
+              "sentence": "we live on oak street in georgia.",
+              "answers": [
+                "We live on Oak Street in Georgia."
+              ],
+              "why": "'We' starts the sentence, Oak Street is a street name, and Georgia is a state."
+            },
+            {
+              "id": "g3.u1.w1.d3.q5",
+              "type": "mc",
+              "prompt": "Which sentence is correct?",
+              "options": [
+                "I like Winter best.",
+                "I like winter best.",
+                "i like winter best."
+              ],
+              "answer": 1,
+              "why": "Seasons do not get capitals, but 'I' always does."
+            },
+            {
+              "id": "g3.u1.w1.d3.q6",
+              "type": "fix",
+              "prompt": "Fix the sentence.",
+              "sentence": "thanksgiving is in november.",
+              "answers": [
+                "Thanksgiving is in November."
+              ],
+              "why": "Holidays and months get capitals."
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g3.u1.w1.write",
+        "title": "My Weekend",
+        "standards": [
+          "W.3.3",
+          "L.3.2"
+        ],
+        "prompt": "Write about your weekend. Write at least 3 sentences: one telling sentence, one asking sentence, and one excited sentence.",
+        "sample": "On Saturday I went to the park with Grandpa. Have you ever fed ducks? They ate all our bread!",
+        "plan": null,
+        "autoChecks": [
+          {
+            "label": "At least 3 sentences",
+            "kind": "minSentences",
+            "value": 3
+          },
+          {
+            "label": "An asking sentence (?)",
+            "kind": "contains",
+            "text": "?"
+          },
+          {
+            "label": "An excited sentence (!)",
+            "kind": "contains",
+            "text": "!"
+          }
+        ],
+        "selfChecks": [
+          "Every sentence starts with a capital letter.",
+          "I wrote 'I' as a capital.",
+          "Names and days have capitals.",
+          "Every sentence has an end mark."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g3.u1.w2",
+      "number": 2,
+      "theme": "Word Jobs & Commas",
+      "lessons": [
+        {
+          "id": "g3.u1.w2.d1",
+          "kind": "practice",
+          "title": "Nouns and Verbs",
+          "standards": [
+            "L.3.1a"
+          ],
+          "rule": "A noun is a person, place, animal or thing. A verb is an action word: what someone does.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The girl (noun) kicked (verb) the ball (noun)."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u1.w2.d1.q1",
+              "type": "tap",
+              "prompt": "Tap the 2 nouns.",
+              "sentence": "The girl kicked the ball.",
+              "answer": [
+                1,
+                4
+              ],
+              "why": "'girl' is a person and 'ball' is a thing."
+            },
+            {
+              "id": "g3.u1.w2.d1.q2",
+              "type": "tap",
+              "prompt": "Tap the verb.",
+              "sentence": "My brother jumps over puddles.",
+              "answer": [
+                2
+              ],
+              "why": "'jumps' is the action."
+            },
+            {
+              "id": "g3.u1.w2.d1.q3",
+              "type": "mc",
+              "prompt": "Which word is a noun?",
+              "options": [
+                "run",
+                "happy",
+                "teacher",
+                "quickly"
+              ],
+              "answer": 2,
+              "why": "A teacher is a person, so it is a noun."
+            },
+            {
+              "id": "g3.u1.w2.d1.q4",
+              "type": "mc",
+              "prompt": "Which word is a verb?",
+              "options": [
+                "swim",
+                "blue",
+                "table",
+                "soft"
+              ],
+              "answer": 0,
+              "why": "You can swim. It is an action."
+            },
+            {
+              "id": "g3.u1.w2.d1.q5",
+              "type": "tap",
+              "prompt": "Tap the 3 nouns.",
+              "sentence": "A frog sat on a log by the pond.",
+              "answer": [
+                1,
+                5,
+                8
+              ],
+              "why": "frog (animal), log (thing) and pond (place)."
+            },
+            {
+              "id": "g3.u1.w2.d1.q6",
+              "type": "tap",
+              "prompt": "Tap the 2 verbs.",
+              "sentence": "Lily sings and dances at home.",
+              "answer": [
+                1,
+                3
+              ],
+              "why": "'sings' and 'dances' are both actions."
+            }
+          ]
+        },
+        {
+          "id": "g3.u1.w2.d2",
+          "kind": "practice",
+          "title": "Adjectives",
+          "standards": [
+            "L.3.1a"
+          ],
+          "rule": "An adjective describes a noun. It tells what kind, what color, what size, or how many.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The fluffy puppy slept."
+            },
+            {
+              "ok": true,
+              "text": "I saw three red birds."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u1.w2.d2.q1",
+              "type": "tap",
+              "prompt": "Tap the adjective.",
+              "sentence": "The fluffy puppy slept.",
+              "answer": [
+                1
+              ],
+              "why": "'fluffy' tells what kind of puppy."
+            },
+            {
+              "id": "g3.u1.w2.d2.q2",
+              "type": "tap",
+              "prompt": "Tap the 2 adjectives.",
+              "sentence": "I ate a big red apple.",
+              "answer": [
+                3,
+                4
+              ],
+              "why": "'big' tells the size and 'red' tells the color."
+            },
+            {
+              "id": "g3.u1.w2.d2.q3",
+              "type": "mc",
+              "prompt": "Which word is an adjective?",
+              "options": [
+                "sleep",
+                "tiny",
+                "chair",
+                "went"
+              ],
+              "answer": 1,
+              "why": "'tiny' describes size."
+            },
+            {
+              "id": "g3.u1.w2.d2.q4",
+              "type": "mc",
+              "prompt": "Pick the best adjective.",
+              "sentence": "The ___ lion roared loudly.",
+              "options": [
+                "fierce",
+                "table",
+                "ran",
+                "under"
+              ],
+              "answer": 0,
+              "why": "'fierce' describes what kind of lion."
+            },
+            {
+              "id": "g3.u1.w2.d2.q5",
+              "type": "mc",
+              "prompt": "Which sentence paints the best picture?",
+              "options": [
+                "The dog barked.",
+                "The small brown dog barked.",
+                "Dog barked."
+              ],
+              "answer": 1,
+              "why": "The adjectives 'small' and 'brown' help you see the dog."
+            },
+            {
+              "id": "g3.u1.w2.d2.q6",
+              "type": "tap",
+              "prompt": "Tap the 3 adjectives.",
+              "sentence": "Three hungry birds ate the sweet berries.",
+              "answer": [
+                0,
+                1,
+                5
+              ],
+              "why": "'Three' tells how many, 'hungry' and 'sweet' tell what kind."
+            }
+          ]
+        },
+        {
+          "id": "g3.u1.w2.d3",
+          "kind": "practice",
+          "title": "Commas",
+          "standards": [
+            "L.3.2"
+          ],
+          "rule": "Use commas between things in a list, between the day and the year in a date, between a city and a state, and after the greeting in a letter.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "I packed socks, shirts, and shoes."
+            },
+            {
+              "ok": true,
+              "text": "May 4, 2026"
+            },
+            {
+              "ok": true,
+              "text": "Austin, Texas"
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u1.w2.d3.q1",
+              "type": "mc",
+              "prompt": "Which list uses commas correctly?",
+              "options": [
+                "I packed socks, shirts, and shoes.",
+                "I packed socks shirts, and shoes.",
+                "I packed, socks shirts and shoes."
+              ],
+              "answer": 0,
+              "why": "A comma goes after each item in the list."
+            },
+            {
+              "id": "g3.u1.w2.d3.q2",
+              "type": "fix",
+              "prompt": "Add commas to the list.",
+              "sentence": "We saw lions tigers and bears.",
+              "answers": [
+                "We saw lions, tigers, and bears.",
+                "We saw lions, tigers and bears."
+              ],
+              "why": "Put a comma after 'lions' and after 'tigers'."
+            },
+            {
+              "id": "g3.u1.w2.d3.q3",
+              "type": "mc",
+              "prompt": "Which date is written correctly?",
+              "options": [
+                "May 4 2026",
+                "May, 4 2026",
+                "May 4, 2026"
+              ],
+              "answer": 2,
+              "why": "The comma goes between the day and the year."
+            },
+            {
+              "id": "g3.u1.w2.d3.q4",
+              "type": "fix",
+              "prompt": "Add a comma between the city and the state.",
+              "sentence": "My aunt lives in Austin Texas.",
+              "answers": [
+                "My aunt lives in Austin, Texas."
+              ],
+              "why": "Austin is the city and Texas is the state. A comma goes between them."
+            },
+            {
+              "id": "g3.u1.w2.d3.q5",
+              "type": "mc",
+              "prompt": "Which letter greeting is correct?",
+              "options": [
+                "Dear Grandma,",
+                "Dear, Grandma",
+                "Dear Grandma."
+              ],
+              "answer": 0,
+              "why": "The comma goes after the name in a letter greeting."
+            },
+            {
+              "id": "g3.u1.w2.d3.q6",
+              "type": "fix",
+              "prompt": "Add commas to the list.",
+              "sentence": "I like red blue and green.",
+              "answers": [
+                "I like red, blue, and green.",
+                "I like red, blue and green."
+              ],
+              "why": "Put a comma after 'red' and after 'blue'."
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g3.u1.w2.write",
+        "title": "My Favorite Food",
+        "standards": [
+          "W.3.2",
+          "L.3.1a"
+        ],
+        "prompt": "Describe your favorite food. Use at least 3 adjectives, and write one list with commas (like what goes on it or in it).",
+        "sample": "My favorite food is warm, cheesy pizza. I like it with peppers, olives, and mushrooms. It tastes best on a cold, rainy day.",
+        "plan": null,
+        "autoChecks": [
+          {
+            "label": "At least 3 sentences",
+            "kind": "minSentences",
+            "value": 3
+          },
+          {
+            "label": "A list with commas",
+            "kind": "regex",
+            "pattern": "\\w+, \\w+"
+          }
+        ],
+        "selfChecks": [
+          "I used at least 3 adjectives.",
+          "My list has commas between the items.",
+          "Every sentence starts with a capital and has an end mark."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g3.u1.w3",
+      "number": 3,
+      "theme": "Super Sentences",
+      "lessons": [
+        {
+          "id": "g3.u1.w3.d1",
+          "kind": "practice",
+          "title": "Complete Sentences",
+          "standards": [
+            "L.3.1i"
+          ],
+          "rule": "A complete sentence tells WHO or WHAT, and WHAT they did. If one part is missing, it is a fragment.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "My mom ran to the store."
+            },
+            {
+              "ok": false,
+              "text": "Ran to the store."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u1.w3.d1.q1",
+              "type": "mc",
+              "prompt": "Which is a complete sentence?",
+              "options": [
+                "Ran to the store.",
+                "My mom ran to the store.",
+                "To the store."
+              ],
+              "answer": 1,
+              "why": "It tells who (my mom) and what she did (ran)."
+            },
+            {
+              "id": "g3.u1.w3.d1.q2",
+              "type": "mc",
+              "prompt": "Is this a complete sentence?",
+              "sentence": "The big yellow bus.",
+              "options": [
+                "Yes",
+                "No, it doesn't say what the bus did"
+              ],
+              "answer": 1,
+              "why": "We know WHO, but not what the bus did."
+            },
+            {
+              "id": "g3.u1.w3.d1.q3",
+              "type": "mc",
+              "prompt": "What is missing from this sentence?",
+              "sentence": "Played soccer after school.",
+              "options": [
+                "Who played",
+                "What they did",
+                "Nothing is missing"
+              ],
+              "answer": 0,
+              "why": "We don't know who played soccer."
+            },
+            {
+              "id": "g3.u1.w3.d1.q4",
+              "type": "mc",
+              "prompt": "Which one is a fragment?",
+              "options": [
+                "Birds fly south.",
+                "Under the bed.",
+                "We read books."
+              ],
+              "answer": 1,
+              "why": "'Under the bed' has no who and no action."
+            },
+            {
+              "id": "g3.u1.w3.d1.q5",
+              "type": "fix",
+              "prompt": "Make it complete. Add WHO at the start.",
+              "sentence": "climbed the tall tree.",
+              "answers": [
+                "My cat climbed the tall tree."
+              ],
+              "pattern": "^[A-Z][A-Za-z' ]* climbed the tall tree[.!]$",
+              "why": "Any who works, like 'My cat' or 'Jamal'. Start with a capital."
+            },
+            {
+              "id": "g3.u1.w3.d1.q6",
+              "type": "mc",
+              "prompt": "Which words finish the sentence?",
+              "sentence": "The baby ___.",
+              "options": [
+                "giggled",
+                "the crib",
+                "blue blanket"
+              ],
+              "answer": 0,
+              "why": "'giggled' tells what the baby did."
+            }
+          ]
+        },
+        {
+          "id": "g3.u1.w3.d2",
+          "kind": "practice",
+          "title": "Fixing Run-ons",
+          "standards": [
+            "L.3.1i"
+          ],
+          "rule": "A run-on smashes two sentences together. Fix it by putting a period at the end of the first one and a capital at the start of the next.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "It rained. We stayed inside."
+            },
+            {
+              "ok": false,
+              "text": "It rained we stayed inside."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u1.w3.d2.q1",
+              "type": "mc",
+              "prompt": "Which one is a run-on?",
+              "options": [
+                "I like cats they are soft.",
+                "I like cats. They are soft.",
+                "I like soft cats."
+              ],
+              "answer": 0,
+              "why": "Two sentences are smashed together with no period."
+            },
+            {
+              "id": "g3.u1.w3.d2.q2",
+              "type": "fix",
+              "prompt": "Split the run-on into two sentences.",
+              "sentence": "It rained we stayed inside.",
+              "answers": [
+                "It rained. We stayed inside."
+              ],
+              "why": "Period after 'rained', then a capital W."
+            },
+            {
+              "id": "g3.u1.w3.d2.q3",
+              "type": "mc",
+              "prompt": "Where should this run-on be split?",
+              "sentence": "The bell rang we ran to lunch.",
+              "options": [
+                "After 'rang'",
+                "After 'we'",
+                "After 'ran'"
+              ],
+              "answer": 0,
+              "why": "'The bell rang' is one complete idea. 'We ran to lunch' is the next."
+            },
+            {
+              "id": "g3.u1.w3.d2.q4",
+              "type": "fix",
+              "prompt": "Split the run-on into two sentences.",
+              "sentence": "My sister is six she likes puzzles.",
+              "answers": [
+                "My sister is six. She likes puzzles."
+              ],
+              "why": "Period after 'six', then a capital S."
+            },
+            {
+              "id": "g3.u1.w3.d2.q5",
+              "type": "mc",
+              "prompt": "Which one is fixed correctly?",
+              "options": [
+                "The cake was hot. we waited.",
+                "The cake was hot. We waited.",
+                "The cake was hot we. Waited."
+              ],
+              "answer": 1,
+              "why": "The new sentence starts with a capital W."
+            },
+            {
+              "id": "g3.u1.w3.d2.q6",
+              "type": "fix",
+              "prompt": "Split the run-on into two sentences.",
+              "sentence": "We went to the zoo we saw a giraffe.",
+              "answers": [
+                "We went to the zoo. We saw a giraffe."
+              ],
+              "why": "Period after 'zoo', then a capital W."
+            }
+          ]
+        },
+        {
+          "id": "g3.u1.w3.d3",
+          "kind": "practice",
+          "title": "Joining Sentences",
+          "standards": [
+            "L.3.1h"
+          ],
+          "rule": "Join two short sentences with and, but, so, or because. 'And' adds more. 'But' shows something different. 'So' tells what happened next. 'Because' tells why.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "I was tired, so I went to bed."
+            },
+            {
+              "ok": true,
+              "text": "I wore a coat because it was cold."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u1.w3.d3.q1",
+              "type": "mc",
+              "prompt": "Pick the joining word.",
+              "sentence": "I was tired, ___ I went to bed.",
+              "options": [
+                "but",
+                "so",
+                "because"
+              ],
+              "answer": 1,
+              "why": "Going to bed is what happened next, so we use 'so'."
+            },
+            {
+              "id": "g3.u1.w3.d3.q2",
+              "type": "mc",
+              "prompt": "Pick the joining word.",
+              "sentence": "I wanted to play outside, ___ it was raining.",
+              "options": [
+                "but",
+                "so",
+                "and"
+              ],
+              "answer": 0,
+              "why": "The rain is different from what you wanted, so use 'but'."
+            },
+            {
+              "id": "g3.u1.w3.d3.q3",
+              "type": "mc",
+              "prompt": "Pick the joining word.",
+              "sentence": "We cheered ___ our team won.",
+              "options": [
+                "because",
+                "but",
+                "or"
+              ],
+              "answer": 0,
+              "why": "The team winning is the reason why we cheered."
+            },
+            {
+              "id": "g3.u1.w3.d3.q4",
+              "type": "mc",
+              "prompt": "Join: 'Tom has a dog. Tom has a cat.' Which is best?",
+              "options": [
+                "Tom has a dog and a cat.",
+                "Tom has a dog, but a cat.",
+                "Tom has a dog because a cat."
+              ],
+              "answer": 0,
+              "why": "'And' adds one more thing."
+            },
+            {
+              "id": "g3.u1.w3.d3.q5",
+              "type": "fix",
+              "prompt": "Join the two sentences with 'so'.",
+              "sentence": "The soup was hot. I blew on it.",
+              "answers": [
+                "The soup was hot, so I blew on it.",
+                "The soup was hot so I blew on it."
+              ],
+              "why": "Change the period to a comma, add 'so', and make 'I' follow it."
+            },
+            {
+              "id": "g3.u1.w3.d3.q6",
+              "type": "fix",
+              "prompt": "Join the two sentences with 'because'.",
+              "sentence": "I wore a coat. It was cold.",
+              "answers": [
+                "I wore a coat because it was cold."
+              ],
+              "why": "Take out the period, add 'because', and make 'it' small."
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g3.u1.w3.write",
+        "title": "An Animal I Like",
+        "standards": [
+          "W.3.2",
+          "L.3.1h"
+        ],
+        "prompt": "Write about an animal you like. Write at least 4 sentences, and join two ideas with and, but, so, or because.",
+        "sample": "I like dolphins because they are smart. They swim fast and jump high. Dolphins live in the ocean, but they breathe air. I hope I can see one someday.",
+        "plan": null,
+        "autoChecks": [
+          {
+            "label": "At least 4 sentences",
+            "kind": "minSentences",
+            "value": 4
+          },
+          {
+            "label": "A joining word (and, but, so, because)",
+            "kind": "countWords",
+            "words": [
+              "and",
+              "but",
+              "so",
+              "because"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "Each sentence tells who or what, and what they do.",
+          "I have no run-on sentences.",
+          "I used and, but, so, or because to join ideas."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g3.u1.w4",
+      "number": 4,
+      "theme": "Powerful Paragraphs",
+      "lessons": [
+        {
+          "id": "g3.u1.w4.d1",
+          "kind": "practice",
+          "title": "Topic Sentences",
+          "standards": [
+            "W.3.2a"
+          ],
+          "rule": "A paragraph is a group of sentences about one idea. The topic sentence tells the main idea. It usually comes first.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Dogs make great pets. (topic sentence)"
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u1.w4.d1.q1",
+              "type": "mc",
+              "prompt": "These are the details: 'They help with chores. They give hugs. They read me stories.' Pick the best topic sentence.",
+              "options": [
+                "My family is great to have around.",
+                "I like pizza.",
+                "The end."
+              ],
+              "answer": 0,
+              "why": "All the details are about the family."
+            },
+            {
+              "id": "g3.u1.w4.d1.q2",
+              "type": "mc",
+              "prompt": "Which is the best topic sentence for a paragraph about fall?",
+              "options": [
+                "Leaves are red.",
+                "Fall is my favorite season for many reasons.",
+                "I wear a jacket."
+              ],
+              "answer": 1,
+              "why": "It tells the big idea. The other two are details."
+            },
+            {
+              "id": "g3.u1.w4.d1.q3",
+              "type": "mc",
+              "prompt": "Where does a topic sentence usually go?",
+              "options": [
+                "At the beginning",
+                "In the middle",
+                "Anywhere"
+              ],
+              "answer": 0,
+              "why": "It goes first so the reader knows what the paragraph is about."
+            },
+            {
+              "id": "g3.u1.w4.d1.q4",
+              "type": "mc",
+              "prompt": "Topic sentence: 'Dogs make great pets.' Which detail fits?",
+              "options": [
+                "Dogs are loyal and love to play.",
+                "My car is blue.",
+                "Snow is cold."
+              ],
+              "answer": 0,
+              "why": "It tells why dogs are great pets."
+            },
+            {
+              "id": "g3.u1.w4.d1.q5",
+              "type": "mc",
+              "prompt": "Details: 'We play tag. We swing high. We dig in the sandbox.' Pick the best topic sentence.",
+              "options": [
+                "Recess is the best part of my school day.",
+                "Lunch is at noon.",
+                "I have homework."
+              ],
+              "answer": 0,
+              "why": "All the details are things you do at recess."
+            },
+            {
+              "id": "g3.u1.w4.d1.q6",
+              "type": "mc",
+              "prompt": "What does a topic sentence do?",
+              "options": [
+                "It tells the main idea.",
+                "It ends the story.",
+                "It asks a question."
+              ],
+              "answer": 0,
+              "why": "The topic sentence tells what the whole paragraph is about."
+            }
+          ]
+        },
+        {
+          "id": "g3.u1.w4.d2",
+          "kind": "practice",
+          "title": "Details That Belong",
+          "standards": [
+            "W.3.2b"
+          ],
+          "rule": "Every detail in a paragraph must be about the topic sentence. If a sentence is about something else, take it out.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The beach is fun. You can build sandcastles."
+            },
+            {
+              "ok": false,
+              "text": "The beach is fun. My bike is green."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u1.w4.d2.q1",
+              "type": "mc",
+              "prompt": "Topic: 'The beach is fun.' Which sentence does NOT belong?",
+              "options": [
+                "You can build sandcastles.",
+                "You can splash in the waves.",
+                "My teacher's name is Ms. Lee.",
+                "You can find seashells."
+              ],
+              "answer": 2,
+              "why": "Your teacher is not about the beach."
+            },
+            {
+              "id": "g3.u1.w4.d2.q2",
+              "type": "mc",
+              "prompt": "Topic: 'Breakfast gives me energy.' Which sentence does NOT belong?",
+              "options": [
+                "I eat eggs and toast.",
+                "I drink orange juice in the morning.",
+                "My bike has a bell."
+              ],
+              "answer": 2,
+              "why": "A bike bell has nothing to do with breakfast."
+            },
+            {
+              "id": "g3.u1.w4.d2.q3",
+              "type": "mc",
+              "prompt": "Topic: 'Owls are amazing birds.' Which detail belongs?",
+              "options": [
+                "Owls can turn their heads very far.",
+                "I like ice cream.",
+                "Cars have four wheels."
+              ],
+              "answer": 0,
+              "why": "It tells something amazing about owls."
+            },
+            {
+              "id": "g3.u1.w4.d2.q4",
+              "type": "mc",
+              "prompt": "Topic: 'Winter is fun.' Which sentence does NOT belong?",
+              "options": [
+                "Sledding down hills is exciting.",
+                "Building a snowman takes teamwork.",
+                "Flowers bloom in spring.",
+                "Hot cocoa warms you up."
+              ],
+              "answer": 2,
+              "why": "It is about spring, not winter."
+            },
+            {
+              "id": "g3.u1.w4.d2.q5",
+              "type": "mc",
+              "prompt": "How many details should a paragraph usually have?",
+              "options": [
+                "One",
+                "At least three",
+                "Twenty"
+              ],
+              "answer": 1,
+              "why": "Three details give enough reasons without going on and on."
+            },
+            {
+              "id": "g3.u1.w4.d2.q6",
+              "type": "mc",
+              "prompt": "Topic: 'My grandma is special.' Which detail fits best?",
+              "options": [
+                "She teaches me to bake cookies.",
+                "The sky is blue.",
+                "Fish live in water."
+              ],
+              "answer": 0,
+              "why": "It tells why Grandma is special."
+            }
+          ]
+        },
+        {
+          "id": "g3.u1.w4.d3",
+          "kind": "practice",
+          "title": "Order & Endings",
+          "standards": [
+            "W.3.2c",
+            "W.3.2d"
+          ],
+          "rule": "Order words help the reader follow along: First, Next, Then, Finally. A closing sentence wraps up the paragraph.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "First, get the bread. Next, add the peanut butter."
+            },
+            {
+              "ok": true,
+              "text": "That is why I love recess! (closing)"
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u1.w4.d3.q1",
+              "type": "order",
+              "prompt": "Put the steps in order.",
+              "items": [
+                "First, get two slices of bread.",
+                "Next, spread peanut butter on one slice.",
+                "Then, spread jelly on the other slice.",
+                "Finally, press them together and enjoy!"
+              ],
+              "why": "The order words show the right order: First, Next, Then, Finally."
+            },
+            {
+              "id": "g3.u1.w4.d3.q2",
+              "type": "mc",
+              "prompt": "Which word tells the LAST step?",
+              "options": [
+                "First",
+                "Next",
+                "Finally"
+              ],
+              "answer": 2,
+              "why": "'Finally' means the very last thing."
+            },
+            {
+              "id": "g3.u1.w4.d3.q3",
+              "type": "order",
+              "prompt": "Put the steps for planting a seed in order.",
+              "items": [
+                "First, dig a small hole.",
+                "Next, drop in a seed.",
+                "Then, cover it with soil.",
+                "Finally, water it every day."
+              ],
+              "why": "You can't cover the seed before you drop it in the hole."
+            },
+            {
+              "id": "g3.u1.w4.d3.q4",
+              "type": "mc",
+              "prompt": "Which is the best closing sentence for a paragraph about why dogs make great pets?",
+              "options": [
+                "That is why dogs make wonderful pets.",
+                "Dogs have tails.",
+                "What is a dog?"
+              ],
+              "answer": 0,
+              "why": "It wraps up the main idea again."
+            },
+            {
+              "id": "g3.u1.w4.d3.q5",
+              "type": "mc",
+              "prompt": "Pick the order word.",
+              "sentence": "___, wash your hands before you cook.",
+              "options": [
+                "First",
+                "Finally",
+                "Because"
+              ],
+              "answer": 0,
+              "why": "Washing your hands comes before cooking, so it goes first."
+            },
+            {
+              "id": "g3.u1.w4.d3.q6",
+              "type": "order",
+              "prompt": "Put this paragraph in order: topic sentence, details, closing.",
+              "items": [
+                "Recess is my favorite part of the day.",
+                "First, we race to the swings.",
+                "Then, we play tag with our friends.",
+                "That is why I love recess!"
+              ],
+              "why": "Topic sentence first, details in the middle, closing sentence last."
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g3.u1.w4.write",
+        "title": "How to Make a Snack",
+        "standards": [
+          "W.3.2a",
+          "W.3.2b",
+          "W.3.2c",
+          "W.3.2d"
+        ],
+        "prompt": "Write a how-to paragraph about making your favorite snack. Start with a topic sentence, give the steps with order words, and end with a closing sentence.",
+        "sample": "Making a fruit cup is easy. First, wash some grapes and berries. Next, cut a banana into slices. Then, put all the fruit in a cup. Finally, add a spoon and enjoy! Fruit cups are a yummy snack.",
+        "plan": null,
+        "autoChecks": [
+          {
+            "label": "At least 5 sentences",
+            "kind": "minSentences",
+            "value": 5
+          },
+          {
+            "label": "At least 3 order words (first, next, then, finally)",
+            "kind": "countWords",
+            "words": [
+              "first",
+              "next",
+              "then",
+              "finally",
+              "last"
+            ],
+            "min": 3
+          }
+        ],
+        "selfChecks": [
+          "My first sentence tells the main idea.",
+          "All my details are about my snack.",
+          "I used order words.",
+          "My last sentence wraps it up."
+        ]
+      },
+      "review": {
+        "id": "g3.u1.w4.review",
+        "kind": "review",
+        "title": "Unit 1 Review",
+        "standards": [
+          "L.3.2",
+          "L.3.1a",
+          "L.3.1h",
+          "L.3.1i",
+          "W.3.2c"
+        ],
+        "rule": "This review mixes skills from all of Unit 1: capitals, end marks, word jobs, commas, sentences and paragraphs. Take your time and read each one carefully.",
+        "examples": [
+          {
+            "ok": true,
+            "text": "On Monday, Lily and I saw lions, tigers, and bears!"
+          }
+        ],
+        "questions": [
+          {
+            "id": "g3.u1.w4.review.q1",
+            "type": "fix",
+            "prompt": "Fix the sentence. Add capitals and an end mark.",
+            "sentence": "on tuesday maria and i went to the library",
+            "answers": [
+              "On Tuesday Maria and I went to the library.",
+              "On Tuesday Maria and I went to the library!",
+              "On Tuesday, Maria and I went to the library."
+            ],
+            "reviewOf": "g3.u1.w1.d3",
+            "why": "'On' starts the sentence, Tuesday is a day, Maria is a name, and 'I' is always a capital. A telling sentence ends with a period."
+          },
+          {
+            "id": "g3.u1.w4.review.q2",
+            "type": "tap",
+            "prompt": "Tap the 2 adjectives.",
+            "sentence": "The brave knight rode a white horse.",
+            "answer": [
+              1,
+              5
+            ],
+            "reviewOf": "g3.u1.w2.d2",
+            "why": "'brave' tells what kind of knight and 'white' tells the color of the horse."
+          },
+          {
+            "id": "g3.u1.w4.review.q3",
+            "type": "mc",
+            "prompt": "Which list uses commas correctly?",
+            "options": [
+              "We need eggs, milk, and bread.",
+              "We need, eggs milk and bread.",
+              "We need eggs milk, and, bread."
+            ],
+            "answer": 0,
+            "reviewOf": "g3.u1.w2.d3",
+            "why": "A comma goes after each item in the list, before the last one."
+          },
+          {
+            "id": "g3.u1.w4.review.q4",
+            "type": "mc",
+            "prompt": "Which one is a run-on?",
+            "options": [
+              "The puppy barked it wanted a treat.",
+              "The puppy barked. It wanted a treat.",
+              "The puppy barked because it wanted a treat."
+            ],
+            "answer": 0,
+            "reviewOf": "g3.u1.w3.d2",
+            "why": "Two sentences are smashed together with no period between 'barked' and 'it'."
+          },
+          {
+            "id": "g3.u1.w4.review.q5",
+            "type": "mc",
+            "prompt": "Pick the joining word.",
+            "sentence": "I practiced every day, ___ I played my song well.",
+            "options": [
+              "so",
+              "but",
+              "because"
+            ],
+            "answer": 0,
+            "reviewOf": "g3.u1.w3.d3",
+            "why": "Playing well is what happened next, so we use 'so'."
+          },
+          {
+            "id": "g3.u1.w4.review.q6",
+            "type": "order",
+            "prompt": "Put this paragraph in order: topic sentence, details, closing.",
+            "items": [
+              "Fall is a great season.",
+              "First, the leaves turn red and gold.",
+              "Next, the air gets cool and crisp.",
+              "That is why I love fall!"
+            ],
+            "reviewOf": "g3.u1.w4.d3",
+            "why": "The topic sentence comes first, the details use order words, and the closing sentence wraps it up."
+          }
+        ]
+      }
+    }
+  ]
+}
