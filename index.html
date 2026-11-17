@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pencil Path Writing</title>
+<meta name="description" content="Pencil Path: 4 weeks of interactive 3rd grade writing practice with capitals, punctuation, word types, sentences and paragraphs.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 52'%3E%3Cg transform='rotate(-35 26 26)'%3E%3Crect x='6' y='20' width='36' height='12' rx='2' fill='%23F4B400'/%3E%3Crect x='34' y='20' width='8' height='12' fill='%23E78C90'/%3E%3Cpath d='M6 20 L-4 26 L6 32z' fill='%2356627E'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Grandstander:wght@500;700;800&display=swap">
+<style>
+/* Layout: a single column "notebook" — week map on the home screen, one question per ruled-paper card in practice. */
+:root{
+  color-scheme:light;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#EEF3F9; --paper:#FFFFFF; --ink:#1D2B4F; --soft:#56627E;
+  --rule:#C9DAF0; --margin:#E78C90; --pencil:#F4B400; --pencil-ink:#3A2A00;
+  --chip:#E2EAF5; --good:#227A4A; --good-bg:#E3F4EA; --bad:#B4383D; --bad-bg:#FBE7E7;
+  --star-off:#CCD5E3;
+  --display:"Grandstander","Comic Sans MS","Trebuchet MS",sans-serif;
+  --body:"Andika","Trebuchet MS",Verdana,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#18221F; --paper:#22302B; --ink:#EEF2EA; --soft:#A9B8B0;
+  --rule:#34463F; --margin:#9C5558; --pencil:#F6C445; --pencil-ink:#2A1F00;
+  --chip:#2C3C36; --good:#7FD6A1; --good-bg:#1F3A2B; --bad:#F2A0A3; --bad-bg:#3D2526;
+  --star-off:#3E5049; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#18221F; --paper:#22302B; --ink:#EEF2EA; --soft:#A9B8B0;
+  --rule:#34463F; --margin:#9C5558; --pencil:#F6C445; --pencil-ink:#2A1F00;
+  --chip:#2C3C36; --good:#7FD6A1; --good-bg:#1F3A2B; --bad:#F2A0A3; --bad-bg:#3D2526;
+  --star-off:#3E5049; color-scheme:dark}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+img{max-width:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.5}
+.wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 48px;display:grid;gap:22px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.15}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--pencil);outline-offset:2px}
+.btn{background:var(--pencil);color:var(--pencil-ink);border:0;border-radius:999px;padding:12px 26px;font-family:var(--display);font-weight:700;font-size:19px;box-shadow:0 3px 0 rgba(0,0,0,.18)}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 rgba(0,0,0,.18)}
+.btn:disabled{opacity:.45;cursor:default}
+.btn.ghost{background:var(--chip);color:var(--ink);box-shadow:none}
+.link{background:none;border:0;padding:6px 0;font-weight:700;color:var(--soft);display:inline-flex;gap:6px;align-items:center}
+
+/* header */
+.top{display:grid;gap:14px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand svg{flex:none}
+.brand h1{font-size:34px;font-weight:800}
+.brand small{display:block;font-family:var(--body);font-size:15px;color:var(--soft);font-weight:400}
+.namebox{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.namebox label{font-weight:700}
+.namebox input{font:inherit;padding:8px 12px;border-radius:10px;border:2px solid var(--rule);background:var(--paper);color:var(--ink);min-width:0;width:200px}
+.tally{display:flex;flex-wrap:wrap;gap:10px}
+.tally span{background:var(--paper);border-radius:12px;padding:8px 14px;font-size:16px;font-variant-numeric:tabular-nums}
+.tally b{font-family:var(--display);font-size:20px}
+details.parent{background:var(--paper);border-radius:14px;padding:12px 16px;font-size:16px}
+details.parent summary{font-weight:700;cursor:pointer}
+details.parent ul{margin:8px 0 0;padding-left:20px;display:grid;gap:4px}
+
+/* weeks */
+.week{display:grid;gap:10px}
+.week-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.week-head .wk{font-family:var(--display);font-weight:800;font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+.week-head h2{font-size:24px}
+.days{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+@media (max-width:620px){.days{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.day{background:var(--paper);border:2px solid transparent;border-radius:16px;padding:12px;text-align:left;display:grid;gap:6px;align-content:start;min-height:112px}
+.day:hover{border-color:var(--pencil)}
+.day .dn{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+.day .dt{font-family:var(--display);font-weight:700;font-size:17px;line-height:1.2}
+.day.write{background:var(--chip)}
+.stars{display:flex;gap:2px}
+.stars svg{width:20px;height:20px}
+.done-tag{font-size:14px;font-weight:700;color:var(--good)}
+
+/* notebook paper */
+.paper{background-color:var(--paper);border-radius:16px;box-shadow:0 2px 0 var(--rule);
+  background-image:linear-gradient(to right,transparent 38px,var(--margin) 38px,var(--margin) 40px,transparent 40px),
+  repeating-linear-gradient(to bottom,transparent 0 35px,var(--rule) 35px 36px);
+  padding:22px 20px 24px 56px;display:grid;gap:16px;line-height:36px}
+@media (max-width:480px){.paper{background-image:linear-gradient(to right,transparent 18px,var(--margin) 18px,var(--margin) 20px,transparent 20px),repeating-linear-gradient(to bottom,transparent 0 35px,var(--rule) 35px 36px);padding-left:32px;padding-right:14px}}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.bar h2{font-size:22px}
+.dots{display:flex;gap:6px}
+.dots i{width:12px;height:12px;border-radius:50%;background:var(--star-off)}
+.dots i.on{background:var(--pencil)}
+.qnum{font-size:14px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--soft);margin:0;line-height:1.4}
+.prompt{font-family:var(--body);font-weight:700;font-size:22px;line-height:1.4;margin:0}
+.sentence{font-size:26px;line-height:1.5;margin:0;overflow-wrap:anywhere}
+.opts{display:grid;gap:10px}
+.opt{background:var(--chip);border:2px solid transparent;border-radius:14px;padding:10px 16px;text-align:left;font-size:21px;line-height:1.4}
+.opt:hover:not(:disabled){border-color:var(--pencil)}
+.opt.right{background:var(--good-bg);border-color:var(--good)}
+.opt.wrong{background:var(--bad-bg);border-color:var(--bad)}
+.opt:disabled{cursor:default}
+.tokens{display:flex;flex-wrap:wrap;gap:8px;line-height:1.3}
+.tok{background:var(--chip);border:2px solid transparent;border-radius:10px;padding:6px 12px;font-size:24px}
+.tok.sel{background:var(--pencil);color:var(--pencil-ink)}
+.tok.right{border-color:var(--good)}
+.tok.miss{border-color:var(--bad);border-style:dashed}
+.fix{font:inherit;font-size:22px;width:100%;padding:10px 14px;border-radius:12px;border:2px solid var(--rule);background:var(--paper);color:var(--ink);line-height:1.4}
+.order-pick,.order-built{display:grid;gap:8px;line-height:1.4}
+.order-built{min-height:60px;border:2px dashed var(--rule);border-radius:14px;padding:8px;counter-reset:n}
+.order-built .opt::before{counter-increment:n;content:counter(n) ". ";font-weight:700}
+.order-built:empty::before{content:"Tap the sentences in order. They will line up here.";color:var(--soft);font-size:16px;padding:8px}
+.fb{border-radius:14px;padding:12px 16px;line-height:1.45;font-size:18px}
+.fb.ok{background:var(--good-bg);color:var(--ink);border-left:6px solid var(--good)}
+.fb.no{background:var(--bad-bg);color:var(--ink);border-left:6px solid var(--bad)}
+.fb strong{font-family:var(--display)}
+.actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.say{background:var(--chip);border:0;border-radius:999px;padding:6px 14px;font-size:15px;font-weight:700;display:inline-flex;align-items:center;gap:6px;line-height:1.4}
+.rule-text{font-size:21px;line-height:36px;margin:0}
+.ex{display:grid;gap:4px;margin:0;padding:0;list-style:none}
+.ex li{font-size:21px;display:flex;gap:10px;align-items:baseline}
+.ex .mark{font-family:var(--display);font-weight:800;font-size:15px;min-width:44px}
+.ex .y{color:var(--good)} .ex .n{color:var(--bad)}
+.big-stars{display:flex;gap:8px}
+.big-stars svg{width:56px;height:56px}
+textarea{font:inherit;font-size:21px;width:100%;min-height:220px;padding:6px 10px;border:0;border-radius:8px;background:transparent;color:var(--ink);line-height:36px;resize:vertical}
+.checks{display:grid;gap:6px;line-height:1.4;font-size:17px}
+.checks label{display:flex;gap:10px;align-items:flex-start}
+.checks input{width:22px;height:22px;margin-top:2px;flex:none;accent-color:var(--good)}
+.auto{display:grid;gap:4px;line-height:1.4;font-size:16px;margin:0;padding:0;list-style:none}
+.auto li::before{content:"○ ";color:var(--soft)}
+.auto li.ok::before{content:"● ";color:var(--good)}
+.auto li.warn{color:var(--bad)}
+.auto li.warn::before{content:"! ";font-weight:700}
+@media (prefers-reduced-motion:no-preference){.pop{animation:pop .35s ease-out}@keyframes pop{0%{transform:scale(.96);opacity:.6}100%{transform:none;opacity:1}}}
+</style>
+</head>
+<body>
+
+<div class="wrap" id="app"></div>
+
+<script>
+const WEEKS=[
+{theme:"Capitals & End Marks",lessons:[
+ {title:"Capital Letters",rule:"Every sentence starts with a capital letter. The word I is always a capital. Names of people and pets get capitals too.",
+  ex:[[1,"Sam and I like tacos."],[0,"sam and i like tacos."]],qs:[
+  {t:"mc",q:"Which sentence is written correctly?",o:["my dog likes to run.","My dog likes to run.","My Dog likes to run."],a:1,why:"Start with a capital. 'dog' is not a name, so it stays small."},
+  {t:"fix",q:"Fix the sentence. Change the letter that needs a capital.",s:"the bus was late today.",a:["The bus was late today."],why:"A sentence always starts with a capital letter."},
+  {t:"tap",q:"Tap every word that needs a capital letter.",s:"yesterday sam and i went to the park.",a:[0,1,3],why:"'Yesterday' starts the sentence, 'Sam' is a name, and 'I' is always a capital."},
+  {t:"mc",q:"Which word is ALWAYS a capital, even in the middle of a sentence?",o:["me","I","my","we"],a:1,why:"When you write about yourself as 'I', it is always a capital."},
+  {t:"fix",q:"Fix the sentence. Two words need capitals.",s:"can maria come over?",a:["Can Maria come over?"],why:"'Can' starts the sentence and 'Maria' is a name."},
+  {t:"mc",q:"Which pet name is written correctly?",o:["max the cat","Max the cat","max The Cat"],a:1,why:"Only the name 'Max' gets a capital."}]},
+ {title:"End Marks",rule:"A telling sentence ends with a period (.). An asking sentence ends with a question mark (?). A sentence with strong feeling ends with an exclamation point (!).",
+  ex:[[1,"Where is my hat?"],[0,"Where is my hat."]],qs:[
+  {t:"mc",q:"Which mark goes at the end?",s:"Where is my backpack ___",o:[".","?","!"],a:1,why:"It asks something, so it needs a question mark."},
+  {t:"mc",q:"Which mark goes at the end?",s:"Watch out for that bee ___",o:[".","?","!"],a:2,why:"It shows strong feeling. Use an exclamation point."},
+  {t:"mc",q:"Which mark goes at the end?",s:"The sun sets in the west ___",o:[".","?","!"],a:0,why:"It tells a fact, so it ends with a period."},
+  {t:"fix",q:"Fix the capital and the end mark.",s:"do you like to swim.",a:["Do you like to swim?"],why:"It asks a question, so it needs a question mark. And it starts with a capital."},
+  {t:"mc",q:"Which sentence is a question?",o:["I have a red bike.","Can I ride your bike?","Wow, that bike is fast!"],a:1,why:"It asks something and ends with a question mark."},
+  {t:"fix",q:"Add a capital and an end mark.",s:"we won the game",a:["We won the game!","We won the game."],why:"Start with a capital. A period or an exclamation point both work here."}]},
+ {title:"Special Names",rule:"Days, months, holidays, streets, cities and states get capital letters. Seasons like summer and winter do not.",
+  ex:[[1,"On Friday we go to Atlanta."],[0,"On friday we go to atlanta."]],qs:[
+  {t:"tap",q:"Tap every word that needs a capital letter.",s:"on monday we will visit atlanta.",a:[0,1,5],why:"'On' starts the sentence. Monday is a day. Atlanta is a city."},
+  {t:"mc",q:"Which word needs a capital letter?",o:["summer","july","school","morning"],a:1,why:"July is a month. Months always get capitals."},
+  {t:"mc",q:"Which sentence is correct?",o:["My birthday is in April.","My birthday is in april.","My Birthday is in April."],a:0,why:"April is a month, so it is a capital. 'birthday' stays small."},
+  {t:"fix",q:"Fix the sentence. Four words need capitals.",s:"we live on oak street in georgia.",a:["We live on Oak Street in Georgia."],why:"'We' starts the sentence, Oak Street is a street name, and Georgia is a state."},
+  {t:"mc",q:"Which sentence is correct?",o:["I like Winter best.","I like winter best.","i like winter best."],a:1,why:"Seasons do not get capitals, but 'I' always does."},
+  {t:"fix",q:"Fix the sentence.",s:"thanksgiving is in november.",a:["Thanksgiving is in November."],why:"Holidays and months get capitals."}]}
+ ],
+ write:{title:"My Weekend",prompt:"Write about your weekend. Write at least 3 sentences: one telling sentence, one asking sentence, and one excited sentence.",
+  sample:"On Saturday I went to the park with Grandpa. Have you ever fed ducks? They ate all our bread!",
+  checks:["Every sentence starts with a capital letter.","I wrote 'I' as a capital.","Names and days have capitals.","Every sentence has an end mark."],
+  auto:[["At least 3 sentences",t=>sentences(t)>=3],["An asking sentence (?)",t=>t.includes("?")],["An excited sentence (!)",t=>t.includes("!")]]}
+},
+{theme:"Word Jobs & Commas",lessons:[
+ {title:"Nouns and Verbs",rule:"A noun is a person, place, animal or thing. A verb is an action word: what someone does.",
+  ex:[[1,"The girl (noun) kicked (verb) the ball (noun)."]],qs:[
+  {t:"tap",q:"Tap the 2 nouns.",s:"The girl kicked the ball.",a:[1,4],why:"'girl' is a person and 'ball' is a thing."},
+  {t:"tap",q:"Tap the verb.",s:"My brother jumps over puddles.",a:[2],why:"'jumps' is the action."},
+  {t:"mc",q:"Which word is a noun?",o:["run","happy","teacher","quickly"],a:2,why:"A teacher is a person, so it is a noun."},
+  {t:"mc",q:"Which word is a verb?",o:["swim","blue","table","soft"],a:0,why:"You can swim. It is an action."},
+  {t:"tap",q:"Tap the 3 nouns.",s:"A frog sat on a log by the pond.",a:[1,5,8],why:"frog (animal), log (thing) and pond (place)."},
+  {t:"tap",q:"Tap the 2 verbs.",s:"Lily sings and dances at home.",a:[1,3],why:"'sings' and 'dances' are both actions."}]},
+ {title:"Adjectives",rule:"An adjective describes a noun. It tells what kind, what color, what size, or how many.",
+  ex:[[1,"The fluffy puppy slept."],[1,"I saw three red birds."]],qs:[
+  {t:"tap",q:"Tap the adjective.",s:"The fluffy puppy slept.",a:[1],why:"'fluffy' tells what kind of puppy."},
+  {t:"tap",q:"Tap the 2 adjectives.",s:"I ate a big red apple.",a:[3,4],why:"'big' tells the size and 'red' tells the color."},
+  {t:"mc",q:"Which word is an adjective?",o:["sleep","tiny","chair","went"],a:1,why:"'tiny' describes size."},
+  {t:"mc",q:"Pick the best adjective.",s:"The ___ lion roared loudly.",o:["fierce","table","ran","under"],a:0,why:"'fierce' describes what kind of lion."},
+  {t:"mc",q:"Which sentence paints the best picture?",o:["The dog barked.","The small brown dog barked.","Dog barked."],a:1,why:"The adjectives 'small' and 'brown' help you see the dog."},
+  {t:"tap",q:"Tap the 3 adjectives.",s:"Three hungry birds ate the sweet berries.",a:[0,1,5],why:"'Three' tells how many, 'hungry' and 'sweet' tell what kind."}]},
+ {title:"Commas",rule:"Use commas between things in a list, between the day and the year in a date, between a city and a state, and after the greeting in a letter.",
+  ex:[[1,"I packed socks, shirts, and shoes."],[1,"May 4, 2026"],[1,"Austin, Texas"]],qs:[
+  {t:"mc",q:"Which list uses commas correctly?",o:["I packed socks, shirts, and shoes.","I packed socks shirts, and shoes.","I packed, socks shirts and shoes."],a:0,why:"A comma goes after each item in the list."},
+  {t:"fix",q:"Add commas to the list.",s:"We saw lions tigers and bears.",a:["We saw lions, tigers, and bears.","We saw lions, tigers and bears."],why:"Put a comma after 'lions' and after 'tigers'."},
+  {t:"mc",q:"Which date is written correctly?",o:["May 4 2026","May, 4 2026","May 4, 2026"],a:2,why:"The comma goes between the day and the year."},
+  {t:"fix",q:"Add a comma between the city and the state.",s:"My aunt lives in Austin Texas.",a:["My aunt lives in Austin, Texas."],why:"Austin is the city and Texas is the state. A comma goes between them."},
+  {t:"mc",q:"Which letter greeting is correct?",o:["Dear Grandma,","Dear, Grandma","Dear Grandma."],a:0,why:"The comma goes after the name in a letter greeting."},
+  {t:"fix",q:"Add commas to the list.",s:"I like red blue and green.",a:["I like red, blue, and green.","I like red, blue and green."],why:"Put a comma after 'red' and after 'blue'."}]}
+ ],
+ write:{title:"My Favorite Food",prompt:"Describe your favorite food. Use at least 3 adjectives, and write one list with commas (like what goes on it or in it).",
+  sample:"My favorite food is warm, cheesy pizza. I like it with peppers, olives, and mushrooms.",
+  checks:["I used at least 3 adjectives.","My list has commas between the items.","Every sentence starts with a capital and has an end mark."],
+  auto:[["At least 3 sentences",t=>sentences(t)>=3],["A list with commas",t=>/\w+, \w+/.test(t)]]}
+},
+{theme:"Super Sentences",lessons:[
+ {title:"Complete Sentences",rule:"A complete sentence tells WHO or WHAT, and WHAT they did. If one part is missing, it is a fragment.",
+  ex:[[1,"My mom ran to the store."],[0,"Ran to the store."]],qs:[
+  {t:"mc",q:"Which is a complete sentence?",o:["Ran to the store.","My mom ran to the store.","To the store."],a:1,why:"It tells who (my mom) and what she did (ran)."},
+  {t:"mc",q:"Is this a complete sentence?",s:"The big yellow bus.",o:["Yes","No, it doesn't say what the bus did"],a:1,why:"We know WHO, but not what the bus did."},
+  {t:"mc",q:"What is missing from this sentence?",s:"Played soccer after school.",o:["Who played","What they did","Nothing is missing"],a:0,why:"We don't know who played soccer."},
+  {t:"mc",q:"Which one is a fragment?",o:["Birds fly south.","Under the bed.","We read books."],a:1,why:"'Under the bed' has no who and no action."},
+  {t:"fix",q:"Make it complete. Add WHO at the start.",s:"climbed the tall tree.",a:["My cat climbed the tall tree."],re:/^[A-Z][A-Za-z' ]* climbed the tall tree[.!]$/,why:"Any who works, like 'My cat' or 'Jamal'. Start with a capital."},
+  {t:"mc",q:"Which words finish the sentence?",s:"The baby ___.",o:["giggled","the crib","blue blanket"],a:0,why:"'giggled' tells what the baby did."}]},
+ {title:"Fixing Run-ons",rule:"A run-on smashes two sentences together. Fix it by putting a period at the end of the first one and a capital at the start of the next.",
+  ex:[[1,"It rained. We stayed inside."],[0,"It rained we stayed inside."]],qs:[
+  {t:"mc",q:"Which one is a run-on?",o:["I like cats they are soft.","I like cats. They are soft.","I like soft cats."],a:0,why:"Two sentences are smashed together with no period."},
+  {t:"fix",q:"Split the run-on into two sentences.",s:"It rained we stayed inside.",a:["It rained. We stayed inside."],why:"Period after 'rained', then a capital W."},
+  {t:"mc",q:"Where should this run-on be split?",s:"The bell rang we ran to lunch.",o:["After 'rang'","After 'we'","After 'ran'"],a:0,why:"'The bell rang' is one complete idea. 'We ran to lunch' is the next."},
+  {t:"fix",q:"Split the run-on into two sentences.",s:"My sister is six she likes puzzles.",a:["My sister is six. She likes puzzles."],why:"Period after 'six', then a capital S."},
+  {t:"mc",q:"Which one is fixed correctly?",o:["The cake was hot. we waited.","The cake was hot. We waited.","The cake was hot we. Waited."],a:1,why:"The new sentence starts with a capital W."},
+  {t:"fix",q:"Split the run-on into two sentences.",s:"We went to the zoo we saw a giraffe.",a:["We went to the zoo. We saw a giraffe."],why:"Period after 'zoo', then a capital W."}]},
+ {title:"Joining Sentences",rule:"Join two short sentences with and, but, so, or because. 'And' adds more. 'But' shows something different. 'So' tells what happened next. 'Because' tells why.",
+  ex:[[1,"I was tired, so I went to bed."],[1,"I wore a coat because it was cold."]],qs:[
+  {t:"mc",q:"Pick the joining word.",s:"I was tired, ___ I went to bed.",o:["but","so","because"],a:1,why:"Going to bed is what happened next, so we use 'so'."},
+  {t:"mc",q:"Pick the joining word.",s:"I wanted to play outside, ___ it was raining.",o:["but","so","and"],a:0,why:"The rain is different from what you wanted, so use 'but'."},
+  {t:"mc",q:"Pick the joining word.",s:"We cheered ___ our team won.",o:["because","but","or"],a:0,why:"The team winning is the reason why we cheered."},
+  {t:"mc",q:"Join: 'Tom has a dog. Tom has a cat.' Which is best?",o:["Tom has a dog and a cat.","Tom has a dog, but a cat.","Tom has a dog because a cat."],a:0,why:"'And' adds one more thing."},
+  {t:"fix",q:"Join the two sentences with 'so'.",s:"The soup was hot. I blew on it.",a:["The soup was hot, so I blew on it.","The soup was hot so I blew on it."],why:"Change the period to a comma, add 'so', and make 'I' follow it."},
+  {t:"fix",q:"Join the two sentences with 'because'.",s:"I wore a coat. It was cold.",a:["I wore a coat because it was cold."],why:"Take out the period, add 'because', and make 'it' small."}]}
+ ],
+ write:{title:"An Animal I Like",prompt:"Write about an animal you like. Write at least 4 sentences, and join two ideas with and, but, so, or because.",
+  sample:"I like dolphins because they are smart. They swim fast and jump high. Dolphins live in the ocean, but they breathe air. I hope I can see one someday.",
+  checks:["Each sentence tells who or what, and what they do.","I have no run-on sentences.","I used and, but, so, or because to join ideas."],
+  auto:[["At least 4 sentences",t=>sentences(t)>=4],["A joining word (and, but, so, because)",t=>/\b(and|but|so|because)\b/i.test(t)]]}
+},
+{theme:"Powerful Paragraphs",lessons:[
+ {title:"Topic Sentences",rule:"A paragraph is a group of sentences about one idea. The topic sentence tells the main idea. It usually comes first.",
+  ex:[[1,"Dogs make great pets. (topic sentence)"]],qs:[
+  {t:"mc",q:"These are the details: 'They help with chores. They give hugs. They read me stories.' Pick the best topic sentence.",o:["My family is great to have around.","I like pizza.","The end."],a:0,why:"All the details are about the family."},
+  {t:"mc",q:"Which is the best topic sentence for a paragraph about fall?",o:["Leaves are red.","Fall is my favorite season for many reasons.","I wear a jacket."],a:1,why:"It tells the big idea. The other two are details."},
+  {t:"mc",q:"Where does a topic sentence usually go?",o:["At the beginning","In the middle","Anywhere"],a:0,why:"It goes first so the reader knows what the paragraph is about."},
+  {t:"mc",q:"Topic sentence: 'Dogs make great pets.' Which detail fits?",o:["Dogs are loyal and love to play.","My car is blue.","Snow is cold."],a:0,why:"It tells why dogs are great pets."},
+  {t:"mc",q:"Details: 'We play tag. We swing high. We dig in the sandbox.' Pick the best topic sentence.",o:["Recess is the best part of my school day.","Lunch is at noon.","I have homework."],a:0,why:"All the details are things you do at recess."},
+  {t:"mc",q:"What does a topic sentence do?",o:["It tells the main idea.","It ends the story.","It asks a question."],a:0,why:"The topic sentence tells what the whole paragraph is about."}]},
+ {title:"Details That Belong",rule:"Every detail in a paragraph must be about the topic sentence. If a sentence is about something else, take it out.",
+  ex:[[1,"The beach is fun. You can build sandcastles."],[0,"The beach is fun. My bike is green."]],qs:[
+  {t:"mc",q:"Topic: 'The beach is fun.' Which sentence does NOT belong?",o:["You can build sandcastles.","You can splash in the waves.","My teacher's name is Ms. Lee.","You can find seashells."],a:2,why:"Your teacher is not about the beach."},
+  {t:"mc",q:"Topic: 'Breakfast gives me energy.' Which sentence does NOT belong?",o:["I eat eggs and toast.","I drink orange juice in the morning.","My bike has a bell."],a:2,why:"A bike bell has nothing to do with breakfast."},
+  {t:"mc",q:"Topic: 'Owls are amazing birds.' Which detail belongs?",o:["Owls can turn their heads very far.","I like ice cream.","Cars have four wheels."],a:0,why:"It tells something amazing about owls."},
+  {t:"mc",q:"Topic: 'Winter is fun.' Which sentence does NOT belong?",o:["Sledding down hills is exciting.","Building a snowman takes teamwork.","Flowers bloom in spring.","Hot cocoa warms you up."],a:2,why:"It is about spring, not winter."},
+  {t:"mc",q:"How many details should a paragraph usually have?",o:["One","At least three","Twenty"],a:1,why:"Three details give enough reasons without going on and on."},
+  {t:"mc",q:"Topic: 'My grandma is special.' Which detail fits best?",o:["She teaches me to bake cookies.","The sky is blue.","Fish live in water."],a:0,why:"It tells why Grandma is special."}]},
+ {title:"Order & Endings",rule:"Order words help the reader follow along: First, Next, Then, Finally. A closing sentence wraps up the paragraph.",
+  ex:[[1,"First, get the bread. Next, add the peanut butter."],[1,"That is why I love recess! (closing)"]],qs:[
+  {t:"order",q:"Put the steps in order.",items:["First, get two slices of bread.","Next, spread peanut butter on one slice.","Then, spread jelly on the other slice.","Finally, press them together and enjoy!"],why:"The order words show the right order: First, Next, Then, Finally."},
+  {t:"mc",q:"Which word tells the LAST step?",o:["First","Next","Finally"],a:2,why:"'Finally' means the very last thing."},
+  {t:"order",q:"Put the steps for planting a seed in order.",items:["First, dig a small hole.","Next, drop in a seed.","Then, cover it with soil.","Finally, water it every day."],why:"You can't cover the seed before you drop it in the hole."},
+  {t:"mc",q:"Which is the best closing sentence for a paragraph about why dogs make great pets?",o:["That is why dogs make wonderful pets.","Dogs have tails.","What is a dog?"],a:0,why:"It wraps up the main idea again."},
+  {t:"mc",q:"Pick the order word.",s:"___, wash your hands before you cook.",o:["First","Finally","Because"],a:0,why:"Washing your hands comes before cooking, so it goes first."},
+  {t:"order",q:"Put this paragraph in order: topic sentence, details, closing.",items:["Recess is my favorite part of the day.","First, we race to the swings.","Then, we play tag with our friends.","That is why I love recess!"],why:"Topic sentence first, details in the middle, closing sentence last."}]}
+ ],
+ write:{title:"How to Make a Snack",prompt:"Write a how-to paragraph about making your favorite snack. Start with a topic sentence, give the steps with order words, and end with a closing sentence.",
+  sample:"Making a fruit cup is easy. First, wash some grapes and berries. Next, cut a banana into slices. Then, put all the fruit in a cup. Finally, add a spoon and enjoy! Fruit cups are a yummy snack.",
+  checks:["My first sentence tells the main idea.","All my details are about my snack.","I used order words.","My last sentence wraps it up."],
+  auto:[["At least 5 sentences",t=>sentences(t)>=5],["At least 3 order words (first, next, then, finally)",t=>(t.match(/\b(first|next|then|finally|last)\b/gi)||[]).length>=3]]}
+}];
+
+function sentences(t){return t.split(/[.!?]+/).map(s=>s.trim()).filter(s=>/[a-z]/i.test(s)).length}
+
+/* ---------- storage ---------- */
+const KEY="pencilpath.v1";
+let S={name:"",stars:{},writes:{}};
+try{const r=localStorage.getItem(KEY);if(r)S=Object.assign(S,JSON.parse(r))}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+
+/* ---------- helpers ---------- */
+const app=document.getElementById("app");
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const norm=s=>s.replace(/[‘’]/g,"'").replace(/[“”]/g,'"').replace(/\s+/g," ").replace(/\s+([.,!?])/g,"$1").trim();
+const STAR='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="FILL" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg>';
+const starRow=(n,max=3)=>Array.from({length:max},(_,i)=>STAR.replace("FILL",i<n?"var(--pencil)":"var(--star-off)")).join("");
+const canSpeak=(()=>{try{return "speechSynthesis" in window}catch(e){return false}})();
+function speak(txt){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(txt);u.rate=.9;speechSynthesis.speak(u)}catch(e){}}
+const sayBtn=txt=>canSpeak?`<button class="say" data-say="${esc(txt)}"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>Read to me</button>`:"";
+app.addEventListener("click",e=>{const b=e.target.closest("[data-say]");if(b)speak(b.dataset.say)});
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+
+/* ---------- home ---------- */
+function home(){
+  const total=Object.values(S.stars).reduce((a,b)=>a+b,0);
+  const writesDone=Object.values(S.writes).filter(w=>w.done).length;
+  app.innerHTML=`
+  <header class="top">
+    <div class="brand">
+      <svg width="52" height="52" viewBox="0 0 52 52" aria-hidden="true"><rect x="6" y="20" width="36" height="12" rx="2" fill="var(--pencil)" transform="rotate(-35 26 26)"/><rect x="34" y="20" width="8" height="12" fill="var(--margin)" transform="rotate(-35 26 26)"/><path d="M6 20 L-4 26 L6 32z" fill="var(--soft)" transform="rotate(-35 26 26)"/></svg>
+      <h1>Pencil Path<small>4 weeks of 3rd grade writing practice</small></h1>
+    </div>
+    <div class="namebox"><label for="nm">Writer's name</label><input id="nm" value="${esc(S.name)}" placeholder="Type your name" autocomplete="off"></div>
+    <div class="tally"><span><b>${total}</b> of 36 stars</span><span><b>${writesDone}</b> of 4 writing challenges</span></div>
+    <details class="parent"><summary>For grown-ups: how to use this</summary>
+      <ul>
+        <li>About 15 minutes a day. Days 1–3 are practice with 6 questions each. Day 4 is a writing challenge.</li>
+        <li>Each lesson opens with a short rule. Read it together first.</li>
+        <li>Stars count right answers on the first try (6 right = 3 stars, 4–5 = 2 stars). Lessons can be replayed for more stars.</li>
+        <li>On day 5, read the writing challenge out loud together and fix one thing.</li>
+        <li>Progress is saved in this browser on this device only.</li>
+        <li>Skills follow 3rd grade standards: capitals, end marks, nouns, verbs, adjectives, commas, complete sentences, run-ons, joining words and paragraphs.</li>
+      </ul></details>
+  </header>
+  ${WEEKS.map((w,wi)=>`
+  <section class="week">
+    <div class="week-head"><span class="wk">Week ${wi+1}</span><h2>${w.theme}</h2></div>
+    <div class="days">
+      ${w.lessons.map((l,li)=>`<button class="day" data-l="${wi}-${li}"><span class="dn">Day ${li+1}</span><span class="dt">${l.title}</span><span class="stars">${starRow(S.stars[wi+"-"+li]||0)}</span></button>`).join("")}
+      <button class="day write" data-w="${wi}"><span class="dn">Day 4 · Write</span><span class="dt">${w.write.title}</span>${S.writes[wi]?.done?'<span class="done-tag">Finished</span>':'<span class="dn" style="text-transform:none;letter-spacing:0">Writing challenge</span>'}</button>
+    </div>
+  </section>`).join("")}`;
+  app.querySelector("#nm").addEventListener("input",e=>{S.name=e.target.value;save()});
+  app.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>{const[w,l]=b.dataset.l.split("-").map(Number);intro(w,l)});
+  app.querySelectorAll("[data-w]").forEach(b=>b.onclick=()=>writePage(+b.dataset.w));
+  window.scrollTo(0,0);
+}
+
+/* ---------- lesson ---------- */
+let L=null;
+function backBtn(){return `<button class="link" id="back"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>All weeks</button>`}
+function intro(wi,li){
+  const l=WEEKS[wi].lessons[li];
+  app.innerHTML=`${backBtn()}
+  <article class="paper pop">
+    <div class="bar"><h2>Week ${wi+1}, Day ${li+1}: ${l.title}</h2></div>
+    <p class="qnum">Today's rule</p>
+    <p class="rule-text">${esc(l.rule)}</p>
+    <ul class="ex">${l.ex.map(([ok,s])=>`<li><span class="mark ${ok?"y":"n"}">${ok?"YES":"NO"}</span><span>${esc(s)}</span></li>`).join("")}</ul>
+    <div class="actions">${sayBtn(l.rule)}</div>
+    <div class="actions"><button class="btn" id="go">Start the 6 questions</button></div>
+  </article>`;
+  app.querySelector("#back").onclick=home;
+  app.querySelector("#go").onclick=()=>{L={wi,li,i:0,score:0};question()};
+  window.scrollTo(0,0);
+}
+
+function question(){
+  const l=WEEKS[L.wi].lessons[L.li], q=l.qs[L.i];
+  const dots=l.qs.map((_,i)=>`<i class="${i<L.i?"on":""}"></i>`).join("");
+  const readTxt=q.q+(q.s?" "+q.s.replace(/_+/g,"blank"):"");
+  let body="";
+  if(q.t==="mc") body=`${q.s?`<p class="sentence">${esc(q.s)}</p>`:""}<div class="opts">${q.o.map((o,i)=>`<button class="opt" data-i="${i}">${esc(o)}</button>`).join("")}</div>`;
+  if(q.t==="tap") body=`<div class="tokens">${q.s.split(" ").map((w,i)=>`<button class="tok" data-i="${i}" aria-pressed="false">${esc(w)}</button>`).join("")}</div>`;
+  if(q.t==="fix") body=`<input class="fix" id="fx" value="${esc(q.s)}" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" aria-label="Your fixed sentence">`;
+  if(q.t==="order"){L.pool=shuffle(q.items.map((_,i)=>i));L.built=[];body=`<div class="order-built" id="built"></div><div class="order-pick" id="pick"></div>`}
+  app.innerHTML=`${backBtn()}
+  <article class="paper pop">
+    <div class="bar"><h2>${l.title}</h2><div class="dots" aria-label="Question ${L.i+1} of 6">${dots}</div></div>
+    <p class="qnum">Question ${L.i+1} of ${l.qs.length}</p>
+    <p class="prompt">${esc(q.q)}</p>
+    ${body}
+    <div class="fb" id="fb" hidden></div>
+    <div class="actions" id="acts">${q.t!=="mc"?`<button class="btn" id="check">Check</button>`:""}${sayBtn(readTxt)}</div>
+  </article>`;
+  app.querySelector("#back").onclick=home;
+  const $=s=>app.querySelector(s);
+  if(q.t==="mc") app.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{
+    const pick=+b.dataset.i, ok=pick===q.a;
+    app.querySelectorAll(".opt").forEach((x,i)=>{x.disabled=true;if(i===q.a)x.classList.add("right");else if(i===pick)x.classList.add("wrong")});
+    grade(ok,q,q.o[q.a]);
+  });
+  if(q.t==="tap"){
+    app.querySelectorAll(".tok").forEach(b=>b.onclick=()=>{if(L.done)return;b.classList.toggle("sel");b.setAttribute("aria-pressed",b.classList.contains("sel"))});
+    $("#check").onclick=()=>{
+      const sel=[...app.querySelectorAll(".tok.sel")].map(b=>+b.dataset.i);
+      const ok=sel.length===q.a.length&&q.a.every(i=>sel.includes(i));
+      app.querySelectorAll(".tok").forEach(b=>{const i=+b.dataset.i;b.disabled=true;if(q.a.includes(i))b.classList.add(b.classList.contains("sel")?"right":"miss")});
+      grade(ok,q,q.a.map(i=>q.s.split(" ")[i].replace(/[.,!?]/g,"")).join(", "));
+    };
+  }
+  if(q.t==="fix"){
+    const inp=$("#fx");inp.addEventListener("keydown",e=>{if(e.key==="Enter")$("#check")?.click()});
+    $("#check").onclick=()=>{
+      const v=norm(inp.value);
+      const ok=q.a.some(a=>norm(a)===v)||(q.re&&q.re.test(v));
+      inp.disabled=true;grade(ok,q,q.a[0]);
+    };
+  }
+  if(q.t==="order"){
+    const draw=()=>{
+      $("#built").innerHTML=L.built.map(i=>`<button class="opt" data-b="${i}">${esc(q.items[i])}</button>`).join("");
+      $("#pick").innerHTML=L.pool.filter(i=>!L.built.includes(i)).map(i=>`<button class="opt" data-p="${i}">${esc(q.items[i])}</button>`).join("");
+      $("#check").disabled=L.built.length<q.items.length;
+      if(L.done)return;
+      app.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>{L.built.push(+b.dataset.p);draw()});
+      app.querySelectorAll("[data-b]").forEach(b=>b.onclick=()=>{L.built=L.built.filter(i=>i!==+b.dataset.b);draw()});
+    };
+    L.done=false;draw();
+    $("#check").onclick=()=>{
+      const ok=L.built.every((v,i)=>v===i);
+      L.done=true;
+      app.querySelectorAll("#built .opt").forEach((b,i)=>{b.disabled=true;b.classList.add(+b.dataset.b===i?"right":"wrong")});
+      grade(ok,q,q.items.map((s,i)=>(i+1)+". "+s).join("<br>"),true);
+    };
+  }
+  L.done=false;
+  window.scrollTo(0,0);
+}
+
+function grade(ok,q,answer,raw){
+  L.done=true; if(ok)L.score++;
+  const fb=app.querySelector("#fb");
+  fb.hidden=false; fb.className="fb "+(ok?"ok":"no");
+  fb.innerHTML=ok?`<strong>Yes! </strong>${esc(q.why)}`:`<strong>Not quite. </strong>The answer is: <b>${raw?answer:esc(answer)}</b><br>${esc(q.why)}`;
+  const acts=app.querySelector("#acts");
+  const last=L.i===WEEKS[L.wi].lessons[L.li].qs.length-1;
+  acts.innerHTML=`<button class="btn" id="next">${last?"See my stars":"Next question"}</button>${sayBtn((ok?"Yes! ":"Not quite. ")+q.why)}`;
+  const n=app.querySelector("#next");n.focus();
+  n.onclick=()=>{if(last)finish();else{L.i++;question()}};
+}
+
+function finish(){
+  const n=L.score, stars=n>=6?3:n>=4?2:1, k=L.wi+"-"+L.li;
+  if((S.stars[k]||0)<stars){S.stars[k]=stars;save()}
+  const who=S.name.trim()?", "+esc(S.name.trim()):"";
+  const msg=stars===3?`Perfect score${who}! Super writer.`:stars===2?`Great work${who}!`:`Good try${who}! Read the rule again and play once more.`;
+  const nextL=L.li<2?{wi:L.wi,li:L.li+1}:null;
+  app.innerHTML=`${backBtn()}
+  <article class="paper pop">
+    <h2 style="font-size:30px">${msg}</h2>
+    <div class="big-stars">${starRow(stars)}</div>
+    <p class="rule-text">You got <b>${n} of 6</b> right on the first try.</p>
+    <div class="actions">
+      ${nextL?`<button class="btn" id="nx">Next: ${esc(WEEKS[nextL.wi].lessons[nextL.li].title)}</button>`:`<button class="btn" id="wr">Next: Writing challenge</button>`}
+      <button class="btn ghost" id="again">Play again</button>
+    </div>
+  </article>`;
+  app.querySelector("#back").onclick=home;
+  const {wi,li}=L;
+  app.querySelector("#again").onclick=()=>intro(wi,li);
+  if(nextL)app.querySelector("#nx").onclick=()=>intro(nextL.wi,nextL.li);
+  else app.querySelector("#wr").onclick=()=>writePage(wi);
+  window.scrollTo(0,0);
+}
+
+/* ---------- writing challenge ---------- */
+function writePage(wi){
+  const w=WEEKS[wi].write; const st=S.writes[wi]||(S.writes[wi]={text:"",checks:[],done:false});
+  app.innerHTML=`${backBtn()}
+  <article class="paper pop">
+    <div class="bar"><h2>Week ${wi+1} Writing Challenge: ${w.title}</h2></div>
+    <p class="rule-text">${esc(w.prompt)}</p>
+    <div class="actions">${sayBtn(w.prompt)}<button class="say" id="ex">Show an example</button></div>
+    <p class="rule-text" id="exs" hidden><i>${esc(w.sample)}</i></p>
+    <textarea id="tx" aria-label="Your writing" placeholder="Start writing here...">${esc(st.text)}</textarea>
+    <p class="qnum">Pencil Path checks</p>
+    <ul class="auto" id="auto"></ul>
+    <p class="qnum">Check your own work</p>
+    <div class="checks">${w.checks.map((c,i)=>`<label><input type="checkbox" id="ck${wi}-${i}" ${st.checks[i]?"checked":""}> ${esc(c)}</label>`).join("")}</div>
+    <div class="actions"><button class="btn" id="fin">${st.done?"Finished! Save changes":"I'm finished"}</button></div>
+    <div class="fb ok" id="saved" hidden><strong>Saved. </strong>Read it out loud to a grown-up and fix one thing together.</div>
+  </article>`;
+  const $=s=>app.querySelector(s), tx=$("#tx");
+  $("#back").onclick=home;
+  $("#ex").onclick=()=>{$("#exs").hidden=!$("#exs").hidden};
+  const run=()=>{
+    const t=tx.value;
+    const rows=w.auto.map(([lab,fn])=>`<li class="${fn(t)?"ok":""}">${esc(lab)}</li>`);
+    const lowStart=(t.match(/(^|[.!?]\s+)[a-z]/g)||[]).length;
+    const lowI=(t.match(/(^|[^A-Za-z'])i('m|'ll|'ve|'d)?(?![A-Za-z])/g)||[]).length;
+    if(lowStart)rows.push(`<li class="warn">${lowStart} sentence${lowStart>1?"s start":" starts"} with a small letter</li>`);
+    if(lowI)rows.push(`<li class="warn">Look for a small 'i' that should be 'I'</li>`);
+    if(t.trim()&&!/[.!?]["']?\s*$/.test(t.trim()))rows.push(`<li class="warn">The last sentence needs an end mark</li>`);
+    $("#auto").innerHTML=rows.join("");
+    $("#fin").disabled=t.trim().length<15;
+  };
+  tx.addEventListener("input",()=>{st.text=tx.value;save();run()});
+  app.querySelectorAll(".checks input").forEach((c,i)=>c.onchange=()=>{st.checks[i]=c.checked;save()});
+  $("#fin").onclick=()=>{st.done=true;save();$("#saved").hidden=false;$("#fin").textContent="Finished! Save changes"};
+  run();window.scrollTo(0,0);
+}
+
+home();
+</script>
+</body>
+</html>
