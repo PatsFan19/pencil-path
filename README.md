@@ -22,7 +22,12 @@ Each week has three practice days (6 questions each, with instant feedback and s
 - The "Read to me" button reads questions aloud.
 - Progress is saved in the browser on the device being used.
 
+## Coming next
+
+An iPhone and iPad app covering grades 3–5. The build plan and the Claude Code prompt are in [`docs/ios-app-prompt.md`](docs/ios-app-prompt.md).
+
 ## Files
 
 - `index.html`: the whole app in one file (no build step)
+- `docs/ios-app-prompt.md`: the Claude Code prompt for building the iOS app
 - `.nojekyll`: tells GitHub Pages to serve the files as they are
