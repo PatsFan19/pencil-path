@@ -102,6 +102,11 @@ final class ContentValidatorTests: XCTestCase {
         XCTAssertTrue(problems.contains { $0.contains("blank 2 answer is out of range") }, "\(problems)")
     }
 
+    func testCatchesStrayAuthoringMarks() {
+        let problems = validate(mutating: { q in q["sentence"] = "The girl* kicked the ball." }, questionType: "tap")
+        XCTAssertTrue(problems.contains { $0.contains("stray *") }, "\(problems)")
+    }
+
     func testStandardCodes() {
         XCTAssertTrue(ContentValidator.isStandardCode("L.3.2a"))
         XCTAssertTrue(ContentValidator.isStandardCode("W.5.1"))

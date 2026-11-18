@@ -139,6 +139,10 @@ enum ContentValidator {
             if q.id != "\(l.id).q\(qi + 1)" { bad(at, "question id should be \(l.id).q\(qi + 1)") }
             if q.prompt.isBlank { bad(at, "prompt is empty") }
             if q.why.isBlank { bad(at, "needs a \"why\" explanation") }
+            // Leftover authoring marks (like *word* for tap answers) must never reach a child's screen.
+            let shown = [q.prompt, q.why, q.sentence ?? "", q.hint ?? ""] + (q.options ?? []) + (q.items ?? [])
+                + (q.answers ?? []) + (q.sentences ?? []) + (q.blanks ?? []).flatMap(\.options)
+            if shown.contains(where: { $0.contains("*") }) { bad(at, "has a stray * in its text") }
 
             switch q.type {
             case .mc:
