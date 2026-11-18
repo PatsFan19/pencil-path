@@ -297,7 +297,11 @@ struct ChooseQuestionView: View {
     var body: some View {
         let blanks = q.blanks ?? []
         VStack(alignment: .leading, spacing: 14) {
-            SentenceText(text: AnswerChecker.filledSentence(q, picks: picks))
+            filledSentence
+                .font(Theme.font(.title2))
+                .foregroundColor(Theme.ink)
+                .fixedSize(horizontal: false, vertical: true)
+                .accessibilityLabel(Speaker.speakable(AnswerChecker.filledSentence(q, picks: picks)))
             ForEach(Array(blanks.enumerated()), id: \.offset) { b, blank in
                 VStack(alignment: .leading, spacing: 8) {
                     if blanks.count > 1 { Eyebrow("Blank \(b + 1)") }
@@ -316,6 +320,23 @@ struct ChooseQuestionView: View {
                 CheckButton(enabled: !picks.contains(where: { $0 == nil })) { onSubmit(AnswerChecker.checkChoose(q, picks: picks)) }
             }
         }
+    }
+
+    /// The sentence with each blank shown as a line, or the picked word in bold and underlined.
+    private var filledSentence: Text {
+        let parts = (q.sentence ?? "").components(separatedBy: "___")
+        let blanks = q.blanks ?? []
+        var text = Text("")
+        for (i, part) in parts.enumerated() {
+            text = text + Text(part)
+            guard i < parts.count - 1 else { break }
+            if i < blanks.count, let p = picks[i], blanks[i].options.indices.contains(p) {
+                text = text + Text(blanks[i].options[p]).bold().underline()
+            } else {
+                text = text + Text("______").foregroundColor(Theme.soft)
+            }
+        }
+        return text
     }
 
     private func mark(blank b: Int, option o: Int) -> OptionButtonStyle.Mark {
