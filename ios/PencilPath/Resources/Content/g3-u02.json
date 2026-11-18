@@ -1,0 +1,1500 @@
+{
+  "schemaVersion": 1,
+  "grade": 3,
+  "unit": 2,
+  "id": "g3.u2",
+  "title": "Nouns Everywhere",
+  "weeks": [
+    {
+      "id": "g3.u2.w1",
+      "number": 5,
+      "theme": "Plural Nouns",
+      "lessons": [
+        {
+          "id": "g3.u2.w1.d1",
+          "kind": "practice",
+          "title": "Adding -s and -es",
+          "standards": [
+            "L.3.1b",
+            "L.3.2e"
+          ],
+          "rule": "Plural means more than one. Most nouns just add -s: one cat, two cats. Nouns that end in s, x, z, ch or sh add -es: one box, two boxes.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "I have two boxes of crayons."
+            },
+            {
+              "ok": false,
+              "text": "I have two boxs of crayons."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u2.w1.d1.q1",
+              "type": "mc",
+              "prompt": "What is the plural of fox?",
+              "options": [
+                "foxs",
+                "foxes",
+                "foxies"
+              ],
+              "answer": 1,
+              "why": "Fox ends in x, so add -es: foxes."
+            },
+            {
+              "id": "g3.u2.w1.d1.q2",
+              "type": "tap",
+              "prompt": "Tap the 2 plural nouns.",
+              "sentence": "The girls packed their lunches today.",
+              "answer": [
+                1,
+                4
+              ],
+              "why": "'girls' and 'lunches' each mean more than one."
+            },
+            {
+              "id": "g3.u2.w1.d1.q3",
+              "type": "choose",
+              "prompt": "Pick the right plural for each blank.",
+              "sentence": "We washed the ___ and the ___.",
+              "blanks": [
+                {
+                  "options": [
+                    "dishs",
+                    "dishes"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "options": [
+                    "cups",
+                    "cupes"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Dish ends in sh, so it adds -es. Cup just adds -s."
+            },
+            {
+              "id": "g3.u2.w1.d1.q4",
+              "type": "fix",
+              "prompt": "Fix the plural noun.",
+              "sentence": "Mateo has three brushs.",
+              "answers": [
+                "Mateo has three brushes."
+              ],
+              "why": "Brush ends in sh, so add -es: brushes."
+            },
+            {
+              "id": "g3.u2.w1.d1.q5",
+              "type": "mc",
+              "prompt": "Which word needs -es to make it plural?",
+              "options": [
+                "dog",
+                "bench",
+                "tree",
+                "book"
+              ],
+              "answer": 1,
+              "why": "Bench ends in ch, so it becomes benches."
+            },
+            {
+              "id": "g3.u2.w1.d1.q6",
+              "type": "mc",
+              "prompt": "Which mark goes at the end?",
+              "sentence": "How many glasses are on the table ___",
+              "options": [
+                ".",
+                "?",
+                "!"
+              ],
+              "answer": 1,
+              "why": "It asks something, so it needs a question mark. And 'glasses' is a plural that adds -es!",
+              "reviewOf": "g3.u1.w1.d2"
+            }
+          ]
+        },
+        {
+          "id": "g3.u2.w1.d2",
+          "kind": "practice",
+          "title": "Nouns Ending in y",
+          "standards": [
+            "L.3.1b",
+            "L.3.2e"
+          ],
+          "rule": "If a noun ends in a consonant and y, change the y to i and add -es: one puppy, two puppies. If a vowel (a, e, i, o, u) comes before the y, just add -s: one day, two days.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The babies played with their toys."
+            },
+            {
+              "ok": false,
+              "text": "The babys played with their toies."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u2.w1.d2.q1",
+              "type": "mc",
+              "prompt": "What is the plural of story?",
+              "options": [
+                "storys",
+                "stories",
+                "storyes"
+              ],
+              "answer": 1,
+              "why": "A consonant (r) comes before the y. Change the y to i and add -es: stories."
+            },
+            {
+              "id": "g3.u2.w1.d2.q2",
+              "type": "mc",
+              "prompt": "What is the plural of key?",
+              "options": [
+                "keys",
+                "keies",
+                "kies"
+              ],
+              "answer": 0,
+              "why": "A vowel (e) comes before the y, so just add -s: keys."
+            },
+            {
+              "id": "g3.u2.w1.d2.q3",
+              "type": "fix",
+              "prompt": "Fix the plural noun.",
+              "sentence": "Priya picked two cherrys.",
+              "answers": [
+                "Priya picked two cherries."
+              ],
+              "why": "Change the y to i and add -es: cherries."
+            },
+            {
+              "id": "g3.u2.w1.d2.q4",
+              "type": "tap",
+              "prompt": "Tap the 2 plural nouns.",
+              "sentence": "The ponies ran past the boys in the field.",
+              "answer": [
+                1,
+                5
+              ],
+              "why": "'ponies' and 'boys' mean more than one. 'field' is just one."
+            },
+            {
+              "id": "g3.u2.w1.d2.q5",
+              "type": "choose",
+              "prompt": "Pick the right plural for each blank.",
+              "sentence": "We visited two ___ in five ___.",
+              "blanks": [
+                {
+                  "options": [
+                    "citys",
+                    "cities"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "options": [
+                    "days",
+                    "daies"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "City has a consonant before the y, so it becomes cities. Day has a vowel before the y, so it just adds -s."
+            },
+            {
+              "id": "g3.u2.w1.d2.q6",
+              "type": "fix",
+              "prompt": "Fix the sentence. Two words need capitals.",
+              "sentence": "my friend omar has two bunnies.",
+              "answers": [
+                "My friend Omar has two bunnies."
+              ],
+              "why": "'My' starts the sentence and 'Omar' is a name. 'Bunnies' is already spelled right!",
+              "reviewOf": "g3.u1.w1.d1"
+            }
+          ]
+        },
+        {
+          "id": "g3.u2.w1.d3",
+          "kind": "practice",
+          "title": "Nouns Ending in f and fe",
+          "standards": [
+            "L.3.1b",
+            "L.3.2e"
+          ],
+          "rule": "Many nouns that end in f or fe change the f to v and add -es: one leaf, two leaves. One knife, two knives. A few just add -s, like roof and chef.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The wolves ran under the leaves."
+            },
+            {
+              "ok": false,
+              "text": "The wolfs ran under the leafs."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u2.w1.d3.q1",
+              "type": "mc",
+              "prompt": "What is the plural of leaf?",
+              "options": [
+                "leafs",
+                "leaves",
+                "leafes"
+              ],
+              "answer": 1,
+              "why": "Change the f to v and add -es: leaves."
+            },
+            {
+              "id": "g3.u2.w1.d3.q2",
+              "type": "mc",
+              "prompt": "What is the plural of knife?",
+              "options": [
+                "knives",
+                "knifes",
+                "knifs"
+              ],
+              "answer": 0,
+              "why": "Change the fe to v and add -es: knives."
+            },
+            {
+              "id": "g3.u2.w1.d3.q3",
+              "type": "fix",
+              "prompt": "Fix the plural noun.",
+              "sentence": "The elfs made toys.",
+              "answers": [
+                "The elves made toys."
+              ],
+              "why": "Change the f to v and add -es: elves."
+            },
+            {
+              "id": "g3.u2.w1.d3.q4",
+              "type": "mc",
+              "prompt": "Which word just adds -s?",
+              "options": [
+                "half",
+                "roof",
+                "wolf",
+                "calf"
+              ],
+              "answer": 1,
+              "why": "Roof is one of the words that just adds -s: roofs. The others become halves, wolves and calves."
+            },
+            {
+              "id": "g3.u2.w1.d3.q5",
+              "type": "choose",
+              "prompt": "Pick the right plural for each blank.",
+              "sentence": "The baker cut both ___ of bread into ___.",
+              "blanks": [
+                {
+                  "options": [
+                    "loafs",
+                    "loaves"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "options": [
+                    "halves",
+                    "halfs"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Loaf becomes loaves and half becomes halves. Change the f to v and add -es."
+            },
+            {
+              "id": "g3.u2.w1.d3.q6",
+              "type": "fix",
+              "prompt": "Add commas to the list.",
+              "sentence": "We saw wolves bears and foxes.",
+              "answers": [
+                "We saw wolves, bears, and foxes.",
+                "We saw wolves, bears and foxes."
+              ],
+              "why": "Put a comma after 'wolves' and after 'bears'.",
+              "reviewOf": "g3.u1.w2.d3"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g3.u2.w1.write",
+        "title": "My Collection",
+        "standards": [
+          "W.3.2",
+          "L.3.1b",
+          "L.3.2e"
+        ],
+        "prompt": "Write about things you collect, or would like to collect. Write at least 4 sentences and use at least 4 plural nouns, like boxes, rocks or stories.",
+        "sample": "I collect rocks and shells. I keep them in two boxes under my bed. My favorite rocks have shiny stripes. Someday I want to find fossils of leaves!",
+        "plan": null,
+        "autoChecks": [
+          {
+            "label": "At least 4 sentences",
+            "kind": "minSentences",
+            "value": 4
+          },
+          {
+            "label": "A plural noun that ends in -s or -es",
+            "kind": "regex",
+            "pattern": "\\b[A-Za-z]{2,}(es|s)\\b"
+          }
+        ],
+        "selfChecks": [
+          "I used at least 4 plural nouns.",
+          "I spelled plurals that end in -es, -ies or -ves the right way.",
+          "Every sentence starts with a capital and has an end mark."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g3.u2.w2",
+      "number": 6,
+      "theme": "Irregular Plurals",
+      "lessons": [
+        {
+          "id": "g3.u2.w2.d1",
+          "kind": "practice",
+          "title": "Words That Change",
+          "standards": [
+            "L.3.1b"
+          ],
+          "rule": "Some nouns don't add -s at all. They change in a special way: one man, two men. One child, two children. One mouse, two mice. One foot, two feet. One tooth, two teeth.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The children brushed their teeth."
+            },
+            {
+              "ok": false,
+              "text": "The childs brushed their tooths."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u2.w2.d1.q1",
+              "type": "mc",
+              "prompt": "What is the plural of child?",
+              "options": [
+                "childs",
+                "children",
+                "childes"
+              ],
+              "answer": 1,
+              "why": "Child changes to children."
+            },
+            {
+              "id": "g3.u2.w2.d1.q2",
+              "type": "mc",
+              "prompt": "What is the plural of mouse?",
+              "options": [
+                "mouses",
+                "mices",
+                "mice"
+              ],
+              "answer": 2,
+              "why": "Mouse changes to mice."
+            },
+            {
+              "id": "g3.u2.w2.d1.q3",
+              "type": "fix",
+              "prompt": "Fix the plural noun.",
+              "sentence": "Three womans walked their dogs.",
+              "answers": [
+                "Three women walked their dogs."
+              ],
+              "why": "Woman changes to women."
+            },
+            {
+              "id": "g3.u2.w2.d1.q4",
+              "type": "tap",
+              "prompt": "Tap the 2 special plural nouns.",
+              "sentence": "My feet hurt after the geese chased me.",
+              "answer": [
+                1,
+                5
+              ],
+              "why": "'feet' is the plural of foot, and 'geese' is the plural of goose."
+            },
+            {
+              "id": "g3.u2.w2.d1.q5",
+              "type": "choose",
+              "prompt": "Pick the right plural for each blank.",
+              "sentence": "The ___ said the dentist cleaned their ___.",
+              "blanks": [
+                {
+                  "options": [
+                    "childs",
+                    "children"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "options": [
+                    "teeth",
+                    "tooths"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Child becomes children, and tooth becomes teeth."
+            },
+            {
+              "id": "g3.u2.w2.d1.q6",
+              "type": "tap",
+              "prompt": "Tap the verb.",
+              "sentence": "The men carried the heavy table.",
+              "answer": [
+                2
+              ],
+              "why": "'carried' is the action. 'men' is a noun.",
+              "reviewOf": "g3.u1.w2.d1"
+            }
+          ]
+        },
+        {
+          "id": "g3.u2.w2.d2",
+          "kind": "practice",
+          "title": "Words That Stay the Same",
+          "standards": [
+            "L.3.1b"
+          ],
+          "rule": "A few nouns are the same for one or more than one: one sheep, two sheep. One deer, two deer. One moose, two moose. Read the rest of the sentence to tell how many.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "We saw five deer in the woods."
+            },
+            {
+              "ok": false,
+              "text": "We saw five deers in the woods."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u2.w2.d2.q1",
+              "type": "mc",
+              "prompt": "Which sentence is correct?",
+              "options": [
+                "Four sheeps ate grass.",
+                "Four sheep ate grass.",
+                "Four sheepes ate grass."
+              ],
+              "answer": 1,
+              "why": "Sheep stays the same for more than one."
+            },
+            {
+              "id": "g3.u2.w2.d2.q2",
+              "type": "mc",
+              "prompt": "How many deer are there?",
+              "sentence": "The deer drink from the pond together.",
+              "options": [
+                "One",
+                "More than one"
+              ],
+              "answer": 1,
+              "why": "'Together' tells us there is more than one deer. One deer can't drink together!"
+            },
+            {
+              "id": "g3.u2.w2.d2.q3",
+              "type": "fix",
+              "prompt": "Fix the plural noun.",
+              "sentence": "We saw two mooses by the river.",
+              "answers": [
+                "We saw two moose by the river."
+              ],
+              "why": "Moose stays the same: one moose, two moose."
+            },
+            {
+              "id": "g3.u2.w2.d2.q4",
+              "type": "tap",
+              "prompt": "Tap the noun that is the same for one or more than one.",
+              "sentence": "Our class read a book about sheep.",
+              "answer": [
+                6
+              ],
+              "why": "Sheep stays the same: one sheep, two sheep."
+            },
+            {
+              "id": "g3.u2.w2.d2.q5",
+              "type": "mc",
+              "prompt": "Which word stays the same when there is more than one?",
+              "options": [
+                "horse",
+                "goat",
+                "deer",
+                "cow"
+              ],
+              "answer": 2,
+              "why": "One deer, two deer. The others add -s."
+            },
+            {
+              "id": "g3.u2.w2.d2.q6",
+              "type": "mc",
+              "prompt": "Which is a complete sentence?",
+              "options": [
+                "Five sheep in the barn.",
+                "Five sheep slept in the barn.",
+                "Slept in the barn."
+              ],
+              "answer": 1,
+              "why": "It tells who (five sheep) and what they did (slept).",
+              "reviewOf": "g3.u1.w3.d1"
+            }
+          ]
+        },
+        {
+          "id": "g3.u2.w2.d3",
+          "kind": "practice",
+          "title": "Which Plural?",
+          "standards": [
+            "L.3.1b",
+            "L.3.2e"
+          ],
+          "rule": "Now mix them all! Most nouns add -s or -es. Some change y to i or f to v. Some change in a special way, and a few stay the same. When you're not sure, say it out loud or check a dictionary.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The children saw two foxes, three ponies and five sheep."
+            },
+            {
+              "ok": false,
+              "text": "The childs saw two foxs, three ponys and five sheeps."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u2.w2.d3.q1",
+              "type": "mc",
+              "prompt": "What is the plural of goose?",
+              "options": [
+                "gooses",
+                "geese",
+                "geeses"
+              ],
+              "answer": 1,
+              "why": "Goose changes to geese."
+            },
+            {
+              "id": "g3.u2.w2.d3.q2",
+              "type": "choose",
+              "prompt": "Pick the right plural for each blank.",
+              "sentence": "The ___ ate ___ from the garden.",
+              "blanks": [
+                {
+                  "options": [
+                    "mouses",
+                    "mice"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "options": [
+                    "berrys",
+                    "berries"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "Mouse becomes mice. Berry changes the y to i and adds -es."
+            },
+            {
+              "id": "g3.u2.w2.d3.q3",
+              "type": "tap",
+              "prompt": "Tap the 3 plural nouns.",
+              "sentence": "Two wolves and a fox chased the rabbits past the trees.",
+              "answer": [
+                1,
+                7,
+                10
+              ],
+              "why": "'wolves', 'rabbits' and 'trees' mean more than one. 'fox' is just one."
+            },
+            {
+              "id": "g3.u2.w2.d3.q4",
+              "type": "fix",
+              "prompt": "Fix the 2 plural nouns.",
+              "sentence": "The babys lost their tooths.",
+              "answers": [
+                "The babies lost their teeth."
+              ],
+              "why": "Baby becomes babies, and tooth becomes teeth."
+            },
+            {
+              "id": "g3.u2.w2.d3.q5",
+              "type": "mc",
+              "prompt": "Which plural is spelled correctly?",
+              "options": [
+                "dishs",
+                "leafs",
+                "boxes",
+                "citys"
+              ],
+              "answer": 2,
+              "why": "Box ends in x, so it adds -es. The others should be dishes, leaves and cities."
+            },
+            {
+              "id": "g3.u2.w2.d3.q6",
+              "type": "fix",
+              "prompt": "Split the run-on into two sentences.",
+              "sentence": "The geese flew south they were loud.",
+              "answers": [
+                "The geese flew south. They were loud."
+              ],
+              "why": "Put a period after 'south', then a capital T.",
+              "reviewOf": "g3.u1.w3.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g3.u2.w2.write",
+        "title": "A Visit to the Farm",
+        "standards": [
+          "W.3.3",
+          "L.3.1b"
+        ],
+        "prompt": "Imagine a visit to a farm. Write at least 4 sentences about the animals you see. Use at least 3 special plurals, like sheep, geese, mice or children.",
+        "sample": "Our class visited a farm on Friday. We saw ten sheep and four geese. The children laughed when the mice ran past our feet! Would you like to visit a farm too?",
+        "plan": null,
+        "autoChecks": [
+          {
+            "label": "At least 4 sentences",
+            "kind": "minSentences",
+            "value": 4
+          },
+          {
+            "label": "At least 3 special plurals (sheep, geese, mice…)",
+            "kind": "countWords",
+            "words": [
+              "sheep",
+              "geese",
+              "mice",
+              "children",
+              "deer",
+              "men",
+              "women",
+              "feet",
+              "teeth",
+              "moose",
+              "people",
+              "oxen"
+            ],
+            "min": 3
+          }
+        ],
+        "selfChecks": [
+          "I used special plurals the right way (not sheeps or mouses).",
+          "My sentences tell about the farm.",
+          "Every sentence starts with a capital and has an end mark."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g3.u2.w3",
+      "number": 7,
+      "theme": "Abstract Nouns & Pronouns",
+      "lessons": [
+        {
+          "id": "g3.u2.w3.d1",
+          "kind": "practice",
+          "title": "Things You Can't Touch",
+          "standards": [
+            "L.3.1c"
+          ],
+          "rule": "Some nouns name things you can see or touch, like a ball or a tree. Other nouns name ideas and feelings you can't touch, like love, fear, friendship and courage. These are called abstract nouns.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Her kindness made me smile. (kindness is an idea)"
+            },
+            {
+              "ok": true,
+              "text": "The ball rolled away. (you can touch a ball)"
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u2.w3.d1.q1",
+              "type": "mc",
+              "prompt": "Which noun is something you CAN'T touch?",
+              "options": [
+                "pillow",
+                "bravery",
+                "rock",
+                "jacket"
+              ],
+              "answer": 1,
+              "why": "You can't hold bravery in your hand. It's an idea, so it's an abstract noun."
+            },
+            {
+              "id": "g3.u2.w3.d1.q2",
+              "type": "tap",
+              "prompt": "Tap the abstract noun.",
+              "sentence": "Zara felt great joy at the beach.",
+              "answer": [
+                3
+              ],
+              "why": "'joy' is a feeling. You can't touch it."
+            },
+            {
+              "id": "g3.u2.w3.d1.q3",
+              "type": "mc",
+              "prompt": "Which sentence has an abstract noun?",
+              "options": [
+                "The dog chewed a bone.",
+                "Our team showed great courage.",
+                "The cup is on the table."
+              ],
+              "answer": 1,
+              "why": "'courage' is an idea. Bones and cups are things you can touch."
+            },
+            {
+              "id": "g3.u2.w3.d1.q4",
+              "type": "mc",
+              "prompt": "Is 'friendship' something you can touch?",
+              "options": [
+                "Yes, it's a thing you can hold.",
+                "No, it's an idea or a feeling."
+              ],
+              "answer": 1,
+              "why": "You can't hold a friendship, so it's an abstract noun."
+            },
+            {
+              "id": "g3.u2.w3.d1.q5",
+              "type": "tap",
+              "prompt": "Tap the 2 abstract nouns.",
+              "sentence": "Leo's honesty and patience helped the team.",
+              "answer": [
+                1,
+                3
+              ],
+              "why": "Honesty and patience are ideas. You can't touch them."
+            },
+            {
+              "id": "g3.u2.w3.d1.q6",
+              "type": "tap",
+              "prompt": "Tap the adjective.",
+              "sentence": "We felt great happiness at the party.",
+              "answer": [
+                2
+              ],
+              "why": "'great' describes the happiness. It tells how much.",
+              "reviewOf": "g3.u1.w2.d2"
+            }
+          ]
+        },
+        {
+          "id": "g3.u2.w3.d2",
+          "kind": "practice",
+          "title": "Making Abstract Nouns",
+          "standards": [
+            "L.3.1c",
+            "L.3.2e"
+          ],
+          "rule": "You can make an abstract noun by adding an ending to a word. Add -ness: kind becomes kindness. Add -ship: friend becomes friendship. Add -dom: free becomes freedom. If a word ends in y, change it to i first: happy becomes happiness.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Their happiness filled the room."
+            },
+            {
+              "ok": false,
+              "text": "Their happyness filled the room."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u2.w3.d2.q1",
+              "type": "mc",
+              "prompt": "Add -ness to 'kind'. Which word do you make?",
+              "options": [
+                "kindness",
+                "kindnes",
+                "kindship"
+              ],
+              "answer": 0,
+              "why": "Kind + ness = kindness."
+            },
+            {
+              "id": "g3.u2.w3.d2.q2",
+              "type": "mc",
+              "prompt": "Which word is spelled correctly?",
+              "options": [
+                "happyness",
+                "happiness",
+                "happines"
+              ],
+              "answer": 1,
+              "why": "Change the y to i, then add -ness: happiness."
+            },
+            {
+              "id": "g3.u2.w3.d2.q3",
+              "type": "choose",
+              "prompt": "Pick the right word for each blank.",
+              "sentence": "Our ___ grew stronger, and we showed great ___.",
+              "blanks": [
+                {
+                  "options": [
+                    "friendness",
+                    "friendship"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "options": [
+                    "kindness",
+                    "kindship"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Friend + ship = friendship. Kind + ness = kindness."
+            },
+            {
+              "id": "g3.u2.w3.d2.q4",
+              "type": "fix",
+              "prompt": "Fix the misspelled word.",
+              "sentence": "Mom smiled at my sillyness.",
+              "answers": [
+                "Mom smiled at my silliness."
+              ],
+              "why": "Change the y in silly to i, then add -ness: silliness."
+            },
+            {
+              "id": "g3.u2.w3.d2.q5",
+              "type": "mc",
+              "prompt": "Which ending turns 'free' into a noun?",
+              "options": [
+                "-ness",
+                "-dom",
+                "-ship"
+              ],
+              "answer": 1,
+              "why": "Free + dom = freedom."
+            },
+            {
+              "id": "g3.u2.w3.d2.q6",
+              "type": "combine",
+              "prompt": "Join the two sentences with 'because'.",
+              "sentences": [
+                "We thanked Aunt Rosa.",
+                "She showed us kindness."
+              ],
+              "hint": "Use because.",
+              "answers": [
+                "We thanked Aunt Rosa because she showed us kindness."
+              ],
+              "why": "Take out the first period, add 'because', and make 'she' small.",
+              "reviewOf": "g3.u1.w3.d3"
+            }
+          ]
+        },
+        {
+          "id": "g3.u2.w3.d3",
+          "kind": "practice",
+          "title": "Pronouns Take a Noun's Place",
+          "standards": [
+            "L.3.1a"
+          ],
+          "rule": "A pronoun takes the place of a noun so you don't repeat it. Use I, he, she, it, we and they for who does something. Use me, him, her, it, us and them after the action.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Maya found a shell. She gave it to me."
+            },
+            {
+              "ok": false,
+              "text": "Maya found a shell. Maya gave the shell to Maya's friend."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u2.w3.d3.q1",
+              "type": "mc",
+              "prompt": "Which pronoun can take the place of 'the boys'?",
+              "options": [
+                "she",
+                "they",
+                "it"
+              ],
+              "answer": 1,
+              "why": "'The boys' is more than one person, so use 'they'."
+            },
+            {
+              "id": "g3.u2.w3.d3.q2",
+              "type": "tap",
+              "prompt": "Tap the 2 pronouns.",
+              "sentence": "She gave him a high five.",
+              "answer": [
+                0,
+                2
+              ],
+              "why": "'She' and 'him' take the place of people's names."
+            },
+            {
+              "id": "g3.u2.w3.d3.q3",
+              "type": "choose",
+              "prompt": "Pick the pronoun for each blank.",
+              "sentence": "Grandpa baked bread. ___ shared ___ with us.",
+              "blanks": [
+                {
+                  "options": [
+                    "He",
+                    "Him"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "options": [
+                    "them",
+                    "it"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "'He' takes the place of Grandpa. 'It' takes the place of the bread."
+            },
+            {
+              "id": "g3.u2.w3.d3.q4",
+              "type": "fix",
+              "prompt": "Use a pronoun so you don't repeat the name.",
+              "sentence": "Amara lost her hat, so Amara looked everywhere.",
+              "answers": [
+                "Amara lost her hat, so she looked everywhere."
+              ],
+              "why": "Change the second 'Amara' to 'she'."
+            },
+            {
+              "id": "g3.u2.w3.d3.q5",
+              "type": "mc",
+              "prompt": "Which word is a pronoun?",
+              "options": [
+                "dog",
+                "they",
+                "run",
+                "happy"
+              ],
+              "answer": 1,
+              "why": "'They' takes the place of a noun, like 'my friends'."
+            },
+            {
+              "id": "g3.u2.w3.d3.q6",
+              "type": "tap",
+              "prompt": "Tap every word that needs a capital letter.",
+              "sentence": "on saturday she visited ohio.",
+              "answer": [
+                0,
+                1,
+                4
+              ],
+              "why": "'On' starts the sentence, Saturday is a day and Ohio is a state. 'she' is in the middle, so it stays small.",
+              "reviewOf": "g3.u1.w1.d3"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g3.u2.w3.write",
+        "title": "What Kindness Looks Like",
+        "standards": [
+          "W.3.3",
+          "L.3.1a",
+          "L.3.1c"
+        ],
+        "prompt": "Write about a time someone showed kindness. Write at least 4 sentences. Use at least 2 abstract nouns, like kindness, friendship, joy or courage, and use pronouns so you don't repeat names.",
+        "sample": "Last week my friend Kai showed me kindness. I forgot my lunch, so he shared his sandwich with me. His friendship means a lot to me. I felt so much joy that day!",
+        "plan": null,
+        "autoChecks": [
+          {
+            "label": "At least 4 sentences",
+            "kind": "minSentences",
+            "value": 4
+          },
+          {
+            "label": "At least 2 abstract nouns (kindness, joy…)",
+            "kind": "countWords",
+            "words": [
+              "kindness",
+              "friendship",
+              "joy",
+              "courage",
+              "bravery",
+              "happiness",
+              "love",
+              "hope",
+              "fear",
+              "honesty",
+              "patience",
+              "freedom",
+              "sadness",
+              "pride",
+              "trust",
+              "fun"
+            ],
+            "min": 2
+          },
+          {
+            "label": "A pronoun (he, she, they…)",
+            "kind": "countWords",
+            "words": [
+              "he",
+              "she",
+              "they",
+              "him",
+              "her",
+              "them",
+              "it",
+              "we",
+              "us"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "I used at least 2 abstract nouns.",
+          "I used pronouns so I didn't repeat names.",
+          "Every sentence starts with a capital and has an end mark."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g3.u2.w4",
+      "number": 8,
+      "theme": "Possessives",
+      "lessons": [
+        {
+          "id": "g3.u2.w4.d1",
+          "kind": "practice",
+          "title": "One Owner ('s)",
+          "standards": [
+            "L.3.2d"
+          ],
+          "rule": "A possessive noun shows who owns something. For one owner, add an apostrophe and s: the dog's bone, Sofia's book.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Sofia's backpack is blue."
+            },
+            {
+              "ok": false,
+              "text": "Sofias backpack is blue."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u2.w4.d1.q1",
+              "type": "mc",
+              "prompt": "Which shows that the bike belongs to Ravi?",
+              "options": [
+                "Ravis bike",
+                "Ravi's bike",
+                "Ravis' bike"
+              ],
+              "answer": 1,
+              "why": "One owner, so add an apostrophe and s: Ravi's."
+            },
+            {
+              "id": "g3.u2.w4.d1.q2",
+              "type": "fix",
+              "prompt": "Add an apostrophe to show who owns it.",
+              "sentence": "The cats bowl is empty.",
+              "answers": [
+                "The cat's bowl is empty."
+              ],
+              "why": "One cat owns the bowl, so add 's: cat's."
+            },
+            {
+              "id": "g3.u2.w4.d1.q3",
+              "type": "mc",
+              "prompt": "What does 'the teacher's desk' mean?",
+              "options": [
+                "The desk belongs to the teacher.",
+                "There are many teachers.",
+                "The teacher is a desk."
+              ],
+              "answer": 0,
+              "why": "The apostrophe and s show that the teacher owns the desk."
+            },
+            {
+              "id": "g3.u2.w4.d1.q4",
+              "type": "tap",
+              "prompt": "Tap the possessive noun.",
+              "sentence": "We played in Hana's yard.",
+              "answer": [
+                3
+              ],
+              "why": "'Hana's' shows that the yard belongs to Hana."
+            },
+            {
+              "id": "g3.u2.w4.d1.q5",
+              "type": "choose",
+              "prompt": "Pick the right word for the blank.",
+              "sentence": "My ___ shoes are by the door.",
+              "blanks": [
+                {
+                  "options": [
+                    "brothers",
+                    "brother's"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "One brother owns the shoes, so it's brother's."
+            },
+            {
+              "id": "g3.u2.w4.d1.q6",
+              "type": "mc",
+              "prompt": "What is the plural of beach?",
+              "options": [
+                "beachs",
+                "beaches",
+                "beach's"
+              ],
+              "answer": 1,
+              "why": "Beach ends in ch, so add -es. 'Beach's' would show owning, not more than one.",
+              "reviewOf": "g3.u2.w1.d1"
+            }
+          ]
+        },
+        {
+          "id": "g3.u2.w4.d2",
+          "kind": "practice",
+          "title": "Many Owners (s')",
+          "standards": [
+            "L.3.2d"
+          ],
+          "rule": "For a plural noun that ends in s, add only an apostrophe after the s: the girls' team, the birds' nests. For a plural that doesn't end in s, add an apostrophe and s: the children's toys.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The players' shirts were muddy."
+            },
+            {
+              "ok": true,
+              "text": "The children's books are on the shelf."
+            },
+            {
+              "ok": false,
+              "text": "The players's shirts were muddy."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u2.w4.d2.q1",
+              "type": "mc",
+              "prompt": "The nests belong to many birds. Which is correct?",
+              "options": [
+                "the bird's nests",
+                "the birds' nests",
+                "the birds's nests"
+              ],
+              "answer": 1,
+              "why": "'Birds' already ends in s, so just add an apostrophe: birds'."
+            },
+            {
+              "id": "g3.u2.w4.d2.q2",
+              "type": "mc",
+              "prompt": "The toys belong to the children. Which is correct?",
+              "options": [
+                "the childrens' toys",
+                "the children's toys",
+                "the childrens toys"
+              ],
+              "answer": 1,
+              "why": "Children doesn't end in s, so add an apostrophe and s: children's."
+            },
+            {
+              "id": "g3.u2.w4.d2.q3",
+              "type": "fix",
+              "prompt": "The coats belong to two boys. Fix the possessive.",
+              "sentence": "The boys coats are wet.",
+              "answers": [
+                "The boys' coats are wet."
+              ],
+              "why": "'Boys' ends in s, so the apostrophe goes after the s: boys'."
+            },
+            {
+              "id": "g3.u2.w4.d2.q4",
+              "type": "mc",
+              "prompt": "Which one means that ONE dog owns the bowl?",
+              "options": [
+                "the dogs' bowl",
+                "the dog's bowl"
+              ],
+              "answer": 1,
+              "why": "For one owner, add 's: dog's. 'Dogs'' means more than one dog."
+            },
+            {
+              "id": "g3.u2.w4.d2.q5",
+              "type": "choose",
+              "prompt": "Pick the right word for the blank.",
+              "sentence": "All of the ___ lunches were in one big cooler.",
+              "blanks": [
+                {
+                  "options": [
+                    "students'",
+                    "student's",
+                    "students"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Many students own the lunches. 'Students' ends in s, so the apostrophe goes after the s."
+            },
+            {
+              "id": "g3.u2.w4.d2.q6",
+              "type": "fix",
+              "prompt": "Fix the plural noun.",
+              "sentence": "Two mans fixed the fence.",
+              "answers": [
+                "Two men fixed the fence."
+              ],
+              "why": "Man changes to men.",
+              "reviewOf": "g3.u2.w2.d1"
+            }
+          ]
+        },
+        {
+          "id": "g3.u2.w4.d3",
+          "kind": "practice",
+          "title": "Plural or Possessive?",
+          "standards": [
+            "L.3.2d",
+            "L.3.1b"
+          ],
+          "rule": "A plural just means more than one: cats. A possessive shows owning and has an apostrophe: the cat's toy. Don't add an apostrophe just because a word ends in s!",
+          "examples": [
+            {
+              "ok": true,
+              "text": "My sisters ride bikes."
+            },
+            {
+              "ok": false,
+              "text": "My sister's ride bikes."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u2.w4.d3.q1",
+              "type": "mc",
+              "prompt": "Which sentence is correct?",
+              "options": [
+                "The apple's are red.",
+                "The apples are red.",
+                "The apples' are red."
+              ],
+              "answer": 1,
+              "why": "There's more than one apple, and nobody owns anything. No apostrophe."
+            },
+            {
+              "id": "g3.u2.w4.d3.q2",
+              "type": "mc",
+              "prompt": "In 'Jamal's kite flew high,' what does 'Jamal's' show?",
+              "options": [
+                "More than one Jamal",
+                "The kite belongs to Jamal"
+              ],
+              "answer": 1,
+              "why": "The apostrophe and s show owning. It's Jamal's kite."
+            },
+            {
+              "id": "g3.u2.w4.d3.q3",
+              "type": "fix",
+              "prompt": "Take out the apostrophe that doesn't belong.",
+              "sentence": "We picked three pumpkin's.",
+              "answers": [
+                "We picked three pumpkins."
+              ],
+              "why": "'Pumpkins' just means more than one. Nobody owns anything, so no apostrophe."
+            },
+            {
+              "id": "g3.u2.w4.d3.q4",
+              "type": "choose",
+              "prompt": "Pick the right word for each blank.",
+              "sentence": "The ___ ate the ___ seeds.",
+              "blanks": [
+                {
+                  "options": [
+                    "birds",
+                    "bird's"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "options": [
+                    "farmer's",
+                    "farmers"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'birds' means more than one bird. 'farmer's' shows the seeds belong to the farmer."
+            },
+            {
+              "id": "g3.u2.w4.d3.q5",
+              "type": "tap",
+              "prompt": "Tap the possessive noun.",
+              "sentence": "The puppy's ears flopped as the kids ran.",
+              "answer": [
+                1
+              ],
+              "why": "'puppy's' shows the ears belong to the puppy. 'kids' is just a plural."
+            },
+            {
+              "id": "g3.u2.w4.d3.q6",
+              "type": "mc",
+              "prompt": "Topic: 'My cousin's farm is busy.' Which detail does NOT belong?",
+              "options": [
+                "The cows need milking every morning.",
+                "The hens lay eggs in the barn.",
+                "My library book is due Friday."
+              ],
+              "answer": 2,
+              "why": "A library book isn't about the busy farm.",
+              "reviewOf": "g3.u1.w4.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g3.u2.w4.write",
+        "title": "My Family's Favorite Things",
+        "standards": [
+          "W.3.2",
+          "L.3.2d"
+        ],
+        "prompt": "Write about the favorite things of people in your family. Write at least 4 sentences and use at least 3 possessive nouns, like Mom's or my brother's.",
+        "sample": "My family loves different things. Dad's favorite food is spicy soup. My sister's favorite toy is a stuffed owl. Grandma's garden is her favorite place of all!",
+        "plan": null,
+        "autoChecks": [
+          {
+            "label": "At least 4 sentences",
+            "kind": "minSentences",
+            "value": 4
+          },
+          {
+            "label": "A possessive noun (like Mom's)",
+            "kind": "regex",
+            "pattern": "\\b[A-Za-z]+'s\\b|\\b[A-Za-z]+s'(?![A-Za-z])"
+          }
+        ],
+        "selfChecks": [
+          "I used at least 3 possessive nouns with apostrophes.",
+          "I didn't put apostrophes in plain plurals.",
+          "Every sentence starts with a capital and has an end mark."
+        ]
+      },
+      "review": {
+        "id": "g3.u2.w4.review",
+        "kind": "review",
+        "title": "Unit 2 Review",
+        "standards": [
+          "L.3.1a",
+          "L.3.1b",
+          "L.3.1c",
+          "L.3.2d"
+        ],
+        "rule": "This review mixes all of Unit 2: plurals, special plurals, abstract nouns, pronouns and possessives. Read each one carefully.",
+        "examples": [
+          {
+            "ok": true,
+            "text": "The children's puppies showed great joy."
+          }
+        ],
+        "questions": [
+          {
+            "id": "g3.u2.w4.review.q1",
+            "type": "choose",
+            "prompt": "Pick the right plural for each blank.",
+            "sentence": "The ___ found two ___ under the porch.",
+            "blanks": [
+              {
+                "options": [
+                  "puppies",
+                  "puppys"
+                ],
+                "answer": 0
+              },
+              {
+                "options": [
+                  "mouses",
+                  "mice"
+                ],
+                "answer": 1
+              }
+            ],
+            "why": "Puppy changes the y to i and adds -es. Mouse changes to mice.",
+            "reviewOf": "g3.u2.w1.d2"
+          },
+          {
+            "id": "g3.u2.w4.review.q2",
+            "type": "mc",
+            "prompt": "Which word stays the same for more than one?",
+            "options": [
+              "duck",
+              "deer",
+              "fox"
+            ],
+            "answer": 1,
+            "why": "One deer, two deer. The others become ducks and foxes.",
+            "reviewOf": "g3.u2.w2.d2"
+          },
+          {
+            "id": "g3.u2.w4.review.q3",
+            "type": "fix",
+            "prompt": "Fix the plural noun.",
+            "sentence": "The wolfs howled at the moon.",
+            "answers": [
+              "The wolves howled at the moon."
+            ],
+            "why": "Change the f to v and add -es: wolves.",
+            "reviewOf": "g3.u2.w1.d3"
+          },
+          {
+            "id": "g3.u2.w4.review.q4",
+            "type": "tap",
+            "prompt": "Tap the abstract noun.",
+            "sentence": "The firefighter showed great courage.",
+            "answer": [
+              4
+            ],
+            "why": "You can't touch courage. It's an idea.",
+            "reviewOf": "g3.u2.w3.d1"
+          },
+          {
+            "id": "g3.u2.w4.review.q5",
+            "type": "mc",
+            "prompt": "The leashes belong to two dogs. Which is correct?",
+            "options": [
+              "the dog's leashes",
+              "the dogs' leashes",
+              "the dogs leashes"
+            ],
+            "answer": 1,
+            "why": "Two dogs, and 'dogs' ends in s, so the apostrophe goes after the s.",
+            "reviewOf": "g3.u2.w4.d2"
+          },
+          {
+            "id": "g3.u2.w4.review.q6",
+            "type": "fix",
+            "prompt": "Use a pronoun so you don't repeat the name.",
+            "sentence": "Diego found a coin, and Diego put it in his pocket.",
+            "answers": [
+              "Diego found a coin, and he put it in his pocket."
+            ],
+            "why": "Change the second 'Diego' to 'he'.",
+            "reviewOf": "g3.u2.w3.d3"
+          }
+        ]
+      }
+    }
+  ]
+}
