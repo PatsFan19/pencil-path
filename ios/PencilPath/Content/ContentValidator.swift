@@ -230,9 +230,12 @@ enum ContentValidator {
                 if (try? NSRegularExpression(pattern: c.pattern ?? "")) == nil || (c.pattern ?? "").isEmpty { bad("regex check has a bad pattern") }
             }
         }
-        // The sample should pass its own automatic checks.
+        // The sample is a model for kids: it should pass its own checks and trigger no warnings.
         for c in w.autoChecks where !WritingChecker.passes(c, text: w.sample) {
             bad("sample doesn't pass the check \"\(c.label)\"")
+        }
+        for warning in WritingChecker.warnings(w.sample) {
+            bad("sample triggers the warning \"\(warning)\"")
         }
         return problems
     }
