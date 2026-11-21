@@ -1,0 +1,1410 @@
+{
+  "schemaVersion": 1,
+  "grade": 3,
+  "unit": 6,
+  "id": "g3.u6",
+  "title": "Facts and Letters",
+  "weeks": [
+    {
+      "id": "g3.u6.w1",
+      "number": 21,
+      "theme": "Titles and Addresses",
+      "lessons": [
+        {
+          "id": "g3.u6.w1.d1",
+          "kind": "practice",
+          "title": "Capitals in Titles",
+          "standards": [
+            "L.3.2a"
+          ],
+          "rule": "In the title of a book, story, song or movie, capitalize the first word, the last word and every important word. Small words like a, an, the, and, of, in and to stay small unless they come first.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The Fox and the Hidden Garden"
+            },
+            {
+              "ok": false,
+              "text": "the fox And The hidden garden"
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u6.w1.d1.q1",
+              "type": "mc",
+              "prompt": "Which book title is written correctly?",
+              "options": [
+                "The Lost Kite",
+                "the lost kite",
+                "The lost Kite"
+              ],
+              "answer": 0,
+              "why": "The first word and every important word get capitals."
+            },
+            {
+              "id": "g3.u6.w1.d1.q2",
+              "type": "fix",
+              "prompt": "Fix the title.",
+              "sentence": "a day at the beach",
+              "answers": [
+                "A Day at the Beach"
+              ],
+              "why": "'A' is the first word, so it gets a capital. 'Day' and 'Beach' are important words. 'at' and 'the' stay small."
+            },
+            {
+              "id": "g3.u6.w1.d1.q3",
+              "type": "tap",
+              "prompt": "Tap every word that needs a capital letter.",
+              "sentence": "the secret of the old barn",
+              "answer": [
+                0,
+                1,
+                4,
+                5
+              ],
+              "why": "'The' is the first word. 'Secret', 'Old' and 'Barn' are important words. 'of' and 'the' stay small."
+            },
+            {
+              "id": "g3.u6.w1.d1.q4",
+              "type": "mc",
+              "prompt": "Which small word stays lowercase in the middle of a title?",
+              "options": [
+                "Dragon",
+                "and",
+                "Garden",
+                "Moon"
+              ],
+              "answer": 1,
+              "why": "'and' is a small word, so it stays lowercase unless it comes first."
+            },
+            {
+              "id": "g3.u6.w1.d1.q5",
+              "type": "fix",
+              "prompt": "Fix the title.",
+              "sentence": "my trip to the moon",
+              "answers": [
+                "My Trip to the Moon"
+              ],
+              "why": "Capitalize the first word and the important words. 'to' and 'the' stay small."
+            },
+            {
+              "id": "g3.u6.w1.d1.q6",
+              "type": "mc",
+              "prompt": "Which word needs a capital letter?",
+              "options": [
+                "winter",
+                "monday",
+                "morning",
+                "school"
+              ],
+              "answer": 1,
+              "why": "Monday is a day of the week. Days always get capitals.",
+              "reviewOf": "g3.u1.w1.d3"
+            }
+          ]
+        },
+        {
+          "id": "g3.u6.w1.d2",
+          "kind": "practice",
+          "title": "Commas in Addresses",
+          "standards": [
+            "L.3.2b"
+          ],
+          "rule": "In an address, put a comma between the city and the state: Dallas, Texas. On an envelope, the name goes on the first line, the street on the next, and the city, state and ZIP code on the last.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Portland, Oregon 97201"
+            },
+            {
+              "ok": false,
+              "text": "Portland Oregon 97201"
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u6.w1.d2.q1",
+              "type": "mc",
+              "prompt": "Which one is written correctly?",
+              "options": [
+                "Miami Florida",
+                "Miami, Florida",
+                "Miami, florida"
+              ],
+              "answer": 1,
+              "why": "Put a comma between the city and the state. Both are names, so both get capitals."
+            },
+            {
+              "id": "g3.u6.w1.d2.q2",
+              "type": "fix",
+              "prompt": "Add the missing comma.",
+              "sentence": "We moved to Denver Colorado last year.",
+              "answers": [
+                "We moved to Denver, Colorado last year.",
+                "We moved to Denver, Colorado, last year."
+              ],
+              "why": "Put a comma between the city (Denver) and the state (Colorado)."
+            },
+            {
+              "id": "g3.u6.w1.d2.q3",
+              "type": "order",
+              "prompt": "Put the lines of the envelope address in order.",
+              "items": [
+                "Ms. Rosa Diaz",
+                "42 Maple Street",
+                "Springfield, Ohio 45501"
+              ],
+              "why": "The name goes first, then the street, then the city, state and ZIP code."
+            },
+            {
+              "id": "g3.u6.w1.d2.q4",
+              "type": "mc",
+              "prompt": "Where does the comma go in a city and state?",
+              "options": [
+                "After the city",
+                "After the state",
+                "After the ZIP code"
+              ],
+              "answer": 0,
+              "why": "The comma goes right after the city: Boise, Idaho."
+            },
+            {
+              "id": "g3.u6.w1.d2.q5",
+              "type": "fix",
+              "prompt": "Fix the city and state.",
+              "sentence": "Boise Idaho 83702",
+              "answers": [
+                "Boise, Idaho 83702"
+              ],
+              "why": "Put a comma between the city and the state."
+            },
+            {
+              "id": "g3.u6.w1.d2.q6",
+              "type": "fix",
+              "prompt": "Add an apostrophe to show who owns it.",
+              "sentence": "This is my grandpas address.",
+              "answers": [
+                "This is my grandpa's address."
+              ],
+              "why": "The address belongs to Grandpa, so add 's.",
+              "reviewOf": "g3.u2.w4.d1"
+            }
+          ]
+        },
+        {
+          "id": "g3.u6.w1.d3",
+          "kind": "practice",
+          "title": "Writing a Friendly Letter",
+          "standards": [
+            "L.3.2b",
+            "W.3.4"
+          ],
+          "rule": "A friendly letter has five parts: the date, a greeting (Dear Sam,), the body, a closing (Your friend,) and your name. Put a comma after the greeting and after the closing.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Dear Grandma,"
+            },
+            {
+              "ok": true,
+              "text": "Love,"
+            },
+            {
+              "ok": false,
+              "text": "Dear Grandma"
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u6.w1.d3.q1",
+              "type": "order",
+              "prompt": "Put the parts of a letter in order.",
+              "items": [
+                "The date",
+                "The greeting",
+                "The body",
+                "The closing",
+                "The signature"
+              ],
+              "why": "A letter starts with the date and greeting, then the body, then the closing and your name."
+            },
+            {
+              "id": "g3.u6.w1.d3.q2",
+              "type": "mc",
+              "prompt": "Which closing is written correctly?",
+              "options": [
+                "Your friend,",
+                "your friend",
+                "Your Friend."
+              ],
+              "answer": 0,
+              "why": "A closing starts with a capital and ends with a comma."
+            },
+            {
+              "id": "g3.u6.w1.d3.q3",
+              "type": "fix",
+              "prompt": "Add the missing comma to the greeting.",
+              "sentence": "Dear Uncle Ben",
+              "answers": [
+                "Dear Uncle Ben,"
+              ],
+              "why": "A greeting ends with a comma."
+            },
+            {
+              "id": "g3.u6.w1.d3.q4",
+              "type": "mc",
+              "prompt": "What part of a letter is 'Love, Maya'?",
+              "options": [
+                "The greeting",
+                "The closing and signature",
+                "The body"
+              ],
+              "answer": 1,
+              "why": "'Love,' is the closing and 'Maya' is the signature."
+            },
+            {
+              "id": "g3.u6.w1.d3.q5",
+              "type": "mc",
+              "prompt": "Where does the main message of a letter go?",
+              "options": [
+                "In the body",
+                "In the date",
+                "In the greeting"
+              ],
+              "answer": 0,
+              "why": "The body is where you write what you want to say."
+            },
+            {
+              "id": "g3.u6.w1.d3.q6",
+              "type": "fix",
+              "prompt": "Add a comma before the joining word.",
+              "sentence": "I miss you and I hope you visit soon.",
+              "answers": [
+                "I miss you, and I hope you visit soon."
+              ],
+              "why": "It joins two complete sentences, so put a comma before 'and'.",
+              "reviewOf": "g3.u5.w1.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g3.u6.w1.write",
+        "title": "A Letter to a Friend",
+        "standards": [
+          "W.3.4",
+          "L.3.2b"
+        ],
+        "prompt": "Write a friendly letter to a friend or relative. Include a greeting with a comma, at least 3 sentences in the body, and a closing with a comma. Then sign your name.",
+        "sample": "Dear Grandpa,\nThank you for the book about volcanoes. I already read it two times! My favorite part was about lava. When will you visit us in Tucson, Arizona?\nLove,\nNia",
+        "plan": null,
+        "autoChecks": [
+          {
+            "label": "A greeting with a comma (Dear ___,)",
+            "kind": "regex",
+            "pattern": "\\bDear [A-Za-z .]+,"
+          },
+          {
+            "label": "At least 3 sentences",
+            "kind": "minSentences",
+            "value": 3
+          },
+          {
+            "label": "A closing with a comma (Love, Your friend,)",
+            "kind": "regex",
+            "pattern": "(Love|Your friend|Sincerely|From|Your pal|Hugs|See you soon|Best wishes),"
+          }
+        ],
+        "selfChecks": [
+          "My letter has a greeting, a body, a closing and my name.",
+          "I put commas after the greeting and the closing.",
+          "I wrote any city and state with a comma between them."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g3.u6.w2",
+      "number": 22,
+      "theme": "Informative Writing",
+      "lessons": [
+        {
+          "id": "g3.u6.w2.d1",
+          "kind": "practice",
+          "title": "Introducing a Topic",
+          "standards": [
+            "W.3.2a"
+          ],
+          "rule": "Informative writing teaches the reader about a topic. Start with a sentence that tells the reader what you will teach them about.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Bees are busy insects that help plants grow."
+            },
+            {
+              "ok": false,
+              "text": "Bees."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u6.w2.d1.q1",
+              "type": "mc",
+              "prompt": "Which is the best first sentence for a report about owls?",
+              "options": [
+                "Owls are birds that hunt at night.",
+                "I like pizza.",
+                "Owls."
+              ],
+              "answer": 0,
+              "why": "It tells the reader the topic and teaches something about it."
+            },
+            {
+              "id": "g3.u6.w2.d1.q2",
+              "type": "mc",
+              "prompt": "What does informative writing do?",
+              "options": [
+                "It teaches the reader facts.",
+                "It tells a made-up story.",
+                "It tells only your opinion."
+              ],
+              "answer": 0,
+              "why": "Informative writing informs, or teaches."
+            },
+            {
+              "id": "g3.u6.w2.d1.q3",
+              "type": "mc",
+              "prompt": "Which first sentence introduces the topic of volcanoes?",
+              "options": [
+                "Volcanoes are mountains that can shoot out hot lava.",
+                "Boom!",
+                "My sister is seven."
+              ],
+              "answer": 0,
+              "why": "It names the topic and tells what volcanoes are."
+            },
+            {
+              "id": "g3.u6.w2.d1.q4",
+              "type": "mc",
+              "prompt": "Which sentence belongs in informative writing?",
+              "options": [
+                "Penguins can't fly, but they swim very well.",
+                "Penguins are the cutest birds."
+              ],
+              "answer": 0,
+              "why": "It's a fact. 'Cutest' is an opinion."
+            },
+            {
+              "id": "g3.u6.w2.d1.q5",
+              "type": "fix",
+              "prompt": "Make it a complete topic sentence. Add 'are' after 'Seahorses'.",
+              "sentence": "Seahorses small fish with curly tails.",
+              "answers": [
+                "Seahorses are small fish with curly tails."
+              ],
+              "why": "Now it tells who (seahorses) and what they are."
+            },
+            {
+              "id": "g3.u6.w2.d1.q6",
+              "type": "mc",
+              "prompt": "Is this a fact or an opinion?",
+              "sentence": "Snakes are scary.",
+              "options": [
+                "Fact",
+                "Opinion"
+              ],
+              "answer": 1,
+              "why": "Not everyone thinks snakes are scary, so it's an opinion.",
+              "reviewOf": "g3.u5.w3.d1"
+            }
+          ]
+        },
+        {
+          "id": "g3.u6.w2.d2",
+          "kind": "practice",
+          "title": "Facts and Details",
+          "standards": [
+            "W.3.2b"
+          ],
+          "rule": "After the topic sentence, give facts and details that teach the reader more. Facts can be checked. Details tell how, where, what or how much.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Topic: Camels live in the desert. Fact: They can go many days without drinking water."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u6.w2.d2.q1",
+              "type": "mc",
+              "prompt": "Topic: 'Frogs are amazing jumpers.' Which fact fits?",
+              "options": [
+                "Some frogs can jump 20 times their own body length.",
+                "Frogs are gross.",
+                "I have a red bike."
+              ],
+              "answer": 0,
+              "why": "It's a fact about how frogs jump."
+            },
+            {
+              "id": "g3.u6.w2.d2.q2",
+              "type": "mc",
+              "prompt": "Which sentence is a fact?",
+              "options": [
+                "Octopuses have eight arms.",
+                "Octopuses are the weirdest animals."
+              ],
+              "answer": 0,
+              "why": "You can count an octopus's arms to check it."
+            },
+            {
+              "id": "g3.u6.w2.d2.q3",
+              "type": "mc",
+              "prompt": "Topic: 'Trees help people.' Which detail does NOT fit?",
+              "options": [
+                "Trees give us shade.",
+                "Trees make oxygen.",
+                "My cousin likes to swim."
+              ],
+              "answer": 2,
+              "why": "Swimming isn't about how trees help people."
+            },
+            {
+              "id": "g3.u6.w2.d2.q4",
+              "type": "mc",
+              "prompt": "Where can you find facts for a report?",
+              "options": [
+                "In a library book",
+                "In a dream",
+                "In a made-up story"
+              ],
+              "answer": 0,
+              "why": "Books about real things are full of facts."
+            },
+            {
+              "id": "g3.u6.w2.d2.q5",
+              "type": "combine",
+              "prompt": "Join the two facts with 'and'.",
+              "sentences": [
+                "Bats sleep in the day.",
+                "Bats fly at night."
+              ],
+              "hint": "Use and",
+              "answers": [
+                "Bats sleep in the day and fly at night.",
+                "Bats sleep in the day, and they fly at night.",
+                "Bats sleep in the day, and bats fly at night."
+              ],
+              "why": "Both facts are about bats, so 'and' joins them smoothly."
+            },
+            {
+              "id": "g3.u6.w2.d2.q6",
+              "type": "mc",
+              "prompt": "What is the plural of wolf?",
+              "options": [
+                "wolfs",
+                "wolves",
+                "wolfes"
+              ],
+              "answer": 1,
+              "why": "Change the f to v and add -es: wolves.",
+              "reviewOf": "g3.u2.w1.d3"
+            }
+          ]
+        },
+        {
+          "id": "g3.u6.w2.d3",
+          "kind": "practice",
+          "title": "Grouping Related Facts",
+          "standards": [
+            "W.3.2a",
+            "W.3.2b"
+          ],
+          "rule": "Put facts that go together in the same group. In a report about dogs, put the facts about what dogs eat together, and the facts about how dogs play together.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "What pandas eat: Pandas eat bamboo. They eat for many hours each day."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u6.w2.d3.q1",
+              "type": "mc",
+              "prompt": "Which fact goes with 'What bears eat'?",
+              "options": [
+                "Bears eat berries and fish.",
+                "Bears sleep in winter.",
+                "Bears have thick fur."
+              ],
+              "answer": 0,
+              "why": "Only this fact is about food."
+            },
+            {
+              "id": "g3.u6.w2.d3.q2",
+              "type": "mc",
+              "prompt": "Which fact goes with 'Where whales live'?",
+              "options": [
+                "Whales live in every ocean.",
+                "Whales eat tiny shrimp.",
+                "Baby whales drink milk."
+              ],
+              "answer": 0,
+              "why": "Only this fact tells where whales live."
+            },
+            {
+              "id": "g3.u6.w2.d3.q3",
+              "type": "mc",
+              "prompt": "Which two facts belong in the same group?",
+              "options": [
+                "Ants live in colonies. Ants dig tunnels underground.",
+                "Ants have six legs. Rain is wet."
+              ],
+              "answer": 0,
+              "why": "Both facts are about where and how ants live."
+            },
+            {
+              "id": "g3.u6.w2.d3.q4",
+              "type": "mc",
+              "prompt": "Why should you group facts that go together?",
+              "options": [
+                "So the reader can follow along",
+                "To make the report longer",
+                "So the facts are hidden"
+              ],
+              "answer": 0,
+              "why": "Grouped facts are easier to read and understand."
+            },
+            {
+              "id": "g3.u6.w2.d3.q5",
+              "type": "order",
+              "prompt": "Put the sentences about sharks in a good order.",
+              "items": [
+                "Sharks are fish that live in the ocean.",
+                "They eat fish and seals.",
+                "They also eat squid.",
+                "Sharks are amazing ocean hunters!"
+              ],
+              "why": "Topic sentence first, then the food facts together, then the closing."
+            },
+            {
+              "id": "g3.u6.w2.d3.q6",
+              "type": "choose",
+              "prompt": "Pick the linking words.",
+              "sentence": "Sharks are amazing. ___, some sharks can smell food from far away.",
+              "blanks": [
+                {
+                  "options": [
+                    "For example",
+                    "Until"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Smelling food from far away is an example of something amazing.",
+              "reviewOf": "g3.u5.w4.d1"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g3.u6.w2.write",
+        "title": "Three Facts About an Animal",
+        "standards": [
+          "W.3.2a",
+          "W.3.2b"
+        ],
+        "prompt": "Choose an animal and teach your reader about it. Write at least 4 sentences: a topic sentence and at least 3 facts.",
+        "sample": "Sea otters are furry animals that live in the ocean. They float on their backs to rest. Sea otters hold paws while they sleep so they don't drift apart. They use rocks to crack open clams.",
+        "plan": null,
+        "autoChecks": [
+          {
+            "label": "At least 4 sentences",
+            "kind": "minSentences",
+            "value": 4
+          },
+          {
+            "label": "A fact word (have, live, eat, can…)",
+            "kind": "countWords",
+            "words": [
+              "have",
+              "has",
+              "live",
+              "lives",
+              "eat",
+              "eats",
+              "can",
+              "use",
+              "uses"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "My first sentence tells my topic.",
+          "I gave at least 3 facts.",
+          "My facts are true and all about my animal."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g3.u6.w3",
+      "number": 23,
+      "theme": "Informative Writing",
+      "lessons": [
+        {
+          "id": "g3.u6.w3.d1",
+          "kind": "practice",
+          "title": "Linking Words",
+          "standards": [
+            "W.3.2c"
+          ],
+          "rule": "Linking words connect your facts: also, another, and, more and but. They help the reader see how the ideas go together.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Koalas eat leaves. They also sleep up to 20 hours a day."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u6.w3.d1.q1",
+              "type": "choose",
+              "prompt": "Pick the linking word.",
+              "sentence": "Giraffes are tall. They ___ have long tongues.",
+              "blanks": [
+                {
+                  "options": [
+                    "also",
+                    "but"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Also' adds another fact."
+            },
+            {
+              "id": "g3.u6.w3.d1.q2",
+              "type": "choose",
+              "prompt": "Pick the linking word.",
+              "sentence": "Hummingbirds are tiny, ___ they fly very fast.",
+              "blanks": [
+                {
+                  "options": [
+                    "but",
+                    "also"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Being tiny and flying fast are different, so use but."
+            },
+            {
+              "id": "g3.u6.w3.d1.q3",
+              "type": "choose",
+              "prompt": "Pick the linking word.",
+              "sentence": "___ fact about owls is that they can turn their heads very far.",
+              "blanks": [
+                {
+                  "options": [
+                    "Another",
+                    "Because"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Another fact' adds one more fact."
+            },
+            {
+              "id": "g3.u6.w3.d1.q4",
+              "type": "mc",
+              "prompt": "Which linking word shows something different?",
+              "options": [
+                "also",
+                "but",
+                "another"
+              ],
+              "answer": 1,
+              "why": "'But' shows a difference."
+            },
+            {
+              "id": "g3.u6.w3.d1.q5",
+              "type": "tap",
+              "prompt": "Tap the linking word.",
+              "sentence": "Ants are small. They are also very strong.",
+              "answer": [
+                5
+              ],
+              "why": "'also' adds another fact about ants."
+            },
+            {
+              "id": "g3.u6.w3.d1.q6",
+              "type": "choose",
+              "prompt": "Pick the verb that matches.",
+              "sentence": "A camel ___ for days without water.",
+              "blanks": [
+                {
+                  "options": [
+                    "go",
+                    "goes"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "One camel, so the verb ends in -s: goes.",
+              "reviewOf": "g3.u4.w1.d1"
+            }
+          ]
+        },
+        {
+          "id": "g3.u6.w3.d2",
+          "kind": "practice",
+          "title": "Defining Words for Readers",
+          "standards": [
+            "W.3.2b"
+          ],
+          "rule": "When you use a word your reader may not know, tell what it means. You can say 'which means' or put the meaning right after the word.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Bears hibernate, which means they sleep all winter."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u6.w3.d2.q1",
+              "type": "mc",
+              "prompt": "Which sentence explains a new word?",
+              "options": [
+                "A herbivore, an animal that eats only plants, has flat teeth.",
+                "Herbivores are herbivores.",
+                "Herbivore!"
+              ],
+              "answer": 0,
+              "why": "It tells the reader what a herbivore is."
+            },
+            {
+              "id": "g3.u6.w3.d2.q2",
+              "type": "mc",
+              "prompt": "What do the words 'which means' do?",
+              "options": [
+                "They explain a word.",
+                "They end the report.",
+                "They ask a question."
+              ],
+              "answer": 0,
+              "why": "'Which means' tells the reader what a word means."
+            },
+            {
+              "id": "g3.u6.w3.d2.q3",
+              "type": "mc",
+              "prompt": "Pick the best meaning for the blank.",
+              "sentence": "A habitat is ___.",
+              "options": [
+                "the place where an animal lives",
+                "a kind of hat",
+                "a loud noise"
+              ],
+              "answer": 0,
+              "why": "An animal's habitat is its home."
+            },
+            {
+              "id": "g3.u6.w3.d2.q4",
+              "type": "combine",
+              "prompt": "Join the sentences with a comma and 'which means'.",
+              "sentences": [
+                "Frogs are amphibians.",
+                "They live on land and in water."
+              ],
+              "hint": "Use , which means",
+              "answers": [
+                "Frogs are amphibians, which means they live on land and in water."
+              ],
+              "why": "'Which means' explains the word amphibians."
+            },
+            {
+              "id": "g3.u6.w3.d2.q5",
+              "type": "mc",
+              "prompt": "Why should you explain hard words?",
+              "options": [
+                "So the reader understands",
+                "To make it harder",
+                "Because it's funny"
+              ],
+              "answer": 0,
+              "why": "Your job is to teach the reader."
+            },
+            {
+              "id": "g3.u6.w3.d2.q6",
+              "type": "mc",
+              "prompt": "In 'Mia called Ana, and she laughed,' who laughed?",
+              "options": [
+                "Mia",
+                "Ana",
+                "We can't tell for sure"
+              ],
+              "answer": 2,
+              "why": "'She' could mean Mia or Ana. A name would make it clear.",
+              "reviewOf": "g3.u4.w2.d2"
+            }
+          ]
+        },
+        {
+          "id": "g3.u6.w3.d3",
+          "kind": "practice",
+          "title": "Concluding Statements",
+          "standards": [
+            "W.3.2d"
+          ],
+          "rule": "End informative writing with a concluding sentence. It sums up the topic and reminds the reader why it matters.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Bees may be small, but they are very important to our world."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u6.w3.d3.q1",
+              "type": "mc",
+              "prompt": "This report is about recycling. Which is the best concluding sentence?",
+              "options": [
+                "Recycling helps keep our Earth clean.",
+                "Paper is white.",
+                "What time is it?"
+              ],
+              "answer": 0,
+              "why": "It sums up why recycling matters."
+            },
+            {
+              "id": "g3.u6.w3.d3.q2",
+              "type": "mc",
+              "prompt": "What does a concluding sentence do?",
+              "options": [
+                "It sums up the topic.",
+                "It starts a new topic.",
+                "It lists every fact again."
+              ],
+              "answer": 0,
+              "why": "It wraps up the writing."
+            },
+            {
+              "id": "g3.u6.w3.d3.q3",
+              "type": "order",
+              "prompt": "Put the report in order.",
+              "items": [
+                "Butterflies start life as tiny eggs.",
+                "Next, a caterpillar hatches.",
+                "Then it makes a chrysalis.",
+                "Finally, a butterfly comes out.",
+                "A butterfly's life is full of changes!"
+              ],
+              "why": "The facts go in time order, and the concluding sentence comes last."
+            },
+            {
+              "id": "g3.u6.w3.d3.q4",
+              "type": "mc",
+              "prompt": "This report is about the moon. Which concluding sentence fits?",
+              "options": [
+                "The moon is a fascinating neighbor in space.",
+                "I ate soup.",
+                "Moons."
+              ],
+              "answer": 0,
+              "why": "It sums up the topic of the moon."
+            },
+            {
+              "id": "g3.u6.w3.d3.q5",
+              "type": "mc",
+              "prompt": "Which words can start a concluding sentence?",
+              "options": [
+                "As you can see",
+                "Once upon a time",
+                "Dear Sam"
+              ],
+              "answer": 0,
+              "why": "'As you can see' tells the reader you are wrapping up."
+            },
+            {
+              "id": "g3.u6.w3.d3.q6",
+              "type": "mc",
+              "prompt": "What is the past tense of plan?",
+              "options": [
+                "planed",
+                "planned",
+                "plannd"
+              ],
+              "answer": 1,
+              "why": "Plan ends in one vowel and one consonant, so double the n: planned.",
+              "reviewOf": "g3.u3.w2.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g3.u6.w3.write",
+        "title": "How Plants Grow",
+        "standards": [
+          "W.3.2b",
+          "W.3.2c",
+          "W.3.2d"
+        ],
+        "prompt": "Teach your reader how a plant grows. Write at least 5 sentences with a topic sentence, facts, at least 2 linking or order words, and a concluding sentence.",
+        "sample": "Plants grow in a few important steps. First, a seed is planted in soil. Next, the seed needs water and sunlight to sprout. Then roots grow down and a stem grows up. Leaves also grow and help the plant make food. As you can see, plants need care to grow big and strong.",
+        "plan": null,
+        "autoChecks": [
+          {
+            "label": "At least 5 sentences",
+            "kind": "minSentences",
+            "value": 5
+          },
+          {
+            "label": "At least 2 linking or order words",
+            "kind": "countWords",
+            "words": [
+              "also",
+              "another",
+              "but",
+              "first",
+              "next",
+              "then",
+              "finally"
+            ],
+            "min": 2
+          },
+          {
+            "label": "A concluding phrase (As you can see…)",
+            "kind": "countWords",
+            "words": [
+              "as you can see",
+              "in conclusion",
+              "that is why",
+              "all in all"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "I started with a topic sentence.",
+          "I used linking words to connect my facts.",
+          "I ended with a concluding sentence."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g3.u6.w4",
+      "number": 24,
+      "theme": "Words That Work",
+      "lessons": [
+        {
+          "id": "g3.u6.w4.d1",
+          "kind": "practice",
+          "title": "Talking vs. Writing",
+          "standards": [
+            "L.3.3b"
+          ],
+          "rule": "We talk differently than we write. In writing, use the full words: going to, not gonna. Want to, not wanna. Yes, not yeah. Is not or isn't, not ain't.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "We are going to the zoo."
+            },
+            {
+              "ok": false,
+              "text": "We're gonna go to the zoo."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u6.w4.d1.q1",
+              "type": "mc",
+              "prompt": "Which sentence is written correctly?",
+              "options": [
+                "I'm gonna read.",
+                "I am going to read."
+              ],
+              "answer": 1,
+              "why": "In writing, use 'going to', not 'gonna'."
+            },
+            {
+              "id": "g3.u6.w4.d1.q2",
+              "type": "fix",
+              "prompt": "Change it to written English.",
+              "sentence": "Do you wanna play?",
+              "answers": [
+                "Do you want to play?"
+              ],
+              "why": "In writing, 'wanna' becomes 'want to'."
+            },
+            {
+              "id": "g3.u6.w4.d1.q3",
+              "type": "mc",
+              "prompt": "Which word belongs in writing?",
+              "options": [
+                "yeah",
+                "yes",
+                "yep"
+              ],
+              "answer": 1,
+              "why": "'Yes' is the written word. 'Yeah' and 'yep' are for talking."
+            },
+            {
+              "id": "g3.u6.w4.d1.q4",
+              "type": "fix",
+              "prompt": "Change it to written English.",
+              "sentence": "That ain't my hat.",
+              "answers": [
+                "That is not my hat.",
+                "That isn't my hat."
+              ],
+              "why": "In writing, use 'is not' or 'isn't' instead of 'ain't'."
+            },
+            {
+              "id": "g3.u6.w4.d1.q5",
+              "type": "choose",
+              "prompt": "Pick the written words.",
+              "sentence": "We ___ visit the museum tomorrow.",
+              "blanks": [
+                {
+                  "options": [
+                    "are going to",
+                    "are gonna"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "In writing, use 'going to'."
+            },
+            {
+              "id": "g3.u6.w4.d1.q6",
+              "type": "fix",
+              "prompt": "Fix the sentence. Put the other person first and use I.",
+              "sentence": "Me and Leo are going to the park.",
+              "answers": [
+                "Leo and I are going to the park."
+              ],
+              "why": "We are doing the going, so use I, and name Leo first.",
+              "reviewOf": "g3.u4.w2.d3"
+            }
+          ]
+        },
+        {
+          "id": "g3.u6.w4.d2",
+          "kind": "practice",
+          "title": "Choosing Exact Words",
+          "standards": [
+            "L.3.3a"
+          ],
+          "rule": "Choose words that paint a clear picture. Instead of good, try delicious or helpful. Instead of nice, try friendly or sunny. Instead of went, try raced or tiptoed.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The delicious soup warmed me up."
+            },
+            {
+              "ok": false,
+              "text": "The good soup was good."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u6.w4.d2.q1",
+              "type": "mc",
+              "prompt": "Which word is more exact than 'big'?",
+              "options": [
+                "huge",
+                "thing",
+                "very"
+              ],
+              "answer": 0,
+              "why": "'Huge' tells just how big something is."
+            },
+            {
+              "id": "g3.u6.w4.d2.q2",
+              "type": "choose",
+              "prompt": "Pick the more exact word.",
+              "sentence": "The ___ cookies smelled amazing.",
+              "blanks": [
+                {
+                  "options": [
+                    "good",
+                    "warm"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "'Warm' tells exactly how the cookies were."
+            },
+            {
+              "id": "g3.u6.w4.d2.q3",
+              "type": "mc",
+              "prompt": "Which sentence paints the clearest picture?",
+              "options": [
+                "The dog went home.",
+                "The muddy dog raced home.",
+                "The dog did stuff."
+              ],
+              "answer": 1,
+              "why": "'Muddy' and 'raced' help you see the dog."
+            },
+            {
+              "id": "g3.u6.w4.d2.q4",
+              "type": "mc",
+              "prompt": "Which word is an exact way to say 'said' when someone speaks very quietly?",
+              "options": [
+                "whispered",
+                "shouted",
+                "said"
+              ],
+              "answer": 0,
+              "why": "'Whispered' tells the reader it was quiet."
+            },
+            {
+              "id": "g3.u6.w4.d2.q5",
+              "type": "mc",
+              "prompt": "Which word could replace 'nice' in 'It was a nice day'?",
+              "options": [
+                "sunny",
+                "nice",
+                "day"
+              ],
+              "answer": 0,
+              "why": "'Sunny' tells exactly what kind of day it was."
+            },
+            {
+              "id": "g3.u6.w4.d2.q6",
+              "type": "tap",
+              "prompt": "Tap the adverb that tells how.",
+              "sentence": "The cat crept silently toward the yarn.",
+              "answer": [
+                3
+              ],
+              "why": "'silently' tells how the cat crept.",
+              "reviewOf": "g3.u3.w1.d2"
+            }
+          ]
+        },
+        {
+          "id": "g3.u6.w4.d3",
+          "kind": "practice",
+          "title": "Editing Checklist",
+          "standards": [
+            "W.3.5"
+          ],
+          "rule": "Before you share your writing, check it. Do sentences and names start with capitals? Does every sentence have an end mark? Are commas in lists, dates and addresses? Are words spelled right? Is every sentence complete?",
+          "examples": [
+            {
+              "ok": true,
+              "text": "On May 3, 2026, Ben and I visited Austin, Texas."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u6.w4.d3.q1",
+              "type": "fix",
+              "prompt": "Edit the sentence. Fix the capitals and the end mark.",
+              "sentence": "my family went to boston on friday",
+              "answers": [
+                "My family went to Boston on Friday."
+              ],
+              "why": "'My' starts the sentence, and Boston and Friday are names. Add a period at the end."
+            },
+            {
+              "id": "g3.u6.w4.d3.q2",
+              "type": "fix",
+              "prompt": "Edit the sentence. Add commas to the list.",
+              "sentence": "We bought apples pears and plums.",
+              "answers": [
+                "We bought apples, pears, and plums.",
+                "We bought apples, pears and plums."
+              ],
+              "why": "Put a comma after 'apples' and after 'pears'."
+            },
+            {
+              "id": "g3.u6.w4.d3.q3",
+              "type": "fix",
+              "prompt": "Edit the sentence. Fix the spelling of the plural.",
+              "sentence": "The babys took naps.",
+              "answers": [
+                "The babies took naps."
+              ],
+              "why": "Change the y to i and add -es: babies."
+            },
+            {
+              "id": "g3.u6.w4.d3.q4",
+              "type": "mc",
+              "prompt": "Which sentence needs NO edits?",
+              "options": [
+                "the dog ran.",
+                "The dog ran",
+                "The dog ran."
+              ],
+              "answer": 2,
+              "why": "It starts with a capital and ends with a period."
+            },
+            {
+              "id": "g3.u6.w4.d3.q5",
+              "type": "fix",
+              "prompt": "Edit the sentence. Fix the verb.",
+              "sentence": "Yesterday I goed to the store.",
+              "answers": [
+                "Yesterday I went to the store."
+              ],
+              "why": "Go changes to went in the past."
+            },
+            {
+              "id": "g3.u6.w4.d3.q6",
+              "type": "mc",
+              "prompt": "Which is a complete sentence?",
+              "options": [
+                "Jumped into the pool.",
+                "The kids jumped into the pool.",
+                "Into the pool."
+              ],
+              "answer": 1,
+              "why": "It tells who (the kids) and what they did (jumped).",
+              "reviewOf": "g3.u1.w3.d1"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g3.u6.w4.write",
+        "title": "All About a Favorite Place",
+        "standards": [
+          "W.3.2",
+          "W.3.5",
+          "L.3.3a",
+          "L.3.3b"
+        ],
+        "prompt": "Teach your reader about a place you love, like a park, a library or a town. Write at least 5 sentences with exact words. Then use the editing checklist to fix your work.",
+        "sample": "Lakeview Park is my favorite place in our town. It has a sparkling pond with orange fish. The trails wind through tall pine trees. In summer, families gather for picnics on the soft grass. As you can see, Lakeview Park is a wonderful place to visit.",
+        "plan": null,
+        "autoChecks": [
+          {
+            "label": "At least 5 sentences",
+            "kind": "minSentences",
+            "value": 5
+          },
+          {
+            "label": "A concluding phrase (As you can see…)",
+            "kind": "countWords",
+            "words": [
+              "as you can see",
+              "in conclusion",
+              "that is why",
+              "all in all"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "I used exact words instead of good, nice or went.",
+          "I wrote in written English, not talking words like gonna.",
+          "I checked capitals, end marks, commas and spelling."
+        ]
+      },
+      "review": {
+        "id": "g3.u6.w4.review",
+        "kind": "review",
+        "title": "Unit 6 Review",
+        "standards": [
+          "L.3.2a",
+          "L.3.2b",
+          "L.3.3b",
+          "W.3.2a",
+          "W.3.2c"
+        ],
+        "rule": "This review mixes all of Unit 6: titles, addresses, letters, informative writing and choosing the right words.",
+        "examples": [
+          {
+            "ok": true,
+            "text": "Dear Sam, I read The Secret of the Old Barn on our trip to Reno, Nevada."
+          }
+        ],
+        "questions": [
+          {
+            "id": "g3.u6.w4.review.q1",
+            "type": "fix",
+            "prompt": "Fix the title.",
+            "sentence": "the mystery of the missing sock",
+            "answers": [
+              "The Mystery of the Missing Sock"
+            ],
+            "why": "Capitalize the first word and the important words. 'of' and 'the' stay small.",
+            "reviewOf": "g3.u6.w1.d1"
+          },
+          {
+            "id": "g3.u6.w4.review.q2",
+            "type": "mc",
+            "prompt": "Which one is written correctly?",
+            "options": [
+              "Reno Nevada",
+              "Reno, Nevada"
+            ],
+            "answer": 1,
+            "why": "Put a comma between the city and the state.",
+            "reviewOf": "g3.u6.w1.d2"
+          },
+          {
+            "id": "g3.u6.w4.review.q3",
+            "type": "mc",
+            "prompt": "Which greeting is correct?",
+            "options": [
+              "Dear Aunt May,",
+              "Dear Aunt May.",
+              "dear aunt may"
+            ],
+            "answer": 0,
+            "why": "A greeting starts with a capital and ends with a comma.",
+            "reviewOf": "g3.u6.w1.d3"
+          },
+          {
+            "id": "g3.u6.w4.review.q4",
+            "type": "mc",
+            "prompt": "Which is the best topic sentence for a report about rain forests?",
+            "options": [
+              "Rain forests are warm, wet forests full of life.",
+              "Rain is wet.",
+              "I like the zoo."
+            ],
+            "answer": 0,
+            "why": "It names the topic and teaches something about it.",
+            "reviewOf": "g3.u6.w2.d1"
+          },
+          {
+            "id": "g3.u6.w4.review.q5",
+            "type": "choose",
+            "prompt": "Pick the linking word.",
+            "sentence": "Snails are slow, ___ they can climb walls.",
+            "blanks": [
+              {
+                "options": [
+                  "but",
+                  "also"
+                ],
+                "answer": 0
+              }
+            ],
+            "why": "Being slow and climbing walls are surprising together, so use but.",
+            "reviewOf": "g3.u6.w3.d1"
+          },
+          {
+            "id": "g3.u6.w4.review.q6",
+            "type": "fix",
+            "prompt": "Change it to written English.",
+            "sentence": "I'm gonna help.",
+            "answers": [
+              "I'm going to help.",
+              "I am going to help."
+            ],
+            "why": "In writing, 'gonna' becomes 'going to'.",
+            "reviewOf": "g3.u6.w4.d1"
+          }
+        ]
+      }
+    }
+  ]
+}
