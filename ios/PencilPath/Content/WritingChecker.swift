@@ -44,10 +44,21 @@ enum WritingChecker {
         if matches("(^|[^A-Za-z'])i('m|'ll|'ve|'d)?(?![A-Za-z])", in: text) > 0 {
             out.append("Look for a small 'i' that should be 'I'")
         }
-        if matches("[.!?][\"']?$", in: text) == 0 {
+        if matches("[.!?][\"']?$", in: text) == 0 && !endsWithSignature(raw) {
             out.append("The last sentence needs an end mark")
         }
         return out
+    }
+
+    /// A letter ends with a closing and a name ("Love,\nNia"), which needs no end mark:
+    /// the last line is 1–3 words and the line before it ends with a comma.
+    static func endsWithSignature(_ raw: String) -> Bool {
+        let lines = raw.components(separatedBy: .newlines)
+            .map { $0.trimmingCharacters(in: .whitespaces) }
+            .filter { !$0.isEmpty }
+        guard lines.count >= 2, let last = lines.last else { return false }
+        let wordsInLast = last.split(separator: " ").count
+        return (1...3).contains(wordsInLast) && lines[lines.count - 2].hasSuffix(",")
     }
 
     private static func matches(_ pattern: String, in text: String, caseInsensitive: Bool = false) -> Int {

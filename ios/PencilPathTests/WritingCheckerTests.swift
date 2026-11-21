@@ -57,6 +57,13 @@ final class WritingCheckerTests: XCTestCase {
         XCTAssertEqual(WritingChecker.warnings("\u{201C}Stop!\u{201D}"), [], "end mark inside closing quote")
     }
 
+    func testLetterSignatureNeedsNoEndMark() {
+        XCTAssertEqual(WritingChecker.warnings("Dear Grandpa,\nThank you for the book.\nLove,\nNia"), [])
+        XCTAssertEqual(WritingChecker.warnings("Dear Sam,\nSee you soon!\nYour friend,\nLeo Park"), [])
+        // Without a closing line ending in a comma, a missing end mark is still flagged.
+        XCTAssertEqual(WritingChecker.warnings("We went to the park\nIt was fun"), ["The last sentence needs an end mark"])
+    }
+
     func testIsNotFooledByWordsContainingI() {
         XCTAssertEqual(WritingChecker.warnings("It is in the igloo."), [])
     }
