@@ -1,0 +1,1499 @@
+{
+  "schemaVersion": 1,
+  "grade": 3,
+  "unit": 5,
+  "id": "g3.u5",
+  "title": "My Opinion Matters",
+  "weeks": [
+    {
+      "id": "g3.u5.w1",
+      "number": 17,
+      "theme": "Compound Sentences",
+      "lessons": [
+        {
+          "id": "g3.u5.w1.d1",
+          "kind": "practice",
+          "title": "and, but, or, so",
+          "standards": [
+            "L.3.1h",
+            "L.3.1i"
+          ],
+          "rule": "A compound sentence joins two complete sentences with a joining word. And adds more. But shows something different. Or gives a choice. So tells what happened because of it.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "We can play chess, or we can read."
+            },
+            {
+              "ok": true,
+              "text": "It was cold, so I wore mittens."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u5.w1.d1.q1",
+              "type": "choose",
+              "prompt": "Pick the joining word.",
+              "sentence": "Do you want apples, ___ do you want grapes?",
+              "blanks": [
+                {
+                  "options": [
+                    "or",
+                    "so"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "It gives a choice, so use or."
+            },
+            {
+              "id": "g3.u5.w1.d1.q2",
+              "type": "choose",
+              "prompt": "Pick the joining word.",
+              "sentence": "I wanted to swim, ___ the pool was closed.",
+              "blanks": [
+                {
+                  "options": [
+                    "but",
+                    "so"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "The pool being closed is different from what you wanted, so use but."
+            },
+            {
+              "id": "g3.u5.w1.d1.q3",
+              "type": "choose",
+              "prompt": "Pick the joining word.",
+              "sentence": "The floor was wet, ___ I walked carefully.",
+              "blanks": [
+                {
+                  "options": [
+                    "or",
+                    "so"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "Walking carefully happened because the floor was wet, so use so."
+            },
+            {
+              "id": "g3.u5.w1.d1.q4",
+              "type": "mc",
+              "prompt": "Which joining word gives a choice?",
+              "options": [
+                "and",
+                "or",
+                "so"
+              ],
+              "answer": 1,
+              "why": "Or gives a choice: this or that."
+            },
+            {
+              "id": "g3.u5.w1.d1.q5",
+              "type": "combine",
+              "prompt": "Join the two sentences with a comma and 'and'.",
+              "sentences": [
+                "Ali plays drums.",
+                "Hana plays piano."
+              ],
+              "hint": "Use , and",
+              "answers": [
+                "Ali plays drums, and Hana plays piano."
+              ],
+              "why": "Change the first period to a comma, add 'and', and keep Hana's capital H because it's a name."
+            },
+            {
+              "id": "g3.u5.w1.d1.q6",
+              "type": "choose",
+              "prompt": "Pick the verb that matches.",
+              "sentence": "Ali and Hana ___ in the band.",
+              "blanks": [
+                {
+                  "options": [
+                    "play",
+                    "plays"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Two people joined with and, so no -s: play.",
+              "reviewOf": "g3.u4.w1.d3"
+            }
+          ]
+        },
+        {
+          "id": "g3.u5.w1.d2",
+          "kind": "practice",
+          "title": "Comma Before the Joining Word",
+          "standards": [
+            "L.3.1i"
+          ],
+          "rule": "When and, but, or or so joins two complete sentences, put a comma before the joining word: The sun set, and the stars came out.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The sun set, and the stars came out."
+            },
+            {
+              "ok": false,
+              "text": "The sun set and, the stars came out."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u5.w1.d2.q1",
+              "type": "mc",
+              "prompt": "Which sentence has the comma in the right place?",
+              "options": [
+                "The bell rang, and we lined up.",
+                "The bell rang and, we lined up.",
+                "The bell, rang and we lined up."
+              ],
+              "answer": 0,
+              "why": "The comma goes right before the joining word."
+            },
+            {
+              "id": "g3.u5.w1.d2.q2",
+              "type": "fix",
+              "prompt": "Add a comma before the joining word.",
+              "sentence": "I was hungry so I ate a snack.",
+              "answers": [
+                "I was hungry, so I ate a snack."
+              ],
+              "why": "Put the comma right before 'so'."
+            },
+            {
+              "id": "g3.u5.w1.d2.q3",
+              "type": "fix",
+              "prompt": "Add a comma before the joining word.",
+              "sentence": "Leo likes hiking but Ava likes biking.",
+              "answers": [
+                "Leo likes hiking, but Ava likes biking."
+              ],
+              "why": "Put the comma right before 'but'."
+            },
+            {
+              "id": "g3.u5.w1.d2.q4",
+              "type": "mc",
+              "prompt": "Which sentence needs a comma before 'and'?",
+              "options": [
+                "I ate eggs and toast.",
+                "I ate eggs and my brother ate toast."
+              ],
+              "answer": 1,
+              "why": "Only the second one joins two complete sentences."
+            },
+            {
+              "id": "g3.u5.w1.d2.q5",
+              "type": "tap",
+              "prompt": "Tap the word that should have a comma after it.",
+              "sentence": "We can walk home or we can take the bus.",
+              "answer": [
+                3
+              ],
+              "why": "The comma goes after 'home', right before the joining word 'or'."
+            },
+            {
+              "id": "g3.u5.w1.d2.q6",
+              "type": "mc",
+              "prompt": "Which date is written correctly?",
+              "options": [
+                "June 8 2026",
+                "June 8, 2026",
+                "June, 8 2026"
+              ],
+              "answer": 1,
+              "why": "The comma goes between the day and the year.",
+              "reviewOf": "g3.u1.w2.d3"
+            }
+          ]
+        },
+        {
+          "id": "g3.u5.w1.d3",
+          "kind": "practice",
+          "title": "Simple or Compound?",
+          "standards": [
+            "L.3.1i"
+          ],
+          "rule": "A simple sentence has one complete idea. A compound sentence has two complete ideas joined with a comma and and, but, or or so.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "I read a book. (simple)"
+            },
+            {
+              "ok": true,
+              "text": "I read a book, and Dad cooked dinner. (compound)"
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u5.w1.d3.q1",
+              "type": "mc",
+              "prompt": "Is this sentence simple or compound?",
+              "sentence": "The puppy chewed my shoe.",
+              "options": [
+                "Simple",
+                "Compound"
+              ],
+              "answer": 0,
+              "why": "It has one complete idea."
+            },
+            {
+              "id": "g3.u5.w1.d3.q2",
+              "type": "mc",
+              "prompt": "Is this sentence simple or compound?",
+              "sentence": "The puppy chewed my shoe, so Mom gave it a toy.",
+              "options": [
+                "Simple",
+                "Compound"
+              ],
+              "answer": 1,
+              "why": "It joins two complete ideas with a comma and 'so'."
+            },
+            {
+              "id": "g3.u5.w1.d3.q3",
+              "type": "mc",
+              "prompt": "Which sentence is compound?",
+              "options": [
+                "Kim and Lee swam.",
+                "Kim swam, and Lee read.",
+                "Kim swam in the lake."
+              ],
+              "answer": 1,
+              "why": "'Kim swam' and 'Lee read' are two complete ideas. 'Kim and Lee swam' has two people but only one idea."
+            },
+            {
+              "id": "g3.u5.w1.d3.q4",
+              "type": "combine",
+              "prompt": "Make a compound sentence with a comma and 'but'.",
+              "sentences": [
+                "The movie was long.",
+                "It was funny."
+              ],
+              "hint": "Use , but",
+              "answers": [
+                "The movie was long, but it was funny."
+              ],
+              "why": "Change the first period to a comma, add 'but', and make 'it' small."
+            },
+            {
+              "id": "g3.u5.w1.d3.q5",
+              "type": "mc",
+              "prompt": "What makes a compound sentence?",
+              "options": [
+                "Two complete sentences and a joining word",
+                "Two nouns and a verb",
+                "A question and an answer"
+              ],
+              "answer": 0,
+              "why": "Two complete ideas joined with a comma and and, but, or or so."
+            },
+            {
+              "id": "g3.u5.w1.d3.q6",
+              "type": "choose",
+              "prompt": "Pick the right comparing word.",
+              "sentence": "My dog is ___ than your cat.",
+              "blanks": [
+                {
+                  "options": [
+                    "bigger",
+                    "biggest"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "We are comparing two animals, so use -er.",
+              "reviewOf": "g3.u4.w3.d1"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g3.u5.w1.write",
+        "title": "Rainy Day Choices",
+        "standards": [
+          "W.3.2",
+          "L.3.1h",
+          "L.3.1i"
+        ],
+        "prompt": "What can you do on a rainy day? Write at least 4 sentences. Use at least 2 compound sentences with a comma and and, but, or or so.",
+        "sample": "Rainy days can still be fun. We can play board games, or we can build a blanket fort. I like to paint, but my brother likes to read. It was raining today, so we baked muffins!",
+        "plan": null,
+        "autoChecks": [
+          {
+            "label": "At least 4 sentences",
+            "kind": "minSentences",
+            "value": 4
+          },
+          {
+            "label": "A compound sentence (, and  , but  , or  , so)",
+            "kind": "regex",
+            "pattern": ", (and|but|or|so) "
+          }
+        ],
+        "selfChecks": [
+          "I joined two complete sentences with and, but, or or so.",
+          "I put a comma before the joining word.",
+          "Every sentence starts with a capital and has an end mark."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g3.u5.w2",
+      "number": 18,
+      "theme": "Complex Sentences",
+      "lessons": [
+        {
+          "id": "g3.u5.w2.d1",
+          "kind": "practice",
+          "title": "because, when, if",
+          "standards": [
+            "L.3.1h",
+            "L.3.1i"
+          ],
+          "rule": "A complex sentence joins a complete idea with a part that can't stand alone. Because tells why. When tells the time. If tells what has to happen first. If that part comes first, put a comma after it: When it rains, we stay in.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "We stayed inside because it rained."
+            },
+            {
+              "ok": true,
+              "text": "If you finish early, you can read."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u5.w2.d1.q1",
+              "type": "choose",
+              "prompt": "Pick the joining word.",
+              "sentence": "I wore boots ___ it was snowing.",
+              "blanks": [
+                {
+                  "options": [
+                    "because",
+                    "if"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "The snow is the reason why, so use because."
+            },
+            {
+              "id": "g3.u5.w2.d1.q2",
+              "type": "choose",
+              "prompt": "Pick the joining word.",
+              "sentence": "___ the timer beeps, take out the cookies.",
+              "blanks": [
+                {
+                  "options": [
+                    "When",
+                    "Because"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "It tells the time to take them out, so use when."
+            },
+            {
+              "id": "g3.u5.w2.d1.q3",
+              "type": "choose",
+              "prompt": "Pick the joining word.",
+              "sentence": "You can have dessert ___ you eat your peas.",
+              "blanks": [
+                {
+                  "options": [
+                    "because",
+                    "if"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "Eating the peas has to happen first, so use if."
+            },
+            {
+              "id": "g3.u5.w2.d1.q4",
+              "type": "fix",
+              "prompt": "Add a comma after the first part.",
+              "sentence": "When the bell rings we go home.",
+              "answers": [
+                "When the bell rings, we go home."
+              ],
+              "why": "'When the bell rings' comes first, so put a comma after it."
+            },
+            {
+              "id": "g3.u5.w2.d1.q5",
+              "type": "mc",
+              "prompt": "Which part tells WHY?",
+              "sentence": "Ana smiled because she got a letter.",
+              "options": [
+                "Ana smiled",
+                "because she got a letter"
+              ],
+              "answer": 1,
+              "why": "The part with 'because' tells why Ana smiled."
+            },
+            {
+              "id": "g3.u5.w2.d1.q6",
+              "type": "fix",
+              "prompt": "Change the verb to past tense.",
+              "sentence": "Yesterday we bring our lunch.",
+              "answers": [
+                "Yesterday we brought our lunch."
+              ],
+              "why": "Bring changes to brought.",
+              "reviewOf": "g3.u3.w3.d2"
+            }
+          ]
+        },
+        {
+          "id": "g3.u5.w2.d2",
+          "kind": "practice",
+          "title": "before, after, until",
+          "standards": [
+            "L.3.1h",
+            "L.3.1i"
+          ],
+          "rule": "Before, after and until tell when things happen. Before means earlier. After means later. Until means up to that time. If the part with one of these words comes first, put a comma after it.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Wash your hands before you eat."
+            },
+            {
+              "ok": true,
+              "text": "After the game ended, we got ice cream."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u5.w2.d2.q1",
+              "type": "choose",
+              "prompt": "Pick the time word.",
+              "sentence": "Brush your teeth ___ you go to bed.",
+              "blanks": [
+                {
+                  "options": [
+                    "before",
+                    "after"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "You brush first and go to bed later, so use before."
+            },
+            {
+              "id": "g3.u5.w2.d2.q2",
+              "type": "choose",
+              "prompt": "Pick the time word.",
+              "sentence": "We played outside ___ it got dark.",
+              "blanks": [
+                {
+                  "options": [
+                    "until",
+                    "because"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "We played up to the time it got dark, so use until."
+            },
+            {
+              "id": "g3.u5.w2.d2.q3",
+              "type": "choose",
+              "prompt": "Pick the time word.",
+              "sentence": "___ we ate lunch, we went to recess.",
+              "blanks": [
+                {
+                  "options": [
+                    "After",
+                    "Until"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Recess came later, after lunch."
+            },
+            {
+              "id": "g3.u5.w2.d2.q4",
+              "type": "fix",
+              "prompt": "Add a comma after the first part.",
+              "sentence": "Before the show started we found our seats.",
+              "answers": [
+                "Before the show started, we found our seats."
+              ],
+              "why": "'Before the show started' comes first, so put a comma after it."
+            },
+            {
+              "id": "g3.u5.w2.d2.q5",
+              "type": "order",
+              "prompt": "Read: 'Before lunch, Mia read. After lunch, she painted.' Put Mia's day in order.",
+              "items": [
+                "Mia read.",
+                "Mia ate lunch.",
+                "Mia painted."
+              ],
+              "why": "Reading came before lunch, and painting came after lunch."
+            },
+            {
+              "id": "g3.u5.w2.d2.q6",
+              "type": "choose",
+              "prompt": "Pick the pronoun that matches.",
+              "sentence": "The kids grabbed ___ coats.",
+              "blanks": [
+                {
+                  "options": [
+                    "their",
+                    "his"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Kids' is more than one, so use their.",
+              "reviewOf": "g3.u4.w2.d1"
+            }
+          ]
+        },
+        {
+          "id": "g3.u5.w2.d3",
+          "kind": "practice",
+          "title": "Simple, Compound or Complex?",
+          "standards": [
+            "L.3.1i"
+          ],
+          "rule": "Simple: one complete idea. Compound: two complete ideas joined with a comma and and, but, or or so. Complex: a complete idea plus a part that starts with a word like because, when, if, before or after.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Simple: The dog barked."
+            },
+            {
+              "ok": true,
+              "text": "Compound: The dog barked, and the cat ran."
+            },
+            {
+              "ok": true,
+              "text": "Complex: The cat ran because the dog barked."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u5.w2.d3.q1",
+              "type": "mc",
+              "prompt": "What kind of sentence is this?",
+              "sentence": "We cheered when our team scored.",
+              "options": [
+                "Simple",
+                "Compound",
+                "Complex"
+              ],
+              "answer": 2,
+              "why": "'When our team scored' can't stand alone, so it's complex."
+            },
+            {
+              "id": "g3.u5.w2.d3.q2",
+              "type": "mc",
+              "prompt": "What kind of sentence is this?",
+              "sentence": "The sun came out, so we went to the park.",
+              "options": [
+                "Simple",
+                "Compound",
+                "Complex"
+              ],
+              "answer": 1,
+              "why": "Two complete ideas are joined with a comma and 'so'."
+            },
+            {
+              "id": "g3.u5.w2.d3.q3",
+              "type": "mc",
+              "prompt": "What kind of sentence is this?",
+              "sentence": "Grandma knits warm hats.",
+              "options": [
+                "Simple",
+                "Compound",
+                "Complex"
+              ],
+              "answer": 0,
+              "why": "It has just one complete idea."
+            },
+            {
+              "id": "g3.u5.w2.d3.q4",
+              "type": "combine",
+              "prompt": "Make a complex sentence with 'because'.",
+              "sentences": [
+                "The baby laughed.",
+                "The puppy licked her."
+              ],
+              "hint": "Use because",
+              "answers": [
+                "The baby laughed because the puppy licked her."
+              ],
+              "why": "Take out the first period, add 'because', and make 'the' small."
+            },
+            {
+              "id": "g3.u5.w2.d3.q5",
+              "type": "mc",
+              "prompt": "Which sentence is complex?",
+              "options": [
+                "I ran, and I won.",
+                "I won because I practiced.",
+                "I won the race."
+              ],
+              "answer": 1,
+              "why": "'Because I practiced' can't stand alone, so the sentence is complex."
+            },
+            {
+              "id": "g3.u5.w2.d3.q6",
+              "type": "mc",
+              "prompt": "Which one is a run-on?",
+              "options": [
+                "The rain stopped we went out.",
+                "The rain stopped, so we went out.",
+                "When the rain stopped, we went out."
+              ],
+              "answer": 0,
+              "why": "Two sentences are smashed together with no comma or joining word.",
+              "reviewOf": "g3.u1.w3.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g3.u5.w2.write",
+        "title": "My Morning Routine",
+        "standards": [
+          "W.3.3",
+          "L.3.1h",
+          "L.3.1i"
+        ],
+        "prompt": "Write about what you do in the morning. Write at least 5 sentences. Use at least 2 time words like before, after, when or until, and at least one sentence with because.",
+        "sample": "I wake up when my alarm rings. Before I eat breakfast, I make my bed. After breakfast, I brush my teeth. I always check my backpack because I don't want to forget my homework. Then I wait by the door until the bus comes.",
+        "plan": null,
+        "autoChecks": [
+          {
+            "label": "At least 5 sentences",
+            "kind": "minSentences",
+            "value": 5
+          },
+          {
+            "label": "At least 2 time words (before, after, when, until)",
+            "kind": "countWords",
+            "words": [
+              "before",
+              "after",
+              "when",
+              "until"
+            ],
+            "min": 2
+          },
+          {
+            "label": "A sentence with because",
+            "kind": "countWords",
+            "words": [
+              "because"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "I used time words to show the order.",
+          "I used because to tell why.",
+          "When a part with before, after or when comes first, I put a comma after it."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g3.u5.w3",
+      "number": 19,
+      "theme": "Opinion Writing",
+      "lessons": [
+        {
+          "id": "g3.u5.w3.d1",
+          "kind": "practice",
+          "title": "Fact or Opinion?",
+          "standards": [
+            "W.3.1a"
+          ],
+          "rule": "A fact is true and can be checked: A week has seven days. An opinion is what someone thinks or feels: Saturday is the best day. Words like best, worst, should, I think and I feel often show an opinion.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Fact: Frogs can swim."
+            },
+            {
+              "ok": true,
+              "text": "Opinion: Frogs are the cutest animals."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u5.w3.d1.q1",
+              "type": "mc",
+              "prompt": "Is this a fact or an opinion?",
+              "sentence": "Pizza is the best food in the world.",
+              "options": [
+                "Fact",
+                "Opinion"
+              ],
+              "answer": 1,
+              "why": "Not everyone thinks pizza is the best. 'Best' shows an opinion."
+            },
+            {
+              "id": "g3.u5.w3.d1.q2",
+              "type": "mc",
+              "prompt": "Is this a fact or an opinion?",
+              "sentence": "The sun rises in the east.",
+              "options": [
+                "Fact",
+                "Opinion"
+              ],
+              "answer": 0,
+              "why": "You can check it, and it's true."
+            },
+            {
+              "id": "g3.u5.w3.d1.q3",
+              "type": "mc",
+              "prompt": "Which sentence is a fact?",
+              "options": [
+                "Recess should be longer.",
+                "Our school has two playgrounds.",
+                "Art is the most fun class."
+              ],
+              "answer": 1,
+              "why": "You can count the playgrounds to check it."
+            },
+            {
+              "id": "g3.u5.w3.d1.q4",
+              "type": "tap",
+              "prompt": "Tap the word that shows this is an opinion.",
+              "sentence": "Spring is the best season.",
+              "answer": [
+                3
+              ],
+              "why": "'best' tells what someone thinks. Not everyone agrees."
+            },
+            {
+              "id": "g3.u5.w3.d1.q5",
+              "type": "mc",
+              "prompt": "Which sentence is an opinion?",
+              "options": [
+                "Dogs have four legs.",
+                "Dogs are better than cats.",
+                "Some dogs are brown."
+              ],
+              "answer": 1,
+              "why": "'Better' shows what someone thinks. Other people might disagree."
+            },
+            {
+              "id": "g3.u5.w3.d1.q6",
+              "type": "mc",
+              "prompt": "Which one is correct?",
+              "options": [
+                "the most beautiful flower",
+                "the beautifulest flower",
+                "the most beautifulest flower"
+              ],
+              "answer": 0,
+              "why": "Beautiful is a long word, so use most.",
+              "reviewOf": "g3.u4.w3.d2"
+            }
+          ]
+        },
+        {
+          "id": "g3.u5.w3.d2",
+          "kind": "practice",
+          "title": "Stating Your Opinion",
+          "standards": [
+            "W.3.1a"
+          ],
+          "rule": "Start an opinion piece by telling the reader what you think. Use words like I think, I believe or In my opinion. Make it clear and strong.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "I think every school should have a garden."
+            },
+            {
+              "ok": false,
+              "text": "Gardens."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u5.w3.d2.q1",
+              "type": "mc",
+              "prompt": "Which is the best opening for an opinion piece about pets?",
+              "options": [
+                "I think dogs make the best pets.",
+                "Dogs.",
+                "My neighbor has a dog."
+              ],
+              "answer": 0,
+              "why": "It tells the reader exactly what the writer thinks."
+            },
+            {
+              "id": "g3.u5.w3.d2.q2",
+              "type": "mc",
+              "prompt": "Which words show that an opinion is coming?",
+              "options": [
+                "In my opinion",
+                "Once upon a time",
+                "The end"
+              ],
+              "answer": 0,
+              "why": "'In my opinion' tells the reader what you think."
+            },
+            {
+              "id": "g3.u5.w3.d2.q3",
+              "type": "fix",
+              "prompt": "Add 'I think' to the start of the sentence.",
+              "sentence": "Summer is the best season.",
+              "answers": [
+                "I think summer is the best season."
+              ],
+              "why": "'I think' tells the reader this is your opinion. 'Summer' no longer starts the sentence, so it gets a small s."
+            },
+            {
+              "id": "g3.u5.w3.d2.q4",
+              "type": "mc",
+              "prompt": "Which opinion is clearest?",
+              "options": [
+                "Maybe recess is kind of okay sometimes.",
+                "I believe recess should be longer.",
+                "Recess happens at noon."
+              ],
+              "answer": 1,
+              "why": "It says exactly what the writer thinks."
+            },
+            {
+              "id": "g3.u5.w3.d2.q5",
+              "type": "mc",
+              "prompt": "Where should you state your opinion?",
+              "options": [
+                "At the beginning",
+                "Only at the very end",
+                "Nowhere"
+              ],
+              "answer": 0,
+              "why": "Tell the reader your opinion first, then explain it."
+            },
+            {
+              "id": "g3.u5.w3.d2.q6",
+              "type": "mc",
+              "prompt": "What does a topic sentence do?",
+              "options": [
+                "It tells the main idea.",
+                "It asks a question.",
+                "It lists every detail."
+              ],
+              "answer": 0,
+              "why": "In an opinion piece, your opinion is the main idea.",
+              "reviewOf": "g3.u1.w4.d1"
+            }
+          ]
+        },
+        {
+          "id": "g3.u5.w3.d3",
+          "kind": "practice",
+          "title": "Giving Reasons",
+          "standards": [
+            "W.3.1b"
+          ],
+          "rule": "After you share your opinion, give reasons that tell why. Good reasons explain your opinion and help the reader agree. Try to give at least two reasons.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Opinion: Kids should learn to swim. Reason: Swimming keeps you safe near water."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u5.w3.d3.q1",
+              "type": "mc",
+              "prompt": "Opinion: 'Our class should get a pet fish.' Which is a good reason?",
+              "options": [
+                "Fish are easy to care for.",
+                "My shirt is green.",
+                "Fish."
+              ],
+              "answer": 0,
+              "why": "It explains why a fish would be a good class pet."
+            },
+            {
+              "id": "g3.u5.w3.d3.q2",
+              "type": "mc",
+              "prompt": "Opinion: 'Reading at night is great.' Which reason does NOT fit?",
+              "options": [
+                "It helps me relax.",
+                "I learn new words.",
+                "My bike has a bell."
+              ],
+              "answer": 2,
+              "why": "A bike bell has nothing to do with reading."
+            },
+            {
+              "id": "g3.u5.w3.d3.q3",
+              "type": "mc",
+              "prompt": "Which word often comes before a reason?",
+              "options": [
+                "because",
+                "but",
+                "or"
+              ],
+              "answer": 0,
+              "why": "'Because' tells why."
+            },
+            {
+              "id": "g3.u5.w3.d3.q4",
+              "type": "combine",
+              "prompt": "Join the opinion and the reason with 'because'.",
+              "sentences": [
+                "I think winter is fun.",
+                "You can build snow forts."
+              ],
+              "hint": "Use because",
+              "answers": [
+                "I think winter is fun because you can build snow forts."
+              ],
+              "why": "Take out the first period, add 'because', and make 'you' small."
+            },
+            {
+              "id": "g3.u5.w3.d3.q5",
+              "type": "mc",
+              "prompt": "How many reasons should an opinion piece have?",
+              "options": [
+                "None",
+                "At least two",
+                "Exactly one hundred"
+              ],
+              "answer": 1,
+              "why": "Two or more reasons make your opinion stronger."
+            },
+            {
+              "id": "g3.u5.w3.d3.q6",
+              "type": "fix",
+              "prompt": "Add a comma before the joining word.",
+              "sentence": "I like oranges but I love grapes.",
+              "answers": [
+                "I like oranges, but I love grapes."
+              ],
+              "why": "It joins two complete sentences, so put a comma before 'but'.",
+              "reviewOf": "g3.u5.w1.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g3.u5.w3.write",
+        "title": "The Best Pet",
+        "standards": [
+          "W.3.1a",
+          "W.3.1b"
+        ],
+        "prompt": "What animal makes the best pet? Write at least 4 sentences. Start with your opinion, and give at least 2 reasons.",
+        "sample": "I think rabbits make the best pets. They are quiet, so they won't wake up the neighbors. Rabbits are great because they are soft and fun to hold. That is why everyone should get a rabbit!",
+        "plan": null,
+        "autoChecks": [
+          {
+            "label": "At least 4 sentences",
+            "kind": "minSentences",
+            "value": 4
+          },
+          {
+            "label": "An opinion phrase (I think, I believe…)",
+            "kind": "countWords",
+            "words": [
+              "I think",
+              "I believe",
+              "in my opinion",
+              "I feel"
+            ],
+            "min": 1
+          },
+          {
+            "label": "A reason word (because, since, so)",
+            "kind": "countWords",
+            "words": [
+              "because",
+              "since",
+              "so"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "My first sentence tells my opinion.",
+          "I gave at least 2 reasons.",
+          "All my reasons are about my opinion."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g3.u5.w4",
+      "number": 20,
+      "theme": "Opinion Writing",
+      "lessons": [
+        {
+          "id": "g3.u5.w4.d1",
+          "kind": "practice",
+          "title": "Linking Words",
+          "standards": [
+            "W.3.1c"
+          ],
+          "rule": "Linking words connect your opinion and your reasons: because, since, for example, also, another reason and therefore. They help your writing flow from one idea to the next.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Cats are great pets because they are clean. Another reason is that they are quiet."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u5.w4.d1.q1",
+              "type": "choose",
+              "prompt": "Pick the linking words.",
+              "sentence": "I love the library. ___, it has a cozy reading corner.",
+              "blanks": [
+                {
+                  "options": [
+                    "For example",
+                    "But"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "The reading corner is an example of why the library is great."
+            },
+            {
+              "id": "g3.u5.w4.d1.q2",
+              "type": "choose",
+              "prompt": "Pick the linking word.",
+              "sentence": "Bikes are fun. ___ reason is that they keep you healthy.",
+              "blanks": [
+                {
+                  "options": [
+                    "Another",
+                    "Before"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Another reason' adds one more reason."
+            },
+            {
+              "id": "g3.u5.w4.d1.q3",
+              "type": "mc",
+              "prompt": "Which linking words introduce an example?",
+              "options": [
+                "for example",
+                "but",
+                "until"
+              ],
+              "answer": 0,
+              "why": "'For example' tells the reader an example is coming."
+            },
+            {
+              "id": "g3.u5.w4.d1.q4",
+              "type": "choose",
+              "prompt": "Pick the linking word.",
+              "sentence": "Our park needs more benches ___ people get tired.",
+              "blanks": [
+                {
+                  "options": [
+                    "since",
+                    "or"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Since' tells why, like because."
+            },
+            {
+              "id": "g3.u5.w4.d1.q5",
+              "type": "tap",
+              "prompt": "Tap the 2 linking words.",
+              "sentence": "Soccer is great because it is fun. Also, it is good exercise.",
+              "answer": [
+                3,
+                7
+              ],
+              "why": "'because' gives a reason, and 'Also' adds another one."
+            },
+            {
+              "id": "g3.u5.w4.d1.q6",
+              "type": "fix",
+              "prompt": "Add a comma after the first part.",
+              "sentence": "If you are cold you can borrow my coat.",
+              "answers": [
+                "If you are cold, you can borrow my coat."
+              ],
+              "why": "The 'if' part comes first, so put a comma after it.",
+              "reviewOf": "g3.u5.w2.d1"
+            }
+          ]
+        },
+        {
+          "id": "g3.u5.w4.d2",
+          "kind": "practice",
+          "title": "Strong Endings",
+          "standards": [
+            "W.3.1d"
+          ],
+          "rule": "End an opinion piece with a closing sentence that tells your opinion again in a new way. Words like That is why and For all these reasons help.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "For all these reasons, every kid should learn to cook."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u5.w4.d2.q1",
+              "type": "mc",
+              "prompt": "Opinion: 'Summer is the best season.' Which is the best closing?",
+              "options": [
+                "That is why summer is my favorite time of year!",
+                "Summer has hot days.",
+                "What is your name?"
+              ],
+              "answer": 0,
+              "why": "It tells the opinion again in a new way."
+            },
+            {
+              "id": "g3.u5.w4.d2.q2",
+              "type": "mc",
+              "prompt": "Which words help start a closing sentence?",
+              "options": [
+                "For all these reasons",
+                "Once upon a time",
+                "First"
+              ],
+              "answer": 0,
+              "why": "'For all these reasons' tells the reader you are wrapping up."
+            },
+            {
+              "id": "g3.u5.w4.d2.q3",
+              "type": "mc",
+              "prompt": "What should a closing sentence do?",
+              "options": [
+                "Tell the opinion again",
+                "Start a new topic",
+                "Ask a riddle"
+              ],
+              "answer": 0,
+              "why": "The closing reminds the reader of your opinion."
+            },
+            {
+              "id": "g3.u5.w4.d2.q4",
+              "type": "order",
+              "prompt": "Put the opinion piece in order.",
+              "items": [
+                "I think every class should have a reading corner.",
+                "It gives kids a quiet place to read.",
+                "Another reason is that it makes reading fun.",
+                "That is why every class needs a reading corner!"
+              ],
+              "why": "Opinion first, then the reasons, then the closing."
+            },
+            {
+              "id": "g3.u5.w4.d2.q5",
+              "type": "mc",
+              "prompt": "Opinion: 'We should plant more trees.' Which closing fits best?",
+              "options": [
+                "For all these reasons, let's plant more trees!",
+                "Trees are green.",
+                "I like pizza."
+              ],
+              "answer": 0,
+              "why": "It wraps up the opinion about planting trees."
+            },
+            {
+              "id": "g3.u5.w4.d2.q6",
+              "type": "choose",
+              "prompt": "Pick the right comparing word.",
+              "sentence": "That was the ___ movie I ever saw!",
+              "blanks": [
+                {
+                  "options": [
+                    "worst",
+                    "baddest"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Bad, worse, worst.",
+              "reviewOf": "g3.u4.w3.d3"
+            }
+          ]
+        },
+        {
+          "id": "g3.u5.w4.d3",
+          "kind": "practice",
+          "title": "Revising My Opinion",
+          "standards": [
+            "W.3.1",
+            "W.3.5"
+          ],
+          "rule": "Revising means making your writing better. Check that your opinion is clear, your reasons fit, you used linking words, and you have a strong ending.",
+          "examples": [
+            {
+              "ok": false,
+              "text": "Before: Dogs are good."
+            },
+            {
+              "ok": true,
+              "text": "After: I think dogs are the best pets because they are loyal."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u5.w4.d3.q1",
+              "type": "mc",
+              "prompt": "Which is the best revision of 'Recess is good.'?",
+              "options": [
+                "Recess is good.",
+                "I believe recess is the best part of the day because we get to run and play.",
+                "Recess."
+              ],
+              "answer": 1,
+              "why": "It states a clear opinion and gives a reason."
+            },
+            {
+              "id": "g3.u5.w4.d3.q2",
+              "type": "mc",
+              "prompt": "Opinion: 'Kids should help cook dinner.' Which sentence should be TAKEN OUT?",
+              "options": [
+                "Cooking teaches kids about measuring.",
+                "Kids can try new foods.",
+                "My cousin has a red car."
+              ],
+              "answer": 2,
+              "why": "A red car isn't a reason for kids to cook."
+            },
+            {
+              "id": "g3.u5.w4.d3.q3",
+              "type": "combine",
+              "prompt": "Revise the two short sentences into one with 'because'.",
+              "sentences": [
+                "I like art class.",
+                "I can paint."
+              ],
+              "hint": "Use because",
+              "answers": [
+                "I like art class because I can paint."
+              ],
+              "why": "Joining them with 'because' shows the reason."
+            },
+            {
+              "id": "g3.u5.w4.d3.q4",
+              "type": "mc",
+              "prompt": "Which linking word fits best? 'Reading is fun. ___, you learn new things.'",
+              "options": [
+                "Also",
+                "Before",
+                "Until"
+              ],
+              "answer": 0,
+              "why": "'Also' adds another reason."
+            },
+            {
+              "id": "g3.u5.w4.d3.q5",
+              "type": "mc",
+              "prompt": "Which question helps you revise an opinion piece?",
+              "options": [
+                "Did I give reasons?",
+                "How many pages is it?",
+                "What color is my pencil?"
+              ],
+              "answer": 0,
+              "why": "Reasons are what make an opinion piece strong."
+            },
+            {
+              "id": "g3.u5.w4.d3.q6",
+              "type": "mc",
+              "prompt": "Topic: 'Gardens are good for schools.' Which detail does NOT belong?",
+              "options": [
+                "Kids learn how plants grow.",
+                "Gardens make the school pretty.",
+                "My dog likes to bark."
+              ],
+              "answer": 2,
+              "why": "A barking dog isn't about school gardens.",
+              "reviewOf": "g3.u1.w4.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g3.u5.w4.write",
+        "title": "Should Recess Be Longer?",
+        "standards": [
+          "W.3.1a",
+          "W.3.1b",
+          "W.3.1c",
+          "W.3.1d"
+        ],
+        "prompt": "Should recess be longer? Write an opinion piece with at least 5 sentences. State your opinion, give at least 2 reasons with linking words, and end with a closing sentence.",
+        "sample": "I believe recess should be longer. Kids need time to run and play because it helps us stay healthy. Another reason is that we can focus better in class after a break. For example, I always do better on math after recess. For all these reasons, our school should make recess longer!",
+        "plan": null,
+        "autoChecks": [
+          {
+            "label": "At least 5 sentences",
+            "kind": "minSentences",
+            "value": 5
+          },
+          {
+            "label": "An opinion phrase (I think, I believe…)",
+            "kind": "countWords",
+            "words": [
+              "I think",
+              "I believe",
+              "in my opinion",
+              "I feel"
+            ],
+            "min": 1
+          },
+          {
+            "label": "At least 2 linking words (because, also, another…)",
+            "kind": "countWords",
+            "words": [
+              "because",
+              "since",
+              "also",
+              "for example",
+              "another",
+              "therefore"
+            ],
+            "min": 2
+          },
+          {
+            "label": "A closing (That is why, For all these reasons…)",
+            "kind": "countWords",
+            "words": [
+              "that is why",
+              "that's why",
+              "for all these reasons",
+              "in conclusion"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "I stated my opinion at the start.",
+          "I gave reasons and used linking words.",
+          "My closing sentence tells my opinion again."
+        ]
+      },
+      "review": {
+        "id": "g3.u5.w4.review",
+        "kind": "review",
+        "title": "Unit 5 Review",
+        "standards": [
+          "L.3.1h",
+          "L.3.1i",
+          "W.3.1a",
+          "W.3.1b",
+          "W.3.1c"
+        ],
+        "rule": "This review mixes all of Unit 5: compound and complex sentences, joining words, facts and opinions, reasons and linking words.",
+        "examples": [
+          {
+            "ok": true,
+            "text": "I think museums are amazing because you can see real fossils, and you can learn about the past."
+          }
+        ],
+        "questions": [
+          {
+            "id": "g3.u5.w4.review.q1",
+            "type": "fix",
+            "prompt": "Add a comma before the joining word.",
+            "sentence": "The dog barked and the cat hid.",
+            "answers": [
+              "The dog barked, and the cat hid."
+            ],
+            "why": "It joins two complete sentences, so put a comma before 'and'.",
+            "reviewOf": "g3.u5.w1.d2"
+          },
+          {
+            "id": "g3.u5.w4.review.q2",
+            "type": "mc",
+            "prompt": "What kind of sentence is this?",
+            "sentence": "I stayed home because I was sick.",
+            "options": [
+              "Simple",
+              "Compound",
+              "Complex"
+            ],
+            "answer": 2,
+            "why": "'Because I was sick' can't stand alone, so it's complex.",
+            "reviewOf": "g3.u5.w2.d3"
+          },
+          {
+            "id": "g3.u5.w4.review.q3",
+            "type": "choose",
+            "prompt": "Pick the time word.",
+            "sentence": "Put on your coat ___ you go outside.",
+            "blanks": [
+              {
+                "options": [
+                  "before",
+                  "after"
+                ],
+                "answer": 0
+              }
+            ],
+            "why": "You put on the coat first, so use before.",
+            "reviewOf": "g3.u5.w2.d2"
+          },
+          {
+            "id": "g3.u5.w4.review.q4",
+            "type": "mc",
+            "prompt": "Which sentence is an opinion?",
+            "options": [
+              "Lions live in Africa.",
+              "Lions are the coolest animals."
+            ],
+            "answer": 1,
+            "why": "'Coolest' shows what someone thinks.",
+            "reviewOf": "g3.u5.w3.d1"
+          },
+          {
+            "id": "g3.u5.w4.review.q5",
+            "type": "mc",
+            "prompt": "Opinion: 'Everyone should learn to ride a bike.' Which is a good reason?",
+            "options": [
+              "Biking is a fun way to exercise.",
+              "Bikes have wheels.",
+              "I had toast today."
+            ],
+            "answer": 0,
+            "why": "It explains why learning to ride is a good idea.",
+            "reviewOf": "g3.u5.w3.d3"
+          },
+          {
+            "id": "g3.u5.w4.review.q6",
+            "type": "choose",
+            "prompt": "Pick the linking words.",
+            "sentence": "I love museums. ___, I saw a dinosaur skeleton last week.",
+            "blanks": [
+              {
+                "options": [
+                  "For example",
+                  "Until"
+                ],
+                "answer": 0
+              }
+            ],
+            "why": "Seeing the skeleton is an example of why museums are great.",
+            "reviewOf": "g3.u5.w4.d1"
+          }
+        ]
+      }
+    }
+  ]
+}
