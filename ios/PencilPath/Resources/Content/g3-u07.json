@@ -1,0 +1,1398 @@
+{
+  "schemaVersion": 1,
+  "grade": 3,
+  "unit": 7,
+  "id": "g3.u7",
+  "title": "Story Time",
+  "weeks": [
+    {
+      "id": "g3.u7.w1",
+      "number": 25,
+      "theme": "Dialogue",
+      "lessons": [
+        {
+          "id": "g3.u7.w1.d1",
+          "kind": "practice",
+          "title": "Quotation Marks",
+          "standards": [
+            "L.3.2c"
+          ],
+          "rule": "Quotation marks show the exact words someone says. They go around the spoken words only: \"I'm hungry,\" said Leo.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "\"Let's go!\" shouted Ana."
+            },
+            {
+              "ok": false,
+              "text": "Let's go! shouted Ana."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u7.w1.d1.q1",
+              "type": "mc",
+              "prompt": "Which sentence uses quotation marks correctly?",
+              "options": [
+                "\"Where is my hat?\" asked Ben.",
+                "\"Where is my hat? asked Ben.\"",
+                "Where is my hat? \"asked Ben.\""
+              ],
+              "answer": 0,
+              "why": "The quotation marks go around only the words Ben says."
+            },
+            {
+              "id": "g3.u7.w1.d1.q2",
+              "type": "tap",
+              "prompt": "Tap the 2 words Mom says.",
+              "sentence": "\"Come here,\" called Mom.",
+              "answer": [
+                0,
+                1
+              ],
+              "why": "Mom says 'Come here.' The quotation marks show her exact words."
+            },
+            {
+              "id": "g3.u7.w1.d1.q3",
+              "type": "fix",
+              "prompt": "Add quotation marks around the spoken words.",
+              "sentence": "I love tacos, said Mia.",
+              "answers": [
+                "\"I love tacos,\" said Mia."
+              ],
+              "why": "Mia's exact words are 'I love tacos', so the quotation marks go around them."
+            },
+            {
+              "id": "g3.u7.w1.d1.q4",
+              "type": "mc",
+              "prompt": "What do quotation marks show?",
+              "options": [
+                "The exact words someone says",
+                "The name of a place",
+                "The end of a sentence"
+              ],
+              "answer": 0,
+              "why": "Quotation marks hug the words someone says out loud."
+            },
+            {
+              "id": "g3.u7.w1.d1.q5",
+              "type": "fix",
+              "prompt": "Add quotation marks around the spoken words.",
+              "sentence": "Kai asked, Can I help?",
+              "answers": [
+                "Kai asked, \"Can I help?\""
+              ],
+              "why": "Kai's words are 'Can I help?', so the quotation marks go around them."
+            },
+            {
+              "id": "g3.u7.w1.d1.q6",
+              "type": "fix",
+              "prompt": "Add the missing comma to the closing.",
+              "sentence": "Your friend",
+              "answers": [
+                "Your friend,"
+              ],
+              "why": "A letter closing ends with a comma.",
+              "reviewOf": "g3.u6.w1.d3"
+            }
+          ]
+        },
+        {
+          "id": "g3.u7.w1.d2",
+          "kind": "practice",
+          "title": "Commas in Dialogue",
+          "standards": [
+            "L.3.2c"
+          ],
+          "rule": "Use a comma to separate the spoken words from the rest of the sentence. If the speaker comes first, the comma goes before the opening quotation mark: Dad said, \"Time for bed.\" If the speaker comes after, the comma goes inside the closing quotation mark: \"Time for bed,\" Dad said.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Dad said, \"Time for bed.\""
+            },
+            {
+              "ok": true,
+              "text": "\"Time for bed,\" Dad said."
+            },
+            {
+              "ok": false,
+              "text": "\"Time for bed\" Dad said."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u7.w1.d2.q1",
+              "type": "mc",
+              "prompt": "Which one is correct?",
+              "options": [
+                "Lena said, \"I found it.\"",
+                "Lena said \"I found it.\"",
+                "Lena said, I found it.\""
+              ],
+              "answer": 0,
+              "why": "The speaker comes first, so a comma goes before the opening quotation mark."
+            },
+            {
+              "id": "g3.u7.w1.d2.q2",
+              "type": "mc",
+              "prompt": "Which one is correct?",
+              "options": [
+                "\"It's snowing,\" said Raj.",
+                "\"It's snowing\" said Raj.",
+                "\"It's snowing\", said Raj."
+              ],
+              "answer": 0,
+              "why": "The comma goes inside the closing quotation mark."
+            },
+            {
+              "id": "g3.u7.w1.d2.q3",
+              "type": "fix",
+              "prompt": "Add the missing comma.",
+              "sentence": "\"We won\" yelled the team.",
+              "answers": [
+                "\"We won,\" yelled the team."
+              ],
+              "why": "The comma goes inside the closing quotation mark, after 'won'."
+            },
+            {
+              "id": "g3.u7.w1.d2.q4",
+              "type": "fix",
+              "prompt": "Add the missing comma.",
+              "sentence": "Grandma said \"Wash your hands.\"",
+              "answers": [
+                "Grandma said, \"Wash your hands.\""
+              ],
+              "why": "The speaker comes first, so put a comma after 'said'."
+            },
+            {
+              "id": "g3.u7.w1.d2.q5",
+              "type": "mc",
+              "prompt": "When the speaker comes first, where does the comma go?",
+              "options": [
+                "Before the opening quotation mark",
+                "After the last word",
+                "Nowhere"
+              ],
+              "answer": 0,
+              "why": "Grandma said, \"Hi.\" The comma comes right before the quotation mark."
+            },
+            {
+              "id": "g3.u7.w1.d2.q6",
+              "type": "fix",
+              "prompt": "Add the missing comma.",
+              "sentence": "Our class went to Salem Oregon.",
+              "answers": [
+                "Our class went to Salem, Oregon."
+              ],
+              "why": "Put a comma between the city and the state.",
+              "reviewOf": "g3.u6.w1.d2"
+            }
+          ]
+        },
+        {
+          "id": "g3.u7.w1.d3",
+          "kind": "practice",
+          "title": "Capitals and End Marks in Quotes",
+          "standards": [
+            "L.3.2c"
+          ],
+          "rule": "The first spoken word starts with a capital letter. A question mark or exclamation point that belongs to the speaker goes inside the closing quotation mark: \"Can we go?\" asked Lily.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "\"Can we go?\" asked Lily."
+            },
+            {
+              "ok": false,
+              "text": "\"can we go\"? asked Lily."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u7.w1.d3.q1",
+              "type": "mc",
+              "prompt": "Which one is correct?",
+              "options": [
+                "Sam said, \"the bus is here.\"",
+                "Sam said, \"The bus is here.\""
+              ],
+              "answer": 1,
+              "why": "The first spoken word starts with a capital."
+            },
+            {
+              "id": "g3.u7.w1.d3.q2",
+              "type": "mc",
+              "prompt": "Which one is correct?",
+              "options": [
+                "\"Watch out!\" cried Jada.",
+                "\"Watch out\"! cried Jada."
+              ],
+              "answer": 0,
+              "why": "The exclamation point belongs to Jada's words, so it goes inside the quotation marks."
+            },
+            {
+              "id": "g3.u7.w1.d3.q3",
+              "type": "fix",
+              "prompt": "Fix the capital in the spoken words.",
+              "sentence": "Mom asked, \"do you want soup?\"",
+              "answers": [
+                "Mom asked, \"Do you want soup?\""
+              ],
+              "why": "The first word Mom says gets a capital: Do."
+            },
+            {
+              "id": "g3.u7.w1.d3.q4",
+              "type": "fix",
+              "prompt": "Move the question mark inside the quotation marks.",
+              "sentence": "\"Is it lunchtime\"? asked Theo.",
+              "answers": [
+                "\"Is it lunchtime?\" asked Theo."
+              ],
+              "why": "Theo is asking, so the question mark goes inside with his words."
+            },
+            {
+              "id": "g3.u7.w1.d3.q5",
+              "type": "mc",
+              "prompt": "In '\"Who is there?\" asked Ivy', where is the question mark?",
+              "options": [
+                "Inside the quotation marks",
+                "After 'asked'",
+                "After 'Ivy'"
+              ],
+              "answer": 0,
+              "why": "The question mark belongs to Ivy's words, so it stays inside."
+            },
+            {
+              "id": "g3.u7.w1.d3.q6",
+              "type": "choose",
+              "prompt": "Pick the past tense verb.",
+              "sentence": "Yesterday Ivy ___ a funny joke.",
+              "blanks": [
+                {
+                  "options": [
+                    "telled",
+                    "told"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "Tell changes to told.",
+              "reviewOf": "g3.u3.w3.d1"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g3.u7.w1.write",
+        "title": "A Funny Conversation",
+        "standards": [
+          "W.3.3b",
+          "L.3.2c"
+        ],
+        "prompt": "Write a short conversation between two characters, like a cat and a dog. Write at least 4 sentences. Use quotation marks and commas to show who is talking.",
+        "sample": "\"Can I have your bone?\" asked the cat.\n\"No way!\" barked the dog.\nThe cat said, \"I will trade you my ball of yarn.\"\n\"Fine, but only if I can keep it forever,\" said the dog.",
+        "plan": null,
+        "autoChecks": [
+          {
+            "label": "At least 4 sentences",
+            "kind": "minSentences",
+            "value": 4
+          },
+          {
+            "label": "Quotation marks",
+            "kind": "contains",
+            "text": "\""
+          },
+          {
+            "label": "A speaking word (said, asked, shouted…)",
+            "kind": "regex",
+            "pattern": "\\b(said|asked|shouted|yelled|whispered|cried|called|replied|barked|answered)\\b"
+          }
+        ],
+        "selfChecks": [
+          "I put quotation marks around the exact words.",
+          "I used commas to separate what was said from who said it.",
+          "Each speaker's words start with a capital."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g3.u7.w2",
+      "number": 26,
+      "theme": "Narrative Writing",
+      "lessons": [
+        {
+          "id": "g3.u7.w2.d1",
+          "kind": "practice",
+          "title": "Characters and Setting",
+          "standards": [
+            "W.3.3a"
+          ],
+          "rule": "Every story has characters (who the story is about) and a setting (where and when it happens). Tell the reader about them near the start.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Long ago, in a snowy village, lived a girl named Nadia."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u7.w2.d1.q1",
+              "type": "mc",
+              "prompt": "What is the setting?",
+              "sentence": "On a rainy night, Max sat in his treehouse.",
+              "options": [
+                "Max",
+                "On a rainy night, in his treehouse",
+                "sat"
+              ],
+              "answer": 1,
+              "why": "The setting tells where and when: a rainy night in a treehouse."
+            },
+            {
+              "id": "g3.u7.w2.d1.q2",
+              "type": "mc",
+              "prompt": "Who is the character?",
+              "sentence": "At the beach, a crab named Pinch dug a hole.",
+              "options": [
+                "the beach",
+                "a crab named Pinch",
+                "a hole"
+              ],
+              "answer": 1,
+              "why": "The story is about Pinch the crab."
+            },
+            {
+              "id": "g3.u7.w2.d1.q3",
+              "type": "mc",
+              "prompt": "Which sentence tells the setting?",
+              "options": [
+                "It was a hot day at the county fair.",
+                "Lee laughed.",
+                "The end."
+              ],
+              "answer": 0,
+              "why": "It tells when (a hot day) and where (the county fair)."
+            },
+            {
+              "id": "g3.u7.w2.d1.q4",
+              "type": "mc",
+              "prompt": "What two things should the start of a story tell?",
+              "options": [
+                "Who and where",
+                "How many and how much",
+                "Yes and no"
+              ],
+              "answer": 0,
+              "why": "Tell who the characters are and where the story happens."
+            },
+            {
+              "id": "g3.u7.w2.d1.q5",
+              "type": "tap",
+              "prompt": "Tap the word that tells where the story happens.",
+              "sentence": "Rosa found a map in the attic.",
+              "answer": [
+                6
+              ],
+              "why": "The attic is the place, so it's part of the setting."
+            },
+            {
+              "id": "g3.u7.w2.d1.q6",
+              "type": "choose",
+              "prompt": "Pick the joining word.",
+              "sentence": "We went inside ___ it started to rain.",
+              "blanks": [
+                {
+                  "options": [
+                    "because",
+                    "or"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "The rain is the reason why, so use because.",
+              "reviewOf": "g3.u5.w2.d1"
+            }
+          ]
+        },
+        {
+          "id": "g3.u7.w2.d2",
+          "kind": "practice",
+          "title": "A Beginning That Hooks",
+          "standards": [
+            "W.3.3a"
+          ],
+          "rule": "A hook is a first sentence that grabs the reader. You can start with a sound, a question, an exciting action or a surprise.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "CRASH! Something fell in the kitchen."
+            },
+            {
+              "ok": false,
+              "text": "This is a story about my day."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u7.w2.d2.q1",
+              "type": "mc",
+              "prompt": "Which beginning hooks the reader best?",
+              "options": [
+                "I am going to tell a story.",
+                "Splash! The bucket of paint tipped over.",
+                "Once there was a day."
+              ],
+              "answer": 1,
+              "why": "A sound and a surprise make you want to know what happens next."
+            },
+            {
+              "id": "g3.u7.w2.d2.q2",
+              "type": "mc",
+              "prompt": "Which hook starts with a question?",
+              "options": [
+                "Have you ever seen a purple frog?",
+                "The frog was purple.",
+                "Frogs are green."
+              ],
+              "answer": 0,
+              "why": "It asks the reader a question to get them curious."
+            },
+            {
+              "id": "g3.u7.w2.d2.q3",
+              "type": "mc",
+              "prompt": "Which hook starts with a sound?",
+              "options": [
+                "Buzz! A bee landed on my nose.",
+                "I saw a bee.",
+                "Bees are insects."
+              ],
+              "answer": 0,
+              "why": "'Buzz!' is a sound that pulls the reader in."
+            },
+            {
+              "id": "g3.u7.w2.d2.q4",
+              "type": "mc",
+              "prompt": "Why do writers use a hook?",
+              "options": [
+                "To make the reader want to keep reading",
+                "To end the story",
+                "To list facts"
+              ],
+              "answer": 0,
+              "why": "A hook grabs the reader's attention."
+            },
+            {
+              "id": "g3.u7.w2.d2.q5",
+              "type": "mc",
+              "prompt": "Which one is NOT a good hook?",
+              "options": [
+                "My story is about a dog.",
+                "Woof! A muddy puppy burst through the door.",
+                "Where did all the cookies go?"
+              ],
+              "answer": 0,
+              "why": "It just tells the topic. It doesn't make the reader curious."
+            },
+            {
+              "id": "g3.u7.w2.d2.q6",
+              "type": "mc",
+              "prompt": "Which word is more exact than 'went'?",
+              "options": [
+                "zoomed",
+                "did",
+                "was"
+              ],
+              "answer": 0,
+              "why": "'Zoomed' tells exactly how someone went.",
+              "reviewOf": "g3.u6.w4.d2"
+            }
+          ]
+        },
+        {
+          "id": "g3.u7.w2.d3",
+          "kind": "practice",
+          "title": "Time-Order Words",
+          "standards": [
+            "W.3.3c"
+          ],
+          "rule": "Time-order words tell the reader when things happen in a story: first, next, then, after that, later, finally and the next morning.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "First, we packed. Next, we drove. Finally, we got to camp."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u7.w2.d3.q1",
+              "type": "order",
+              "prompt": "Put the story in order.",
+              "items": [
+                "First, Leo planted a seed.",
+                "Next, he watered it every day.",
+                "After that, a tiny sprout popped up.",
+                "Finally, a sunflower bloomed."
+              ],
+              "why": "The time-order words show the order: First, Next, After that, Finally."
+            },
+            {
+              "id": "g3.u7.w2.d3.q2",
+              "type": "choose",
+              "prompt": "Pick the time-order word.",
+              "sentence": "We put on our skates. ___, we glided onto the ice.",
+              "blanks": [
+                {
+                  "options": [
+                    "Then",
+                    "First"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Gliding came after putting on skates, so use Then."
+            },
+            {
+              "id": "g3.u7.w2.d3.q3",
+              "type": "mc",
+              "prompt": "Which word tells that something happened a while later?",
+              "options": [
+                "Later",
+                "First",
+                "Before"
+              ],
+              "answer": 0,
+              "why": "'Later' means after some time has passed."
+            },
+            {
+              "id": "g3.u7.w2.d3.q4",
+              "type": "choose",
+              "prompt": "Pick the time-order word.",
+              "sentence": "___, the party was over, so we said goodbye.",
+              "blanks": [
+                {
+                  "options": [
+                    "Finally",
+                    "First"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Saying goodbye happens at the very end, so use Finally."
+            },
+            {
+              "id": "g3.u7.w2.d3.q5",
+              "type": "tap",
+              "prompt": "Tap the 2 time-order words.",
+              "sentence": "First we mixed the batter. Then we baked the cake.",
+              "answer": [
+                0,
+                5
+              ],
+              "why": "'First' and 'Then' tell the order."
+            },
+            {
+              "id": "g3.u7.w2.d3.q6",
+              "type": "fix",
+              "prompt": "Fix the verb after will.",
+              "sentence": "Next we will bakes cookies.",
+              "answers": [
+                "Next we will bake cookies."
+              ],
+              "why": "The verb after will never gets -s: will bake.",
+              "reviewOf": "g3.u3.w4.d3"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g3.u7.w2.write",
+        "title": "The Lost Mitten",
+        "standards": [
+          "W.3.3a",
+          "W.3.3c"
+        ],
+        "prompt": "Write a story about a mitten that gets lost. Write at least 5 sentences. Start with a hook, tell the characters and setting, and use time-order words.",
+        "sample": "Whoosh! The wind blew Ella's red mitten off the bench at the bus stop. It was a snowy morning in the city. First, a squirrel found the mitten and used it as a blanket. Next, a little bird tucked inside to stay warm. Finally, Ella came back and found her mitten full of new friends!",
+        "plan": null,
+        "autoChecks": [
+          {
+            "label": "At least 5 sentences",
+            "kind": "minSentences",
+            "value": 5
+          },
+          {
+            "label": "At least 2 time-order words",
+            "kind": "countWords",
+            "words": [
+              "first",
+              "next",
+              "then",
+              "after that",
+              "later",
+              "finally"
+            ],
+            "min": 2
+          }
+        ],
+        "selfChecks": [
+          "My first sentence hooks the reader.",
+          "I told who is in my story and where it happens.",
+          "I used time-order words to show the order."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g3.u7.w3",
+      "number": 27,
+      "theme": "Narrative Writing",
+      "lessons": [
+        {
+          "id": "g3.u7.w3.d1",
+          "kind": "practice",
+          "title": "Dialogue in Stories",
+          "standards": [
+            "W.3.3b"
+          ],
+          "rule": "Dialogue is what the characters say. It brings a story to life and shows how characters think and feel. Start a new line each time a different character speaks.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "\"I can't find my dog!\" cried Mira."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u7.w3.d1.q1",
+              "type": "mc",
+              "prompt": "Which sentence uses dialogue?",
+              "options": [
+                "\"Let's build a fort!\" said Owen.",
+                "Owen built a fort.",
+                "The fort was big."
+              ],
+              "answer": 0,
+              "why": "It shows Owen's exact words."
+            },
+            {
+              "id": "g3.u7.w3.d1.q2",
+              "type": "mc",
+              "prompt": "What can dialogue show about a character?",
+              "options": [
+                "How they feel",
+                "How many pages the book has",
+                "The title"
+              ],
+              "answer": 0,
+              "why": "What characters say shows their thoughts and feelings."
+            },
+            {
+              "id": "g3.u7.w3.d1.q3",
+              "type": "fix",
+              "prompt": "Add quotation marks and an end mark or comma for Lucy's words.",
+              "sentence": "This is the best day ever shouted Lucy.",
+              "answers": [
+                "\"This is the best day ever!\" shouted Lucy.",
+                "\"This is the best day ever,\" shouted Lucy."
+              ],
+              "why": "Put quotation marks around Lucy's words, with an exclamation point or comma inside them."
+            },
+            {
+              "id": "g3.u7.w3.d1.q4",
+              "type": "mc",
+              "prompt": "'\"Please don't go,\" whispered Tom.' How does Tom feel?",
+              "options": [
+                "Sad",
+                "Silly",
+                "Sleepy"
+              ],
+              "answer": 0,
+              "why": "Tom whispers and asks someone not to leave, so he feels sad."
+            },
+            {
+              "id": "g3.u7.w3.d1.q5",
+              "type": "mc",
+              "prompt": "When should you start a new line in dialogue?",
+              "options": [
+                "When a different character speaks",
+                "After every word",
+                "Never"
+              ],
+              "answer": 0,
+              "why": "A new line for each speaker helps the reader know who is talking."
+            },
+            {
+              "id": "g3.u7.w3.d1.q6",
+              "type": "fix",
+              "prompt": "Add the missing comma.",
+              "sentence": "Ava said \"I'm ready.\"",
+              "answers": [
+                "Ava said, \"I'm ready.\""
+              ],
+              "why": "The speaker comes first, so put a comma after 'said'.",
+              "reviewOf": "g3.u7.w1.d2"
+            }
+          ]
+        },
+        {
+          "id": "g3.u7.w3.d2",
+          "kind": "practice",
+          "title": "Showing Feelings",
+          "standards": [
+            "W.3.3b"
+          ],
+          "rule": "Show how characters feel with their actions, words and thoughts, instead of just naming the feeling. Write 'Her hands shook' instead of 'She was scared.'",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Jamal jumped up and down and cheered."
+            },
+            {
+              "ok": false,
+              "text": "Jamal was happy."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u7.w3.d2.q1",
+              "type": "mc",
+              "prompt": "Which sentence SHOWS a feeling?",
+              "options": [
+                "Lila was nervous.",
+                "Lila bit her nails and tapped her foot."
+              ],
+              "answer": 1,
+              "why": "Biting nails and tapping feet show that Lila is nervous."
+            },
+            {
+              "id": "g3.u7.w3.d2.q2",
+              "type": "mc",
+              "prompt": "How does Kai feel?",
+              "sentence": "Kai stomped his feet and slammed the door.",
+              "options": [
+                "Angry",
+                "Sleepy",
+                "Happy"
+              ],
+              "answer": 0,
+              "why": "Stomping and slamming show anger."
+            },
+            {
+              "id": "g3.u7.w3.d2.q3",
+              "type": "mc",
+              "prompt": "Which sentence shows that Rosa is excited?",
+              "options": [
+                "Rosa was excited.",
+                "Rosa squealed and hugged everyone.",
+                "Rosa sat down."
+              ],
+              "answer": 1,
+              "why": "Squealing and hugging show excitement."
+            },
+            {
+              "id": "g3.u7.w3.d2.q4",
+              "type": "mc",
+              "prompt": "How does Ben feel?",
+              "sentence": "Tears rolled down Ben's cheeks.",
+              "options": [
+                "Sad",
+                "Bored",
+                "Hungry"
+              ],
+              "answer": 0,
+              "why": "Tears show that Ben is sad."
+            },
+            {
+              "id": "g3.u7.w3.d2.q5",
+              "type": "mc",
+              "prompt": "Which sentence shows that a character is cold?",
+              "options": [
+                "Mia shivered and rubbed her hands.",
+                "Mia was nice.",
+                "Mia ate lunch."
+              ],
+              "answer": 0,
+              "why": "Shivering and rubbing hands show that Mia is cold."
+            },
+            {
+              "id": "g3.u7.w3.d2.q6",
+              "type": "tap",
+              "prompt": "Tap the 2 action verbs.",
+              "sentence": "Theo grinned and waved.",
+              "answer": [
+                1,
+                3
+              ],
+              "why": "'grinned' and 'waved' are things Theo did.",
+              "reviewOf": "g3.u3.w1.d1"
+            }
+          ]
+        },
+        {
+          "id": "g3.u7.w3.d3",
+          "kind": "practice",
+          "title": "Writing an Ending",
+          "standards": [
+            "W.3.3d"
+          ],
+          "rule": "A good ending wraps up the story. It tells how the problem was solved and how the characters feel at the end.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Nadia hugged her lost kitten and promised to always close the gate."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u7.w3.d3.q1",
+              "type": "mc",
+              "prompt": "In this story, a boy loses his dog. Which is the best ending?",
+              "options": [
+                "At last, Sam found Rex at the park, and he hugged him tight.",
+                "Sam has a bike.",
+                "Dogs bark."
+              ],
+              "answer": 0,
+              "why": "It solves the problem and shows how Sam feels."
+            },
+            {
+              "id": "g3.u7.w3.d3.q2",
+              "type": "mc",
+              "prompt": "What should a good ending do?",
+              "options": [
+                "Wrap up the problem",
+                "Start a new problem",
+                "Bring in new characters"
+              ],
+              "answer": 0,
+              "why": "The ending tells how things worked out."
+            },
+            {
+              "id": "g3.u7.w3.d3.q3",
+              "type": "mc",
+              "prompt": "Which ending tells how a character feels?",
+              "options": [
+                "Ella smiled because her team won the game.",
+                "The game ended.",
+                "There was a game."
+              ],
+              "answer": 0,
+              "why": "Ella's smile shows how she feels."
+            },
+            {
+              "id": "g3.u7.w3.d3.q4",
+              "type": "order",
+              "prompt": "Put the story in order.",
+              "items": [
+                "Mia couldn't find her library book.",
+                "She looked under her bed and in her backpack.",
+                "Then she found it in the freezer!",
+                "Mia laughed when she remembered reading it while eating ice cream."
+              ],
+              "why": "Problem, trying to solve it, the surprise, then the ending."
+            },
+            {
+              "id": "g3.u7.w3.d3.q5",
+              "type": "mc",
+              "prompt": "Which words can start an ending?",
+              "options": [
+                "At last",
+                "Once upon a time",
+                "First"
+              ],
+              "answer": 0,
+              "why": "'At last' tells the reader the problem is finally solved."
+            },
+            {
+              "id": "g3.u7.w3.d3.q6",
+              "type": "mc",
+              "prompt": "What does a concluding sentence do in a report?",
+              "options": [
+                "It sums up the topic.",
+                "It starts a new topic.",
+                "It asks a riddle."
+              ],
+              "answer": 0,
+              "why": "Reports and stories both need a strong ending.",
+              "reviewOf": "g3.u6.w3.d3"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g3.u7.w3.write",
+        "title": "The Day the Power Went Out",
+        "standards": [
+          "W.3.3b",
+          "W.3.3d"
+        ],
+        "prompt": "Write a story about a day the power went out. Write at least 5 sentences. Use dialogue, show how the characters feel, and end by telling how the problem was solved.",
+        "sample": "Click! Suddenly all the lights in our house went out. My little brother grabbed my arm, and his voice shook. \"I don't like the dark,\" he whispered. I found a flashlight, and we built a blanket fort in the living room. When the lights finally came back on, we were laughing too hard to notice!",
+        "plan": null,
+        "autoChecks": [
+          {
+            "label": "At least 5 sentences",
+            "kind": "minSentences",
+            "value": 5
+          },
+          {
+            "label": "Quotation marks for dialogue",
+            "kind": "contains",
+            "text": "\""
+          },
+          {
+            "label": "An ending word (finally, at last, when…)",
+            "kind": "countWords",
+            "words": [
+              "finally",
+              "at last",
+              "in the end",
+              "when"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "I used dialogue with quotation marks.",
+          "I showed feelings with actions and words.",
+          "My ending tells how the problem was solved."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g3.u7.w4",
+      "number": 28,
+      "theme": "Words for Effect",
+      "lessons": [
+        {
+          "id": "g3.u7.w4.d1",
+          "kind": "practice",
+          "title": "Strong Verbs",
+          "standards": [
+            "L.3.3a"
+          ],
+          "rule": "Strong verbs tell exactly how something happens. Instead of said, try whispered, shouted or giggled. Instead of walked, try strolled, marched or tiptoed.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The mouse tiptoed past the sleeping cat."
+            },
+            {
+              "ok": false,
+              "text": "The mouse went past the sleeping cat."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u7.w4.d1.q1",
+              "type": "mc",
+              "prompt": "Which verb tells that someone spoke loudly?",
+              "options": [
+                "shouted",
+                "whispered",
+                "mumbled"
+              ],
+              "answer": 0,
+              "why": "'Shouted' means said loudly."
+            },
+            {
+              "id": "g3.u7.w4.d1.q2",
+              "type": "choose",
+              "prompt": "Pick the stronger verb.",
+              "sentence": "The baby ___ at the silly puppet.",
+              "blanks": [
+                {
+                  "options": [
+                    "giggled",
+                    "did"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Giggled' tells exactly what the baby did."
+            },
+            {
+              "id": "g3.u7.w4.d1.q3",
+              "type": "mc",
+              "prompt": "Which sentence has the strongest verb?",
+              "options": [
+                "The horse went across the field.",
+                "The horse galloped across the field.",
+                "The horse was in the field."
+              ],
+              "answer": 1,
+              "why": "'Galloped' shows exactly how the horse moved."
+            },
+            {
+              "id": "g3.u7.w4.d1.q4",
+              "type": "fix",
+              "prompt": "Replace 'went' with 'raced'.",
+              "sentence": "The kids went to the playground.",
+              "answers": [
+                "The kids raced to the playground."
+              ],
+              "why": "'Raced' shows the kids were in a hurry."
+            },
+            {
+              "id": "g3.u7.w4.d1.q5",
+              "type": "mc",
+              "prompt": "Which verb best tells how a sneaky cat moves?",
+              "options": [
+                "crept",
+                "ran",
+                "jumped"
+              ],
+              "answer": 0,
+              "why": "'Crept' means moved slowly and quietly, just like a sneaky cat."
+            },
+            {
+              "id": "g3.u7.w4.d1.q6",
+              "type": "fix",
+              "prompt": "Fix the capital in the spoken words.",
+              "sentence": "Leo shouted, \"come back!\"",
+              "answers": [
+                "Leo shouted, \"Come back!\""
+              ],
+              "why": "The first spoken word gets a capital.",
+              "reviewOf": "g3.u7.w1.d3"
+            }
+          ]
+        },
+        {
+          "id": "g3.u7.w4.d2",
+          "kind": "practice",
+          "title": "Sense Words",
+          "standards": [
+            "L.3.3a",
+            "W.3.3b"
+          ],
+          "rule": "Sense words help the reader see, hear, smell, taste and feel your story. Crunchy, sizzling, sweet, fuzzy and glittering are sense words.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The bacon sizzled in the hot pan."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u7.w4.d2.q1",
+              "type": "mc",
+              "prompt": "Which word tells how something sounds?",
+              "options": [
+                "sizzling",
+                "sour",
+                "fuzzy"
+              ],
+              "answer": 0,
+              "why": "You can hear something sizzling."
+            },
+            {
+              "id": "g3.u7.w4.d2.q2",
+              "type": "mc",
+              "prompt": "Which word tells how something feels when you touch it?",
+              "options": [
+                "fuzzy",
+                "loud",
+                "bright"
+              ],
+              "answer": 0,
+              "why": "You can feel something fuzzy."
+            },
+            {
+              "id": "g3.u7.w4.d2.q3",
+              "type": "mc",
+              "prompt": "Which word tells how something tastes?",
+              "options": [
+                "sour",
+                "shiny",
+                "quiet"
+              ],
+              "answer": 0,
+              "why": "Lemons taste sour."
+            },
+            {
+              "id": "g3.u7.w4.d2.q4",
+              "type": "mc",
+              "prompt": "Which sentence uses the most sense words?",
+              "options": [
+                "We ate pie.",
+                "We ate warm, sweet apple pie with a crunchy crust.",
+                "Pie was there."
+              ],
+              "answer": 1,
+              "why": "'Warm', 'sweet' and 'crunchy' help you taste and feel the pie."
+            },
+            {
+              "id": "g3.u7.w4.d2.q5",
+              "type": "tap",
+              "prompt": "Tap the 2 sense words.",
+              "sentence": "The salty popcorn smelled buttery.",
+              "answer": [
+                1,
+                4
+              ],
+              "why": "'salty' is a taste and 'buttery' is a smell."
+            },
+            {
+              "id": "g3.u7.w4.d2.q6",
+              "type": "choose",
+              "prompt": "Pick the right comparing word.",
+              "sentence": "This lemon is ___ than that one.",
+              "blanks": [
+                {
+                  "options": [
+                    "sourer",
+                    "sourest"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "We are comparing two lemons, so use -er.",
+              "reviewOf": "g3.u4.w3.d1"
+            }
+          ]
+        },
+        {
+          "id": "g3.u7.w4.d3",
+          "kind": "practice",
+          "title": "Revising a Story",
+          "standards": [
+            "W.3.5",
+            "L.3.3a"
+          ],
+          "rule": "When you revise a story, check that it has a hook, characters and a setting, events in order, strong verbs, sense words and a good ending.",
+          "examples": [
+            {
+              "ok": false,
+              "text": "Before: The dog went home."
+            },
+            {
+              "ok": true,
+              "text": "After: The soggy dog trotted home through the rain."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u7.w4.d3.q1",
+              "type": "mc",
+              "prompt": "Which is the best revision of 'The cat went up the tree.'?",
+              "options": [
+                "The cat went up the tree.",
+                "The frightened cat scrambled up the tall oak tree.",
+                "Cat tree."
+              ],
+              "answer": 1,
+              "why": "It adds a feeling, a strong verb and details."
+            },
+            {
+              "id": "g3.u7.w4.d3.q2",
+              "type": "mc",
+              "prompt": "Story: 'Lily found a shell. Then she took it home. The end.' What does it need most?",
+              "options": [
+                "A setting and feelings",
+                "Capital letters",
+                "End marks"
+              ],
+              "answer": 0,
+              "why": "We don't know where Lily is or how she feels."
+            },
+            {
+              "id": "g3.u7.w4.d3.q3",
+              "type": "mc",
+              "prompt": "Which question helps you revise a story?",
+              "options": [
+                "Does my beginning hook the reader?",
+                "How many letters are in my name?",
+                "Is my pencil sharp?"
+              ],
+              "answer": 0,
+              "why": "A strong hook makes readers want to keep going."
+            },
+            {
+              "id": "g3.u7.w4.d3.q4",
+              "type": "order",
+              "prompt": "Put the story in order.",
+              "items": [
+                "Bam! A ball crashed through the window.",
+                "Ravi gulped and looked at his friends.",
+                "Then he knocked on Mr. Park's door to say sorry.",
+                "Mr. Park smiled and said, \"Accidents happen.\""
+              ],
+              "why": "Hook, a feeling, solving the problem, then the ending."
+            },
+            {
+              "id": "g3.u7.w4.d3.q5",
+              "type": "combine",
+              "prompt": "Revise the two short sentences into one with 'and'.",
+              "sentences": [
+                "The puppy barked.",
+                "The puppy wagged its tail."
+              ],
+              "hint": "Use and",
+              "answers": [
+                "The puppy barked and wagged its tail."
+              ],
+              "why": "Both sentences are about the puppy, so join the actions with 'and'."
+            },
+            {
+              "id": "g3.u7.w4.d3.q6",
+              "type": "mc",
+              "prompt": "What kind of sentence is this?",
+              "sentence": "We cheered when the curtain opened.",
+              "options": [
+                "Simple",
+                "Compound",
+                "Complex"
+              ],
+              "answer": 2,
+              "why": "'When the curtain opened' can't stand alone, so it's complex.",
+              "reviewOf": "g3.u5.w2.d3"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g3.u7.w4.write",
+        "title": "My Own Adventure Story",
+        "standards": [
+          "W.3.3",
+          "W.3.5",
+          "L.3.3a"
+        ],
+        "prompt": "Write your own adventure story. Write at least 6 sentences. Use a hook, a setting, dialogue, strong verbs, sense words and an ending that solves the problem.",
+        "sample": "Rumble! The ground shook under our tent at Pine Lake. My best friend Tomas grabbed the flashlight. \"What was that?\" he whispered. We tiptoed outside into the cold, foggy night. A huge moose was scratching its back on our tent pole! At last it wandered away, and we giggled until the sun came up.",
+        "plan": null,
+        "autoChecks": [
+          {
+            "label": "At least 6 sentences",
+            "kind": "minSentences",
+            "value": 6
+          },
+          {
+            "label": "Quotation marks for dialogue",
+            "kind": "contains",
+            "text": "\""
+          },
+          {
+            "label": "An ending word (at last, finally…)",
+            "kind": "countWords",
+            "words": [
+              "finally",
+              "at last",
+              "in the end"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "My story has a hook, a setting and characters.",
+          "I used dialogue, strong verbs and sense words.",
+          "My ending solves the problem."
+        ]
+      },
+      "review": {
+        "id": "g3.u7.w4.review",
+        "kind": "review",
+        "title": "Unit 7 Review",
+        "standards": [
+          "L.3.2c",
+          "W.3.3a",
+          "W.3.3b",
+          "W.3.3c",
+          "L.3.3a"
+        ],
+        "rule": "This review mixes all of Unit 7: quotation marks, commas and capitals in dialogue, settings, time-order words, showing feelings and strong verbs.",
+        "examples": [
+          {
+            "ok": true,
+            "text": "\"Look out!\" cried Zoe as she leaped over the puddle."
+          }
+        ],
+        "questions": [
+          {
+            "id": "g3.u7.w4.review.q1",
+            "type": "fix",
+            "prompt": "Add quotation marks around the spoken words.",
+            "sentence": "Pass the salt, said Grandpa.",
+            "answers": [
+              "\"Pass the salt,\" said Grandpa."
+            ],
+            "why": "Grandpa's exact words go inside the quotation marks, with the comma.",
+            "reviewOf": "g3.u7.w1.d1"
+          },
+          {
+            "id": "g3.u7.w4.review.q2",
+            "type": "mc",
+            "prompt": "Which one is correct?",
+            "options": [
+              "\"I love it!\" said Zoe.",
+              "\"I love it\"! said Zoe."
+            ],
+            "answer": 0,
+            "why": "The exclamation point belongs to Zoe's words, so it goes inside.",
+            "reviewOf": "g3.u7.w1.d3"
+          },
+          {
+            "id": "g3.u7.w4.review.q3",
+            "type": "mc",
+            "prompt": "What is the setting?",
+            "sentence": "In a dark cave under the mountain, a dragon slept.",
+            "options": [
+              "a dragon",
+              "in a dark cave under the mountain",
+              "slept"
+            ],
+            "answer": 1,
+            "why": "The setting tells where the story happens.",
+            "reviewOf": "g3.u7.w2.d1"
+          },
+          {
+            "id": "g3.u7.w4.review.q4",
+            "type": "choose",
+            "prompt": "Pick the time-order word.",
+            "sentence": "We built a snowman. ___, we went inside for cocoa.",
+            "blanks": [
+              {
+                "options": [
+                  "Then",
+                  "First"
+                ],
+                "answer": 0
+              }
+            ],
+            "why": "Going inside came next, so use Then.",
+            "reviewOf": "g3.u7.w2.d3"
+          },
+          {
+            "id": "g3.u7.w4.review.q5",
+            "type": "mc",
+            "prompt": "Which sentence SHOWS that Leo is nervous?",
+            "options": [
+              "Leo was nervous.",
+              "Leo's knees wobbled as he walked on stage."
+            ],
+            "answer": 1,
+            "why": "Wobbly knees show that Leo is nervous.",
+            "reviewOf": "g3.u7.w3.d2"
+          },
+          {
+            "id": "g3.u7.w4.review.q6",
+            "type": "mc",
+            "prompt": "Which verb is the strongest?",
+            "options": [
+              "walked",
+              "marched",
+              "went"
+            ],
+            "answer": 1,
+            "why": "'Marched' tells exactly how someone walked.",
+            "reviewOf": "g3.u7.w4.d1"
+          }
+        ]
+      }
+    }
+  ]
+}
