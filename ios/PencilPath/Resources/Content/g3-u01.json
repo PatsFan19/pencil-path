@@ -389,15 +389,14 @@
             },
             {
               "id": "g3.u1.w2.d1.q5",
-              "type": "tap",
-              "prompt": "Tap the 3 nouns.",
-              "sentence": "A frog sat on a log by the pond.",
-              "answer": [
-                1,
-                5,
-                8
+              "type": "fix",
+              "prompt": "Fix the sentence. Two words need capitals.",
+              "sentence": "my cousin lena plays drums.",
+              "answers": [
+                "My cousin Lena plays drums."
               ],
-              "why": "frog (animal), log (thing) and pond (place)."
+              "why": "'My' starts the sentence and 'Lena' is a name.",
+              "reviewOf": "g3.u1.w1.d1"
             },
             {
               "id": "g3.u1.w2.d1.q6",
@@ -455,15 +454,16 @@
             {
               "id": "g3.u1.w2.d2.q3",
               "type": "mc",
-              "prompt": "Which word is an adjective?",
+              "prompt": "Which mark goes at the end?",
+              "sentence": "What a beautiful rainbow ___",
               "options": [
-                "sleep",
-                "tiny",
-                "chair",
-                "went"
+                ".",
+                "?",
+                "!"
               ],
-              "answer": 1,
-              "why": "'tiny' describes size."
+              "answer": 2,
+              "why": "It shows strong feeling, so use an exclamation point. (And 'beautiful' is an adjective!)",
+              "reviewOf": "g3.u1.w1.d2"
             },
             {
               "id": "g3.u1.w2.d2.q4",
@@ -588,13 +588,13 @@
             {
               "id": "g3.u1.w2.d3.q6",
               "type": "fix",
-              "prompt": "Add commas to the list.",
-              "sentence": "I like red blue and green.",
+              "prompt": "Fix the capitals.",
+              "sentence": "we went to dallas in may.",
               "answers": [
-                "I like red, blue, and green.",
-                "I like red, blue and green."
+                "We went to Dallas in May."
               ],
-              "why": "Put a comma after 'red' and after 'blue'."
+              "why": "'We' starts the sentence, Dallas is a city and May is a month.",
+              "reviewOf": "g3.u1.w1.d3"
             }
           ]
         }
@@ -715,16 +715,14 @@
             },
             {
               "id": "g3.u1.w3.d1.q6",
-              "type": "mc",
-              "prompt": "Which words finish the sentence?",
-              "sentence": "The baby ___.",
-              "options": [
-                "giggled",
-                "the crib",
-                "blue blanket"
+              "type": "tap",
+              "prompt": "Tap the verb.",
+              "sentence": "The tall giraffe ate leaves.",
+              "answer": [
+                3
               ],
-              "answer": 0,
-              "why": "'giggled' tells what the baby did."
+              "why": "'ate' is the action. It tells what the giraffe did.",
+              "reviewOf": "g3.u1.w2.d1"
             }
           ]
         },
@@ -807,12 +805,14 @@
             {
               "id": "g3.u1.w3.d2.q6",
               "type": "fix",
-              "prompt": "Split the run-on into two sentences.",
-              "sentence": "We went to the zoo we saw a giraffe.",
+              "prompt": "Add commas to the list.",
+              "sentence": "We saw seals otters and crabs.",
               "answers": [
-                "We went to the zoo. We saw a giraffe."
+                "We saw seals, otters, and crabs.",
+                "We saw seals, otters and crabs."
               ],
-              "why": "Period after 'zoo', then a capital W."
+              "why": "Put a comma after 'seals' and after 'otters'.",
+              "reviewOf": "g3.u1.w2.d3"
             }
           ]
         },
@@ -876,15 +876,15 @@
             },
             {
               "id": "g3.u1.w3.d3.q4",
-              "type": "mc",
-              "prompt": "Join: 'Tom has a dog. Tom has a cat.' Which is best?",
-              "options": [
-                "Tom has a dog and a cat.",
-                "Tom has a dog, but a cat.",
-                "Tom has a dog because a cat."
+              "type": "tap",
+              "prompt": "Tap the 2 adjectives.",
+              "sentence": "The hungry puppy ate a big bowl of food.",
+              "answer": [
+                1,
+                5
               ],
-              "answer": 0,
-              "why": "'And' adds one more thing."
+              "why": "'hungry' describes the puppy and 'big' describes the bowl.",
+              "reviewOf": "g3.u1.w2.d2"
             },
             {
               "id": "g3.u1.w3.d3.q5",
@@ -1029,14 +1029,15 @@
             {
               "id": "g3.u1.w4.d1.q6",
               "type": "mc",
-              "prompt": "What does a topic sentence do?",
+              "prompt": "Which is a complete sentence?",
               "options": [
-                "It tells the main idea.",
-                "It ends the story.",
-                "It asks a question."
+                "The happy kids.",
+                "The happy kids played tag.",
+                "Played tag at recess."
               ],
-              "answer": 0,
-              "why": "The topic sentence tells what the whole paragraph is about."
+              "answer": 1,
+              "why": "It tells who (the happy kids) and what they did (played tag).",
+              "reviewOf": "g3.u1.w3.d1"
             }
           ]
         },
@@ -1111,15 +1112,14 @@
             },
             {
               "id": "g3.u1.w4.d2.q5",
-              "type": "mc",
-              "prompt": "How many details should a paragraph usually have?",
-              "options": [
-                "One",
-                "At least three",
-                "Twenty"
+              "type": "fix",
+              "prompt": "Split the run-on into two sentences.",
+              "sentence": "The beach is fun we build sandcastles.",
+              "answers": [
+                "The beach is fun. We build sandcastles."
               ],
-              "answer": 1,
-              "why": "Three details give enough reasons without going on and on."
+              "why": "Put a period after 'fun', then a capital W.",
+              "reviewOf": "g3.u1.w3.d2"
             },
             {
               "id": "g3.u1.w4.d2.q6",
@@ -1205,16 +1205,20 @@
             },
             {
               "id": "g3.u1.w4.d3.q5",
-              "type": "mc",
-              "prompt": "Pick the order word.",
-              "sentence": "___, wash your hands before you cook.",
-              "options": [
-                "First",
-                "Finally",
-                "Because"
+              "type": "choose",
+              "prompt": "Pick the joining word.",
+              "sentence": "We were tired, ___ we went home.",
+              "blanks": [
+                {
+                  "options": [
+                    "so",
+                    "but"
+                  ],
+                  "answer": 0
+                }
               ],
-              "answer": 0,
-              "why": "Washing your hands comes before cooking, so it goes first."
+              "why": "Going home is what happened next, so use 'so'.",
+              "reviewOf": "g3.u1.w3.d3"
             },
             {
               "id": "g3.u1.w4.d3.q6",
