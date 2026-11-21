@@ -1,0 +1,1470 @@
+{
+  "schemaVersion": 1,
+  "grade": 3,
+  "unit": 8,
+  "id": "g3.u8",
+  "title": "Spelling and Year Review",
+  "weeks": [
+    {
+      "id": "g3.u8.w1",
+      "number": 29,
+      "theme": "Spelling with Endings",
+      "lessons": [
+        {
+          "id": "g3.u8.w1.d1",
+          "kind": "practice",
+          "title": "Adding -ing and -ed",
+          "standards": [
+            "L.3.2e"
+          ],
+          "rule": "For short words that end in one vowel and one consonant, double the last letter: sit, sitting. For words that end in e, drop the e before -ing: smile, smiling. Most other words just add the ending: jump, jumping.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "I am sitting and smiling."
+            },
+            {
+              "ok": false,
+              "text": "I am siting and smileing."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u8.w1.d1.q1",
+              "type": "mc",
+              "prompt": "Add -ing to run.",
+              "options": [
+                "runing",
+                "running",
+                "runeing"
+              ],
+              "answer": 1,
+              "why": "Run ends in one vowel and one consonant, so double the n: running."
+            },
+            {
+              "id": "g3.u8.w1.d1.q2",
+              "type": "mc",
+              "prompt": "Add -ing to make.",
+              "options": [
+                "making",
+                "makeing",
+                "makking"
+              ],
+              "answer": 0,
+              "why": "Make ends in e, so drop the e: making."
+            },
+            {
+              "id": "g3.u8.w1.d1.q3",
+              "type": "fix",
+              "prompt": "Fix the spelling.",
+              "sentence": "The dog is diging a hole.",
+              "answers": [
+                "The dog is digging a hole."
+              ],
+              "why": "Dig ends in one vowel and one consonant, so double the g: digging."
+            },
+            {
+              "id": "g3.u8.w1.d1.q4",
+              "type": "choose",
+              "prompt": "Pick the right spelling for each blank.",
+              "sentence": "Lila was ___ and ___ in the sun.",
+              "blanks": [
+                {
+                  "options": [
+                    "hopping",
+                    "hoping"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "options": [
+                    "skiping",
+                    "skipping"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "Hop and skip both double the last letter: hopping, skipping. (Hoping means wishing!)"
+            },
+            {
+              "id": "g3.u8.w1.d1.q5",
+              "type": "mc",
+              "prompt": "Which word is spelled correctly?",
+              "options": [
+                "rideing",
+                "riding",
+                "ridding"
+              ],
+              "answer": 1,
+              "why": "Ride ends in e, so drop the e before -ing: riding."
+            },
+            {
+              "id": "g3.u8.w1.d1.q6",
+              "type": "mc",
+              "prompt": "What is the past tense of stop?",
+              "options": [
+                "stoped",
+                "stopped",
+                "stopt"
+              ],
+              "answer": 1,
+              "why": "Double the p before -ed: stopped.",
+              "reviewOf": "g3.u3.w2.d2"
+            }
+          ]
+        },
+        {
+          "id": "g3.u8.w1.d2",
+          "kind": "practice",
+          "title": "y to i (cries, happiness)",
+          "standards": [
+            "L.3.2e"
+          ],
+          "rule": "When a word ends in a consonant and y, change the y to i before adding -es, -ed, -er, -est or -ness: cry, cries, cried. Happy, happier, happiness. But keep the y before -ing: crying.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The baby cries, and now she is crying again."
+            },
+            {
+              "ok": false,
+              "text": "The baby crys."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u8.w1.d2.q1",
+              "type": "mc",
+              "prompt": "Add -es to fly.",
+              "options": [
+                "flys",
+                "flies",
+                "flyes"
+              ],
+              "answer": 1,
+              "why": "Change the y to i and add -es: flies."
+            },
+            {
+              "id": "g3.u8.w1.d2.q2",
+              "type": "mc",
+              "prompt": "Add -ing to cry.",
+              "options": [
+                "criing",
+                "crying",
+                "cryeing"
+              ],
+              "answer": 1,
+              "why": "Keep the y before -ing: crying."
+            },
+            {
+              "id": "g3.u8.w1.d2.q3",
+              "type": "fix",
+              "prompt": "Fix the spelling.",
+              "sentence": "This is the funnyest joke!",
+              "answers": [
+                "This is the funniest joke!"
+              ],
+              "why": "Change the y to i before -est: funniest."
+            },
+            {
+              "id": "g3.u8.w1.d2.q4",
+              "type": "choose",
+              "prompt": "Pick the right spelling for each blank.",
+              "sentence": "The baby ___ when she is ___.",
+              "blanks": [
+                {
+                  "options": [
+                    "crys",
+                    "cries"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "options": [
+                    "sleepy",
+                    "sleepi"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Cry changes to cries. Sleepy has no ending added, so it keeps its y."
+            },
+            {
+              "id": "g3.u8.w1.d2.q5",
+              "type": "mc",
+              "prompt": "Add -ness to lazy.",
+              "options": [
+                "lazyness",
+                "laziness",
+                "lazness"
+              ],
+              "answer": 1,
+              "why": "Change the y to i, then add -ness: laziness."
+            },
+            {
+              "id": "g3.u8.w1.d2.q6",
+              "type": "mc",
+              "prompt": "What is the plural of pony?",
+              "options": [
+                "ponys",
+                "ponies",
+                "ponyes"
+              ],
+              "answer": 1,
+              "why": "Change the y to i and add -es: ponies.",
+              "reviewOf": "g3.u2.w1.d2"
+            }
+          ]
+        },
+        {
+          "id": "g3.u8.w1.d3",
+          "kind": "practice",
+          "title": "-ful, -less and -ly",
+          "standards": [
+            "L.3.2e"
+          ],
+          "rule": "A suffix is an ending that changes a word's meaning. -ful means full of: helpful. -less means without: careless. -ly tells how: quickly. Usually you just add the ending, but change a final y to i: beauty, beautiful.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Thank you for being so helpful."
+            },
+            {
+              "ok": false,
+              "text": "Thank you for being so helpfull."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u8.w1.d3.q1",
+              "type": "mc",
+              "prompt": "What does 'fearless' mean?",
+              "options": [
+                "full of fear",
+                "without fear",
+                "fear again"
+              ],
+              "answer": 1,
+              "why": "-less means without, so fearless means without fear."
+            },
+            {
+              "id": "g3.u8.w1.d3.q2",
+              "type": "mc",
+              "prompt": "Add -ful to help.",
+              "options": [
+                "helpful",
+                "helpfull",
+                "helpfel"
+              ],
+              "answer": 0,
+              "why": "The suffix -ful has only one l."
+            },
+            {
+              "id": "g3.u8.w1.d3.q3",
+              "type": "fix",
+              "prompt": "Fix the spelling.",
+              "sentence": "The garden was beautyful.",
+              "answers": [
+                "The garden was beautiful."
+              ],
+              "why": "Change the y in beauty to i, then add -ful: beautiful."
+            },
+            {
+              "id": "g3.u8.w1.d3.q4",
+              "type": "choose",
+              "prompt": "Pick the right word for each blank.",
+              "sentence": "Be ___ with the glass. Don't be ___!",
+              "blanks": [
+                {
+                  "options": [
+                    "careful",
+                    "careless"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "options": [
+                    "careful",
+                    "careless"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "Careful means full of care. Careless means without care."
+            },
+            {
+              "id": "g3.u8.w1.d3.q5",
+              "type": "mc",
+              "prompt": "Which suffix means 'without'?",
+              "options": [
+                "-ful",
+                "-less",
+                "-ly"
+              ],
+              "answer": 1,
+              "why": "-less means without: hopeless, homeless, endless."
+            },
+            {
+              "id": "g3.u8.w1.d3.q6",
+              "type": "mc",
+              "prompt": "Which word is spelled correctly?",
+              "options": [
+                "kindnes",
+                "kindness",
+                "kindniss"
+              ],
+              "answer": 1,
+              "why": "Kind + ness = kindness.",
+              "reviewOf": "g3.u2.w3.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g3.u8.w1.write",
+        "title": "A Helpful Friend",
+        "standards": [
+          "W.3.3",
+          "L.3.2e"
+        ],
+        "prompt": "Write about a time you or a friend was helpful. Write at least 4 sentences. Use at least 3 words with endings like -ing, -ed, -ful, -less or -ly.",
+        "sample": "Last week my friend Arjun was so helpful. I was carrying a huge stack of books, and they slipped. Arjun quickly grabbed them before they hit the floor. He was smiling the whole time, and I was thankful!",
+        "plan": null,
+        "autoChecks": [
+          {
+            "label": "At least 4 sentences",
+            "kind": "minSentences",
+            "value": 4
+          },
+          {
+            "label": "A word with -ful, -less or -ly",
+            "kind": "regex",
+            "pattern": "\\b[A-Za-z]{2,}(ful|less|ly)\\b"
+          },
+          {
+            "label": "A word with -ing or -ed",
+            "kind": "regex",
+            "pattern": "\\b[A-Za-z]{2,}(ing|ed)\\b"
+          }
+        ],
+        "selfChecks": [
+          "I spelled words with -ing and -ed the right way.",
+          "I changed y to i when I needed to.",
+          "I used -ful, -less or -ly correctly."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g3.u8.w2",
+      "number": 30,
+      "theme": "Spelling Patterns",
+      "lessons": [
+        {
+          "id": "g3.u8.w2.d1",
+          "kind": "practice",
+          "title": "Silent e and Vowel Teams",
+          "standards": [
+            "L.3.2f"
+          ],
+          "rule": "A silent e at the end of a word makes the vowel say its name: cap becomes cape, kit becomes kite. Vowel teams are two vowels that work together: ai in rain, ee in tree, oa in boat.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "We rode in a boat on the lake."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u8.w2.d1.q1",
+              "type": "mc",
+              "prompt": "Which word has a silent e?",
+              "options": [
+                "cub",
+                "cube",
+                "cup"
+              ],
+              "answer": 1,
+              "why": "The silent e makes the u say its name: cube."
+            },
+            {
+              "id": "g3.u8.w2.d1.q2",
+              "type": "mc",
+              "prompt": "Add a silent e to 'hop'. What word do you make?",
+              "options": [
+                "hope",
+                "hoop",
+                "hopp"
+              ],
+              "answer": 0,
+              "why": "The silent e makes the o say its name: hope."
+            },
+            {
+              "id": "g3.u8.w2.d1.q3",
+              "type": "choose",
+              "prompt": "Pick the right spelling for each blank.",
+              "sentence": "The ___ fell on the ___.",
+              "blanks": [
+                {
+                  "options": [
+                    "rain",
+                    "rane"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "options": [
+                    "rode",
+                    "road"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "Rain uses the ai team. Road (a street) uses the oa team. Rode means rode a bike!"
+            },
+            {
+              "id": "g3.u8.w2.d1.q4",
+              "type": "mc",
+              "prompt": "Which word has the vowel team 'ee'?",
+              "options": [
+                "feet",
+                "fet",
+                "fat"
+              ],
+              "answer": 0,
+              "why": "Feet uses ee to make the long e sound."
+            },
+            {
+              "id": "g3.u8.w2.d1.q5",
+              "type": "fix",
+              "prompt": "Fix the spelling.",
+              "sentence": "We sailed our bote across the lake.",
+              "answers": [
+                "We sailed our boat across the lake."
+              ],
+              "why": "Boat uses the oa vowel team."
+            },
+            {
+              "id": "g3.u8.w2.d1.q6",
+              "type": "fix",
+              "prompt": "Edit the sentence. Fix the capitals.",
+              "sentence": "on tuesday we went to the lake.",
+              "answers": [
+                "On Tuesday we went to the lake."
+              ],
+              "why": "'On' starts the sentence, and Tuesday is a day.",
+              "reviewOf": "g3.u6.w4.d3"
+            }
+          ]
+        },
+        {
+          "id": "g3.u8.w2.d2",
+          "kind": "practice",
+          "title": "-ck/-k and -dge/-ge",
+          "standards": [
+            "L.3.2f"
+          ],
+          "rule": "After a short vowel, use -ck: back, duck. After a long vowel or a consonant, use -k: bake, milk. After a short vowel, use -dge: badge, fudge. Otherwise, use -ge: cage, large.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The duck sat on the bridge."
+            },
+            {
+              "ok": false,
+              "text": "The duk sat on the brige."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u8.w2.d2.q1",
+              "type": "mc",
+              "prompt": "Which word is spelled correctly?",
+              "options": [
+                "sock",
+                "sok",
+                "socck"
+              ],
+              "answer": 0,
+              "why": "Sock has a short o, so it ends in -ck."
+            },
+            {
+              "id": "g3.u8.w2.d2.q2",
+              "type": "mc",
+              "prompt": "Which word is spelled correctly?",
+              "options": [
+                "bake",
+                "backe",
+                "bak"
+              ],
+              "answer": 0,
+              "why": "Bake has a long a, so it uses k and a silent e."
+            },
+            {
+              "id": "g3.u8.w2.d2.q3",
+              "type": "mc",
+              "prompt": "Which word is spelled correctly?",
+              "options": [
+                "bridge",
+                "brige",
+                "bridje"
+              ],
+              "answer": 0,
+              "why": "Bridge has a short i, so it ends in -dge."
+            },
+            {
+              "id": "g3.u8.w2.d2.q4",
+              "type": "choose",
+              "prompt": "Pick the right spelling for each blank.",
+              "sentence": "The bird sat in a ___ near the ___ of the table.",
+              "blanks": [
+                {
+                  "options": [
+                    "cage",
+                    "cadge"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "options": [
+                    "ege",
+                    "edge"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "Cage has a long a, so it ends in -ge. Edge has a short e, so it ends in -dge."
+            },
+            {
+              "id": "g3.u8.w2.d2.q5",
+              "type": "fix",
+              "prompt": "Fix the spelling.",
+              "sentence": "I ate a snak after school.",
+              "answers": [
+                "I ate a snack after school."
+              ],
+              "why": "Snack has a short a, so it ends in -ck."
+            },
+            {
+              "id": "g3.u8.w2.d2.q6",
+              "type": "mc",
+              "prompt": "Which one is correct?",
+              "options": [
+                "\"I'm home,\" said Dad.",
+                "\"I'm home\" said Dad."
+              ],
+              "answer": 0,
+              "why": "The comma goes inside the closing quotation mark.",
+              "reviewOf": "g3.u7.w1.d2"
+            }
+          ]
+        },
+        {
+          "id": "g3.u8.w2.d3",
+          "kind": "practice",
+          "title": "Prefixes un-, re-, pre-",
+          "standards": [
+            "L.3.2f"
+          ],
+          "rule": "A prefix goes at the start of a word and changes its meaning. un- means not or the opposite: unhappy, unlock. re- means again: reread. pre- means before: preheat.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "I had to retie my untied shoe."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u8.w2.d3.q1",
+              "type": "mc",
+              "prompt": "What does 'unlock' mean?",
+              "options": [
+                "lock again",
+                "the opposite of lock",
+                "lock before"
+              ],
+              "answer": 1,
+              "why": "un- means the opposite: unlock means to open the lock."
+            },
+            {
+              "id": "g3.u8.w2.d3.q2",
+              "type": "mc",
+              "prompt": "What does 'rewrite' mean?",
+              "options": [
+                "write again",
+                "not write",
+                "write before"
+              ],
+              "answer": 0,
+              "why": "re- means again."
+            },
+            {
+              "id": "g3.u8.w2.d3.q3",
+              "type": "mc",
+              "prompt": "What does 'preview' mean?",
+              "options": [
+                "see before",
+                "see again",
+                "not see"
+              ],
+              "answer": 0,
+              "why": "pre- means before. A preview lets you see something before it starts."
+            },
+            {
+              "id": "g3.u8.w2.d3.q4",
+              "type": "choose",
+              "prompt": "Pick the right word.",
+              "sentence": "My shoe came untied, so I had to ___ it.",
+              "blanks": [
+                {
+                  "options": [
+                    "retie",
+                    "untie"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "re- means again, so retie means tie it again."
+            },
+            {
+              "id": "g3.u8.w2.d3.q5",
+              "type": "fix",
+              "prompt": "Use a prefix. Change 'not happy' into one word.",
+              "sentence": "The puppy was not happy in the rain.",
+              "answers": [
+                "The puppy was unhappy in the rain."
+              ],
+              "why": "un- means not, so not happy is unhappy."
+            },
+            {
+              "id": "g3.u8.w2.d3.q6",
+              "type": "choose",
+              "prompt": "Pick the pronoun that matches.",
+              "sentence": "The players picked up ___ gloves.",
+              "blanks": [
+                {
+                  "options": [
+                    "their",
+                    "his"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Players' is more than one, so use their.",
+              "reviewOf": "g3.u4.w2.d1"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g3.u8.w2.write",
+        "title": "A Day I'd Like to Redo",
+        "standards": [
+          "W.3.3",
+          "L.3.2f"
+        ],
+        "prompt": "Write about a day you would like to redo. What would you do again, or do differently? Write at least 4 sentences and use at least 2 words with prefixes like re-, un- or pre-.",
+        "sample": "I would like to redo my birthday party. It was the best day, but it was over too fast. I would replay the water balloon game and refill every balloon. I would also unwrap my presents more slowly!",
+        "plan": null,
+        "autoChecks": [
+          {
+            "label": "At least 4 sentences",
+            "kind": "minSentences",
+            "value": 4
+          },
+          {
+            "label": "A word with re-, un- or pre-",
+            "kind": "regex",
+            "pattern": "\\b(re|un|pre)[a-z]{3,}\\b"
+          }
+        ],
+        "selfChecks": [
+          "I used words with prefixes like re-, un- or pre-.",
+          "I spelled vowel teams and silent e words carefully.",
+          "Every sentence starts with a capital and has an end mark."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g3.u8.w3",
+      "number": 31,
+      "theme": "Year Review: Grammar",
+      "lessons": [
+        {
+          "id": "g3.u8.w3.d1",
+          "kind": "practice",
+          "title": "Nouns and Pronouns",
+          "standards": [
+            "L.3.1a",
+            "L.3.1b",
+            "L.3.1c",
+            "L.3.2d"
+          ],
+          "rule": "Remember: plural nouns mean more than one (foxes, babies, mice). Abstract nouns name ideas (courage). Possessive nouns show owning (the dog's bone). Pronouns take the place of nouns (she, they, it).",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The children's kittens showed great courage."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u8.w3.d1.q1",
+              "type": "mc",
+              "prompt": "What is the plural of half?",
+              "options": [
+                "halfs",
+                "halves",
+                "halfes"
+              ],
+              "answer": 1,
+              "why": "Change the f to v and add -es: halves.",
+              "reviewOf": "g3.u2.w1.d3"
+            },
+            {
+              "id": "g3.u8.w3.d1.q2",
+              "type": "choose",
+              "prompt": "Pick the right plural for each blank.",
+              "sentence": "The ___ watched the ___.",
+              "blanks": [
+                {
+                  "options": [
+                    "mice",
+                    "mouses"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "options": [
+                    "gooses",
+                    "geese"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "Mouse changes to mice, and goose changes to geese.",
+              "reviewOf": "g3.u2.w2.d1"
+            },
+            {
+              "id": "g3.u8.w3.d1.q3",
+              "type": "tap",
+              "prompt": "Tap the abstract noun.",
+              "sentence": "Her kindness made us smile.",
+              "answer": [
+                1
+              ],
+              "why": "You can't touch kindness. It's an idea.",
+              "reviewOf": "g3.u2.w3.d1"
+            },
+            {
+              "id": "g3.u8.w3.d1.q4",
+              "type": "fix",
+              "prompt": "One bird owns the nest. Add an apostrophe.",
+              "sentence": "The birds nest is in the oak tree.",
+              "answers": [
+                "The bird's nest is in the oak tree."
+              ],
+              "why": "One bird owns the nest, so add 's: bird's.",
+              "reviewOf": "g3.u2.w4.d1"
+            },
+            {
+              "id": "g3.u8.w3.d1.q5",
+              "type": "mc",
+              "prompt": "The coats belong to two girls. Which is correct?",
+              "options": [
+                "the girl's coats",
+                "the girls' coats"
+              ],
+              "answer": 1,
+              "why": "Two girls, and 'girls' ends in s, so the apostrophe goes after the s.",
+              "reviewOf": "g3.u2.w4.d2"
+            },
+            {
+              "id": "g3.u8.w3.d1.q6",
+              "type": "choose",
+              "prompt": "Pick the pronoun that matches.",
+              "sentence": "Uncle Leo and Aunt Kim visited, and ___ brought a pie.",
+              "blanks": [
+                {
+                  "options": [
+                    "they",
+                    "he"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Two people, so use they.",
+              "reviewOf": "g3.u4.w2.d1"
+            }
+          ]
+        },
+        {
+          "id": "g3.u8.w3.d2",
+          "kind": "practice",
+          "title": "Verbs and Tenses",
+          "standards": [
+            "L.3.1a",
+            "L.3.1d",
+            "L.3.1e"
+          ],
+          "rule": "Remember: past tense tells what happened (walked, ran). Present tense tells what happens now (walks). Future tense uses will (will walk). Irregular verbs change: go, went. Adverbs tell how, when or where.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Yesterday I swam, today I swim, and tomorrow I will swim again."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u8.w3.d2.q1",
+              "type": "mc",
+              "prompt": "What is the past tense of think?",
+              "options": [
+                "thinked",
+                "thought",
+                "thunk"
+              ],
+              "answer": 1,
+              "why": "Think changes to thought.",
+              "reviewOf": "g3.u3.w3.d2"
+            },
+            {
+              "id": "g3.u8.w3.d2.q2",
+              "type": "fix",
+              "prompt": "Fix the past tense verb.",
+              "sentence": "The baby cryed all night.",
+              "answers": [
+                "The baby cried all night."
+              ],
+              "why": "Change the y to i and add -ed: cried.",
+              "reviewOf": "g3.u3.w2.d3"
+            },
+            {
+              "id": "g3.u8.w3.d2.q3",
+              "type": "choose",
+              "prompt": "Pick the future tense verb.",
+              "sentence": "Tomorrow we ___ the zoo.",
+              "blanks": [
+                {
+                  "options": [
+                    "will visit",
+                    "visited"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Tomorrow' is the future, so use will visit.",
+              "reviewOf": "g3.u3.w4.d3"
+            },
+            {
+              "id": "g3.u8.w3.d2.q4",
+              "type": "tap",
+              "prompt": "Tap the adverb that tells when.",
+              "sentence": "We will eat dinner soon.",
+              "answer": [
+                4
+              ],
+              "why": "'soon' tells when we will eat.",
+              "reviewOf": "g3.u3.w1.d3"
+            },
+            {
+              "id": "g3.u8.w3.d2.q5",
+              "type": "choose",
+              "prompt": "Pick was or were.",
+              "sentence": "The kittens ___ asleep.",
+              "blanks": [
+                {
+                  "options": [
+                    "was",
+                    "were"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "More than one kitten, so use were.",
+              "reviewOf": "g3.u3.w3.d3"
+            },
+            {
+              "id": "g3.u8.w3.d2.q6",
+              "type": "mc",
+              "prompt": "Which sentence tells about the past?",
+              "options": [
+                "Leo rides his scooter.",
+                "Leo rode his scooter.",
+                "Leo will ride his scooter."
+              ],
+              "answer": 1,
+              "why": "Ride changes to rode in the past.",
+              "reviewOf": "g3.u3.w4.d2"
+            }
+          ]
+        },
+        {
+          "id": "g3.u8.w3.d3",
+          "kind": "practice",
+          "title": "Agreement and Comparing",
+          "standards": [
+            "L.3.1f",
+            "L.3.1g"
+          ],
+          "rule": "Remember: subjects and verbs must match (the dog runs, the dogs run). Use I when you do the action and me after it. Use -er or more to compare two things, and -est or most to compare three or more.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Tia and I are the fastest runners on our team."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u8.w3.d3.q1",
+              "type": "choose",
+              "prompt": "Pick the verb that matches.",
+              "sentence": "The birds ___ every morning.",
+              "blanks": [
+                {
+                  "options": [
+                    "sing",
+                    "sings"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "More than one bird, so no -s: sing.",
+              "reviewOf": "g3.u4.w1.d1"
+            },
+            {
+              "id": "g3.u8.w3.d3.q2",
+              "type": "choose",
+              "prompt": "Pick is or are.",
+              "sentence": "Mom and Dad ___ at work.",
+              "blanks": [
+                {
+                  "options": [
+                    "is",
+                    "are"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "Two people joined with and, so use are.",
+              "reviewOf": "g3.u4.w1.d3"
+            },
+            {
+              "id": "g3.u8.w3.d3.q3",
+              "type": "mc",
+              "prompt": "Which sentence is correct?",
+              "options": [
+                "Dad drove Ana and I.",
+                "Dad drove Ana and me."
+              ],
+              "answer": 1,
+              "why": "Cover 'Ana and': 'Dad drove me' sounds right.",
+              "reviewOf": "g3.u4.w2.d3"
+            },
+            {
+              "id": "g3.u8.w3.d3.q4",
+              "type": "choose",
+              "prompt": "Pick the right comparing word.",
+              "sentence": "This is the ___ book on the shelf.",
+              "blanks": [
+                {
+                  "options": [
+                    "thicker",
+                    "thickest"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "We are comparing all the books, so use -est.",
+              "reviewOf": "g3.u4.w3.d1"
+            },
+            {
+              "id": "g3.u8.w3.d3.q5",
+              "type": "fix",
+              "prompt": "Fix the comparing word.",
+              "sentence": "Your idea is more gooder than mine.",
+              "answers": [
+                "Your idea is better than mine."
+              ],
+              "why": "Good changes to better. Don't add more.",
+              "reviewOf": "g3.u4.w3.d3"
+            },
+            {
+              "id": "g3.u8.w3.d3.q6",
+              "type": "choose",
+              "prompt": "Pick the right word.",
+              "sentence": "Please walk ___ in the hall.",
+              "blanks": [
+                {
+                  "options": [
+                    "quiet",
+                    "quietly"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "It tells how to walk, so use the adverb: quietly.",
+              "reviewOf": "g3.u4.w4.d3"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g3.u8.w3.write",
+        "title": "A Letter to Next Year's Class",
+        "standards": [
+          "W.3.4",
+          "L.3.1",
+          "L.3.2"
+        ],
+        "prompt": "Write a friendly letter to a student who will be in third grade next year. Give at least 3 tips about writing. Include a greeting and a closing with commas.",
+        "sample": "Dear Future Third Grader,\nThird grade is full of great writing! First, always start your sentences with a capital letter. Next, use strong verbs like raced and whispered. Finally, read your work out loud to check it. You will be an awesome writer!\nYour friend,\nMaya",
+        "plan": null,
+        "autoChecks": [
+          {
+            "label": "A greeting with a comma (Dear ___,)",
+            "kind": "regex",
+            "pattern": "\\bDear [A-Za-z .]+,"
+          },
+          {
+            "label": "At least 4 sentences",
+            "kind": "minSentences",
+            "value": 4
+          },
+          {
+            "label": "A closing with a comma (Love, Your friend,)",
+            "kind": "regex",
+            "pattern": "(Love|Your friend|Sincerely|From|Your pal|Hugs|See you soon|Best wishes),"
+          }
+        ],
+        "selfChecks": [
+          "My letter has a greeting, a body, a closing and my name.",
+          "I gave at least 3 tips.",
+          "I used capitals, commas and end marks correctly."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g3.u8.w4",
+      "number": 32,
+      "theme": "Year Review: Writing",
+      "lessons": [
+        {
+          "id": "g3.u8.w4.d1",
+          "kind": "practice",
+          "title": "Capitals and Commas",
+          "standards": [
+            "L.3.2a",
+            "L.3.2b",
+            "L.3.1i"
+          ],
+          "rule": "Remember: capitals start sentences and names, days, months, holidays, places and the important words in titles. Commas go in lists, dates, addresses, letters and compound sentences.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "On July 4, 2026, we visited Austin, Texas, and saw fireworks."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u8.w4.d1.q1",
+              "type": "fix",
+              "prompt": "Fix the capitals.",
+              "sentence": "last june we visited ohio.",
+              "answers": [
+                "Last June we visited Ohio."
+              ],
+              "why": "'Last' starts the sentence, June is a month, and Ohio is a state.",
+              "reviewOf": "g3.u1.w1.d3"
+            },
+            {
+              "id": "g3.u8.w4.d1.q2",
+              "type": "fix",
+              "prompt": "Add commas to the list.",
+              "sentence": "We packed hats towels and snacks.",
+              "answers": [
+                "We packed hats, towels, and snacks.",
+                "We packed hats, towels and snacks."
+              ],
+              "why": "Put a comma after 'hats' and after 'towels'.",
+              "reviewOf": "g3.u1.w2.d3"
+            },
+            {
+              "id": "g3.u8.w4.d1.q3",
+              "type": "mc",
+              "prompt": "Which date is written correctly?",
+              "options": [
+                "March 3, 2027",
+                "March 3 2027",
+                "March, 3 2027"
+              ],
+              "answer": 0,
+              "why": "The comma goes between the day and the year.",
+              "reviewOf": "g3.u1.w2.d3"
+            },
+            {
+              "id": "g3.u8.w4.d1.q4",
+              "type": "fix",
+              "prompt": "Fix the title.",
+              "sentence": "the girl who loved the stars",
+              "answers": [
+                "The Girl Who Loved the Stars"
+              ],
+              "why": "Capitalize the first word and the important words. 'the' stays small in the middle.",
+              "reviewOf": "g3.u6.w1.d1"
+            },
+            {
+              "id": "g3.u8.w4.d1.q5",
+              "type": "fix",
+              "prompt": "Add a comma before the joining word.",
+              "sentence": "It was late so we went to bed.",
+              "answers": [
+                "It was late, so we went to bed."
+              ],
+              "why": "It joins two complete sentences, so put a comma before 'so'.",
+              "reviewOf": "g3.u5.w1.d2"
+            },
+            {
+              "id": "g3.u8.w4.d1.q6",
+              "type": "mc",
+              "prompt": "Which one is written correctly?",
+              "options": [
+                "Tampa Florida",
+                "Tampa, Florida"
+              ],
+              "answer": 1,
+              "why": "Put a comma between the city and the state.",
+              "reviewOf": "g3.u6.w1.d2"
+            }
+          ]
+        },
+        {
+          "id": "g3.u8.w4.d2",
+          "kind": "practice",
+          "title": "Dialogue and Possessives",
+          "standards": [
+            "L.3.2c",
+            "L.3.2d"
+          ],
+          "rule": "Remember: quotation marks go around spoken words, with commas and end marks inside. An apostrophe and s show one owner (the cat's). An apostrophe after the s shows many owners (the cats').",
+          "examples": [
+            {
+              "ok": true,
+              "text": "\"Is this Mia's bag?\" asked the teacher."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u8.w4.d2.q1",
+              "type": "fix",
+              "prompt": "Add quotation marks around the spoken words.",
+              "sentence": "Time to go, said Mom.",
+              "answers": [
+                "\"Time to go,\" said Mom."
+              ],
+              "why": "Mom's exact words go inside the quotation marks, with the comma.",
+              "reviewOf": "g3.u7.w1.d1"
+            },
+            {
+              "id": "g3.u8.w4.d2.q2",
+              "type": "mc",
+              "prompt": "Which one is correct?",
+              "options": [
+                "Ben asked, \"Can I play?\"",
+                "Ben asked \"can I play\"?"
+              ],
+              "answer": 0,
+              "why": "Use a comma after 'asked', a capital C, and put the question mark inside.",
+              "reviewOf": "g3.u7.w1.d3"
+            },
+            {
+              "id": "g3.u8.w4.d2.q3",
+              "type": "fix",
+              "prompt": "Add the missing comma.",
+              "sentence": "Ms. Ruiz said \"Open your books.\"",
+              "answers": [
+                "Ms. Ruiz said, \"Open your books.\""
+              ],
+              "why": "The speaker comes first, so put a comma after 'said'.",
+              "reviewOf": "g3.u7.w1.d2"
+            },
+            {
+              "id": "g3.u8.w4.d2.q4",
+              "type": "mc",
+              "prompt": "The hats belong to Omar. Which is correct?",
+              "options": [
+                "Omars hats",
+                "Omar's hats",
+                "Omars' hats"
+              ],
+              "answer": 1,
+              "why": "One owner, so add an apostrophe and s: Omar's.",
+              "reviewOf": "g3.u2.w4.d1"
+            },
+            {
+              "id": "g3.u8.w4.d2.q5",
+              "type": "mc",
+              "prompt": "Which sentence is correct?",
+              "options": [
+                "The flower's are blooming.",
+                "The flowers are blooming."
+              ],
+              "answer": 1,
+              "why": "'Flowers' just means more than one. No apostrophe.",
+              "reviewOf": "g3.u2.w4.d3"
+            },
+            {
+              "id": "g3.u8.w4.d2.q6",
+              "type": "choose",
+              "prompt": "Pick the right word.",
+              "sentence": "All the ___ shoes were lined up by the door.",
+              "blanks": [
+                {
+                  "options": [
+                    "kids'",
+                    "kid's",
+                    "kids"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Many kids own the shoes, so the apostrophe goes after the s.",
+              "reviewOf": "g3.u2.w4.d2"
+            }
+          ]
+        },
+        {
+          "id": "g3.u8.w4.d3",
+          "kind": "practice",
+          "title": "Paragraph Power",
+          "standards": [
+            "W.3.1",
+            "W.3.2",
+            "W.3.3"
+          ],
+          "rule": "Remember: a paragraph has a topic sentence, details that belong, linking or order words, and a closing sentence. Opinion pieces give reasons, reports give facts, and stories tell events in order.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Fall is the best season. The leaves turn gold. Also, the air is crisp. That is why I love fall!"
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u8.w4.d3.q1",
+              "type": "mc",
+              "prompt": "Which is the best topic sentence for a paragraph about the library?",
+              "options": [
+                "The library is a great place to explore books.",
+                "I have a cat.",
+                "Books."
+              ],
+              "answer": 0,
+              "why": "It tells the main idea of the paragraph.",
+              "reviewOf": "g3.u1.w4.d1"
+            },
+            {
+              "id": "g3.u8.w4.d3.q2",
+              "type": "mc",
+              "prompt": "Topic: 'Swimming is good exercise.' Which detail does NOT belong?",
+              "options": [
+                "It makes your heart strong.",
+                "It works your arms and legs.",
+                "My lunchbox is blue."
+              ],
+              "answer": 2,
+              "why": "A lunchbox isn't about swimming.",
+              "reviewOf": "g3.u1.w4.d2"
+            },
+            {
+              "id": "g3.u8.w4.d3.q3",
+              "type": "mc",
+              "prompt": "Is this a fact or an opinion?",
+              "sentence": "Recess is the best part of the day.",
+              "options": [
+                "Fact",
+                "Opinion"
+              ],
+              "answer": 1,
+              "why": "'The best' shows what someone thinks.",
+              "reviewOf": "g3.u5.w3.d1"
+            },
+            {
+              "id": "g3.u8.w4.d3.q4",
+              "type": "order",
+              "prompt": "Put the paragraph in order.",
+              "items": [
+                "I think every family should have a game night.",
+                "Games help families spend time together.",
+                "Also, they teach kids to take turns.",
+                "That is why game night is a great idea!"
+              ],
+              "why": "Opinion, then reasons, then the closing.",
+              "reviewOf": "g3.u5.w4.d2"
+            },
+            {
+              "id": "g3.u8.w4.d3.q5",
+              "type": "mc",
+              "prompt": "Which beginning hooks the reader?",
+              "options": [
+                "Pop! My balloon burst in the middle of the party.",
+                "This story is about a party.",
+                "There was a party."
+              ],
+              "answer": 0,
+              "why": "A sound and a surprise grab the reader.",
+              "reviewOf": "g3.u7.w2.d2"
+            },
+            {
+              "id": "g3.u8.w4.d3.q6",
+              "type": "mc",
+              "prompt": "What does a concluding sentence do?",
+              "options": [
+                "It sums up the topic.",
+                "It starts a new topic."
+              ],
+              "answer": 0,
+              "why": "It wraps up the writing.",
+              "reviewOf": "g3.u6.w3.d3"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g3.u8.w4.write",
+        "title": "My Best Writing",
+        "standards": [
+          "W.3.4",
+          "W.3.5",
+          "L.3.2"
+        ],
+        "prompt": "Choose any kind of writing you like: an opinion, a report or a story. Write at least 6 sentences. Use everything you learned this year, then check your work with the editing checklist.",
+        "sample": "I believe everyone should learn to garden. Gardening teaches you patience because plants take time to grow. Another reason is that you can grow your own delicious food. For example, last summer I picked sweet, juicy tomatoes from our backyard. It also feels great to work outside in the sunshine. For all these reasons, I think every family should plant a garden!",
+        "plan": null,
+        "autoChecks": [
+          {
+            "label": "At least 6 sentences",
+            "kind": "minSentences",
+            "value": 6
+          },
+          {
+            "label": "At least 2 linking or order words",
+            "kind": "countWords",
+            "words": [
+              "because",
+              "also",
+              "another",
+              "for example",
+              "first",
+              "next",
+              "then",
+              "finally"
+            ],
+            "min": 2
+          }
+        ],
+        "selfChecks": [
+          "I chose one kind of writing and stuck with it.",
+          "I used a strong beginning, details and a good ending.",
+          "I checked capitals, commas, end marks and spelling."
+        ]
+      },
+      "review": {
+        "id": "g3.u8.w4.review",
+        "kind": "review",
+        "title": "Unit 8 Review",
+        "standards": [
+          "L.3.2e",
+          "L.3.2f"
+        ],
+        "rule": "This review mixes the spelling skills from Unit 8: endings like -ing, -ed, -ful and -less, changing y to i, silent e, vowel teams, -ck and -dge, and prefixes.",
+        "examples": [
+          {
+            "ok": true,
+            "text": "I was hopeful as I reread my neatly written story."
+          }
+        ],
+        "questions": [
+          {
+            "id": "g3.u8.w4.review.q1",
+            "type": "mc",
+            "prompt": "Add -ing to swim.",
+            "options": [
+              "swiming",
+              "swimming",
+              "swimeing"
+            ],
+            "answer": 1,
+            "why": "Double the m before -ing: swimming.",
+            "reviewOf": "g3.u8.w1.d1"
+          },
+          {
+            "id": "g3.u8.w4.review.q2",
+            "type": "mc",
+            "prompt": "Add -es to try.",
+            "options": [
+              "trys",
+              "tries",
+              "tryes"
+            ],
+            "answer": 1,
+            "why": "Change the y to i and add -es: tries.",
+            "reviewOf": "g3.u8.w1.d2"
+          },
+          {
+            "id": "g3.u8.w4.review.q3",
+            "type": "fix",
+            "prompt": "Fix the spelling.",
+            "sentence": "Thank you for being so thoughtfull.",
+            "answers": [
+              "Thank you for being so thoughtful."
+            ],
+            "why": "The suffix -ful has only one l.",
+            "reviewOf": "g3.u8.w1.d3"
+          },
+          {
+            "id": "g3.u8.w4.review.q4",
+            "type": "mc",
+            "prompt": "Which word has a silent e?",
+            "options": [
+              "note",
+              "not",
+              "nut"
+            ],
+            "answer": 0,
+            "why": "The silent e makes the o say its name: note.",
+            "reviewOf": "g3.u8.w2.d1"
+          },
+          {
+            "id": "g3.u8.w4.review.q5",
+            "type": "mc",
+            "prompt": "Which word is spelled correctly?",
+            "options": [
+              "truck",
+              "truk",
+              "trucke"
+            ],
+            "answer": 0,
+            "why": "Truck has a short u, so it ends in -ck.",
+            "reviewOf": "g3.u8.w2.d2"
+          },
+          {
+            "id": "g3.u8.w4.review.q6",
+            "type": "mc",
+            "prompt": "What does 'reread' mean?",
+            "options": [
+              "read again",
+              "not read",
+              "read before"
+            ],
+            "answer": 0,
+            "why": "re- means again.",
+            "reviewOf": "g3.u8.w2.d3"
+          }
+        ]
+      }
+    }
+  ]
+}
