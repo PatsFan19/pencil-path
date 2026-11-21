@@ -1,0 +1,1487 @@
+{
+  "schemaVersion": 1,
+  "grade": 3,
+  "unit": 3,
+  "id": "g3.u3",
+  "title": "Verbs and Time",
+  "weeks": [
+    {
+      "id": "g3.u3.w1",
+      "number": 9,
+      "theme": "Verbs and Adverbs",
+      "lessons": [
+        {
+          "id": "g3.u3.w1.d1",
+          "kind": "practice",
+          "title": "Action and Being Verbs",
+          "standards": [
+            "L.3.1a"
+          ],
+          "rule": "An action verb tells what someone does: run, jump, read. A being verb tells what someone or something is: am, is, are, was, were.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Ana runs fast. (runs is an action verb)"
+            },
+            {
+              "ok": true,
+              "text": "Ana is fast. (is is a being verb)"
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u3.w1.d1.q1",
+              "type": "tap",
+              "prompt": "Tap the action verb.",
+              "sentence": "The frog hopped onto a lily pad.",
+              "answer": [
+                2
+              ],
+              "why": "'hopped' is what the frog did."
+            },
+            {
+              "id": "g3.u3.w1.d1.q2",
+              "type": "tap",
+              "prompt": "Tap the being verb.",
+              "sentence": "My little brother is very silly.",
+              "answer": [
+                3
+              ],
+              "why": "'is' tells what he is, not something he does."
+            },
+            {
+              "id": "g3.u3.w1.d1.q3",
+              "type": "mc",
+              "prompt": "Which word is a being verb?",
+              "options": [
+                "swim",
+                "were",
+                "laugh",
+                "throw"
+              ],
+              "answer": 1,
+              "why": "'were' tells what someone was. The others are actions."
+            },
+            {
+              "id": "g3.u3.w1.d1.q4",
+              "type": "mc",
+              "prompt": "What kind of verb is 'are'?",
+              "sentence": "The kids are ready.",
+              "options": [
+                "An action verb",
+                "A being verb"
+              ],
+              "answer": 1,
+              "why": "'are' doesn't show an action. It tells what the kids are."
+            },
+            {
+              "id": "g3.u3.w1.d1.q5",
+              "type": "tap",
+              "prompt": "Tap the 2 action verbs.",
+              "sentence": "Noah kicked the ball and ran home.",
+              "answer": [
+                1,
+                5
+              ],
+              "why": "'kicked' and 'ran' are both things Noah did."
+            },
+            {
+              "id": "g3.u3.w1.d1.q6",
+              "type": "mc",
+              "prompt": "Which pronoun can take the place of 'Grandma'?",
+              "options": [
+                "he",
+                "she",
+                "they"
+              ],
+              "answer": 1,
+              "why": "Grandma is one woman, so use 'she'.",
+              "reviewOf": "g3.u2.w3.d3"
+            }
+          ]
+        },
+        {
+          "id": "g3.u3.w1.d2",
+          "kind": "practice",
+          "title": "Adverbs That Tell How",
+          "standards": [
+            "L.3.1a"
+          ],
+          "rule": "An adverb tells more about a verb. Many adverbs tell HOW something happens, and they often end in -ly: quietly, quickly, carefully.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The cat walked quietly. (quietly tells how it walked)"
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u3.w1.d2.q1",
+              "type": "tap",
+              "prompt": "Tap the adverb that tells how.",
+              "sentence": "The turtle moved slowly across the road.",
+              "answer": [
+                3
+              ],
+              "why": "'slowly' tells how the turtle moved."
+            },
+            {
+              "id": "g3.u3.w1.d2.q2",
+              "type": "mc",
+              "prompt": "Which word tells HOW she sang?",
+              "sentence": "She sang loudly at the show.",
+              "options": [
+                "She",
+                "sang",
+                "loudly",
+                "show"
+              ],
+              "answer": 2,
+              "why": "'loudly' tells how she sang. It ends in -ly."
+            },
+            {
+              "id": "g3.u3.w1.d2.q3",
+              "type": "choose",
+              "prompt": "Pick the adverb for the blank.",
+              "sentence": "Please carry the eggs ___.",
+              "blanks": [
+                {
+                  "options": [
+                    "careful",
+                    "carefully"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "'carefully' tells how to carry the eggs. It ends in -ly."
+            },
+            {
+              "id": "g3.u3.w1.d2.q4",
+              "type": "mc",
+              "prompt": "Which word is an adverb?",
+              "options": [
+                "gently",
+                "gentle",
+                "garden",
+                "giggle"
+              ],
+              "answer": 0,
+              "why": "'gently' tells how something is done."
+            },
+            {
+              "id": "g3.u3.w1.d2.q5",
+              "type": "fix",
+              "prompt": "Fix the sentence. Use an adverb that ends in -ly.",
+              "sentence": "The puppy ate quick.",
+              "answers": [
+                "The puppy ate quickly."
+              ],
+              "why": "'quickly' tells how the puppy ate."
+            },
+            {
+              "id": "g3.u3.w1.d2.q6",
+              "type": "mc",
+              "prompt": "Which word is an adjective?",
+              "sentence": "The happy dog barked loudly.",
+              "options": [
+                "happy",
+                "barked",
+                "loudly"
+              ],
+              "answer": 0,
+              "why": "'happy' describes the dog. 'loudly' is an adverb that tells how it barked.",
+              "reviewOf": "g3.u1.w2.d2"
+            }
+          ]
+        },
+        {
+          "id": "g3.u3.w1.d3",
+          "kind": "practice",
+          "title": "Adverbs That Tell When and Where",
+          "standards": [
+            "L.3.1a"
+          ],
+          "rule": "Some adverbs tell WHEN something happens: today, soon, later, yesterday. Some tell WHERE: here, outside, inside, away.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "We will play outside later."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u3.w1.d3.q1",
+              "type": "tap",
+              "prompt": "Tap the adverb that tells when.",
+              "sentence": "We will go to the zoo tomorrow.",
+              "answer": [
+                6
+              ],
+              "why": "'tomorrow' tells when we will go."
+            },
+            {
+              "id": "g3.u3.w1.d3.q2",
+              "type": "tap",
+              "prompt": "Tap the adverb that tells where.",
+              "sentence": "The kittens played outside.",
+              "answer": [
+                3
+              ],
+              "why": "'outside' tells where the kittens played."
+            },
+            {
+              "id": "g3.u3.w1.d3.q3",
+              "type": "mc",
+              "prompt": "What does the adverb 'soon' tell?",
+              "options": [
+                "How",
+                "When",
+                "Where"
+              ],
+              "answer": 1,
+              "why": "'soon' tells when something will happen."
+            },
+            {
+              "id": "g3.u3.w1.d3.q4",
+              "type": "mc",
+              "prompt": "Which adverb tells where?",
+              "options": [
+                "yesterday",
+                "here",
+                "quickly",
+                "now"
+              ],
+              "answer": 1,
+              "why": "'here' tells where. 'yesterday' and 'now' tell when, and 'quickly' tells how."
+            },
+            {
+              "id": "g3.u3.w1.d3.q5",
+              "type": "tap",
+              "prompt": "Tap the 2 adverbs.",
+              "sentence": "Later, Kenji ran upstairs.",
+              "answer": [
+                0,
+                3
+              ],
+              "why": "'Later' tells when and 'upstairs' tells where."
+            },
+            {
+              "id": "g3.u3.w1.d3.q6",
+              "type": "fix",
+              "prompt": "Add a capital and an end mark.",
+              "sentence": "when will we go inside",
+              "answers": [
+                "When will we go inside?"
+              ],
+              "why": "It asks a question, so it ends with a question mark. And it starts with a capital.",
+              "reviewOf": "g3.u1.w1.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g3.u3.w1.write",
+        "title": "Watch Me Move",
+        "standards": [
+          "W.3.3",
+          "L.3.1a"
+        ],
+        "prompt": "Write about a game or sport you like to play. Write at least 4 sentences. Use action verbs and at least 2 adverbs that tell how you move, like quickly or quietly.",
+        "sample": "I love to play tag at recess. I run quickly across the field. I hide quietly behind the slide. Then I jump out and tag my friend!",
+        "plan": null,
+        "autoChecks": [
+          {
+            "label": "At least 4 sentences",
+            "kind": "minSentences",
+            "value": 4
+          },
+          {
+            "label": "An adverb that ends in -ly",
+            "kind": "regex",
+            "pattern": "\\b[A-Za-z]{3,}ly\\b"
+          }
+        ],
+        "selfChecks": [
+          "I used strong action verbs.",
+          "I used adverbs to tell how, when or where.",
+          "Every sentence starts with a capital and has an end mark."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g3.u3.w2",
+      "number": 10,
+      "theme": "Regular Past Tense",
+      "lessons": [
+        {
+          "id": "g3.u3.w2.d1",
+          "kind": "practice",
+          "title": "Adding -ed",
+          "standards": [
+            "L.3.1d"
+          ],
+          "rule": "Past tense verbs tell about something that already happened. Most verbs just add -ed: walk becomes walked, play becomes played.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Yesterday we played soccer."
+            },
+            {
+              "ok": false,
+              "text": "Yesterday we play soccer."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u3.w2.d1.q1",
+              "type": "mc",
+              "prompt": "Which verb tells about the past?",
+              "options": [
+                "jumps",
+                "jumped",
+                "jumping"
+              ],
+              "answer": 1,
+              "why": "'jumped' ends in -ed, so it already happened."
+            },
+            {
+              "id": "g3.u3.w2.d1.q2",
+              "type": "fix",
+              "prompt": "Change the verb to past tense.",
+              "sentence": "Last night I watch a movie.",
+              "answers": [
+                "Last night I watched a movie."
+              ],
+              "why": "'Last night' is in the past, so add -ed: watched."
+            },
+            {
+              "id": "g3.u3.w2.d1.q3",
+              "type": "choose",
+              "prompt": "Pick the past tense verb.",
+              "sentence": "Yesterday Mei ___ her grandma.",
+              "blanks": [
+                {
+                  "options": [
+                    "visits",
+                    "visited"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "'Yesterday' tells us it already happened, so use visited."
+            },
+            {
+              "id": "g3.u3.w2.d1.q4",
+              "type": "tap",
+              "prompt": "Tap the 2 past tense verbs.",
+              "sentence": "We planted seeds and watered them.",
+              "answer": [
+                1,
+                4
+              ],
+              "why": "'planted' and 'watered' both end in -ed."
+            },
+            {
+              "id": "g3.u3.w2.d1.q5",
+              "type": "mc",
+              "prompt": "Which sentence tells about the past?",
+              "options": [
+                "I walk to school.",
+                "I walked to school.",
+                "I will walk to school."
+              ],
+              "answer": 1,
+              "why": "'walked' ends in -ed, so it already happened."
+            },
+            {
+              "id": "g3.u3.w2.d1.q6",
+              "type": "mc",
+              "prompt": "What is the plural of glass?",
+              "options": [
+                "glasss",
+                "glasses",
+                "glassies"
+              ],
+              "answer": 1,
+              "why": "Glass ends in s, so add -es: glasses.",
+              "reviewOf": "g3.u2.w1.d1"
+            }
+          ]
+        },
+        {
+          "id": "g3.u3.w2.d2",
+          "kind": "practice",
+          "title": "Doubling and Dropping",
+          "standards": [
+            "L.3.1d",
+            "L.3.2e"
+          ],
+          "rule": "If a short verb ends in one vowel and one consonant, double the last letter before adding -ed: stop becomes stopped. If a verb ends in e, just add -d: smile becomes smiled.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The bus stopped and the driver smiled."
+            },
+            {
+              "ok": false,
+              "text": "The bus stoped and the driver smileed."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u3.w2.d2.q1",
+              "type": "mc",
+              "prompt": "What is the past tense of hop?",
+              "options": [
+                "hoped",
+                "hopped",
+                "hopt"
+              ],
+              "answer": 1,
+              "why": "Hop ends in one vowel and one consonant, so double the p: hopped. (Hoped is a different word!)"
+            },
+            {
+              "id": "g3.u3.w2.d2.q2",
+              "type": "mc",
+              "prompt": "What is the past tense of bake?",
+              "options": [
+                "bakeed",
+                "baked",
+                "bakked"
+              ],
+              "answer": 1,
+              "why": "Bake ends in e, so just add -d: baked."
+            },
+            {
+              "id": "g3.u3.w2.d2.q3",
+              "type": "fix",
+              "prompt": "Fix the past tense verb.",
+              "sentence": "The dog grabed the ball.",
+              "answers": [
+                "The dog grabbed the ball."
+              ],
+              "why": "Grab ends in one vowel and one consonant, so double the b: grabbed."
+            },
+            {
+              "id": "g3.u3.w2.d2.q4",
+              "type": "choose",
+              "prompt": "Pick the right spelling for each blank.",
+              "sentence": "We ___ the old toys and ___ at the photos.",
+              "blanks": [
+                {
+                  "options": [
+                    "saveed",
+                    "saved"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "options": [
+                    "smiled",
+                    "smilled"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Save and smile end in e, so just add -d."
+            },
+            {
+              "id": "g3.u3.w2.d2.q5",
+              "type": "mc",
+              "prompt": "Which verb doubles its last letter before -ed?",
+              "options": [
+                "jump",
+                "clap",
+                "rain",
+                "help"
+              ],
+              "answer": 1,
+              "why": "Clap ends in one vowel and one consonant: clapped."
+            },
+            {
+              "id": "g3.u3.w2.d2.q6",
+              "type": "choose",
+              "prompt": "Pick the right plural for the blank.",
+              "sentence": "The ___ splashed in the puddles.",
+              "blanks": [
+                {
+                  "options": [
+                    "childs",
+                    "children"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "Child changes to children.",
+              "reviewOf": "g3.u2.w2.d1"
+            }
+          ]
+        },
+        {
+          "id": "g3.u3.w2.d3",
+          "kind": "practice",
+          "title": "Changing y to i",
+          "standards": [
+            "L.3.1d",
+            "L.3.2e"
+          ],
+          "rule": "If a verb ends in a consonant and y, change the y to i and add -ed: cry becomes cried. If a vowel comes before the y, just add -ed: play becomes played.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The baby cried, then played."
+            },
+            {
+              "ok": false,
+              "text": "The baby cryed, then plaied."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u3.w2.d3.q1",
+              "type": "mc",
+              "prompt": "What is the past tense of carry?",
+              "options": [
+                "carryed",
+                "carried",
+                "carryd"
+              ],
+              "answer": 1,
+              "why": "A consonant (r) comes before the y. Change the y to i and add -ed: carried."
+            },
+            {
+              "id": "g3.u3.w2.d3.q2",
+              "type": "mc",
+              "prompt": "What is the past tense of stay?",
+              "options": [
+                "stayed",
+                "staied",
+                "stade"
+              ],
+              "answer": 0,
+              "why": "A vowel (a) comes before the y, so just add -ed: stayed."
+            },
+            {
+              "id": "g3.u3.w2.d3.q3",
+              "type": "fix",
+              "prompt": "Fix the past tense verb.",
+              "sentence": "Omar tryed his best.",
+              "answers": [
+                "Omar tried his best."
+              ],
+              "why": "Change the y to i and add -ed: tried."
+            },
+            {
+              "id": "g3.u3.w2.d3.q4",
+              "type": "choose",
+              "prompt": "Pick the right spelling for each blank.",
+              "sentence": "She ___ the dishes and ___ with her cat.",
+              "blanks": [
+                {
+                  "options": [
+                    "dried",
+                    "dryed"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "options": [
+                    "plaied",
+                    "played"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "Dry changes the y to i: dried. Play has a vowel before the y, so it's played."
+            },
+            {
+              "id": "g3.u3.w2.d3.q5",
+              "type": "mc",
+              "prompt": "Which past tense verb is spelled correctly?",
+              "options": [
+                "hurryed",
+                "studied",
+                "enjoied"
+              ],
+              "answer": 1,
+              "why": "Study changes the y to i: studied. The others should be hurried and enjoyed."
+            },
+            {
+              "id": "g3.u3.w2.d3.q6",
+              "type": "fix",
+              "prompt": "Split the run-on into two sentences.",
+              "sentence": "We hurried home it was raining.",
+              "answers": [
+                "We hurried home. It was raining."
+              ],
+              "why": "Put a period after 'home', then a capital I.",
+              "reviewOf": "g3.u1.w3.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g3.u3.w2.write",
+        "title": "Yesterday at School",
+        "standards": [
+          "W.3.3",
+          "L.3.1d",
+          "L.3.2e"
+        ],
+        "prompt": "Write about what you did at school yesterday. Write at least 4 sentences and use at least 4 past tense verbs that end in -ed.",
+        "sample": "Yesterday our class visited the library. I picked a book about whales. We played kickball after lunch. Then my teacher showed us a science video.",
+        "plan": null,
+        "autoChecks": [
+          {
+            "label": "At least 4 sentences",
+            "kind": "minSentences",
+            "value": 4
+          },
+          {
+            "label": "A past tense verb that ends in -ed",
+            "kind": "regex",
+            "pattern": "\\b[A-Za-z]{2,}ed\\b"
+          }
+        ],
+        "selfChecks": [
+          "I used past tense verbs because it already happened.",
+          "I spelled verbs like stopped, smiled and cried the right way.",
+          "Every sentence starts with a capital and has an end mark."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g3.u3.w3",
+      "number": 11,
+      "theme": "Irregular Past Tense",
+      "lessons": [
+        {
+          "id": "g3.u3.w3.d1",
+          "kind": "practice",
+          "title": "go, see, eat",
+          "standards": [
+            "L.3.1d"
+          ],
+          "rule": "Irregular verbs don't add -ed in the past. They change: go becomes went, see becomes saw, eat becomes ate, run becomes ran.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "We went to the park and saw a hawk."
+            },
+            {
+              "ok": false,
+              "text": "We goed to the park and seed a hawk."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u3.w3.d1.q1",
+              "type": "mc",
+              "prompt": "What is the past tense of go?",
+              "options": [
+                "goed",
+                "went",
+                "gone"
+              ],
+              "answer": 1,
+              "why": "Go changes to went: Yesterday I went home."
+            },
+            {
+              "id": "g3.u3.w3.d1.q2",
+              "type": "mc",
+              "prompt": "What is the past tense of see?",
+              "options": [
+                "saw",
+                "seed",
+                "seen"
+              ],
+              "answer": 0,
+              "why": "See changes to saw: Yesterday I saw a bird."
+            },
+            {
+              "id": "g3.u3.w3.d1.q3",
+              "type": "fix",
+              "prompt": "Fix the verb.",
+              "sentence": "Last night we eated pasta.",
+              "answers": [
+                "Last night we ate pasta."
+              ],
+              "why": "Eat changes to ate."
+            },
+            {
+              "id": "g3.u3.w3.d1.q4",
+              "type": "choose",
+              "prompt": "Pick the past tense verb for each blank.",
+              "sentence": "Zara ___ fast and ___ the race.",
+              "blanks": [
+                {
+                  "options": [
+                    "runned",
+                    "ran"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "options": [
+                    "won",
+                    "winned"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Run changes to ran, and win changes to won."
+            },
+            {
+              "id": "g3.u3.w3.d1.q5",
+              "type": "tap",
+              "prompt": "Tap the 2 irregular past tense verbs.",
+              "sentence": "Dad made lunch and we sat outside.",
+              "answer": [
+                1,
+                5
+              ],
+              "why": "Make changes to made, and sit changes to sat."
+            },
+            {
+              "id": "g3.u3.w3.d1.q6",
+              "type": "fix",
+              "prompt": "Add an apostrophe to show who owns it.",
+              "sentence": "We ate at Lilys house.",
+              "answers": [
+                "We ate at Lily's house."
+              ],
+              "why": "The house belongs to Lily, so add 's: Lily's.",
+              "reviewOf": "g3.u2.w4.d1"
+            }
+          ]
+        },
+        {
+          "id": "g3.u3.w3.d2",
+          "kind": "practice",
+          "title": "bring, think, catch",
+          "standards": [
+            "L.3.1d"
+          ],
+          "rule": "Some irregular verbs change to end in -ought or -aught: bring becomes brought, think becomes thought, buy becomes bought, catch becomes caught, teach becomes taught.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Mom bought apples and brought them home."
+            },
+            {
+              "ok": false,
+              "text": "Mom buyed apples and bringed them home."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u3.w3.d2.q1",
+              "type": "mc",
+              "prompt": "What is the past tense of bring?",
+              "options": [
+                "bringed",
+                "brought",
+                "brang"
+              ],
+              "answer": 1,
+              "why": "Bring changes to brought."
+            },
+            {
+              "id": "g3.u3.w3.d2.q2",
+              "type": "mc",
+              "prompt": "What is the past tense of catch?",
+              "options": [
+                "catched",
+                "caught",
+                "cought"
+              ],
+              "answer": 1,
+              "why": "Catch changes to caught."
+            },
+            {
+              "id": "g3.u3.w3.d2.q3",
+              "type": "fix",
+              "prompt": "Fix the verb.",
+              "sentence": "I thinked about my answer.",
+              "answers": [
+                "I thought about my answer."
+              ],
+              "why": "Think changes to thought."
+            },
+            {
+              "id": "g3.u3.w3.d2.q4",
+              "type": "choose",
+              "prompt": "Pick the past tense verb for each blank.",
+              "sentence": "Ms. Lee ___ us a song, and we ___ it was fun.",
+              "blanks": [
+                {
+                  "options": [
+                    "taught",
+                    "teached"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "options": [
+                    "thinked",
+                    "thought"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "Teach changes to taught, and think changes to thought."
+            },
+            {
+              "id": "g3.u3.w3.d2.q5",
+              "type": "mc",
+              "prompt": "Which sentence is correct?",
+              "options": [
+                "Ravi buyed a new pencil.",
+                "Ravi bought a new pencil.",
+                "Ravi boughted a new pencil."
+              ],
+              "answer": 1,
+              "why": "Buy changes to bought. It never gets -ed."
+            },
+            {
+              "id": "g3.u3.w3.d2.q6",
+              "type": "tap",
+              "prompt": "Tap the adverb that tells how.",
+              "sentence": "Sam caught the ball easily.",
+              "answer": [
+                4
+              ],
+              "why": "'easily' tells how Sam caught the ball.",
+              "reviewOf": "g3.u3.w1.d2"
+            }
+          ]
+        },
+        {
+          "id": "g3.u3.w3.d3",
+          "kind": "practice",
+          "title": "Was or Were?",
+          "standards": [
+            "L.3.1d",
+            "L.3.1f"
+          ],
+          "rule": "Was and were are past tense being verbs. Use was for one person or thing: I was, she was, the dog was. Use were for more than one, and always with you: we were, they were, you were.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The dogs were tired, but the cat was awake."
+            },
+            {
+              "ok": false,
+              "text": "The dogs was tired."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u3.w3.d3.q1",
+              "type": "choose",
+              "prompt": "Pick was or were.",
+              "sentence": "The birds ___ singing.",
+              "blanks": [
+                {
+                  "options": [
+                    "was",
+                    "were"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "There is more than one bird, so use were."
+            },
+            {
+              "id": "g3.u3.w3.d3.q2",
+              "type": "choose",
+              "prompt": "Pick was or were.",
+              "sentence": "I ___ sleepy after the trip.",
+              "blanks": [
+                {
+                  "options": [
+                    "was",
+                    "were"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Use was with I."
+            },
+            {
+              "id": "g3.u3.w3.d3.q3",
+              "type": "mc",
+              "prompt": "Which sentence is correct?",
+              "options": [
+                "You was right.",
+                "You were right."
+              ],
+              "answer": 1,
+              "why": "Always use were with you."
+            },
+            {
+              "id": "g3.u3.w3.d3.q4",
+              "type": "fix",
+              "prompt": "Fix the verb.",
+              "sentence": "My cousins was at the beach.",
+              "answers": [
+                "My cousins were at the beach."
+              ],
+              "why": "'Cousins' is more than one, so use were."
+            },
+            {
+              "id": "g3.u3.w3.d3.q5",
+              "type": "choose",
+              "prompt": "Pick was or were for each blank.",
+              "sentence": "The game ___ long, but we ___ happy.",
+              "blanks": [
+                {
+                  "options": [
+                    "was",
+                    "were"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "options": [
+                    "was",
+                    "were"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "One game, so was. We is more than one, so were."
+            },
+            {
+              "id": "g3.u3.w3.d3.q6",
+              "type": "mc",
+              "prompt": "Which sentence is correct?",
+              "options": [
+                "Three deer were in the yard.",
+                "Three deers were in the yard."
+              ],
+              "answer": 0,
+              "why": "Deer stays the same for more than one.",
+              "reviewOf": "g3.u2.w2.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g3.u3.w3.write",
+        "title": "A Surprise I Had",
+        "standards": [
+          "W.3.3",
+          "L.3.1d"
+        ],
+        "prompt": "Write about a time something surprised you. Write at least 4 sentences. Use at least 3 irregular past tense verbs, like went, saw, ate, brought or was.",
+        "sample": "Last summer we went to my aunt's house. When we got there, I saw a tiny kitten on the porch. My aunt said it was mine to keep! I thought it was the best surprise ever.",
+        "plan": null,
+        "autoChecks": [
+          {
+            "label": "At least 4 sentences",
+            "kind": "minSentences",
+            "value": 4
+          },
+          {
+            "label": "At least 3 irregular past verbs (went, saw…)",
+            "kind": "countWords",
+            "words": [
+              "went",
+              "saw",
+              "ate",
+              "ran",
+              "made",
+              "sat",
+              "brought",
+              "thought",
+              "bought",
+              "caught",
+              "taught",
+              "was",
+              "were",
+              "got",
+              "had",
+              "said",
+              "came",
+              "took",
+              "gave",
+              "found",
+              "told",
+              "felt",
+              "knew",
+              "won",
+              "flew",
+              "drew",
+              "wrote",
+              "sang",
+              "swam"
+            ],
+            "min": 3
+          }
+        ],
+        "selfChecks": [
+          "I used irregular past verbs the right way (went, not goed).",
+          "I used was for one and were for more than one.",
+          "Every sentence starts with a capital and has an end mark."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g3.u3.w4",
+      "number": 12,
+      "theme": "Past, Present, Future",
+      "lessons": [
+        {
+          "id": "g3.u3.w4.d1",
+          "kind": "practice",
+          "title": "Present Tense",
+          "standards": [
+            "L.3.1e"
+          ],
+          "rule": "Present tense tells what is happening now or what happens often. With one person or thing, the verb usually ends in -s: she walks. With I, you, we or they, it doesn't: they walk.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Every day Lucy walks her dog."
+            },
+            {
+              "ok": false,
+              "text": "Every day Lucy walk her dog."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u3.w4.d1.q1",
+              "type": "mc",
+              "prompt": "Which verb is in the present tense?",
+              "options": [
+                "played",
+                "plays",
+                "will play"
+              ],
+              "answer": 1,
+              "why": "'plays' tells what happens now."
+            },
+            {
+              "id": "g3.u3.w4.d1.q2",
+              "type": "choose",
+              "prompt": "Pick the present tense verb.",
+              "sentence": "My dad ___ dinner every night.",
+              "blanks": [
+                {
+                  "options": [
+                    "cook",
+                    "cooks"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "'My dad' is one person, so the verb ends in -s: cooks."
+            },
+            {
+              "id": "g3.u3.w4.d1.q3",
+              "type": "choose",
+              "prompt": "Pick the present tense verb.",
+              "sentence": "We ___ to music in the car.",
+              "blanks": [
+                {
+                  "options": [
+                    "listen",
+                    "listens"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "With we, the verb doesn't end in -s: listen."
+            },
+            {
+              "id": "g3.u3.w4.d1.q4",
+              "type": "fix",
+              "prompt": "Change the verb so it tells what happens every day.",
+              "sentence": "Every morning my sister brushed her hair.",
+              "answers": [
+                "Every morning my sister brushes her hair."
+              ],
+              "why": "'Every morning' tells it happens often, so use the present tense: brushes."
+            },
+            {
+              "id": "g3.u3.w4.d1.q5",
+              "type": "tap",
+              "prompt": "Tap the present tense verb.",
+              "sentence": "Hana reads a book before bed.",
+              "answer": [
+                1
+              ],
+              "why": "'reads' tells what Hana does now."
+            },
+            {
+              "id": "g3.u3.w4.d1.q6",
+              "type": "mc",
+              "prompt": "What is missing from this sentence?",
+              "sentence": "Reads a book before bed.",
+              "options": [
+                "Who reads",
+                "What they did",
+                "Nothing is missing"
+              ],
+              "answer": 0,
+              "why": "We don't know who reads the book.",
+              "reviewOf": "g3.u1.w3.d1"
+            }
+          ]
+        },
+        {
+          "id": "g3.u3.w4.d2",
+          "kind": "practice",
+          "title": "Past Tense",
+          "standards": [
+            "L.3.1e",
+            "L.3.1d"
+          ],
+          "rule": "Past tense tells what already happened. Regular verbs add -ed, and irregular verbs change. Words like yesterday, last week and ago are clues.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Two days ago we baked bread."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u3.w4.d2.q1",
+              "type": "mc",
+              "prompt": "Which word is a clue that a sentence is about the past?",
+              "options": [
+                "tomorrow",
+                "yesterday",
+                "now"
+              ],
+              "answer": 1,
+              "why": "Yesterday already happened."
+            },
+            {
+              "id": "g3.u3.w4.d2.q2",
+              "type": "fix",
+              "prompt": "Change the verb to past tense.",
+              "sentence": "Last week Diego swims in the lake.",
+              "answers": [
+                "Last week Diego swam in the lake."
+              ],
+              "why": "'Last week' is the past. Swim changes to swam."
+            },
+            {
+              "id": "g3.u3.w4.d2.q3",
+              "type": "choose",
+              "prompt": "Pick the past tense verb for each blank.",
+              "sentence": "Yesterday we ___ a fort and ___ inside it.",
+              "blanks": [
+                {
+                  "options": [
+                    "build",
+                    "built"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "options": [
+                    "ate",
+                    "eat"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Build changes to built, and eat changes to ate."
+            },
+            {
+              "id": "g3.u3.w4.d2.q4",
+              "type": "mc",
+              "prompt": "Which sentence tells about the past?",
+              "options": [
+                "Mia rides her bike.",
+                "Mia rode her bike.",
+                "Mia will ride her bike."
+              ],
+              "answer": 1,
+              "why": "Ride changes to rode in the past."
+            },
+            {
+              "id": "g3.u3.w4.d2.q5",
+              "type": "tap",
+              "prompt": "Tap the 2 past tense verbs.",
+              "sentence": "The wind blew and the leaves fell.",
+              "answer": [
+                2,
+                6
+              ],
+              "why": "Blow changes to blew, and fall changes to fell."
+            },
+            {
+              "id": "g3.u3.w4.d2.q6",
+              "type": "fix",
+              "prompt": "Fix the plural noun.",
+              "sentence": "The leafs fell from the tree.",
+              "answers": [
+                "The leaves fell from the tree."
+              ],
+              "why": "Change the f to v and add -es: leaves.",
+              "reviewOf": "g3.u2.w1.d3"
+            }
+          ]
+        },
+        {
+          "id": "g3.u3.w4.d3",
+          "kind": "practice",
+          "title": "Future Tense with will",
+          "standards": [
+            "L.3.1e"
+          ],
+          "rule": "Future tense tells what is going to happen. Put will before the verb: I will read. The verb after will never gets -s or -ed.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Tomorrow we will visit the museum."
+            },
+            {
+              "ok": false,
+              "text": "Tomorrow we will visited the museum."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u3.w4.d3.q1",
+              "type": "mc",
+              "prompt": "Which sentence tells about the future?",
+              "options": [
+                "I helped Dad.",
+                "I help Dad.",
+                "I will help Dad."
+              ],
+              "answer": 2,
+              "why": "'will help' tells what is going to happen."
+            },
+            {
+              "id": "g3.u3.w4.d3.q2",
+              "type": "fix",
+              "prompt": "Fix the verb after will.",
+              "sentence": "Next week Kai will plays in the band.",
+              "answers": [
+                "Next week Kai will play in the band."
+              ],
+              "why": "The verb after will never gets -s: will play."
+            },
+            {
+              "id": "g3.u3.w4.d3.q3",
+              "type": "choose",
+              "prompt": "Pick the word that makes it future tense.",
+              "sentence": "Tomorrow it ___ snow.",
+              "blanks": [
+                {
+                  "options": [
+                    "will",
+                    "did"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'will' tells about the future."
+            },
+            {
+              "id": "g3.u3.w4.d3.q4",
+              "type": "mc",
+              "prompt": "Which words are a clue that a sentence is about the future?",
+              "options": [
+                "yesterday",
+                "next year",
+                "last night"
+              ],
+              "answer": 1,
+              "why": "Next year hasn't happened yet."
+            },
+            {
+              "id": "g3.u3.w4.d3.q5",
+              "type": "order",
+              "prompt": "Put the sentences in time order: past, present, then future.",
+              "items": [
+                "Yesterday I planted a seed.",
+                "Today I water the seed.",
+                "Tomorrow the seed will sprout."
+              ],
+              "why": "Yesterday is the past, today is the present, and tomorrow is the future."
+            },
+            {
+              "id": "g3.u3.w4.d3.q6",
+              "type": "mc",
+              "prompt": "Which word tells the LAST step?",
+              "options": [
+                "First",
+                "Then",
+                "Finally"
+              ],
+              "answer": 2,
+              "why": "'Finally' means the very last thing.",
+              "reviewOf": "g3.u1.w4.d3"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g3.u3.w4.write",
+        "title": "Then, Now and Later",
+        "standards": [
+          "W.3.3",
+          "L.3.1e"
+        ],
+        "prompt": "Write about yourself at three times. Write about when you were little, about now, and about when you are older. Write at least 4 sentences in all.",
+        "sample": "When I was little, I played with blocks all day. Now I read chapter books and ride my bike. Next year I will be in fourth grade. Someday I will become a vet!",
+        "plan": null,
+        "autoChecks": [
+          {
+            "label": "At least 4 sentences",
+            "kind": "minSentences",
+            "value": 4
+          },
+          {
+            "label": "A past tense word (was, played…)",
+            "kind": "countWords",
+            "words": [
+              "was",
+              "were",
+              "played",
+              "had",
+              "did",
+              "went",
+              "liked",
+              "loved",
+              "lived"
+            ],
+            "min": 1
+          },
+          {
+            "label": "Future tense with will",
+            "kind": "countWords",
+            "words": [
+              "will"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "I wrote about the past with past tense verbs.",
+          "I wrote about now with present tense verbs.",
+          "I wrote about the future with will."
+        ]
+      },
+      "review": {
+        "id": "g3.u3.w4.review",
+        "kind": "review",
+        "title": "Unit 3 Review",
+        "standards": [
+          "L.3.1a",
+          "L.3.1d",
+          "L.3.1e"
+        ],
+        "rule": "This review mixes all of Unit 3: action and being verbs, adverbs, past tense, irregular verbs, was and were, and the present, past and future.",
+        "examples": [
+          {
+            "ok": true,
+            "text": "Yesterday I ran quickly. Today I run. Tomorrow I will run again."
+          }
+        ],
+        "questions": [
+          {
+            "id": "g3.u3.w4.review.q1",
+            "type": "tap",
+            "prompt": "Tap the adverb.",
+            "sentence": "The owl hooted softly.",
+            "answer": [
+              3
+            ],
+            "why": "'softly' tells how the owl hooted.",
+            "reviewOf": "g3.u3.w1.d2"
+          },
+          {
+            "id": "g3.u3.w4.review.q2",
+            "type": "fix",
+            "prompt": "Fix the past tense verb.",
+            "sentence": "The frog hoped onto the rock.",
+            "answers": [
+              "The frog hopped onto the rock."
+            ],
+            "why": "Hop doubles the p: hopped. 'Hoped' means wished!",
+            "reviewOf": "g3.u3.w2.d2"
+          },
+          {
+            "id": "g3.u3.w4.review.q3",
+            "type": "mc",
+            "prompt": "What is the past tense of cry?",
+            "options": [
+              "cryed",
+              "cried",
+              "crid"
+            ],
+            "answer": 1,
+            "why": "Change the y to i and add -ed: cried.",
+            "reviewOf": "g3.u3.w2.d3"
+          },
+          {
+            "id": "g3.u3.w4.review.q4",
+            "type": "choose",
+            "prompt": "Pick the past tense verb for each blank.",
+            "sentence": "We ___ to the fair and ___ a cow.",
+            "blanks": [
+              {
+                "options": [
+                  "goed",
+                  "went"
+                ],
+                "answer": 1
+              },
+              {
+                "options": [
+                  "saw",
+                  "seen"
+                ],
+                "answer": 0
+              }
+            ],
+            "why": "Go changes to went, and see changes to saw.",
+            "reviewOf": "g3.u3.w3.d1"
+          },
+          {
+            "id": "g3.u3.w4.review.q5",
+            "type": "choose",
+            "prompt": "Pick was or were.",
+            "sentence": "The puppies ___ muddy.",
+            "blanks": [
+              {
+                "options": [
+                  "was",
+                  "were"
+                ],
+                "answer": 1
+              }
+            ],
+            "why": "More than one puppy, so use were.",
+            "reviewOf": "g3.u3.w3.d3"
+          },
+          {
+            "id": "g3.u3.w4.review.q6",
+            "type": "mc",
+            "prompt": "Which sentence tells about the future?",
+            "options": [
+              "We will paint the fence.",
+              "We painted the fence.",
+              "We paint the fence."
+            ],
+            "answer": 0,
+            "why": "'will paint' hasn't happened yet.",
+            "reviewOf": "g3.u3.w4.d3"
+          }
+        ]
+      }
+    }
+  ]
+}
