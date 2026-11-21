@@ -1,0 +1,1524 @@
+{
+  "schemaVersion": 1,
+  "grade": 3,
+  "unit": 4,
+  "id": "g3.u4",
+  "title": "Agreement and Comparing",
+  "weeks": [
+    {
+      "id": "g3.u4.w1",
+      "number": 13,
+      "theme": "Subject-Verb Agreement",
+      "lessons": [
+        {
+          "id": "g3.u4.w1.d1",
+          "kind": "practice",
+          "title": "One or More?",
+          "standards": [
+            "L.3.1f"
+          ],
+          "rule": "The subject and the verb must match. If the subject is one, a present tense verb usually ends in -s: The dog runs. If the subject is more than one, it doesn't: The dogs run.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The bird sings. The birds sing."
+            },
+            {
+              "ok": false,
+              "text": "The birds sings."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u4.w1.d1.q1",
+              "type": "choose",
+              "prompt": "Pick the verb that matches.",
+              "sentence": "The bell ___ at noon.",
+              "blanks": [
+                {
+                  "options": [
+                    "ring",
+                    "rings"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "One bell, so the verb ends in -s: rings."
+            },
+            {
+              "id": "g3.u4.w1.d1.q2",
+              "type": "choose",
+              "prompt": "Pick the verb that matches.",
+              "sentence": "My friends ___ to school.",
+              "blanks": [
+                {
+                  "options": [
+                    "walks",
+                    "walk"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "'Friends' is more than one, so no -s: walk."
+            },
+            {
+              "id": "g3.u4.w1.d1.q3",
+              "type": "mc",
+              "prompt": "Which sentence is correct?",
+              "options": [
+                "The kittens plays.",
+                "The kittens play.",
+                "The kitten play."
+              ],
+              "answer": 1,
+              "why": "More than one kitten, so the verb has no -s: play."
+            },
+            {
+              "id": "g3.u4.w1.d1.q4",
+              "type": "fix",
+              "prompt": "Fix the verb.",
+              "sentence": "The baby sleep in the crib.",
+              "answers": [
+                "The baby sleeps in the crib."
+              ],
+              "why": "One baby, so the verb ends in -s: sleeps."
+            },
+            {
+              "id": "g3.u4.w1.d1.q5",
+              "type": "tap",
+              "prompt": "Tap the verb that does NOT match its subject.",
+              "sentence": "The cows eats grass all day.",
+              "answer": [
+                2
+              ],
+              "why": "'Cows' is more than one, so it should be 'eat'."
+            },
+            {
+              "id": "g3.u4.w1.d1.q6",
+              "type": "fix",
+              "prompt": "Change the verb to past tense.",
+              "sentence": "Yesterday the cows walk to the barn.",
+              "answers": [
+                "Yesterday the cows walked to the barn."
+              ],
+              "why": "'Yesterday' is the past, so add -ed: walked.",
+              "reviewOf": "g3.u3.w2.d1"
+            }
+          ]
+        },
+        {
+          "id": "g3.u4.w1.d2",
+          "kind": "practice",
+          "title": "is/are, was/were, has/have",
+          "standards": [
+            "L.3.1f"
+          ],
+          "rule": "Use is, was and has with one: the cat is, the cat was, the cat has. Use are, were and have with more than one: the cats are, the cats were, the cats have. With I, use am and have.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Leo has a kite, and his sisters have bikes."
+            },
+            {
+              "ok": false,
+              "text": "Leo have a kite."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u4.w1.d2.q1",
+              "type": "choose",
+              "prompt": "Pick is or are.",
+              "sentence": "The cookies ___ ready.",
+              "blanks": [
+                {
+                  "options": [
+                    "is",
+                    "are"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "More than one cookie, so use are."
+            },
+            {
+              "id": "g3.u4.w1.d2.q2",
+              "type": "choose",
+              "prompt": "Pick has or have.",
+              "sentence": "Amara ___ a new puppy.",
+              "blanks": [
+                {
+                  "options": [
+                    "has",
+                    "have"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Amara is one person, so use has."
+            },
+            {
+              "id": "g3.u4.w1.d2.q3",
+              "type": "choose",
+              "prompt": "Pick was or were for each blank.",
+              "sentence": "Ben ___ late, but his friends ___ early.",
+              "blanks": [
+                {
+                  "options": [
+                    "was",
+                    "were"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "options": [
+                    "was",
+                    "were"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "Ben is one, so was. Friends is more than one, so were."
+            },
+            {
+              "id": "g3.u4.w1.d2.q4",
+              "type": "fix",
+              "prompt": "Fix the verb.",
+              "sentence": "The flowers is pretty.",
+              "answers": [
+                "The flowers are pretty."
+              ],
+              "why": "More than one flower, so use are."
+            },
+            {
+              "id": "g3.u4.w1.d2.q5",
+              "type": "mc",
+              "prompt": "Which sentence is correct?",
+              "options": [
+                "I has a red pen.",
+                "I have a red pen.",
+                "I haves a red pen."
+              ],
+              "answer": 1,
+              "why": "Always use have with I."
+            },
+            {
+              "id": "g3.u4.w1.d2.q6",
+              "type": "mc",
+              "prompt": "The toys belong to many kids. Which is correct?",
+              "options": [
+                "the kid's toys",
+                "the kids' toys",
+                "the kids toys"
+              ],
+              "answer": 1,
+              "why": "'Kids' ends in s, so the apostrophe goes after the s.",
+              "reviewOf": "g3.u2.w4.d2"
+            }
+          ]
+        },
+        {
+          "id": "g3.u4.w1.d3",
+          "kind": "practice",
+          "title": "Two Subjects with and",
+          "standards": [
+            "L.3.1f"
+          ],
+          "rule": "When two subjects are joined with and, together they are more than one. Use the verb for more than one: Mia and Leo are friends. Mia and Leo play tag.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Dad and I bake cookies."
+            },
+            {
+              "ok": false,
+              "text": "Dad and I bakes cookies."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u4.w1.d3.q1",
+              "type": "choose",
+              "prompt": "Pick the verb that matches.",
+              "sentence": "Tom and Lin ___ to the store.",
+              "blanks": [
+                {
+                  "options": [
+                    "walk",
+                    "walks"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Tom and Lin are two people, so no -s: walk."
+            },
+            {
+              "id": "g3.u4.w1.d3.q2",
+              "type": "choose",
+              "prompt": "Pick is or are.",
+              "sentence": "The dog and the cat ___ asleep.",
+              "blanks": [
+                {
+                  "options": [
+                    "is",
+                    "are"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "The dog and the cat make two, so use are."
+            },
+            {
+              "id": "g3.u4.w1.d3.q3",
+              "type": "fix",
+              "prompt": "Fix the verb.",
+              "sentence": "My mom and my aunt sings in a choir.",
+              "answers": [
+                "My mom and my aunt sing in a choir."
+              ],
+              "why": "Two people, so the verb has no -s: sing."
+            },
+            {
+              "id": "g3.u4.w1.d3.q4",
+              "type": "mc",
+              "prompt": "Which sentence is correct?",
+              "options": [
+                "Pizza and salad is on the menu.",
+                "Pizza and salad are on the menu."
+              ],
+              "answer": 1,
+              "why": "Pizza and salad are two things, so use are."
+            },
+            {
+              "id": "g3.u4.w1.d3.q5",
+              "type": "choose",
+              "prompt": "Pick the verb for each blank.",
+              "sentence": "My brother ___ fast, but my brother and sister ___ faster.",
+              "blanks": [
+                {
+                  "options": [
+                    "run",
+                    "runs"
+                  ],
+                  "answer": 1
+                },
+                {
+                  "options": [
+                    "run",
+                    "runs"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "One brother runs. Two people (brother and sister) run."
+            },
+            {
+              "id": "g3.u4.w1.d3.q6",
+              "type": "combine",
+              "prompt": "Join the two sentences with 'and'.",
+              "sentences": [
+                "Priya likes art.",
+                "Priya likes music."
+              ],
+              "hint": "Use and.",
+              "answers": [
+                "Priya likes art and music."
+              ],
+              "why": "Both sentences tell what Priya likes, so join them with 'and'.",
+              "reviewOf": "g3.u1.w3.d3"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g3.u4.w1.write",
+        "title": "My Busy Family",
+        "standards": [
+          "W.3.2",
+          "L.3.1f"
+        ],
+        "prompt": "Write about what the people in your family do on a busy day. Write at least 4 sentences in the present tense, and make sure each verb matches its subject.",
+        "sample": "My family is very busy on Saturdays. Mom walks the dog in the morning. My brothers play soccer at the park. Dad and I make pancakes for everyone!",
+        "plan": null,
+        "autoChecks": [
+          {
+            "label": "At least 4 sentences",
+            "kind": "minSentences",
+            "value": 4
+          },
+          {
+            "label": "A verb like is, are, has or have",
+            "kind": "countWords",
+            "words": [
+              "is",
+              "are",
+              "has",
+              "have"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "Each verb matches its subject (one or more than one).",
+          "I used the verb for more than one when two subjects are joined by and.",
+          "Every sentence starts with a capital and has an end mark."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g3.u4.w2",
+      "number": 14,
+      "theme": "Pronoun Agreement",
+      "lessons": [
+        {
+          "id": "g3.u4.w2.d1",
+          "kind": "practice",
+          "title": "Pronouns That Match",
+          "standards": [
+            "L.3.1f",
+            "L.3.1a"
+          ],
+          "rule": "A pronoun must match the noun it takes the place of. Use he for a boy or man, she for a girl or woman, it for a thing, and they for more than one.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The girls lost their ball, so they looked for it."
+            },
+            {
+              "ok": false,
+              "text": "The girls lost their ball, so she looked for it."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u4.w2.d1.q1",
+              "type": "choose",
+              "prompt": "Pick the pronoun that matches.",
+              "sentence": "My sisters said ___ were hungry.",
+              "blanks": [
+                {
+                  "options": [
+                    "she",
+                    "they"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "'Sisters' is more than one, so use they."
+            },
+            {
+              "id": "g3.u4.w2.d1.q2",
+              "type": "choose",
+              "prompt": "Pick the pronoun that matches.",
+              "sentence": "The bike had a flat tire, so Dad fixed ___.",
+              "blanks": [
+                {
+                  "options": [
+                    "it",
+                    "them"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "One bike is a thing, so use it."
+            },
+            {
+              "id": "g3.u4.w2.d1.q3",
+              "type": "mc",
+              "prompt": "Which pronoun can take the place of 'the teacher and I'?",
+              "options": [
+                "we",
+                "they",
+                "he"
+              ],
+              "answer": 0,
+              "why": "'The teacher and I' includes me, so use we."
+            },
+            {
+              "id": "g3.u4.w2.d1.q4",
+              "type": "fix",
+              "prompt": "Fix the pronoun so it matches.",
+              "sentence": "The puppies wagged its tails.",
+              "answers": [
+                "The puppies wagged their tails."
+              ],
+              "why": "'Puppies' is more than one, so use their."
+            },
+            {
+              "id": "g3.u4.w2.d1.q5",
+              "type": "choose",
+              "prompt": "Pick the pronoun that matches.",
+              "sentence": "Uncle Raj called, and ___ said hello.",
+              "blanks": [
+                {
+                  "options": [
+                    "he",
+                    "she",
+                    "it"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Uncle Raj is a man, so use he."
+            },
+            {
+              "id": "g3.u4.w2.d1.q6",
+              "type": "choose",
+              "prompt": "Pick was or were.",
+              "sentence": "We ___ at the park all day.",
+              "blanks": [
+                {
+                  "options": [
+                    "was",
+                    "were"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "Use were with we.",
+              "reviewOf": "g3.u3.w3.d3"
+            }
+          ]
+        },
+        {
+          "id": "g3.u4.w2.d2",
+          "kind": "practice",
+          "title": "Clear Pronouns",
+          "standards": [
+            "L.3.1f"
+          ],
+          "rule": "A reader must know who a pronoun means. If a pronoun could mean two different people, use a name instead.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Sam told Leo that Leo won."
+            },
+            {
+              "ok": false,
+              "text": "Sam told Leo that he won. (Who won?)"
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u4.w2.d2.q1",
+              "type": "mc",
+              "prompt": "Which sentence is clearer?",
+              "options": [
+                "Mia and Zoe talked, and she laughed.",
+                "Mia and Zoe talked, and Zoe laughed."
+              ],
+              "answer": 1,
+              "why": "'She' could mean Mia or Zoe. Using the name makes it clear."
+            },
+            {
+              "id": "g3.u4.w2.d2.q2",
+              "type": "mc",
+              "prompt": "In 'Grandma hugged Lucy, and she smiled,' who smiled?",
+              "options": [
+                "Grandma",
+                "Lucy",
+                "We can't tell for sure"
+              ],
+              "answer": 2,
+              "why": "'She' could mean Grandma or Lucy. A name would make it clear."
+            },
+            {
+              "id": "g3.u4.w2.d2.q3",
+              "type": "fix",
+              "prompt": "Make it clear. Change 'he' to 'Ben'.",
+              "sentence": "Jamal gave Ben a book, and he read it.",
+              "answers": [
+                "Jamal gave Ben a book, and Ben read it."
+              ],
+              "why": "Now the reader knows that Ben read the book."
+            },
+            {
+              "id": "g3.u4.w2.d2.q4",
+              "type": "mc",
+              "prompt": "Which sentence is clear?",
+              "options": [
+                "The cat chased the mouse until it hid.",
+                "The cat chased the mouse until the mouse hid."
+              ],
+              "answer": 1,
+              "why": "'It' could mean the cat or the mouse. Saying 'the mouse' makes it clear."
+            },
+            {
+              "id": "g3.u4.w2.d2.q5",
+              "type": "mc",
+              "prompt": "Why do writers sometimes use a name instead of a pronoun?",
+              "options": [
+                "So the reader knows who they mean",
+                "To make the sentence shorter",
+                "Because pronouns are wrong"
+              ],
+              "answer": 0,
+              "why": "Pronouns are great, but only when the reader can tell who they mean."
+            },
+            {
+              "id": "g3.u4.w2.d2.q6",
+              "type": "tap",
+              "prompt": "Tap the 2 pronouns.",
+              "sentence": "They gave us a ride.",
+              "answer": [
+                0,
+                2
+              ],
+              "why": "'They' and 'us' take the place of people's names.",
+              "reviewOf": "g3.u2.w3.d3"
+            }
+          ]
+        },
+        {
+          "id": "g3.u4.w2.d3",
+          "kind": "practice",
+          "title": "I or Me?",
+          "standards": [
+            "L.3.1a",
+            "L.3.1f"
+          ],
+          "rule": "Use I when you do the action: Kai and I swam. Use me after the action, or after words like to and with: Mom drove Kai and me. Tip: cover the other name and see if it still sounds right. Name the other person first.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Kai and I went home."
+            },
+            {
+              "ok": true,
+              "text": "Mom waved to Kai and me."
+            },
+            {
+              "ok": false,
+              "text": "Me and Kai went home."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u4.w2.d3.q1",
+              "type": "choose",
+              "prompt": "Pick I or me.",
+              "sentence": "Ella and ___ built a snowman.",
+              "blanks": [
+                {
+                  "options": [
+                    "I",
+                    "me"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Cover 'Ella and': 'I built a snowman' sounds right."
+            },
+            {
+              "id": "g3.u4.w2.d3.q2",
+              "type": "choose",
+              "prompt": "Pick I or me.",
+              "sentence": "Grandpa read a story to Ella and ___.",
+              "blanks": [
+                {
+                  "options": [
+                    "I",
+                    "me"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "Cover 'Ella and': 'read a story to me' sounds right."
+            },
+            {
+              "id": "g3.u4.w2.d3.q3",
+              "type": "fix",
+              "prompt": "Fix the sentence. Put the other person first and use I.",
+              "sentence": "Me and Sara made a card.",
+              "answers": [
+                "Sara and I made a card."
+              ],
+              "why": "We did the action, so use I, and name Sara first."
+            },
+            {
+              "id": "g3.u4.w2.d3.q4",
+              "type": "mc",
+              "prompt": "Which sentence is correct?",
+              "options": [
+                "Will you play with Noah and I?",
+                "Will you play with Noah and me?"
+              ],
+              "answer": 1,
+              "why": "Cover 'Noah and': 'play with me' sounds right."
+            },
+            {
+              "id": "g3.u4.w2.d3.q5",
+              "type": "mc",
+              "prompt": "Which sentence is correct?",
+              "options": [
+                "My dad and I fixed the bike.",
+                "My dad and me fixed the bike.",
+                "Me and my dad fixed the bike."
+              ],
+              "answer": 0,
+              "why": "We did the fixing, so use I, and name the other person first."
+            },
+            {
+              "id": "g3.u4.w2.d3.q6",
+              "type": "mc",
+              "prompt": "Which word is ALWAYS a capital, even in the middle of a sentence?",
+              "options": [
+                "me",
+                "I",
+                "my"
+              ],
+              "answer": 1,
+              "why": "When you write about yourself as 'I', it is always a capital.",
+              "reviewOf": "g3.u1.w1.d1"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g3.u4.w2.write",
+        "title": "A Friend Who Helps",
+        "standards": [
+          "W.3.2",
+          "L.3.1a",
+          "L.3.1f"
+        ],
+        "prompt": "Write about a friend or family member who helps you. Write at least 4 sentences. Use pronouns that match, and use I and me the right way.",
+        "sample": "My friend Leila helps me with math. She shows me how to draw pictures of the numbers. Leila and I study together at lunch. She makes hard problems feel easy!",
+        "plan": null,
+        "autoChecks": [
+          {
+            "label": "At least 4 sentences",
+            "kind": "minSentences",
+            "value": 4
+          },
+          {
+            "label": "A pronoun (he, she, they…)",
+            "kind": "countWords",
+            "words": [
+              "he",
+              "she",
+              "they",
+              "him",
+              "her",
+              "them"
+            ],
+            "min": 1
+          },
+          {
+            "label": "I or me",
+            "kind": "countWords",
+            "words": [
+              "I",
+              "me"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "My pronouns match the nouns they take the place of.",
+          "My reader can tell who each pronoun means.",
+          "I used I and me the right way."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g3.u4.w3",
+      "number": 15,
+      "theme": "Comparing Adjectives",
+      "lessons": [
+        {
+          "id": "g3.u4.w3.d1",
+          "kind": "practice",
+          "title": "-er and -est",
+          "standards": [
+            "L.3.1g"
+          ],
+          "rule": "Add -er to compare two things: tall, taller. Add -est to compare three or more: tallest. If a word ends in e, just add -r or -st. If it ends in a consonant and y, change the y to i: happy, happier, happiest.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Leo is taller than Max, but Ana is the tallest of all."
+            },
+            {
+              "ok": false,
+              "text": "Ana is the most tallest."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u4.w3.d1.q1",
+              "type": "choose",
+              "prompt": "Pick the right comparing word.",
+              "sentence": "A whale is ___ than a shark.",
+              "blanks": [
+                {
+                  "options": [
+                    "bigger",
+                    "biggest"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "We are comparing two animals, so use -er. Big doubles the g: bigger."
+            },
+            {
+              "id": "g3.u4.w3.d1.q2",
+              "type": "choose",
+              "prompt": "Pick the right comparing word.",
+              "sentence": "That was the ___ day of the year.",
+              "blanks": [
+                {
+                  "options": [
+                    "hotter",
+                    "hottest"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "We are comparing one day to all the others, so use -est: hottest."
+            },
+            {
+              "id": "g3.u4.w3.d1.q3",
+              "type": "mc",
+              "prompt": "Which word compares THREE or more things?",
+              "options": [
+                "smaller",
+                "smallest",
+                "small"
+              ],
+              "answer": 1,
+              "why": "-est compares three or more."
+            },
+            {
+              "id": "g3.u4.w3.d1.q4",
+              "type": "fix",
+              "prompt": "Fix the comparing word.",
+              "sentence": "This puzzle is easyer than that one.",
+              "answers": [
+                "This puzzle is easier than that one."
+              ],
+              "why": "Easy ends in a consonant and y, so change the y to i: easier."
+            },
+            {
+              "id": "g3.u4.w3.d1.q5",
+              "type": "tap",
+              "prompt": "Tap the comparing adjective.",
+              "sentence": "The red apple is sweeter than the green one.",
+              "answer": [
+                4
+              ],
+              "why": "'sweeter' compares two apples."
+            },
+            {
+              "id": "g3.u4.w3.d1.q6",
+              "type": "tap",
+              "prompt": "Tap the 2 adjectives.",
+              "sentence": "A tiny mouse ate the soft cheese.",
+              "answer": [
+                1,
+                5
+              ],
+              "why": "'tiny' describes the mouse, and 'soft' describes the cheese.",
+              "reviewOf": "g3.u1.w2.d2"
+            }
+          ]
+        },
+        {
+          "id": "g3.u4.w3.d2",
+          "kind": "practice",
+          "title": "more and most",
+          "standards": [
+            "L.3.1g"
+          ],
+          "rule": "Long adjectives use more and most instead of -er and -est: colorful, more colorful, most colorful. Never use both together.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "This is the most exciting book I have read."
+            },
+            {
+              "ok": false,
+              "text": "This is the most excitingest book."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u4.w3.d2.q1",
+              "type": "choose",
+              "prompt": "Pick the right comparing words.",
+              "sentence": "The rose is ___ than the daisy.",
+              "blanks": [
+                {
+                  "options": [
+                    "more colorful",
+                    "colorfuller"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Colorful is a long word, so use more."
+            },
+            {
+              "id": "g3.u4.w3.d2.q2",
+              "type": "choose",
+              "prompt": "Pick the right comparing words.",
+              "sentence": "That was the ___ show of all.",
+              "blanks": [
+                {
+                  "options": [
+                    "amazingest",
+                    "most amazing"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "Amazing is a long word, so use most."
+            },
+            {
+              "id": "g3.u4.w3.d2.q3",
+              "type": "mc",
+              "prompt": "Which one is correct?",
+              "options": [
+                "more fast",
+                "faster",
+                "more faster"
+              ],
+              "answer": 1,
+              "why": "Fast is a short word, so just add -er."
+            },
+            {
+              "id": "g3.u4.w3.d2.q4",
+              "type": "fix",
+              "prompt": "Take out the extra word.",
+              "sentence": "This hill is more steeper than that one.",
+              "answers": [
+                "This hill is steeper than that one."
+              ],
+              "why": "Use -er or more, never both."
+            },
+            {
+              "id": "g3.u4.w3.d2.q5",
+              "type": "mc",
+              "prompt": "Which sentence is correct?",
+              "options": [
+                "Math is the most interesting subject.",
+                "Math is the interestingest subject.",
+                "Math is the most interestingest subject."
+              ],
+              "answer": 0,
+              "why": "Interesting is a long word, so use most, and don't add -est too."
+            },
+            {
+              "id": "g3.u4.w3.d2.q6",
+              "type": "fix",
+              "prompt": "Fix the verb after will.",
+              "sentence": "Tomorrow we will goes to the beach.",
+              "answers": [
+                "Tomorrow we will go to the beach."
+              ],
+              "why": "The verb after will never gets -s: will go.",
+              "reviewOf": "g3.u3.w4.d3"
+            }
+          ]
+        },
+        {
+          "id": "g3.u4.w3.d3",
+          "kind": "practice",
+          "title": "good, better, best",
+          "standards": [
+            "L.3.1g"
+          ],
+          "rule": "Some comparing words change completely. Good, better, best. Bad, worse, worst. Many, more, most. Little, less, least.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "My drawing is good, Ana's is better, and Ben's is the best."
+            },
+            {
+              "ok": false,
+              "text": "Ben's drawing is the goodest."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u4.w3.d3.q1",
+              "type": "choose",
+              "prompt": "Pick the right comparing word.",
+              "sentence": "Today's weather is ___ than yesterday's.",
+              "blanks": [
+                {
+                  "options": [
+                    "gooder",
+                    "better"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "Good changes to better when you compare two things."
+            },
+            {
+              "id": "g3.u4.w3.d3.q2",
+              "type": "choose",
+              "prompt": "Pick the right comparing word.",
+              "sentence": "That was the ___ storm we ever had.",
+              "blanks": [
+                {
+                  "options": [
+                    "baddest",
+                    "worst"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "Bad changes to worst when you compare three or more."
+            },
+            {
+              "id": "g3.u4.w3.d3.q3",
+              "type": "mc",
+              "prompt": "Pick the word for the blank.",
+              "sentence": "Of all the cookies, the chocolate ones are the ___.",
+              "options": [
+                "best",
+                "bestest",
+                "most good"
+              ],
+              "answer": 0,
+              "why": "Good, better, best. 'Best' compares three or more."
+            },
+            {
+              "id": "g3.u4.w3.d3.q4",
+              "type": "fix",
+              "prompt": "Fix the comparing word.",
+              "sentence": "My cold is badder today.",
+              "answers": [
+                "My cold is worse today."
+              ],
+              "why": "Bad changes to worse when you compare two days."
+            },
+            {
+              "id": "g3.u4.w3.d3.q5",
+              "type": "choose",
+              "prompt": "Pick the right word for each blank.",
+              "sentence": "Sam has ___ marbles than Kai, but Mia has the ___.",
+              "blanks": [
+                {
+                  "options": [
+                    "more",
+                    "most"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "options": [
+                    "more",
+                    "most"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "More compares two people. Most compares three or more."
+            },
+            {
+              "id": "g3.u4.w3.d3.q6",
+              "type": "mc",
+              "prompt": "What is the past tense of buy?",
+              "options": [
+                "buyed",
+                "bought",
+                "brought"
+              ],
+              "answer": 1,
+              "why": "Buy changes to bought. (Brought is the past of bring.)",
+              "reviewOf": "g3.u3.w3.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g3.u4.w3.write",
+        "title": "Two Pets Compared",
+        "standards": [
+          "W.3.2",
+          "L.3.1g"
+        ],
+        "prompt": "Compare two animals that could be pets. Write at least 4 sentences. Use at least 2 comparing words, like bigger, softer, more playful or best.",
+        "sample": "Cats and dogs both make great pets. A dog is bigger than a cat. A cat is quieter and needs less space. I think dogs are the most fun because they love to play!",
+        "plan": null,
+        "autoChecks": [
+          {
+            "label": "At least 4 sentences",
+            "kind": "minSentences",
+            "value": 4
+          },
+          {
+            "label": "A comparing word (-er, -est, more, most…)",
+            "kind": "regex",
+            "pattern": "\\b([A-Za-z]{3,}(er|est)|more|most|better|best|worse|worst|less|least)\\b"
+          }
+        ],
+        "selfChecks": [
+          "I used -er or more to compare two things.",
+          "I used -est or most to compare three or more.",
+          "I didn't use more and -er together."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g3.u4.w4",
+      "number": 16,
+      "theme": "Comparing Adverbs",
+      "lessons": [
+        {
+          "id": "g3.u4.w4.d1",
+          "kind": "practice",
+          "title": "faster, fastest",
+          "standards": [
+            "L.3.1g"
+          ],
+          "rule": "Adverbs can compare too. For short adverbs, add -er or -est: fast, faster, fastest. Hard, harder, hardest. Soon, sooner, soonest.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Diego runs faster than I do."
+            },
+            {
+              "ok": true,
+              "text": "Of all of us, Hana runs the fastest."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u4.w4.d1.q1",
+              "type": "choose",
+              "prompt": "Pick the right comparing word.",
+              "sentence": "The kite flew ___ than the balloon.",
+              "blanks": [
+                {
+                  "options": [
+                    "higher",
+                    "highest"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "We are comparing two things, so use -er."
+            },
+            {
+              "id": "g3.u4.w4.d1.q2",
+              "type": "choose",
+              "prompt": "Pick the right comparing word.",
+              "sentence": "Of all the runners, Hana ran the ___.",
+              "blanks": [
+                {
+                  "options": [
+                    "faster",
+                    "fastest"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "We are comparing all the runners, so use -est."
+            },
+            {
+              "id": "g3.u4.w4.d1.q3",
+              "type": "mc",
+              "prompt": "Which word compares how three or more people do something?",
+              "options": [
+                "harder",
+                "hardest",
+                "hard"
+              ],
+              "answer": 1,
+              "why": "-est compares three or more."
+            },
+            {
+              "id": "g3.u4.w4.d1.q4",
+              "type": "tap",
+              "prompt": "Tap the comparing adverb.",
+              "sentence": "Ava jumped higher than her brother.",
+              "answer": [
+                2
+              ],
+              "why": "'higher' compares how Ava and her brother jumped."
+            },
+            {
+              "id": "g3.u4.w4.d1.q5",
+              "type": "fix",
+              "prompt": "Fix the comparing word.",
+              "sentence": "Kai worked hardest than Leo.",
+              "answers": [
+                "Kai worked harder than Leo."
+              ],
+              "why": "We are comparing two people, so use -er: harder."
+            },
+            {
+              "id": "g3.u4.w4.d1.q6",
+              "type": "choose",
+              "prompt": "Pick the verb that matches.",
+              "sentence": "The horses ___ across the field.",
+              "blanks": [
+                {
+                  "options": [
+                    "gallop",
+                    "gallops"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "More than one horse, so no -s: gallop.",
+              "reviewOf": "g3.u4.w1.d1"
+            }
+          ]
+        },
+        {
+          "id": "g3.u4.w4.d2",
+          "kind": "practice",
+          "title": "more and most carefully",
+          "standards": [
+            "L.3.1g"
+          ],
+          "rule": "Adverbs that end in -ly use more and most to compare: carefully, more carefully, most carefully. Don't add -er to an -ly word.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Owen spoke more quietly than his sister."
+            },
+            {
+              "ok": false,
+              "text": "Owen spoke quietlier than his sister."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u4.w4.d2.q1",
+              "type": "choose",
+              "prompt": "Pick the right comparing words.",
+              "sentence": "Please write ___ than last time.",
+              "blanks": [
+                {
+                  "options": [
+                    "more neatly",
+                    "neatlier"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Neatly ends in -ly, so use more."
+            },
+            {
+              "id": "g3.u4.w4.d2.q2",
+              "type": "choose",
+              "prompt": "Pick the right comparing words.",
+              "sentence": "Of all the kids, Lucy sang the ___.",
+              "blanks": [
+                {
+                  "options": [
+                    "sweetliest",
+                    "most sweetly"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "Sweetly ends in -ly, so use most."
+            },
+            {
+              "id": "g3.u4.w4.d2.q3",
+              "type": "fix",
+              "prompt": "Fix the comparing words.",
+              "sentence": "The cat moved quietlier than the dog.",
+              "answers": [
+                "The cat moved more quietly than the dog."
+              ],
+              "why": "Quietly ends in -ly, so use more quietly."
+            },
+            {
+              "id": "g3.u4.w4.d2.q4",
+              "type": "mc",
+              "prompt": "Which one is correct?",
+              "options": [
+                "more slowly",
+                "slowlier",
+                "more slowlier"
+              ],
+              "answer": 0,
+              "why": "Slowly ends in -ly, so use more."
+            },
+            {
+              "id": "g3.u4.w4.d2.q5",
+              "type": "mc",
+              "prompt": "Which sentence compares how two people did something?",
+              "options": [
+                "Mia read carefully.",
+                "Mia read more carefully than Sam.",
+                "Mia read the book."
+              ],
+              "answer": 1,
+              "why": "'More carefully than Sam' compares Mia and Sam."
+            },
+            {
+              "id": "g3.u4.w4.d2.q6",
+              "type": "choose",
+              "prompt": "Pick I or me.",
+              "sentence": "Can you help Ben and ___?",
+              "blanks": [
+                {
+                  "options": [
+                    "I",
+                    "me"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "Cover 'Ben and': 'help me' sounds right.",
+              "reviewOf": "g3.u4.w2.d3"
+            }
+          ]
+        },
+        {
+          "id": "g3.u4.w4.d3",
+          "kind": "practice",
+          "title": "Adjective or Adverb?",
+          "standards": [
+            "L.3.1a",
+            "L.3.1g"
+          ],
+          "rule": "An adjective describes a noun: a quick fox. An adverb describes a verb: the fox ran quickly. Ask yourself: am I describing a thing, or how something is done?",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The quiet boy spoke quietly."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g3.u4.w4.d3.q1",
+              "type": "choose",
+              "prompt": "Pick the right word.",
+              "sentence": "The ___ turtle crossed the road.",
+              "blanks": [
+                {
+                  "options": [
+                    "slow",
+                    "slowly"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "It describes the turtle (a noun), so use the adjective: slow."
+            },
+            {
+              "id": "g3.u4.w4.d3.q2",
+              "type": "choose",
+              "prompt": "Pick the right word.",
+              "sentence": "The turtle crossed the road ___.",
+              "blanks": [
+                {
+                  "options": [
+                    "slow",
+                    "slowly"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "It tells how the turtle crossed (a verb), so use the adverb: slowly."
+            },
+            {
+              "id": "g3.u4.w4.d3.q3",
+              "type": "mc",
+              "prompt": "In 'She sang beautifully,' what kind of word is 'beautifully'?",
+              "options": [
+                "Adjective",
+                "Adverb"
+              ],
+              "answer": 1,
+              "why": "It tells how she sang, so it's an adverb."
+            },
+            {
+              "id": "g3.u4.w4.d3.q4",
+              "type": "fix",
+              "prompt": "Fix the word that tells how.",
+              "sentence": "Grandpa drives careful.",
+              "answers": [
+                "Grandpa drives carefully."
+              ],
+              "why": "It tells how Grandpa drives, so use the adverb: carefully."
+            },
+            {
+              "id": "g3.u4.w4.d3.q5",
+              "type": "tap",
+              "prompt": "Tap the adjective.",
+              "sentence": "The brave knight fought bravely.",
+              "answer": [
+                1
+              ],
+              "why": "'brave' describes the knight. 'bravely' is an adverb that tells how he fought."
+            },
+            {
+              "id": "g3.u4.w4.d3.q6",
+              "type": "choose",
+              "prompt": "Pick the right comparing word.",
+              "sentence": "This is the ___ pizza in town!",
+              "blanks": [
+                {
+                  "options": [
+                    "best",
+                    "goodest"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Good, better, best.",
+              "reviewOf": "g3.u4.w3.d3"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g3.u4.w4.write",
+        "title": "The Great Race",
+        "standards": [
+          "W.3.3",
+          "L.3.1g"
+        ],
+        "prompt": "Write a short story about a race between two animals. Write at least 4 sentences. Use adverbs to tell how they moved, and use at least 2 comparing words.",
+        "sample": "The squirrel and the duck lined up for a race around the pond. The squirrel ran faster at first, but then it stopped to munch an acorn. The duck waddled slowly and steadily. In the end, the duck crossed the line first and was the happiest duck in the pond!",
+        "plan": null,
+        "autoChecks": [
+          {
+            "label": "At least 4 sentences",
+            "kind": "minSentences",
+            "value": 4
+          },
+          {
+            "label": "An adverb that ends in -ly",
+            "kind": "regex",
+            "pattern": "\\b[A-Za-z]{3,}ly\\b"
+          },
+          {
+            "label": "A comparing word (-er, -est, more, most…)",
+            "kind": "regex",
+            "pattern": "\\b([A-Za-z]{3,}(er|est)|more|most|better|best|worse|worst|less|least)\\b"
+          }
+        ],
+        "selfChecks": [
+          "I used adverbs to tell how the animals moved.",
+          "I used comparing words the right way.",
+          "My story has a beginning, a middle and an end."
+        ]
+      },
+      "review": {
+        "id": "g3.u4.w4.review",
+        "kind": "review",
+        "title": "Unit 4 Review",
+        "standards": [
+          "L.3.1a",
+          "L.3.1f",
+          "L.3.1g"
+        ],
+        "rule": "This review mixes all of Unit 4: subjects and verbs that match, pronouns, I and me, and comparing with adjectives and adverbs.",
+        "examples": [
+          {
+            "ok": true,
+            "text": "Tia and I run faster than the other kids, and we are the happiest of all."
+          }
+        ],
+        "questions": [
+          {
+            "id": "g3.u4.w4.review.q1",
+            "type": "choose",
+            "prompt": "Pick the verb that matches.",
+            "sentence": "The ducks ___ in the pond.",
+            "blanks": [
+              {
+                "options": [
+                  "swim",
+                  "swims"
+                ],
+                "answer": 0
+              }
+            ],
+            "why": "More than one duck, so no -s: swim.",
+            "reviewOf": "g3.u4.w1.d1"
+          },
+          {
+            "id": "g3.u4.w4.review.q2",
+            "type": "choose",
+            "prompt": "Pick was or were.",
+            "sentence": "My friends ___ here yesterday.",
+            "blanks": [
+              {
+                "options": [
+                  "was",
+                  "were"
+                ],
+                "answer": 1
+              }
+            ],
+            "why": "'Friends' is more than one, so use were.",
+            "reviewOf": "g3.u4.w1.d2"
+          },
+          {
+            "id": "g3.u4.w4.review.q3",
+            "type": "fix",
+            "prompt": "Fix the pronoun so it matches.",
+            "sentence": "The birds built its nest.",
+            "answers": [
+              "The birds built their nest."
+            ],
+            "why": "'Birds' is more than one, so use their.",
+            "reviewOf": "g3.u4.w2.d1"
+          },
+          {
+            "id": "g3.u4.w4.review.q4",
+            "type": "mc",
+            "prompt": "Which sentence is correct?",
+            "options": [
+              "Me and Tia ate lunch.",
+              "Tia and I ate lunch."
+            ],
+            "answer": 1,
+            "why": "We did the eating, so use I, and name Tia first.",
+            "reviewOf": "g3.u4.w2.d3"
+          },
+          {
+            "id": "g3.u4.w4.review.q5",
+            "type": "choose",
+            "prompt": "Pick the right comparing words.",
+            "sentence": "This is the ___ day ever!",
+            "blanks": [
+              {
+                "options": [
+                  "most wonderful",
+                  "wonderfullest"
+                ],
+                "answer": 0
+              }
+            ],
+            "why": "Wonderful is a long word, so use most.",
+            "reviewOf": "g3.u4.w3.d2"
+          },
+          {
+            "id": "g3.u4.w4.review.q6",
+            "type": "choose",
+            "prompt": "Pick the right word.",
+            "sentence": "Please speak ___ in the library.",
+            "blanks": [
+              {
+                "options": [
+                  "soft",
+                  "softly"
+                ],
+                "answer": 1
+              }
+            ],
+            "why": "It tells how to speak, so use the adverb: softly.",
+            "reviewOf": "g3.u4.w4.d3"
+          }
+        ]
+      }
+    }
+  ]
+}
