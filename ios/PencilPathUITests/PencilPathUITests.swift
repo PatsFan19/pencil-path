@@ -83,6 +83,37 @@ final class PencilPathUITests: XCTestCase {
         XCTAssertTrue(app.buttons["nextStep"].label.contains("End Marks"))
     }
 
+    /// Grade 4 essays build across weeks: work from the plan challenge carries into the draft challenge.
+    func testWritingCarriesForward() {
+        app.buttons["Grade 4"].tap()
+        func open(_ id: String) {
+            let card = app.buttons[id]
+            var tries = 0
+            while !card.isHittable && tries < 20 { app.swipeUp(); tries += 1 }
+            card.tap()
+        }
+
+        open("g4.u2.w2.write")
+        let topic = app.textFields["My topic sentence"]
+        XCTAssertTrue(topic.waitForExistence(timeout: 5), "plan step comes first")
+        topic.tap()
+        topic.typeText("The aquarium is the best field trip.")
+        let start = app.buttons["Start my draft"]
+        if !start.isHittable { app.swipeUp() }
+        start.tap()
+        let editor = app.textViews["writingEditor"]
+        XCTAssertTrue(editor.waitForExistence(timeout: 5))
+        editor.tap()
+        editor.typeText("Have you ever touched a sea star?")
+        app.navigationBars.buttons.element(boundBy: 0).tap()
+
+        open("g4.u2.w3.write")
+        XCTAssertTrue(any("carriedForward").waitForExistence(timeout: 5), "shows where the work came from")
+        XCTAssertTrue(editor.waitForExistence(timeout: 5))
+        XCTAssertTrue((editor.value as? String)?.contains("sea star") == true, "draft starts from the earlier text")
+        XCTAssertTrue(any("planSummary").exists, "the plan came along too")
+    }
+
     func testWritingChallenge() {
         let card = app.buttons["g3.u1.w1.write"]
         XCTAssertTrue(card.waitForExistence(timeout: 5))
