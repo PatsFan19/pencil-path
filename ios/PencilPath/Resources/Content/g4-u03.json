@@ -1,0 +1,1489 @@
+{
+  "schemaVersion": 1,
+  "grade": 4,
+  "unit": 3,
+  "id": "g4.u3",
+  "title": "Verbs in Time",
+  "weeks": [
+    {
+      "id": "g4.u3.w1",
+      "number": 9,
+      "theme": "Progressive Tenses",
+      "lessons": [
+        {
+          "id": "g4.u3.w1.d1",
+          "kind": "practice",
+          "title": "Present Progressive",
+          "standards": [
+            "L.4.1b"
+          ],
+          "rule": "The progressive tense shows an action that keeps going. Present progressive tells what is happening right now. Use am, is or are plus a verb ending in -ing: I am reading. She is running. They are laughing.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Right now, my brother is practicing the drums."
+            },
+            {
+              "ok": false,
+              "text": "Right now, my brother practicing the drums."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u3.w1.d1.q1",
+              "type": "choose",
+              "prompt": "Pick the present progressive verb.",
+              "sentence": "Listen! The birds ___ outside.",
+              "blanks": [
+                {
+                  "options": [
+                    "are singing",
+                    "is singing"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Birds' is more than one, so use are: are singing."
+            },
+            {
+              "id": "g4.u3.w1.d1.q2",
+              "type": "choose",
+              "prompt": "Pick the present progressive verb.",
+              "sentence": "I ___ my science project right now.",
+              "blanks": [
+                {
+                  "options": [
+                    "am building",
+                    "is building"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Use am with I: am building."
+            },
+            {
+              "id": "g4.u3.w1.d1.q3",
+              "type": "fix",
+              "prompt": "Add the missing helping verb.",
+              "sentence": "Look, the puppy chasing its tail!",
+              "answers": [
+                "Look, the puppy is chasing its tail!"
+              ],
+              "why": "An -ing verb needs a helping verb. One puppy, so use is."
+            },
+            {
+              "id": "g4.u3.w1.d1.q4",
+              "type": "mc",
+              "prompt": "Which sentence is in the present progressive?",
+              "options": [
+                "Mia reads a book.",
+                "Mia is reading a book.",
+                "Mia read a book."
+              ],
+              "answer": 1,
+              "why": "'Is reading' shows the action is happening right now."
+            },
+            {
+              "id": "g4.u3.w1.d1.q5",
+              "type": "tap",
+              "prompt": "Tap the 2 words that make the present progressive verb.",
+              "sentence": "The chefs are cooking soup for the shelter.",
+              "answer": [
+                2,
+                3
+              ],
+              "why": "'are cooking' is the helping verb plus the -ing verb."
+            },
+            {
+              "id": "g4.u3.w1.d1.q6",
+              "type": "choose",
+              "prompt": "Pick the relative pronoun.",
+              "sentence": "The man ___ dog ran away offered a reward.",
+              "blanks": [
+                {
+                  "options": [
+                    "who",
+                    "whose"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "The dog belongs to the man, so use whose.",
+              "reviewOf": "g4.u2.w1.d1"
+            }
+          ]
+        },
+        {
+          "id": "g4.u3.w1.d2",
+          "kind": "practice",
+          "title": "Past Progressive",
+          "standards": [
+            "L.4.1b"
+          ],
+          "rule": "Past progressive tells what was happening at a time in the past, often when something else happened. Use was or were plus an -ing verb: We were eating when the phone rang.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "I was sleeping when the thunder boomed."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u3.w1.d2.q1",
+              "type": "choose",
+              "prompt": "Pick the past progressive verb.",
+              "sentence": "The kids ___ outside when it started to rain.",
+              "blanks": [
+                {
+                  "options": [
+                    "were playing",
+                    "was playing"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Kids' is more than one, so use were."
+            },
+            {
+              "id": "g4.u3.w1.d2.q2",
+              "type": "choose",
+              "prompt": "Pick the past progressive verb.",
+              "sentence": "Dad ___ dinner when the smoke alarm beeped.",
+              "blanks": [
+                {
+                  "options": [
+                    "was cooking",
+                    "were cooking"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Dad is one person, so use was."
+            },
+            {
+              "id": "g4.u3.w1.d2.q3",
+              "type": "mc",
+              "prompt": "Which sentence is in the past progressive?",
+              "options": [
+                "She was painting when I arrived.",
+                "She paints every day.",
+                "She will paint tomorrow."
+              ],
+              "answer": 0,
+              "why": "'Was painting' tells what was happening in the past."
+            },
+            {
+              "id": "g4.u3.w1.d2.q4",
+              "type": "fix",
+              "prompt": "Fix the helping verb.",
+              "sentence": "We was watching a movie when the power went out.",
+              "answers": [
+                "We were watching a movie when the power went out."
+              ],
+              "why": "Use were with we."
+            },
+            {
+              "id": "g4.u3.w1.d2.q5",
+              "type": "mc",
+              "prompt": "Which action was already happening?",
+              "sentence": "I was reading when my friend called.",
+              "options": [
+                "reading",
+                "calling"
+              ],
+              "answer": 0,
+              "why": "The reading was in progress when the call came."
+            },
+            {
+              "id": "g4.u3.w1.d2.q6",
+              "type": "choose",
+              "prompt": "Pick the relative adverb.",
+              "sentence": "That was the moment ___ I knew we would win.",
+              "blanks": [
+                {
+                  "options": [
+                    "when",
+                    "where"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "It tells about a time, so use when.",
+              "reviewOf": "g4.u2.w1.d3"
+            }
+          ]
+        },
+        {
+          "id": "g4.u3.w1.d3",
+          "kind": "practice",
+          "title": "Future Progressive",
+          "standards": [
+            "L.4.1b"
+          ],
+          "rule": "Future progressive tells what will be happening at a time in the future. Use will be plus an -ing verb: At noon tomorrow, I will be flying to Texas.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "This time next week, we will be camping at the lake."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u3.w1.d3.q1",
+              "type": "choose",
+              "prompt": "Pick the future progressive verb.",
+              "sentence": "Tomorrow at 3:00, we ___ in the school play.",
+              "blanks": [
+                {
+                  "options": [
+                    "will be performing",
+                    "were performing"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Tomorrow is the future, so use will be performing."
+            },
+            {
+              "id": "g4.u3.w1.d3.q2",
+              "type": "mc",
+              "prompt": "Which sentence is in the future progressive?",
+              "options": [
+                "I will be waiting at the gate.",
+                "I was waiting at the gate.",
+                "I am waiting at the gate."
+              ],
+              "answer": 0,
+              "why": "'Will be waiting' tells what will be happening."
+            },
+            {
+              "id": "g4.u3.w1.d3.q3",
+              "type": "fix",
+              "prompt": "Add the missing word.",
+              "sentence": "Next summer, my cousins will visiting us.",
+              "answers": [
+                "Next summer, my cousins will be visiting us."
+              ],
+              "why": "The future progressive needs will be: will be visiting."
+            },
+            {
+              "id": "g4.u3.w1.d3.q4",
+              "type": "order",
+              "prompt": "Put the sentences in time order: past, present, then future.",
+              "items": [
+                "Yesterday I was raking leaves.",
+                "Right now I am jumping in the leaf pile.",
+                "Later I will be bagging the leaves."
+              ],
+              "why": "Was raking is past, am jumping is present, and will be bagging is future."
+            },
+            {
+              "id": "g4.u3.w1.d3.q5",
+              "type": "mc",
+              "prompt": "Which helping words make the future progressive?",
+              "options": [
+                "will be",
+                "was",
+                "am"
+              ],
+              "answer": 0,
+              "why": "Will be plus an -ing verb."
+            },
+            {
+              "id": "g4.u3.w1.d3.q6",
+              "type": "fix",
+              "prompt": "Add the missing comma.",
+              "sentence": "We were tired but we kept hiking.",
+              "answers": [
+                "We were tired, but we kept hiking."
+              ],
+              "why": "It joins two complete sentences, so put a comma before 'but'.",
+              "reviewOf": "g4.u1.w3.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g4.u3.w1.write",
+        "title": "Right Now in My House",
+        "standards": [
+          "W.4.2",
+          "L.4.1b"
+        ],
+        "prompt": "Describe everything that is happening in your home right now, or on a busy evening. Plan first. Then write at least 6 sentences, and use at least 4 present progressive verbs (am, is or are + -ing).",
+        "sample": "My house is very busy on Tuesday evenings. Mom is cooking spaghetti in the kitchen. My little sister is practicing her violin, and the dog is howling along. Dad is helping my brother with his math homework. I am writing at the kitchen table. Everyone is talking at once, but I love the noise!",
+        "plan": {
+          "topicPrompt": "Write a topic sentence about what is happening in your home right now, or on a busy evening.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 6 sentences",
+            "kind": "minSentences",
+            "value": 6
+          },
+          {
+            "label": "A present progressive verb (am, is or are + -ing)",
+            "kind": "regex",
+            "pattern": "\\b(am|is|are) [a-z]+ing\\b"
+          }
+        ],
+        "selfChecks": [
+          "I used am, is or are with -ing verbs.",
+          "My helping verbs match their subjects.",
+          "Every detail tells what is happening."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g4.u3.w2",
+      "number": 10,
+      "theme": "Modal Verbs",
+      "lessons": [
+        {
+          "id": "g4.u3.w2.d1",
+          "kind": "practice",
+          "title": "can and could",
+          "standards": [
+            "L.4.1c"
+          ],
+          "rule": "Modal verbs are helping verbs that change the meaning of the main verb. Can shows that someone is able to do something now. Could shows ability in the past, or a possibility: I could swim when I was four. We could go to the park.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Ravi can juggle three balls."
+            },
+            {
+              "ok": true,
+              "text": "Last year, he could only juggle two."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u3.w2.d1.q1",
+              "type": "choose",
+              "prompt": "Pick the modal verb.",
+              "sentence": "My little brother ___ ride a bike now.",
+              "blanks": [
+                {
+                  "options": [
+                    "can",
+                    "could"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "It's about what he is able to do now, so use can."
+            },
+            {
+              "id": "g4.u3.w2.d1.q2",
+              "type": "choose",
+              "prompt": "Pick the modal verb.",
+              "sentence": "When I was three, I ___ already count to fifty.",
+              "blanks": [
+                {
+                  "options": [
+                    "can",
+                    "could"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "It's about ability in the past, so use could."
+            },
+            {
+              "id": "g4.u3.w2.d1.q3",
+              "type": "mc",
+              "prompt": "Which sentence shows a possibility?",
+              "options": [
+                "We could make a fort after lunch.",
+                "I can tie my shoes.",
+                "She can swim."
+              ],
+              "answer": 0,
+              "why": "'Could' here means it's one possible plan."
+            },
+            {
+              "id": "g4.u3.w2.d1.q4",
+              "type": "fix",
+              "prompt": "Fix the verb after the modal.",
+              "sentence": "Owls can sees in the dark.",
+              "answers": [
+                "Owls can see in the dark."
+              ],
+              "why": "The verb after a modal never gets -s: can see."
+            },
+            {
+              "id": "g4.u3.w2.d1.q5",
+              "type": "mc",
+              "prompt": "What does 'can' show in 'Cheetahs can run very fast'?",
+              "options": [
+                "Ability",
+                "Permission",
+                "A rule"
+              ],
+              "answer": 0,
+              "why": "It tells what cheetahs are able to do."
+            },
+            {
+              "id": "g4.u3.w2.d1.q6",
+              "type": "choose",
+              "prompt": "Pick the present progressive verb.",
+              "sentence": "Shh! The baby ___.",
+              "blanks": [
+                {
+                  "options": [
+                    "is sleeping",
+                    "are sleeping"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "One baby, so use is.",
+              "reviewOf": "g4.u3.w1.d1"
+            }
+          ]
+        },
+        {
+          "id": "g4.u3.w2.d2",
+          "kind": "practice",
+          "title": "may and might",
+          "standards": [
+            "L.4.1c"
+          ],
+          "rule": "May asks for or gives permission: May I go outside? You may go. May and might also show that something is possible: It may rain later. Might often shows a smaller chance: We might see a whale.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "May I borrow your eraser?"
+            },
+            {
+              "ok": true,
+              "text": "Bring a jacket because it might get cold."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u3.w2.d2.q1",
+              "type": "choose",
+              "prompt": "Pick the modal verb.",
+              "sentence": "___ I please have a glass of water?",
+              "blanks": [
+                {
+                  "options": [
+                    "May",
+                    "Might"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Asking for permission uses may."
+            },
+            {
+              "id": "g4.u3.w2.d2.q2",
+              "type": "mc",
+              "prompt": "What does 'may' mean in 'You may leave early today'?",
+              "options": [
+                "Permission",
+                "Ability",
+                "A rule"
+              ],
+              "answer": 0,
+              "why": "Someone is allowing you to leave early."
+            },
+            {
+              "id": "g4.u3.w2.d2.q3",
+              "type": "mc",
+              "prompt": "Which sentence shows that something is possible but not certain?",
+              "options": [
+                "We might see a rainbow after the storm.",
+                "We must see a rainbow.",
+                "We can see."
+              ],
+              "answer": 0,
+              "why": "'Might' means it could happen, but maybe not."
+            },
+            {
+              "id": "g4.u3.w2.d2.q4",
+              "type": "choose",
+              "prompt": "Pick the modal verb.",
+              "sentence": "Pack an umbrella. It ___ rain this afternoon.",
+              "blanks": [
+                {
+                  "options": [
+                    "might",
+                    "must"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Rain is possible, not required, so use might."
+            },
+            {
+              "id": "g4.u3.w2.d2.q5",
+              "type": "mc",
+              "prompt": "Which question politely asks for permission?",
+              "options": [
+                "May I sit here?",
+                "Can't I sit here?",
+                "I sit here."
+              ],
+              "answer": 0,
+              "why": "'May I' is the polite way to ask."
+            },
+            {
+              "id": "g4.u3.w2.d2.q6",
+              "type": "choose",
+              "prompt": "Pick the helping verb.",
+              "sentence": "We ___ eating lunch when the fire drill started.",
+              "blanks": [
+                {
+                  "options": [
+                    "were",
+                    "was"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Use were with we.",
+              "reviewOf": "g4.u3.w1.d2"
+            }
+          ]
+        },
+        {
+          "id": "g4.u3.w2.d3",
+          "kind": "practice",
+          "title": "must, should, will",
+          "standards": [
+            "L.4.1c"
+          ],
+          "rule": "Must shows that something is necessary or a rule: You must wear a helmet. Should gives advice: You should drink water. Will shows that something is certain to happen: The bus will arrive at eight.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Students must walk in the halls."
+            },
+            {
+              "ok": true,
+              "text": "You should stretch before you run."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u3.w2.d3.q1",
+              "type": "choose",
+              "prompt": "It's a rule. Pick the modal verb.",
+              "sentence": "All swimmers ___ shower before entering the pool.",
+              "blanks": [
+                {
+                  "options": [
+                    "must",
+                    "might"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Rules use must."
+            },
+            {
+              "id": "g4.u3.w2.d3.q2",
+              "type": "choose",
+              "prompt": "It's advice. Pick the modal verb.",
+              "sentence": "You look tired. You ___ go to bed early.",
+              "blanks": [
+                {
+                  "options": [
+                    "should",
+                    "must"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Advice uses should."
+            },
+            {
+              "id": "g4.u3.w2.d3.q3",
+              "type": "mc",
+              "prompt": "Which modal shows that something is certain to happen?",
+              "options": [
+                "will",
+                "might",
+                "could"
+              ],
+              "answer": 0,
+              "why": "'Will' means it is going to happen."
+            },
+            {
+              "id": "g4.u3.w2.d3.q4",
+              "type": "mc",
+              "prompt": "Which sentence gives advice?",
+              "options": [
+                "You should wear sunscreen.",
+                "You must wear sunscreen.",
+                "You might wear sunscreen."
+              ],
+              "answer": 0,
+              "why": "'Should' gives a helpful suggestion."
+            },
+            {
+              "id": "g4.u3.w2.d3.q5",
+              "type": "fix",
+              "prompt": "Fix the verb after the modal.",
+              "sentence": "Everyone must cleans up after art.",
+              "answers": [
+                "Everyone must clean up after art."
+              ],
+              "why": "The verb after a modal never gets -s: must clean."
+            },
+            {
+              "id": "g4.u3.w2.d3.q6",
+              "type": "fix",
+              "prompt": "Add the missing word.",
+              "sentence": "At noon, the team will eating lunch.",
+              "answers": [
+                "At noon, the team will be eating lunch."
+              ],
+              "why": "The future progressive needs will be: will be eating.",
+              "reviewOf": "g4.u3.w1.d3"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g4.u3.w2.write",
+        "title": "Rules for a Class Pet",
+        "standards": [
+          "W.4.2",
+          "L.4.1c"
+        ],
+        "prompt": "Your class is getting a pet. Write rules and advice for taking care of it. Plan first. Then write at least 6 sentences, and use at least 4 different modal verbs: can, could, may, might, must, should or will.",
+        "sample": "Our class guinea pig, Biscuit, needs good care to stay healthy. Everyone must wash their hands before holding him. You should hold Biscuit gently with two hands. Students may feed him one carrot stick at lunch. He might squeak loudly when he is hungry. If we follow these rules, Biscuit will be a happy pet.",
+        "plan": {
+          "topicPrompt": "Write a topic sentence that names the class pet and says why rules matter.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 6 sentences",
+            "kind": "minSentences",
+            "value": 6
+          },
+          {
+            "label": "At least 4 modal verbs",
+            "kind": "countWords",
+            "words": [
+              "can",
+              "could",
+              "may",
+              "might",
+              "must",
+              "should",
+              "will"
+            ],
+            "min": 4
+          }
+        ],
+        "selfChecks": [
+          "I used modal verbs that fit, like must for rules and should for advice.",
+          "The verb after each modal has no -s or -ed.",
+          "All my rules help take care of the pet."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g4.u3.w3",
+      "number": 11,
+      "theme": "Choosing Verbs",
+      "lessons": [
+        {
+          "id": "g4.u3.w3.d1",
+          "kind": "practice",
+          "title": "Irregular Verbs Review",
+          "standards": [
+            "L.4.1b"
+          ],
+          "rule": "Irregular verbs change in the past instead of adding -ed: begin, began. Many also have a special form after has, have or had: begun. Know your verbs: go, went, gone. Eat, ate, eaten. Write, wrote, written. Swim, swam, swum.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "We have already eaten lunch."
+            },
+            {
+              "ok": false,
+              "text": "We have already ate lunch."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u3.w3.d1.q1",
+              "type": "choose",
+              "prompt": "Pick the right verb.",
+              "sentence": "Yesterday the concert ___ at seven.",
+              "blanks": [
+                {
+                  "options": [
+                    "began",
+                    "begun"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "With no helping verb, use the past form: began."
+            },
+            {
+              "id": "g4.u3.w3.d1.q2",
+              "type": "choose",
+              "prompt": "Pick the right verb.",
+              "sentence": "Nora has ___ three letters to her pen pal.",
+              "blanks": [
+                {
+                  "options": [
+                    "wrote",
+                    "written"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "After has, use written."
+            },
+            {
+              "id": "g4.u3.w3.d1.q3",
+              "type": "fix",
+              "prompt": "Fix the verb.",
+              "sentence": "The pond has froze solid.",
+              "answers": [
+                "The pond has frozen solid."
+              ],
+              "why": "After has, use frozen."
+            },
+            {
+              "id": "g4.u3.w3.d1.q4",
+              "type": "mc",
+              "prompt": "Which sentence is correct?",
+              "options": [
+                "I have went to that museum.",
+                "I have gone to that museum.",
+                "I have goed to that museum."
+              ],
+              "answer": 1,
+              "why": "After have, use gone."
+            },
+            {
+              "id": "g4.u3.w3.d1.q5",
+              "type": "choose",
+              "prompt": "Pick the right verb for each blank.",
+              "sentence": "Last summer we ___ in the ocean, and we have ___ there every year since.",
+              "blanks": [
+                {
+                  "options": [
+                    "swam",
+                    "swum"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "options": [
+                    "swam",
+                    "swum"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "Swam stands alone. After have, use swum."
+            },
+            {
+              "id": "g4.u3.w3.d1.q6",
+              "type": "fix",
+              "prompt": "Fix the verb after the modal.",
+              "sentence": "Penguins can swims very fast.",
+              "answers": [
+                "Penguins can swim very fast."
+              ],
+              "why": "The verb after a modal never gets -s.",
+              "reviewOf": "g4.u3.w2.d1"
+            }
+          ]
+        },
+        {
+          "id": "g4.u3.w3.d2",
+          "kind": "practice",
+          "title": "Simple or Progressive?",
+          "standards": [
+            "L.4.1b"
+          ],
+          "rule": "Use the simple tense for actions that happen once or happen regularly: I walk to school. Use the progressive tense for actions in progress at a certain time: I am walking to school right now. Clue words like right now, at that moment and while point to progressive.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Every day, I walk the dog. Right now, I am walking the dog."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u3.w3.d2.q1",
+              "type": "choose",
+              "prompt": "Pick the verb.",
+              "sentence": "Every Saturday, Grandpa ___ pancakes.",
+              "blanks": [
+                {
+                  "options": [
+                    "makes",
+                    "is making"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Every Saturday' means it happens regularly, so use the simple tense."
+            },
+            {
+              "id": "g4.u3.w3.d2.q2",
+              "type": "choose",
+              "prompt": "Pick the verb.",
+              "sentence": "Shh! Grandpa ___ pancakes right now.",
+              "blanks": [
+                {
+                  "options": [
+                    "makes",
+                    "is making"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "'Right now' means it's in progress, so use the progressive tense."
+            },
+            {
+              "id": "g4.u3.w3.d2.q3",
+              "type": "choose",
+              "prompt": "Pick the verb.",
+              "sentence": "While we ___ the movie, the popcorn burned.",
+              "blanks": [
+                {
+                  "options": [
+                    "were watching",
+                    "watched"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "The movie was in progress when the popcorn burned."
+            },
+            {
+              "id": "g4.u3.w3.d2.q4",
+              "type": "mc",
+              "prompt": "Which clue words point to the progressive tense?",
+              "options": [
+                "right now",
+                "every day",
+                "usually"
+              ],
+              "answer": 0,
+              "why": "'Right now' tells that an action is in progress."
+            },
+            {
+              "id": "g4.u3.w3.d2.q5",
+              "type": "mc",
+              "prompt": "Which sentence uses the right tense?",
+              "options": [
+                "At this moment, the team practices.",
+                "At this moment, the team is practicing."
+              ],
+              "answer": 1,
+              "why": "'At this moment' calls for the progressive."
+            },
+            {
+              "id": "g4.u3.w3.d2.q6",
+              "type": "choose",
+              "prompt": "Pick the modal verb.",
+              "sentence": "Excuse me, ___ I use the restroom?",
+              "blanks": [
+                {
+                  "options": [
+                    "may",
+                    "might"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Asking for permission uses may.",
+              "reviewOf": "g4.u3.w2.d2"
+            }
+          ]
+        },
+        {
+          "id": "g4.u3.w3.d3",
+          "kind": "practice",
+          "title": "Helping Verbs",
+          "standards": [
+            "L.4.1b",
+            "L.4.1c"
+          ],
+          "rule": "A helping verb works with a main verb: is running, has eaten, will go, can swim, should study. The helping verb comes first. Some sentences have two helping verbs: will be reading, should have known.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The plants have grown taller."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u3.w3.d3.q1",
+              "type": "tap",
+              "prompt": "Tap the helping verb.",
+              "sentence": "The scientists have discovered a new kind of frog.",
+              "answer": [
+                2
+              ],
+              "why": "'have' helps the main verb 'discovered'."
+            },
+            {
+              "id": "g4.u3.w3.d3.q2",
+              "type": "tap",
+              "prompt": "Tap the 2 helping verbs.",
+              "sentence": "Our team will be practicing all week.",
+              "answer": [
+                2,
+                3
+              ],
+              "why": "'will' and 'be' both help the main verb 'practicing'."
+            },
+            {
+              "id": "g4.u3.w3.d3.q3",
+              "type": "mc",
+              "prompt": "What is the main verb in 'She has finished her homework'?",
+              "options": [
+                "has",
+                "finished",
+                "homework"
+              ],
+              "answer": 1,
+              "why": "'Finished' is the main action. 'Has' helps it."
+            },
+            {
+              "id": "g4.u3.w3.d3.q4",
+              "type": "choose",
+              "prompt": "Pick the helping verb.",
+              "sentence": "My sister ___ learned to ride a unicycle.",
+              "blanks": [
+                {
+                  "options": [
+                    "has",
+                    "have"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "My sister is one person, so use has."
+            },
+            {
+              "id": "g4.u3.w3.d3.q5",
+              "type": "fix",
+              "prompt": "Add the missing helping verbs 'have been'.",
+              "sentence": "We waiting for an hour.",
+              "answers": [
+                "We have been waiting for an hour."
+              ],
+              "why": "'Have been' helps the main verb 'waiting'."
+            },
+            {
+              "id": "g4.u3.w3.d3.q6",
+              "type": "choose",
+              "prompt": "It's the law. Pick the modal verb.",
+              "sentence": "You ___ always wear a seatbelt in the car.",
+              "blanks": [
+                {
+                  "options": [
+                    "must",
+                    "might"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Rules and laws use must.",
+              "reviewOf": "g4.u3.w2.d3"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g4.u3.w3.write",
+        "title": "A Busy Morning",
+        "standards": [
+          "W.4.3",
+          "L.4.1b"
+        ],
+        "prompt": "Tell about a busy morning when a lot was happening at once. Plan first. Then write at least 6 sentences. Use at least 2 past progressive verbs (was or were + -ing) and at least 2 irregular past verbs.",
+        "sample": "Last Monday was the busiest morning of my life. My alarm never rang, so I woke up late. While I was brushing my teeth, the dog was barking at the mail carrier. My brother knocked over his cereal, and Mom was searching for her keys. I grabbed my backpack and ran to the bus stop. I made it just as the bus doors were closing!",
+        "plan": {
+          "topicPrompt": "Write a topic sentence about a busy morning you remember.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 6 sentences",
+            "kind": "minSentences",
+            "value": 6
+          },
+          {
+            "label": "A past progressive verb (was or were + -ing)",
+            "kind": "regex",
+            "pattern": "\\b(was|were) [a-z]+ing\\b"
+          },
+          {
+            "label": "At least 2 irregular past verbs (ran, woke, made…)",
+            "kind": "countWords",
+            "words": [
+              "ran",
+              "woke",
+              "went",
+              "came",
+              "got",
+              "made",
+              "took",
+              "saw",
+              "ate",
+              "began",
+              "threw",
+              "wrote",
+              "rang",
+              "fell",
+              "found",
+              "caught",
+              "brought",
+              "flew"
+            ],
+            "min": 2
+          }
+        ],
+        "selfChecks": [
+          "I used was or were with -ing verbs for actions in progress.",
+          "I spelled irregular past verbs correctly.",
+          "My events are in order."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g4.u3.w4",
+      "number": 12,
+      "theme": "Informative Writing",
+      "lessons": [
+        {
+          "id": "g4.u3.w4.d1",
+          "kind": "practice",
+          "title": "Introducing a Topic",
+          "standards": [
+            "W.4.2a"
+          ],
+          "rule": "An informative essay teaches the reader. Its introduction grabs attention with an interesting fact or question, then clearly states the topic and what the reader will learn.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Did you know that honeybees talk to each other by dancing? Bees are amazing insects, and this report explains how they work together."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u3.w4.d1.q1",
+              "type": "mc",
+              "prompt": "Which is the best introduction for a report about volcanoes?",
+              "options": [
+                "Volcanoes are mountains that can erupt with melted rock called lava. This report explains how they form.",
+                "I like volcanoes a lot!",
+                "Volcanoes."
+              ],
+              "answer": 0,
+              "why": "It states the topic and tells what the reader will learn."
+            },
+            {
+              "id": "g4.u3.w4.d1.q2",
+              "type": "mc",
+              "prompt": "What should an informative introduction tell the reader?",
+              "options": [
+                "The topic and what they will learn",
+                "Your favorite color",
+                "How the story ends"
+              ],
+              "answer": 0,
+              "why": "The reader should know what the essay will teach."
+            },
+            {
+              "id": "g4.u3.w4.d1.q3",
+              "type": "mc",
+              "prompt": "Which hook uses an interesting fact?",
+              "options": [
+                "Honeybees talk to each other by dancing.",
+                "Bees are bugs.",
+                "I saw a bee once."
+              ],
+              "answer": 0,
+              "why": "A surprising fact makes readers curious."
+            },
+            {
+              "id": "g4.u3.w4.d1.q4",
+              "type": "mc",
+              "prompt": "Which sentence does NOT belong in an informative essay?",
+              "options": [
+                "Penguins are the most adorable birds ever.",
+                "Penguins live in the Southern Hemisphere.",
+                "Penguins use their wings to swim."
+              ],
+              "answer": 0,
+              "why": "'Most adorable' is an opinion, not a fact."
+            },
+            {
+              "id": "g4.u3.w4.d1.q5",
+              "type": "order",
+              "prompt": "Put the introduction in order.",
+              "items": [
+                "Have you ever wondered how a rainbow forms?",
+                "Rainbows appear when sunlight shines through raindrops.",
+                "This report explains the science behind these colorful arcs."
+              ],
+              "why": "Hook, then the topic, then what the reader will learn."
+            },
+            {
+              "id": "g4.u3.w4.d1.q6",
+              "type": "choose",
+              "prompt": "Pick the right verb.",
+              "sentence": "The bell had already ___ when we arrived.",
+              "blanks": [
+                {
+                  "options": [
+                    "rang",
+                    "rung"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "After had, use rung.",
+              "reviewOf": "g4.u3.w3.d1"
+            }
+          ]
+        },
+        {
+          "id": "g4.u3.w4.d2",
+          "kind": "practice",
+          "title": "Grouping Information",
+          "standards": [
+            "W.4.2a"
+          ],
+          "rule": "Informative essays group related facts into paragraphs or sections. All the facts about one subtopic, like what an animal eats, go together. The next paragraph covers a new subtopic.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Paragraph about food: Pandas eat bamboo. They eat for up to 14 hours a day."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u3.w4.d2.q1",
+              "type": "mc",
+              "prompt": "In a report about frogs, which fact belongs in the 'Life Cycle' paragraph?",
+              "options": [
+                "Frogs hatch from eggs as tadpoles.",
+                "Frogs eat insects.",
+                "Some frogs are bright blue."
+              ],
+              "answer": 0,
+              "why": "Hatching is part of a frog's life cycle."
+            },
+            {
+              "id": "g4.u3.w4.d2.q2",
+              "type": "mc",
+              "prompt": "Which two facts belong in the same group?",
+              "options": [
+                "Owls hunt at night. Owls catch mice with their claws.",
+                "Owls hunt at night. The moon orbits Earth."
+              ],
+              "answer": 0,
+              "why": "Both facts are about how owls hunt."
+            },
+            {
+              "id": "g4.u3.w4.d2.q3",
+              "type": "mc",
+              "prompt": "Which subtopic fits a report about the ocean?",
+              "options": [
+                "Animals of the deep sea",
+                "My favorite pizza",
+                "How to tie shoes"
+              ],
+              "answer": 0,
+              "why": "Deep-sea animals are part of the ocean topic."
+            },
+            {
+              "id": "g4.u3.w4.d2.q4",
+              "type": "mc",
+              "prompt": "The subtopics are 'Food', 'Home' and 'Babies'. Where does 'Pandas live in bamboo forests in China' go?",
+              "options": [
+                "Food",
+                "Home",
+                "Babies"
+              ],
+              "answer": 1,
+              "why": "It tells where pandas live."
+            },
+            {
+              "id": "g4.u3.w4.d2.q5",
+              "type": "mc",
+              "prompt": "Why group information?",
+              "options": [
+                "So readers can find and follow the ideas",
+                "To make the essay longer",
+                "To confuse readers"
+              ],
+              "answer": 0,
+              "why": "Grouped facts are easier to understand."
+            },
+            {
+              "id": "g4.u3.w4.d2.q6",
+              "type": "choose",
+              "prompt": "Pick the verb.",
+              "sentence": "At this moment, the band ___ on stage.",
+              "blanks": [
+                {
+                  "options": [
+                    "is playing",
+                    "plays"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'At this moment' calls for the progressive.",
+              "reviewOf": "g4.u3.w3.d2"
+            }
+          ]
+        },
+        {
+          "id": "g4.u3.w4.d3",
+          "kind": "practice",
+          "title": "Headings and Sections",
+          "standards": [
+            "W.4.2a"
+          ],
+          "rule": "Headings are short titles that tell what each section of an informative essay is about. They help readers find information quickly. A heading should be short and match the facts in its section.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Heading: What Bats Eat"
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u3.w4.d3.q1",
+              "type": "mc",
+              "prompt": "Which is the best heading for a section about where whales live?",
+              "options": [
+                "Whale Habitats",
+                "Whales Are Cool!",
+                "The End"
+              ],
+              "answer": 0,
+              "why": "It's short and tells what the section covers."
+            },
+            {
+              "id": "g4.u3.w4.d3.q2",
+              "type": "mc",
+              "prompt": "A section explains that bats use echoes to find food. Which heading fits?",
+              "options": [
+                "How Bats Hunt",
+                "Bat Babies",
+                "Bat Houses"
+              ],
+              "answer": 0,
+              "why": "The section is about hunting."
+            },
+            {
+              "id": "g4.u3.w4.d3.q3",
+              "type": "mc",
+              "prompt": "Why do informative texts use headings?",
+              "options": [
+                "To help readers find information",
+                "To tell a joke",
+                "To end the text"
+              ],
+              "answer": 0,
+              "why": "Headings work like signs for the reader."
+            },
+            {
+              "id": "g4.u3.w4.d3.q4",
+              "type": "fix",
+              "prompt": "Fix the capitals in the heading.",
+              "sentence": "how volcanoes form",
+              "answers": [
+                "How Volcanoes Form"
+              ],
+              "why": "Headings follow title rules: capitalize the first and important words."
+            },
+            {
+              "id": "g4.u3.w4.d3.q5",
+              "type": "mc",
+              "prompt": "Which heading is too long?",
+              "options": [
+                "Tornado Safety",
+                "Everything You Ever Wanted to Know About Every Single Thing Tornadoes Do",
+                "How Tornadoes Form"
+              ],
+              "answer": 1,
+              "why": "A heading should be short and easy to scan."
+            },
+            {
+              "id": "g4.u3.w4.d3.q6",
+              "type": "tap",
+              "prompt": "Tap the helping verb.",
+              "sentence": "The class will visit the planetarium.",
+              "answer": [
+                2
+              ],
+              "why": "'will' helps the main verb 'visit'.",
+              "reviewOf": "g4.u3.w3.d3"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g4.u3.w4.write",
+        "title": "How Something Works: Plan",
+        "standards": [
+          "W.4.2a"
+        ],
+        "prompt": "Choose something you can explain, like how a bicycle works, how plants make food or how a rainbow forms. Plan your topic sentence and 3 subtopics. Then write your introduction: a hook and a sentence that tells what the reader will learn.",
+        "sample": "Have you ever wondered how a bicycle moves? A bike turns the push of your legs into forward motion. This report explains how the pedals, the chain and the wheels work together.",
+        "plan": {
+          "topicPrompt": "Write a topic sentence that names what you will explain, like how a bicycle works.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 3 sentences",
+            "kind": "minSentences",
+            "value": 3
+          },
+          {
+            "label": "A sentence that tells what the reader will learn (This report explains…)",
+            "kind": "countWords",
+            "words": [
+              "this report",
+              "you will learn",
+              "explains",
+              "in this essay"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "My introduction starts with a hook.",
+          "My introduction tells what the reader will learn.",
+          "My plan has 3 subtopics."
+        ]
+      },
+      "review": {
+        "id": "g4.u3.w4.review",
+        "kind": "review",
+        "title": "Unit 3 Review",
+        "standards": [
+          "L.4.1b",
+          "L.4.1c",
+          "W.4.2a"
+        ],
+        "rule": "This review mixes all of Unit 3: progressive tenses, modal verbs, irregular and helping verbs, and informative introductions and headings.",
+        "examples": [
+          {
+            "ok": true,
+            "text": "Scientists have discovered that octopuses can change color, and they are studying how."
+          }
+        ],
+        "questions": [
+          {
+            "id": "g4.u3.w4.review.q1",
+            "type": "choose",
+            "prompt": "Pick the verb.",
+            "sentence": "The cat ___ on my homework right now!",
+            "blanks": [
+              {
+                "options": [
+                  "is sitting",
+                  "sat"
+                ],
+                "answer": 0
+              }
+            ],
+            "why": "'Right now' calls for the present progressive.",
+            "reviewOf": "g4.u3.w1.d1"
+          },
+          {
+            "id": "g4.u3.w4.review.q2",
+            "type": "choose",
+            "prompt": "Pick the helping verb.",
+            "sentence": "We ___ hiking when we saw the moose.",
+            "blanks": [
+              {
+                "options": [
+                  "were",
+                  "was"
+                ],
+                "answer": 0
+              }
+            ],
+            "why": "Use were with we.",
+            "reviewOf": "g4.u3.w1.d2"
+          },
+          {
+            "id": "g4.u3.w4.review.q3",
+            "type": "choose",
+            "prompt": "It's advice. Pick the modal verb.",
+            "sentence": "You ___ brush your teeth twice a day.",
+            "blanks": [
+              {
+                "options": [
+                  "should",
+                  "might"
+                ],
+                "answer": 0
+              }
+            ],
+            "why": "Advice uses should.",
+            "reviewOf": "g4.u3.w2.d3"
+          },
+          {
+            "id": "g4.u3.w4.review.q4",
+            "type": "fix",
+            "prompt": "Fix the verb.",
+            "sentence": "The choir has sang that song before.",
+            "answers": [
+              "The choir has sung that song before."
+            ],
+            "why": "After has, use sung.",
+            "reviewOf": "g4.u3.w3.d1"
+          },
+          {
+            "id": "g4.u3.w4.review.q5",
+            "type": "mc",
+            "prompt": "Which is the best heading for a section about what sharks eat?",
+            "options": [
+              "Shark Diets",
+              "Sharks!",
+              "My Report"
+            ],
+            "answer": 0,
+            "why": "It's short and matches the section.",
+            "reviewOf": "g4.u3.w4.d3"
+          },
+          {
+            "id": "g4.u3.w4.review.q6",
+            "type": "mc",
+            "prompt": "Which sentence belongs in an informative essay?",
+            "options": [
+              "Octopuses have three hearts.",
+              "Octopuses are the creepiest animals."
+            ],
+            "answer": 0,
+            "why": "It's a fact. 'Creepiest' is an opinion.",
+            "reviewOf": "g4.u3.w4.d1"
+          }
+        ]
+      }
+    }
+  ]
+}
