@@ -1,0 +1,1396 @@
+{
+  "schemaVersion": 1,
+  "grade": 4,
+  "unit": 1,
+  "id": "g4.u1",
+  "title": "Strong Sentences",
+  "weeks": [
+    {
+      "id": "g4.u1.w1",
+      "number": 1,
+      "theme": "Complete Sentences",
+      "lessons": [
+        {
+          "id": "g4.u1.w1.d1",
+          "kind": "practice",
+          "title": "Subjects and Predicates",
+          "standards": [
+            "L.4.1f"
+          ],
+          "rule": "Every complete sentence has two parts. The subject tells who or what the sentence is about. The predicate tells what the subject does or is. The simple subject is the main noun or pronoun in the subject.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The curious raccoon | knocked over the trash can. (subject | predicate)"
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u1.w1.d1.q1",
+              "type": "mc",
+              "prompt": "What is the complete subject?",
+              "sentence": "My older cousin from Chicago visited us last weekend.",
+              "options": [
+                "My older cousin from Chicago",
+                "visited us last weekend",
+                "last weekend"
+              ],
+              "answer": 0,
+              "why": "The subject tells who the sentence is about: my older cousin from Chicago."
+            },
+            {
+              "id": "g4.u1.w1.d1.q2",
+              "type": "mc",
+              "prompt": "What is the predicate?",
+              "sentence": "The tired hikers rested under a shady tree.",
+              "options": [
+                "The tired hikers",
+                "rested under a shady tree",
+                "a shady tree"
+              ],
+              "answer": 1,
+              "why": "The predicate tells what the hikers did: rested under a shady tree."
+            },
+            {
+              "id": "g4.u1.w1.d1.q3",
+              "type": "tap",
+              "prompt": "Tap the simple subject (the main noun).",
+              "sentence": "The tiny hummingbird drank from the red feeder.",
+              "answer": [
+                2
+              ],
+              "why": "The whole subject is 'The tiny hummingbird', and the main noun is 'hummingbird'."
+            },
+            {
+              "id": "g4.u1.w1.d1.q4",
+              "type": "tap",
+              "prompt": "Tap the verb in the predicate.",
+              "sentence": "Every morning, the baker kneads fresh dough.",
+              "answer": [
+                4
+              ],
+              "why": "'kneads' tells what the baker does."
+            },
+            {
+              "id": "g4.u1.w1.d1.q5",
+              "type": "mc",
+              "prompt": "Which group of words is a predicate?",
+              "options": [
+                "the shiny new bicycle",
+                "raced down the steep hill",
+                "under the bridge"
+              ],
+              "answer": 1,
+              "why": "'Raced down the steep hill' tells what someone did."
+            },
+            {
+              "id": "g4.u1.w1.d1.q6",
+              "type": "fix",
+              "prompt": "Add a predicate to make a complete sentence. Tell what the dog did.",
+              "sentence": "The muddy dog.",
+              "answers": [
+                "The muddy dog jumped into the bath."
+              ],
+              "why": "A predicate tells what the subject did. Any action works, like 'jumped into the bath'.",
+              "pattern": "^The muddy dog [a-z][A-Za-z' ,]*[.!]$"
+            }
+          ]
+        },
+        {
+          "id": "g4.u1.w1.d2",
+          "kind": "practice",
+          "title": "Spotting Fragments",
+          "standards": [
+            "L.4.1f"
+          ],
+          "rule": "A fragment is only a piece of a sentence. It is missing a subject or a predicate, or it can't stand alone, like 'Because it was raining.' A fragment can start with a capital and end with a period, but it still isn't complete.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "We stayed inside because it was raining."
+            },
+            {
+              "ok": false,
+              "text": "Because it was raining."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u1.w1.d2.q1",
+              "type": "mc",
+              "prompt": "Which one is a fragment?",
+              "options": [
+                "The bus arrived late.",
+                "After the bus arrived.",
+                "We climbed aboard."
+              ],
+              "answer": 1,
+              "why": "'After the bus arrived' can't stand alone. After the bus arrived, what happened?"
+            },
+            {
+              "id": "g4.u1.w1.d2.q2",
+              "type": "mc",
+              "prompt": "What is missing from this fragment?",
+              "sentence": "Running across the soccer field.",
+              "options": [
+                "Who is running",
+                "Nothing is missing"
+              ],
+              "answer": 0,
+              "why": "It doesn't tell who was running."
+            },
+            {
+              "id": "g4.u1.w1.d2.q3",
+              "type": "mc",
+              "prompt": "Is this a fragment or a complete sentence?",
+              "sentence": "The giant pumpkin at the county fair.",
+              "options": [
+                "Fragment",
+                "Complete sentence"
+              ],
+              "answer": 0,
+              "why": "It names a thing, but there's no predicate. What did the pumpkin do?"
+            },
+            {
+              "id": "g4.u1.w1.d2.q4",
+              "type": "mc",
+              "prompt": "Which group of words is a complete sentence?",
+              "options": [
+                "Since the store was closed.",
+                "Ate a sandwich at the park.",
+                "Our team practiced after school."
+              ],
+              "answer": 2,
+              "why": "It has a subject (our team) and a predicate (practiced after school)."
+            },
+            {
+              "id": "g4.u1.w1.d2.q5",
+              "type": "mc",
+              "prompt": "Why is 'When the lights went out.' a fragment?",
+              "options": [
+                "It starts with 'when' and doesn't finish the thought.",
+                "It has no capital letter.",
+                "It is too long."
+              ],
+              "answer": 0,
+              "why": "The reader is left wondering what happened when the lights went out."
+            },
+            {
+              "id": "g4.u1.w1.d2.q6",
+              "type": "tap",
+              "prompt": "Tap the first word of the fragment.",
+              "sentence": "We waited for an hour. Until the rain stopped.",
+              "answer": [
+                5
+              ],
+              "why": "'Until the rain stopped' can't stand alone. It should be joined to the sentence before it."
+            }
+          ]
+        },
+        {
+          "id": "g4.u1.w1.d3",
+          "kind": "practice",
+          "title": "Fixing Fragments",
+          "standards": [
+            "L.4.1f"
+          ],
+          "rule": "Fix a fragment by adding what's missing, or by joining it to the sentence next to it. 'We ran inside. Because it started to hail.' becomes 'We ran inside because it started to hail.'",
+          "examples": [
+            {
+              "ok": true,
+              "text": "We ran inside because it started to hail."
+            },
+            {
+              "ok": false,
+              "text": "We ran inside. Because it started to hail."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u1.w1.d3.q1",
+              "type": "combine",
+              "prompt": "Join the fragment to the sentence.",
+              "sentences": [
+                "Mom made soup.",
+                "Because it was cold."
+              ],
+              "hint": "Take out the first period and make 'because' small.",
+              "answers": [
+                "Mom made soup because it was cold."
+              ],
+              "why": "Now 'because it was cold' is part of a complete sentence."
+            },
+            {
+              "id": "g4.u1.w1.d3.q2",
+              "type": "fix",
+              "prompt": "Fix the fragment by joining it to the sentence.",
+              "sentence": "After the game ended. We got pizza.",
+              "answers": [
+                "After the game ended, we got pizza."
+              ],
+              "why": "Join them with a comma, and make 'we' small."
+            },
+            {
+              "id": "g4.u1.w1.d3.q3",
+              "type": "fix",
+              "prompt": "Add a subject to fix the fragment.",
+              "sentence": "Splashed in every puddle on the way home.",
+              "answers": [
+                "My little brother splashed in every puddle on the way home."
+              ],
+              "why": "Any subject works, like 'My little brother'. Start it with a capital and make 'splashed' small.",
+              "pattern": "^[A-Z][A-Za-z' ]* splashed in every puddle on the way home[.!]$"
+            },
+            {
+              "id": "g4.u1.w1.d3.q4",
+              "type": "mc",
+              "prompt": "Which is the best way to fix 'While Dad cooked dinner.'?",
+              "options": [
+                "While Dad cooked dinner, I set the table.",
+                "While Dad. Cooked dinner.",
+                "While Dad cooked dinner"
+              ],
+              "answer": 0,
+              "why": "Adding 'I set the table' finishes the thought."
+            },
+            {
+              "id": "g4.u1.w1.d3.q5",
+              "type": "combine",
+              "prompt": "Join the fragment to the sentence.",
+              "sentences": [
+                "Leo practiced piano.",
+                "Until his fingers were tired."
+              ],
+              "hint": "Take out the first period and make 'until' small.",
+              "answers": [
+                "Leo practiced piano until his fingers were tired."
+              ],
+              "why": "Now 'until his fingers were tired' finishes a complete sentence."
+            },
+            {
+              "id": "g4.u1.w1.d3.q6",
+              "type": "mc",
+              "prompt": "Which sentence fixes 'The tall lighthouse on the rocky shore.'?",
+              "options": [
+                "The tall lighthouse on the rocky shore.",
+                "The tall lighthouse on the rocky shore flashed its light.",
+                "On the rocky shore."
+              ],
+              "answer": 1,
+              "why": "Adding a predicate, 'flashed its light', tells what the lighthouse did."
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g4.u1.w1.write",
+        "title": "A Place I Love",
+        "standards": [
+          "W.4.2a",
+          "L.4.1f"
+        ],
+        "prompt": "Describe a place you love. First plan a topic sentence and 3 details. Then write a paragraph of at least 5 complete sentences with no fragments.",
+        "sample": "My grandmother's kitchen is my favorite place in the world. It always smells like cinnamon and fresh bread. A big wooden table sits in the middle, where we play cards after dinner. Colorful plates hang on the wall above the sink. Whenever I visit, I feel warm and safe in that kitchen.",
+        "plan": {
+          "topicPrompt": "Write a topic sentence that names your place and tells why you love it.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 5 sentences",
+            "kind": "minSentences",
+            "value": 5
+          },
+          {
+            "label": "A sense word (smells, sounds, feels, warm…)",
+            "kind": "countWords",
+            "words": [
+              "smell",
+              "smells",
+              "sound",
+              "sounds",
+              "looks",
+              "feel",
+              "feels",
+              "warm",
+              "soft",
+              "bright",
+              "loud",
+              "quiet"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "My topic sentence names the place.",
+          "Every sentence has a subject and a predicate.",
+          "I didn't leave any fragments."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g4.u1.w2",
+      "number": 2,
+      "theme": "Run-ons",
+      "lessons": [
+        {
+          "id": "g4.u1.w2.d1",
+          "kind": "practice",
+          "title": "Spotting Run-ons",
+          "standards": [
+            "L.4.1f"
+          ],
+          "rule": "A run-on sentence joins two complete sentences with nothing between them, or with only a comma. A comma alone is not strong enough to join two sentences. That mistake is called a comma splice.",
+          "examples": [
+            {
+              "ok": false,
+              "text": "The dog barked the cat ran away."
+            },
+            {
+              "ok": false,
+              "text": "The dog barked, the cat ran away. (comma splice)"
+            },
+            {
+              "ok": true,
+              "text": "The dog barked, and the cat ran away."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u1.w2.d1.q1",
+              "type": "mc",
+              "prompt": "Which one is a run-on?",
+              "options": [
+                "The wind howled all night.",
+                "The wind howled all night we couldn't sleep.",
+                "The wind howled, so we couldn't sleep."
+              ],
+              "answer": 1,
+              "why": "Two complete sentences are smashed together with nothing between them."
+            },
+            {
+              "id": "g4.u1.w2.d1.q2",
+              "type": "mc",
+              "prompt": "Which one is a comma splice?",
+              "options": [
+                "I love apples, my sister loves pears.",
+                "I love apples, but my sister loves pears."
+              ],
+              "answer": 0,
+              "why": "Only a comma joins two complete sentences. It needs a conjunction like 'but'."
+            },
+            {
+              "id": "g4.u1.w2.d1.q3",
+              "type": "mc",
+              "prompt": "What's wrong with this sentence?",
+              "sentence": "The concert was loud, my ears were ringing.",
+              "options": [
+                "It's a comma splice.",
+                "It's a fragment.",
+                "Nothing is wrong."
+              ],
+              "answer": 0,
+              "why": "Two complete sentences are joined with only a comma."
+            },
+            {
+              "id": "g4.u1.w2.d1.q4",
+              "type": "mc",
+              "prompt": "Which one is correct?",
+              "options": [
+                "Maya finished her book, she started another.",
+                "Maya finished her book she started another.",
+                "Maya finished her book. She started another."
+              ],
+              "answer": 2,
+              "why": "The two complete sentences are split with a period."
+            },
+            {
+              "id": "g4.u1.w2.d1.q5",
+              "type": "tap",
+              "prompt": "Tap the word where the second sentence begins.",
+              "sentence": "The museum opened early we were the first ones inside.",
+              "answer": [
+                4
+              ],
+              "why": "'We were the first ones inside' is a second complete sentence. It needs a period or a comma and a conjunction before it."
+            },
+            {
+              "id": "g4.u1.w2.d1.q6",
+              "type": "mc",
+              "prompt": "Which one is a fragment?",
+              "options": [
+                "Because the bridge was closed.",
+                "We took a different road."
+              ],
+              "answer": 0,
+              "why": "'Because the bridge was closed' doesn't finish the thought.",
+              "reviewOf": "g4.u1.w1.d2"
+            }
+          ]
+        },
+        {
+          "id": "g4.u1.w2.d2",
+          "kind": "practice",
+          "title": "Fixing with a Period",
+          "standards": [
+            "L.4.1f"
+          ],
+          "rule": "One way to fix a run-on is to split it into two sentences. End the first sentence with a period, and start the second one with a capital letter.",
+          "examples": [
+            {
+              "ok": false,
+              "text": "The storm knocked down a tree it blocked our driveway."
+            },
+            {
+              "ok": true,
+              "text": "The storm knocked down a tree. It blocked our driveway."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u1.w2.d2.q1",
+              "type": "fix",
+              "prompt": "Split the run-on into two sentences.",
+              "sentence": "The storm knocked down a tree it blocked our driveway.",
+              "answers": [
+                "The storm knocked down a tree. It blocked our driveway."
+              ],
+              "why": "Put a period after 'tree', then a capital I."
+            },
+            {
+              "id": "g4.u1.w2.d2.q2",
+              "type": "fix",
+              "prompt": "Fix the comma splice with a period.",
+              "sentence": "Our team won the trophy, everyone cheered.",
+              "answers": [
+                "Our team won the trophy. Everyone cheered."
+              ],
+              "why": "Change the comma to a period, then a capital E."
+            },
+            {
+              "id": "g4.u1.w2.d2.q3",
+              "type": "mc",
+              "prompt": "Where should this run-on be split?",
+              "sentence": "Grandpa told funny stories we laughed until midnight.",
+              "options": [
+                "After 'stories'",
+                "After 'laughed'",
+                "After 'Grandpa'"
+              ],
+              "answer": 0,
+              "why": "'Grandpa told funny stories' is one complete sentence. 'We laughed until midnight' is the next."
+            },
+            {
+              "id": "g4.u1.w2.d2.q4",
+              "type": "fix",
+              "prompt": "Split the run-on into two sentences.",
+              "sentence": "Volcanoes can be dangerous scientists study them carefully.",
+              "answers": [
+                "Volcanoes can be dangerous. Scientists study them carefully."
+              ],
+              "why": "Put a period after 'dangerous', then a capital S."
+            },
+            {
+              "id": "g4.u1.w2.d2.q5",
+              "type": "mc",
+              "prompt": "Which one is fixed correctly?",
+              "options": [
+                "The snow melted, the river rose.",
+                "The snow melted. the river rose.",
+                "The snow melted. The river rose."
+              ],
+              "answer": 2,
+              "why": "A period ends the first sentence, and the second starts with a capital."
+            },
+            {
+              "id": "g4.u1.w2.d2.q6",
+              "type": "mc",
+              "prompt": "What is the complete subject?",
+              "sentence": "The friendly librarian helped us find books about space.",
+              "options": [
+                "The friendly librarian",
+                "helped us find books",
+                "about space"
+              ],
+              "answer": 0,
+              "why": "The subject tells who the sentence is about.",
+              "reviewOf": "g4.u1.w1.d1"
+            }
+          ]
+        },
+        {
+          "id": "g4.u1.w2.d3",
+          "kind": "practice",
+          "title": "Fixing with a Comma and Conjunction",
+          "standards": [
+            "L.4.1f",
+            "L.4.2c"
+          ],
+          "rule": "Another way to fix a run-on is to join the two sentences with a comma and a coordinating conjunction like and, but, or or so. The comma goes before the conjunction.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The lights flickered, so we grabbed a flashlight."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u1.w2.d3.q1",
+              "type": "fix",
+              "prompt": "Fix the run-on with a comma and 'so'.",
+              "sentence": "The pond froze we went skating.",
+              "answers": [
+                "The pond froze, so we went skating."
+              ],
+              "why": "Add a comma and 'so' between the two sentences."
+            },
+            {
+              "id": "g4.u1.w2.d3.q2",
+              "type": "fix",
+              "prompt": "Fix the comma splice by adding 'but'.",
+              "sentence": "I wanted pizza, we had tacos.",
+              "answers": [
+                "I wanted pizza, but we had tacos."
+              ],
+              "why": "Keep the comma and add 'but' after it."
+            },
+            {
+              "id": "g4.u1.w2.d3.q3",
+              "type": "combine",
+              "prompt": "Join the sentences with a comma and 'and'.",
+              "sentences": [
+                "Priya painted the fence.",
+                "Owen washed the car."
+              ],
+              "hint": "Use , and",
+              "answers": [
+                "Priya painted the fence, and Owen washed the car."
+              ],
+              "why": "Change the first period to a comma and add 'and'. Owen keeps his capital because it's a name."
+            },
+            {
+              "id": "g4.u1.w2.d3.q4",
+              "type": "mc",
+              "prompt": "Which fix is correct?",
+              "options": [
+                "The movie ended and, we went home.",
+                "The movie ended, and we went home.",
+                "The movie ended, we went home."
+              ],
+              "answer": 1,
+              "why": "The comma goes before the conjunction."
+            },
+            {
+              "id": "g4.u1.w2.d3.q5",
+              "type": "choose",
+              "prompt": "Pick the best conjunction.",
+              "sentence": "You can take the bus, ___ you can ride your bike.",
+              "blanks": [
+                {
+                  "options": [
+                    "or",
+                    "so"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "It gives a choice, so use or."
+            },
+            {
+              "id": "g4.u1.w2.d3.q6",
+              "type": "combine",
+              "prompt": "Join the fragment to the sentence.",
+              "sentences": [
+                "The puppy whimpered.",
+                "When the thunder boomed."
+              ],
+              "hint": "Make 'when' small.",
+              "answers": [
+                "The puppy whimpered when the thunder boomed."
+              ],
+              "why": "'When the thunder boomed' can't stand alone, so it joins the sentence.",
+              "reviewOf": "g4.u1.w1.d3"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g4.u1.w2.write",
+        "title": "The Best Day of Summer",
+        "standards": [
+          "W.4.3",
+          "L.4.1f",
+          "L.4.2c"
+        ],
+        "prompt": "Tell about the best day of your summer. Plan your topic sentence and 3 details. Then write at least 6 sentences. Use at least 2 compound sentences with a comma and a conjunction, and check for run-ons.",
+        "sample": "The best day of my summer was our trip to Crystal Lake. We woke up early, and Dad packed the car with snacks. The water was cold, but we jumped in anyway. My cousin and I raced to the floating dock. We grilled corn for lunch, so the whole beach smelled smoky and sweet. That day was so much fun that I never wanted it to end.",
+        "plan": {
+          "topicPrompt": "Write a topic sentence that tells which day it was and why it was the best.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 6 sentences",
+            "kind": "minSentences",
+            "value": 6
+          },
+          {
+            "label": "A compound sentence (, and  , but  , so…)",
+            "kind": "regex",
+            "pattern": ", (and|but|or|so|yet|nor|for) "
+          }
+        ],
+        "selfChecks": [
+          "I have no run-ons or comma splices.",
+          "I put a comma before the conjunction in my compound sentences.",
+          "All my details tell about the same day."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g4.u1.w3",
+      "number": 3,
+      "theme": "Compound Sentences",
+      "lessons": [
+        {
+          "id": "g4.u1.w3.d1",
+          "kind": "practice",
+          "title": "The FANBOYS Words",
+          "standards": [
+            "L.4.2c"
+          ],
+          "rule": "The seven coordinating conjunctions spell FANBOYS: for, and, nor, but, or, yet, so. They join two complete sentences into a compound sentence. Yet means 'but still.' For means 'because.'",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The trail was steep, yet we kept climbing."
+            },
+            {
+              "ok": true,
+              "text": "We packed snacks, for the hike was long."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u1.w3.d1.q1",
+              "type": "mc",
+              "prompt": "What does FANBOYS help you remember?",
+              "options": [
+                "The coordinating conjunctions",
+                "The planets",
+                "The parts of a letter"
+              ],
+              "answer": 0,
+              "why": "For, and, nor, but, or, yet, so."
+            },
+            {
+              "id": "g4.u1.w3.d1.q2",
+              "type": "choose",
+              "prompt": "Pick the conjunction.",
+              "sentence": "The path was icy, ___ we walked carefully.",
+              "blanks": [
+                {
+                  "options": [
+                    "so",
+                    "or"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Walking carefully was the result of the ice, so use so."
+            },
+            {
+              "id": "g4.u1.w3.d1.q3",
+              "type": "choose",
+              "prompt": "Pick the conjunction.",
+              "sentence": "The test was hard, ___ Mateo passed it easily.",
+              "blanks": [
+                {
+                  "options": [
+                    "yet",
+                    "so"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Yet' means 'but still': the test was hard, but he still passed easily."
+            },
+            {
+              "id": "g4.u1.w3.d1.q4",
+              "type": "mc",
+              "prompt": "Which FANBOYS word can mean 'because'?",
+              "options": [
+                "for",
+                "nor",
+                "or"
+              ],
+              "answer": 0,
+              "why": "We packed snacks, for the hike was long. (because the hike was long)"
+            },
+            {
+              "id": "g4.u1.w3.d1.q5",
+              "type": "choose",
+              "prompt": "Pick the conjunction.",
+              "sentence": "I don't like spinach, ___ do I like peas.",
+              "blanks": [
+                {
+                  "options": [
+                    "nor",
+                    "so"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Nor' adds a second 'not' idea. Notice the words flip: nor do I."
+            },
+            {
+              "id": "g4.u1.w3.d1.q6",
+              "type": "mc",
+              "prompt": "Which one is a comma splice?",
+              "options": [
+                "The bell rang, we packed up.",
+                "The bell rang, and we packed up."
+              ],
+              "answer": 0,
+              "why": "Only a comma joins two sentences. It needs a conjunction.",
+              "reviewOf": "g4.u1.w2.d1"
+            }
+          ]
+        },
+        {
+          "id": "g4.u1.w3.d2",
+          "kind": "practice",
+          "title": "Comma Before the Conjunction",
+          "standards": [
+            "L.4.2c"
+          ],
+          "rule": "In a compound sentence, put a comma before the coordinating conjunction. Don't use a comma when the conjunction only joins two words or two verbs: 'Sam swam and fished' needs no comma.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Sam swam, and Lea fished."
+            },
+            {
+              "ok": true,
+              "text": "Sam swam and fished."
+            },
+            {
+              "ok": false,
+              "text": "Sam swam, and fished."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u1.w3.d2.q1",
+              "type": "fix",
+              "prompt": "Add the missing comma.",
+              "sentence": "The roads were icy so school was closed.",
+              "answers": [
+                "The roads were icy, so school was closed."
+              ],
+              "why": "It joins two complete sentences, so put a comma before 'so'."
+            },
+            {
+              "id": "g4.u1.w3.d2.q2",
+              "type": "mc",
+              "prompt": "Which sentence needs a comma?",
+              "options": [
+                "Ella sang and danced.",
+                "Ella sang and Nico danced."
+              ],
+              "answer": 1,
+              "why": "'Ella sang' and 'Nico danced' are two complete sentences."
+            },
+            {
+              "id": "g4.u1.w3.d2.q3",
+              "type": "fix",
+              "prompt": "Take out the comma that doesn't belong.",
+              "sentence": "We baked, and decorated cookies.",
+              "answers": [
+                "We baked and decorated cookies."
+              ],
+              "why": "'Decorated cookies' has no subject of its own, so there's no comma."
+            },
+            {
+              "id": "g4.u1.w3.d2.q4",
+              "type": "fix",
+              "prompt": "Add the missing comma.",
+              "sentence": "You can draw a map or you can write directions.",
+              "answers": [
+                "You can draw a map, or you can write directions."
+              ],
+              "why": "Both parts are complete sentences, so put a comma before 'or'."
+            },
+            {
+              "id": "g4.u1.w3.d2.q5",
+              "type": "mc",
+              "prompt": "Which one is punctuated correctly?",
+              "options": [
+                "Kai likes soccer, but he loves basketball.",
+                "Kai likes soccer but, he loves basketball.",
+                "Kai likes, soccer but he loves basketball."
+              ],
+              "answer": 0,
+              "why": "The comma goes right before the conjunction."
+            },
+            {
+              "id": "g4.u1.w3.d2.q6",
+              "type": "fix",
+              "prompt": "Split the run-on into two sentences.",
+              "sentence": "The parade started at noon the bands marched first.",
+              "answers": [
+                "The parade started at noon. The bands marched first."
+              ],
+              "why": "Put a period after 'noon', then a capital T.",
+              "reviewOf": "g4.u1.w2.d2"
+            }
+          ]
+        },
+        {
+          "id": "g4.u1.w3.d3",
+          "kind": "practice",
+          "title": "Compound or Not?",
+          "standards": [
+            "L.4.2c"
+          ],
+          "rule": "A sentence is compound only if there is a complete sentence on both sides of the conjunction. Cover the conjunction: if both parts have their own subject and predicate, it's compound.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Compound: The phone rang, but nobody answered."
+            },
+            {
+              "ok": true,
+              "text": "Not compound: The phone rang and buzzed."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u1.w3.d3.q1",
+              "type": "mc",
+              "prompt": "Is this sentence compound?",
+              "sentence": "The kids built a sandcastle, and the waves washed it away.",
+              "options": [
+                "Compound",
+                "Not compound"
+              ],
+              "answer": 0,
+              "why": "'The kids built a sandcastle' and 'the waves washed it away' are both complete."
+            },
+            {
+              "id": "g4.u1.w3.d3.q2",
+              "type": "mc",
+              "prompt": "Is this sentence compound?",
+              "sentence": "Lena grabbed her bag and ran to the bus.",
+              "options": [
+                "Compound",
+                "Not compound"
+              ],
+              "answer": 1,
+              "why": "'Ran to the bus' has no subject of its own, so it's not compound."
+            },
+            {
+              "id": "g4.u1.w3.d3.q3",
+              "type": "mc",
+              "prompt": "Which sentence is compound?",
+              "options": [
+                "Dad and I fixed the fence.",
+                "Dad fixed the fence, and I painted it.",
+                "Dad fixed the old fence."
+              ],
+              "answer": 1,
+              "why": "'Dad fixed the fence' and 'I painted it' are both complete sentences."
+            },
+            {
+              "id": "g4.u1.w3.d3.q4",
+              "type": "fix",
+              "prompt": "This sentence is NOT compound. Take out the comma.",
+              "sentence": "The squirrel grabbed the acorn, and ran up the tree.",
+              "answers": [
+                "The squirrel grabbed the acorn and ran up the tree."
+              ],
+              "why": "'Ran up the tree' has no subject, so no comma is needed."
+            },
+            {
+              "id": "g4.u1.w3.d3.q5",
+              "type": "combine",
+              "prompt": "Make a compound sentence with a comma and 'yet'.",
+              "sentences": [
+                "The puzzle had 1,000 pieces.",
+                "We finished it in one day."
+              ],
+              "hint": "Use , yet",
+              "answers": [
+                "The puzzle had 1,000 pieces, yet we finished it in one day."
+              ],
+              "why": "'Yet' shows something surprising: lots of pieces, but still finished in a day."
+            },
+            {
+              "id": "g4.u1.w3.d3.q6",
+              "type": "tap",
+              "prompt": "Tap the simple subject.",
+              "sentence": "The old clock in the hallway chimed loudly.",
+              "answer": [
+                2
+              ],
+              "why": "The main noun in the subject is 'clock'.",
+              "reviewOf": "g4.u1.w1.d1"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g4.u1.w3.write",
+        "title": "Morning vs. Night",
+        "standards": [
+          "W.4.1",
+          "L.4.2c"
+        ],
+        "prompt": "Are you a morning person or a night person? Plan a topic sentence and 3 details. Then write at least 6 sentences comparing mornings and nights. Use at least 3 compound sentences.",
+        "sample": "I am definitely a night person. Mornings are rushed, but nights are calm and slow. In the morning I have to hurry, so I often forget my lunch. At night I can read in bed, or I can draw in my sketchbook. The house is quiet, and the stars shine outside my window. For me, nighttime is the best part of the day.",
+        "plan": {
+          "topicPrompt": "Write a topic sentence that tells which time of day you like better.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 6 sentences",
+            "kind": "minSentences",
+            "value": 6
+          },
+          {
+            "label": "A compound sentence (, and  , but  , so…)",
+            "kind": "regex",
+            "pattern": ", (and|but|or|so|yet|nor|for) "
+          },
+          {
+            "label": "At least 3 FANBOYS words",
+            "kind": "countWords",
+            "words": [
+              "for",
+              "and",
+              "nor",
+              "but",
+              "or",
+              "yet",
+              "so"
+            ],
+            "min": 3
+          }
+        ],
+        "selfChecks": [
+          "I used at least 3 compound sentences.",
+          "I put a comma before each conjunction that joins two sentences.",
+          "I compared mornings and nights with details."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g4.u1.w4",
+      "number": 4,
+      "theme": "Capitalization",
+      "lessons": [
+        {
+          "id": "g4.u1.w4.d1",
+          "kind": "practice",
+          "title": "Proper Nouns Review",
+          "standards": [
+            "L.4.2a"
+          ],
+          "rule": "Proper nouns name a specific person, place or thing, and they always start with a capital: Dr. Patel, Lake Erie, Maple Street. Titles before names get capitals too: Aunt Rosa, Coach Kim. Common nouns like doctor, lake and street stay lowercase.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "We visited Dr. Patel on Maple Street."
+            },
+            {
+              "ok": false,
+              "text": "We visited dr. patel on maple street."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u1.w4.d1.q1",
+              "type": "tap",
+              "prompt": "Tap every word that needs a capital letter.",
+              "sentence": "my aunt rosa lives near crystal lake.",
+              "answer": [
+                0,
+                1,
+                2,
+                5,
+                6
+              ],
+              "why": "'My' starts the sentence. 'Aunt Rosa' is a name with a title, and 'Crystal Lake' names a specific lake."
+            },
+            {
+              "id": "g4.u1.w4.d1.q2",
+              "type": "mc",
+              "prompt": "Which one is a proper noun?",
+              "options": [
+                "river",
+                "Mississippi River",
+                "city",
+                "teacher"
+              ],
+              "answer": 1,
+              "why": "It names one specific river, so it gets capitals."
+            },
+            {
+              "id": "g4.u1.w4.d1.q3",
+              "type": "fix",
+              "prompt": "Fix the capitals.",
+              "sentence": "we met coach rivera at lincoln park.",
+              "answers": [
+                "We met Coach Rivera at Lincoln Park."
+              ],
+              "why": "'We' starts the sentence. Coach Rivera is a title and name, and Lincoln Park is a specific park."
+            },
+            {
+              "id": "g4.u1.w4.d1.q4",
+              "type": "mc",
+              "prompt": "Which sentence is correct?",
+              "options": [
+                "My Teacher is from Ohio.",
+                "My teacher is from Ohio.",
+                "My teacher is from ohio."
+              ],
+              "answer": 1,
+              "why": "'Teacher' is a common noun. Ohio is a specific state."
+            },
+            {
+              "id": "g4.u1.w4.d1.q5",
+              "type": "mc",
+              "prompt": "Which sentence is correct?",
+              "options": [
+                "I asked Mom for help.",
+                "I asked my Mom for help."
+              ],
+              "answer": 0,
+              "why": "When you use Mom as a name, capitalize it. After 'my', it's a common noun: my mom."
+            },
+            {
+              "id": "g4.u1.w4.d1.q6",
+              "type": "fix",
+              "prompt": "Add the missing comma.",
+              "sentence": "The game was tied but we scored at the buzzer.",
+              "answers": [
+                "The game was tied, but we scored at the buzzer."
+              ],
+              "why": "It joins two complete sentences, so put a comma before 'but'.",
+              "reviewOf": "g4.u1.w3.d2"
+            }
+          ]
+        },
+        {
+          "id": "g4.u1.w4.d2",
+          "kind": "practice",
+          "title": "Places, Languages and Events",
+          "standards": [
+            "L.4.2a"
+          ],
+          "rule": "Capitalize the names of countries, cities, states, languages, nationalities, holidays and historical events: Japan, Spanish, Thanksgiving, the Civil War. Directions like north are lowercase unless they name a region, like the South.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "In Mexico, my family speaks Spanish."
+            },
+            {
+              "ok": false,
+              "text": "In mexico, my family speaks spanish."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u1.w4.d2.q1",
+              "type": "fix",
+              "prompt": "Fix the capitals.",
+              "sentence": "my grandparents speak french and english.",
+              "answers": [
+                "My grandparents speak French and English."
+              ],
+              "why": "Languages always get capitals."
+            },
+            {
+              "id": "g4.u1.w4.d2.q2",
+              "type": "mc",
+              "prompt": "Which sentence is correct?",
+              "options": [
+                "We drove north to Canada.",
+                "We drove North to Canada.",
+                "We drove north to canada."
+              ],
+              "answer": 0,
+              "why": "'North' is just a direction here, so it stays small. Canada is a country."
+            },
+            {
+              "id": "g4.u1.w4.d2.q3",
+              "type": "tap",
+              "prompt": "Tap every word that needs a capital letter.",
+              "sentence": "on independence day we watched fireworks.",
+              "answer": [
+                0,
+                1,
+                2
+              ],
+              "why": "'On' starts the sentence, and Independence Day is a holiday."
+            },
+            {
+              "id": "g4.u1.w4.d2.q4",
+              "type": "mc",
+              "prompt": "Which word should be capitalized?",
+              "options": [
+                "summer",
+                "japanese",
+                "river",
+                "holiday"
+              ],
+              "answer": 1,
+              "why": "Japanese is a language and a nationality, so it's always capitalized."
+            },
+            {
+              "id": "g4.u1.w4.d2.q5",
+              "type": "fix",
+              "prompt": "Fix the capitals.",
+              "sentence": "she visited the grand canyon in arizona.",
+              "answers": [
+                "She visited the Grand Canyon in Arizona."
+              ],
+              "why": "The Grand Canyon is a specific place, and Arizona is a state."
+            },
+            {
+              "id": "g4.u1.w4.d2.q6",
+              "type": "choose",
+              "prompt": "Pick the conjunction.",
+              "sentence": "The cookies smelled delicious, ___ we couldn't eat them yet.",
+              "blanks": [
+                {
+                  "options": [
+                    "but",
+                    "so"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Not being able to eat them is surprising, so use but.",
+              "reviewOf": "g4.u1.w3.d1"
+            }
+          ]
+        },
+        {
+          "id": "g4.u1.w4.d3",
+          "kind": "practice",
+          "title": "Titles of Books and Songs",
+          "standards": [
+            "L.4.2a"
+          ],
+          "rule": "In titles, capitalize the first word, the last word and all important words, including verbs like is and are. Short words like a, an, the, and, but, or, of, in, on, at and to stay lowercase unless they are first or last.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Journey to the Center of the Reef"
+            },
+            {
+              "ok": false,
+              "text": "Journey To The Center Of The Reef"
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u1.w4.d3.q1",
+              "type": "fix",
+              "prompt": "Fix the title.",
+              "sentence": "the dragon in the library",
+              "answers": [
+                "The Dragon in the Library"
+              ],
+              "why": "'The' is first. 'Dragon' and 'Library' are important. 'in' and the second 'the' stay small."
+            },
+            {
+              "id": "g4.u1.w4.d3.q2",
+              "type": "mc",
+              "prompt": "Which title is written correctly?",
+              "options": [
+                "A Song for the Ocean",
+                "A Song For The Ocean",
+                "a song for the ocean"
+              ],
+              "answer": 0,
+              "why": "'for' and 'the' are short words in the middle, so they stay small."
+            },
+            {
+              "id": "g4.u1.w4.d3.q3",
+              "type": "tap",
+              "prompt": "Tap every word that needs a capital letter.",
+              "sentence": "secrets of the silver moon",
+              "answer": [
+                0,
+                3,
+                4
+              ],
+              "why": "'Secrets' is first, and 'Silver' and 'Moon' are important. 'of' and 'the' stay small."
+            },
+            {
+              "id": "g4.u1.w4.d3.q4",
+              "type": "fix",
+              "prompt": "Fix the title. Remember the verb and the last word.",
+              "sentence": "what the wind is waiting for",
+              "answers": [
+                "What the Wind Is Waiting For"
+              ],
+              "why": "'Is' and 'Waiting' are verbs, so they're important. 'For' is the last word, so it gets a capital too."
+            },
+            {
+              "id": "g4.u1.w4.d3.q5",
+              "type": "mc",
+              "prompt": "Which word stays lowercase in the middle of a title?",
+              "options": [
+                "Runs",
+                "of",
+                "Giant",
+                "Is"
+              ],
+              "answer": 1,
+              "why": "'of' is a short word. 'Is' and 'Runs' are verbs, so they get capitals."
+            },
+            {
+              "id": "g4.u1.w4.d3.q6",
+              "type": "fix",
+              "prompt": "Fix the run-on with a comma and 'but'.",
+              "sentence": "The test was long it wasn't hard.",
+              "answers": [
+                "The test was long, but it wasn't hard."
+              ],
+              "why": "Add a comma and 'but' between the two sentences.",
+              "reviewOf": "g4.u1.w2.d3"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g4.u1.w4.write",
+        "title": "A Holiday My Family Celebrates",
+        "standards": [
+          "W.4.2",
+          "L.4.2a"
+        ],
+        "prompt": "Write about a holiday or special day your family celebrates. Plan a topic sentence and 3 details. Then write at least 6 sentences. Capitalize holidays, places, languages and names correctly.",
+        "sample": "Lunar New Year is the most exciting holiday in my family. We clean the whole house to sweep away bad luck. My grandmother cooks dumplings, and my cousins drive in from Houston, Texas. Everyone wears red because it means good luck. At night we watch a lion dance downtown. Lunar New Year fills our home with family, food and joy.",
+        "plan": {
+          "topicPrompt": "Write a topic sentence that names the holiday and tells what makes it special.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 6 sentences",
+            "kind": "minSentences",
+            "value": 6
+          },
+          {
+            "label": "A capitalized name in the middle of a sentence",
+            "kind": "regex",
+            "pattern": "[a-z,] [A-Z][a-z]+"
+          }
+        ],
+        "selfChecks": [
+          "I capitalized names, places, holidays and languages.",
+          "I kept common nouns like holiday and city lowercase.",
+          "My details support my topic sentence."
+        ]
+      },
+      "review": {
+        "id": "g4.u1.w4.review",
+        "kind": "review",
+        "title": "Unit 1 Review",
+        "standards": [
+          "L.4.1f",
+          "L.4.2a",
+          "L.4.2c"
+        ],
+        "rule": "This review mixes all of Unit 1: subjects and predicates, fragments, run-ons, compound sentences and capitalization.",
+        "examples": [
+          {
+            "ok": true,
+            "text": "On Memorial Day, we hiked Bear Mountain, and Grandpa told stories."
+          }
+        ],
+        "questions": [
+          {
+            "id": "g4.u1.w4.review.q1",
+            "type": "mc",
+            "prompt": "Which one is a fragment?",
+            "options": [
+              "Before the sun came up.",
+              "The roosters crowed loudly."
+            ],
+            "answer": 0,
+            "why": "'Before the sun came up' doesn't finish the thought.",
+            "reviewOf": "g4.u1.w1.d2"
+          },
+          {
+            "id": "g4.u1.w4.review.q2",
+            "type": "fix",
+            "prompt": "Fix the comma splice with a period.",
+            "sentence": "The bus was late, we missed the first bell.",
+            "answers": [
+              "The bus was late. We missed the first bell."
+            ],
+            "why": "Change the comma to a period, then a capital W.",
+            "reviewOf": "g4.u1.w2.d2"
+          },
+          {
+            "id": "g4.u1.w4.review.q3",
+            "type": "fix",
+            "prompt": "Fix the run-on with a comma and 'so'.",
+            "sentence": "It started to pour we ran for cover.",
+            "answers": [
+              "It started to pour, so we ran for cover."
+            ],
+            "why": "Add a comma and 'so' between the two sentences.",
+            "reviewOf": "g4.u1.w2.d3"
+          },
+          {
+            "id": "g4.u1.w4.review.q4",
+            "type": "mc",
+            "prompt": "Is this sentence compound?",
+            "sentence": "Jada tripped on the step but caught herself.",
+            "options": [
+              "Compound",
+              "Not compound"
+            ],
+            "answer": 1,
+            "why": "'Caught herself' has no subject of its own.",
+            "reviewOf": "g4.u1.w3.d3"
+          },
+          {
+            "id": "g4.u1.w4.review.q5",
+            "type": "fix",
+            "prompt": "Fix the capitals.",
+            "sentence": "last thanksgiving we drove to boston.",
+            "answers": [
+              "Last Thanksgiving we drove to Boston."
+            ],
+            "why": "'Last' starts the sentence, Thanksgiving is a holiday and Boston is a city.",
+            "reviewOf": "g4.u1.w4.d2"
+          },
+          {
+            "id": "g4.u1.w4.review.q6",
+            "type": "mc",
+            "prompt": "Which title is written correctly?",
+            "options": [
+              "The Boy Who Painted the Sky",
+              "The boy who painted the sky",
+              "The Boy Who Painted The Sky"
+            ],
+            "answer": 0,
+            "why": "Capitalize the important words. 'the' stays small in the middle.",
+            "reviewOf": "g4.u1.w4.d3"
+          }
+        ]
+      }
+    }
+  ]
+}
