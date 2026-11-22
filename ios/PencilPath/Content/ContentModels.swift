@@ -49,6 +49,9 @@ struct WritingChallenge: Decodable, Identifiable, Hashable {
     let prompt: String
     let sample: String
     let plan: WritingPlan?
+    /// ID of an earlier challenge this one builds on (plan → draft → final). The child's work from
+    /// that challenge is copied in the first time they open this one.
+    let continues: String?
     let autoChecks: [AutoCheck]
     let selfChecks: [String]
 }

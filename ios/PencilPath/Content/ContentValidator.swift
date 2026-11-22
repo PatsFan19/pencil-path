@@ -13,7 +13,7 @@ enum ContentValidator {
     private static let weekKeys: Set<String> = ["id", "number", "theme", "lessons", "writing", "review"]
     private static let lessonKeys: Set<String> = ["id", "kind", "title", "standards", "rule", "examples", "questions"]
     private static let exampleKeys: Set<String> = ["ok", "text"]
-    private static let writingKeys: Set<String> = ["id", "title", "standards", "prompt", "sample", "plan", "autoChecks", "selfChecks"]
+    private static let writingKeys: Set<String> = ["id", "title", "standards", "prompt", "sample", "plan", "continues", "autoChecks", "selfChecks"]
     private static let planKeys: Set<String> = ["topicPrompt", "detailCount"]
     private static let autoCheckKeys: Set<String> = ["label", "kind", "value", "text", "words", "min", "pattern"]
     private static let blankKeys: Set<String> = ["options", "answer"]
@@ -52,6 +52,7 @@ enum ContentValidator {
         var seen: [String: String] = [:]          // id -> file
         var lessonOrder: [String: Int] = [:]      // lesson id -> position in its grade's path
         var reviewLinks: [(file: String, question: String, target: String, position: Int)] = []
+        var writingSeen: [String: Int] = [:]      // writing id -> grade, in path order
 
         func claim(_ id: String, _ file: String) {
             if let other = seen[id] { problems.append("\(file): ID \(id) appears twice (also in \(other))") }
@@ -107,6 +108,15 @@ enum ContentValidator {
 
                 claim(w.writing.id, file)
                 problems += validate(writing: w.writing, weekID: w.id, grade: u.grade, file: file)
+                // Carry-forward must point back to an earlier challenge in the same grade.
+                if let earlier = w.writing.continues {
+                    if earlier == w.writing.id {
+                        bad(w.writing.id, "continues can't point to itself")
+                    } else if !(writingSeen[earlier].map { $0 == u.grade } ?? false) {
+                        bad(w.writing.id, "continues \(earlier) must be an earlier writing challenge in grade \(u.grade)")
+                    }
+                }
+                writingSeen[w.writing.id] = u.grade
             }
         }
 

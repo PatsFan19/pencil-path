@@ -82,10 +82,17 @@ Notes:
   "sample": "On Saturday I went to the park. …",     // must pass its own autoChecks
   "plan": null,                                      // grades 4–5 must have one:
                                                      // { "topicPrompt": "Write your topic sentence.", "detailCount": 3 }
+  "continues": "g4.u2.w2.write",                     // optional: builds on an earlier challenge (see below)
   "autoChecks": [ … ],                               // at least one
   "selfChecks": ["Every sentence starts with a capital letter.", "…"]
 }
 ```
+
+### Carry-forward (plan → draft → final)
+
+A multi-week essay is written as a chain of challenges: one to plan, one to draft, and one to revise into a final. Set `continues` to the ID of the earlier challenge in the chain. The first time a child opens the later challenge, their plan and text from the earlier one are copied in, so they keep building instead of starting over. Work they've already saved in the later challenge is never replaced. Self-checks and "finished" start fresh.
+
+`continues` **must** point to an earlier writing challenge in the same grade.
 
 ### autoChecks
 

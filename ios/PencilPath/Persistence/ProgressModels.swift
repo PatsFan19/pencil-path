@@ -50,6 +50,27 @@ struct WritingRecord: Codable, Equatable {
     var updated = Date()
 }
 
+extension WritingRecord {
+    /// The record to show when a writing challenge opens. Saved work always wins. Otherwise, for a
+    /// challenge that continues an earlier one, the earlier plan and text are carried forward so the
+    /// child keeps building on them. Self-checks and "done" start fresh. `carried` is true when work
+    /// was copied over.
+    static func starting(existing: WritingRecord?, earlier: WritingRecord?, detailCount: Int) -> (record: WritingRecord, carried: Bool) {
+        var record: WritingRecord
+        var carried = false
+        if let existing {
+            record = existing
+        } else if let earlier, !(earlier.text.isBlank && earlier.planTopic.isBlank && earlier.planDetails.allSatisfy(\.isBlank)) {
+            record = WritingRecord(text: earlier.text, planTopic: earlier.planTopic, planDetails: earlier.planDetails)
+            carried = true
+        } else {
+            record = WritingRecord()
+        }
+        while record.planDetails.count < detailCount { record.planDetails.append("") }
+        return (record, carried)
+    }
+}
+
 enum DayKey {
     static func string(_ date: Date, calendar: Calendar = .current) -> String {
         let c = calendar.dateComponents([.year, .month, .day], from: date)

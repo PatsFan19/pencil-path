@@ -93,6 +93,39 @@ final class ProgressStoreTests: XCTestCase {
         XCTAssertTrue(names.contains { $0.contains("unreadable") }, "got \(names)")
     }
 
+    // MARK: Carry-forward (plan → draft → final)
+
+    func testCarryForwardCopiesEarlierPlanAndText() {
+        var earlier = WritingRecord(text: "My draft.", planTopic: "Gardens help schools.", planDetails: ["Food", "Shade"])
+        earlier.selfChecks = [true, true]
+        earlier.done = true
+        let start = WritingRecord.starting(existing: nil, earlier: earlier, detailCount: 3)
+        XCTAssertTrue(start.carried)
+        XCTAssertEqual(start.record.text, "My draft.")
+        XCTAssertEqual(start.record.planTopic, "Gardens help schools.")
+        XCTAssertEqual(start.record.planDetails, ["Food", "Shade", ""], "padded to the plan's detail count")
+        XCTAssertEqual(start.record.selfChecks, [], "self-checks start fresh")
+        XCTAssertFalse(start.record.done, "the new challenge isn't finished yet")
+    }
+
+    func testSavedWorkIsNeverReplacedByCarryForward() {
+        let mine = WritingRecord(text: "I already started this one.")
+        let earlier = WritingRecord(text: "Older draft.", planTopic: "Topic")
+        let start = WritingRecord.starting(existing: mine, earlier: earlier, detailCount: 3)
+        XCTAssertFalse(start.carried)
+        XCTAssertEqual(start.record.text, "I already started this one.")
+    }
+
+    func testNothingToCarryStartsEmpty() {
+        let blank = WritingRecord(text: "  ", planTopic: "", planDetails: ["", ""])
+        for earlier in [nil, blank] {
+            let start = WritingRecord.starting(existing: nil, earlier: earlier, detailCount: 3)
+            XCTAssertFalse(start.carried)
+            XCTAssertEqual(start.record.text, "")
+            XCTAssertEqual(start.record.planDetails, ["", "", ""])
+        }
+    }
+
     func testStreak() {
         let cal = Calendar(identifier: .gregorian)
         let today = cal.date(from: DateComponents(year: 2026, month: 11, day: 16, hour: 12))!

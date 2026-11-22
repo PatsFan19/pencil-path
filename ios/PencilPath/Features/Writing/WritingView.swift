@@ -11,9 +11,12 @@ struct WritingView: View {
     let onNext: () -> Void
 
     @EnvironmentObject private var store: ProgressStore
+    @EnvironmentObject private var library: ContentLibrary
     @Environment(\.presentationMode) private var presentationMode
     @State private var record = WritingRecord()
     @State private var loaded = false
+    /// Title of the earlier challenge whose work was just carried in, for a one-time note.
+    @State private var carriedFrom: String?
     @State private var showExample = false
     @State private var planning = false
     @State private var justSaved = false
@@ -41,6 +44,17 @@ struct WritingView: View {
                         .foregroundColor(Theme.ink)
                         .fixedSize(horizontal: false, vertical: true)
                         .accessibilityLabel("Example: \(challenge.sample)")
+                }
+
+                if let from = carriedFrom {
+                    Label("Your work from \u{201C}\(from)\u{201D} is here, so you can keep building on it.", systemImage: "arrow.down.doc.fill")
+                        .font(Theme.font(.body, weight: .bold))
+                        .foregroundColor(Theme.ink)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .padding(12)
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                        .background(RoundedRectangle(cornerRadius: 12).fill(Theme.goodBackground))
+                        .accessibilityIdentifier("carriedForward")
                 }
 
                 if let plan = challenge.plan, planning {
@@ -135,9 +149,16 @@ struct WritingView: View {
     private func load() {
         guard !loaded else { return }
         loaded = true
-        record = store.profiles.first { $0.id == profileID }?.writing[challenge.id] ?? WritingRecord()
-        if let plan = challenge.plan {
-            while record.planDetails.count < plan.detailCount { record.planDetails.append("") }
+        let saved = store.profiles.first { $0.id == profileID }?.writing
+        let earlier = challenge.continues.flatMap { saved?[$0] }
+        let start = WritingRecord.starting(existing: saved?[challenge.id], earlier: earlier,
+                                           detailCount: challenge.plan?.detailCount ?? 0)
+        record = start.record
+        if start.carried {
+            carriedFrom = challenge.continues.flatMap { library.writing($0)?.title }
+            persist()   // save the copy so it's this challenge's own draft from now on
+        }
+        if challenge.plan != nil {
             // Start with the plan until the child has begun drafting.
             planning = record.text.isBlank
         }

@@ -107,6 +107,22 @@ final class ContentValidatorTests: XCTestCase {
         XCTAssertTrue(problems.contains { $0.contains("stray *") }, "\(problems)")
     }
 
+    func testCatchesBadCarryForward() throws {
+        func withContinues(_ week: Int, _ target: String) throws -> [String] {
+            var unit = try loadUnit()
+            var weeks = unit["weeks"] as! [[String: Any]]
+            var writing = weeks[week]["writing"] as! [String: Any]
+            writing["continues"] = target
+            weeks[week]["writing"] = writing
+            unit["weeks"] = weeks
+            return try validate(unit)
+        }
+        XCTAssertEqual(try withContinues(1, "g3.u1.w1.write"), [], "pointing back to an earlier challenge is fine")
+        XCTAssertTrue(try withContinues(1, "g3.u1.w3.write").contains { $0.contains("must be an earlier writing challenge") })
+        XCTAssertTrue(try withContinues(1, "g3.u1.w9.write").contains { $0.contains("must be an earlier writing challenge") })
+        XCTAssertTrue(try withContinues(1, "g3.u1.w2.write").contains { $0.contains("can't point to itself") })
+    }
+
     func testStandardCodes() {
         XCTAssertTrue(ContentValidator.isStandardCode("L.3.2a"))
         XCTAssertTrue(ContentValidator.isStandardCode("W.5.1"))
