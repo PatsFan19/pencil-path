@@ -1,0 +1,1439 @@
+{
+  "schemaVersion": 1,
+  "grade": 4,
+  "unit": 4,
+  "id": "g4.u4",
+  "title": "Explain It",
+  "weeks": [
+    {
+      "id": "g4.u4.w1",
+      "number": 13,
+      "theme": "Developing a Topic",
+      "lessons": [
+        {
+          "id": "g4.u4.w1.d1",
+          "kind": "practice",
+          "title": "Facts and Definitions",
+          "standards": [
+            "W.4.2b"
+          ],
+          "rule": "Informative writing develops the topic with facts and definitions. A fact can be proven true. A definition explains what a word means, so readers aren't confused: A canyon, a deep valley with steep sides, can take millions of years to form.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Photosynthesis, the way plants make food from sunlight, happens in their leaves."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u4.w1.d1.q1",
+              "type": "mc",
+              "prompt": "Which sentence gives a definition?",
+              "options": [
+                "A meteorologist is a scientist who studies weather.",
+                "Weather changes a lot.",
+                "I like sunny days."
+              ],
+              "answer": 0,
+              "why": "It explains what the word 'meteorologist' means."
+            },
+            {
+              "id": "g4.u4.w1.d1.q2",
+              "type": "mc",
+              "prompt": "Which one is a fact about the moon?",
+              "options": [
+                "The moon orbits Earth.",
+                "The moon is the prettiest thing in the sky."
+              ],
+              "answer": 0,
+              "why": "It can be proven. 'Prettiest' is an opinion."
+            },
+            {
+              "id": "g4.u4.w1.d1.q3",
+              "type": "fix",
+              "prompt": "Add commas around the definition.",
+              "sentence": "A canyon a deep valley with steep sides can take millions of years to form.",
+              "answers": [
+                "A canyon, a deep valley with steep sides, can take millions of years to form."
+              ],
+              "why": "The definition interrupts the sentence, so commas set it off."
+            },
+            {
+              "id": "g4.u4.w1.d1.q4",
+              "type": "mc",
+              "prompt": "Why define hard words in a report?",
+              "options": [
+                "So readers understand the topic",
+                "To make the report longer",
+                "To show off"
+              ],
+              "answer": 0,
+              "why": "Your job is to teach the reader."
+            },
+            {
+              "id": "g4.u4.w1.d1.q5",
+              "type": "combine",
+              "prompt": "Combine the sentences with a comma and 'which means'.",
+              "sentences": [
+                "Bears hibernate in winter.",
+                "They sleep through the cold months."
+              ],
+              "hint": "Use , which means",
+              "answers": [
+                "Bears hibernate in winter, which means they sleep through the cold months."
+              ],
+              "why": "'Which means' explains the word hibernate."
+            },
+            {
+              "id": "g4.u4.w1.d1.q6",
+              "type": "choose",
+              "prompt": "Pick the helping verb.",
+              "sentence": "The kids ___ building a snowman when the bus came.",
+              "blanks": [
+                {
+                  "options": [
+                    "were",
+                    "was"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Kids' is more than one, so use were.",
+              "reviewOf": "g4.u3.w1.d2"
+            }
+          ]
+        },
+        {
+          "id": "g4.u4.w1.d2",
+          "kind": "practice",
+          "title": "Details and Examples",
+          "standards": [
+            "W.4.2b"
+          ],
+          "rule": "Concrete details and examples make facts easy to picture. Instead of 'Some animals are fast,' write 'A cheetah can sprint about 70 miles per hour.' Use for example and such as to introduce examples.",
+          "examples": [
+            {
+              "ok": false,
+              "text": "Some animals are fast."
+            },
+            {
+              "ok": true,
+              "text": "A cheetah can sprint about 70 miles per hour."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u4.w1.d2.q1",
+              "type": "mc",
+              "prompt": "Which sentence has the most concrete detail?",
+              "options": [
+                "Whales are big.",
+                "A blue whale can be as long as three school buses.",
+                "Whales are in the ocean."
+              ],
+              "answer": 1,
+              "why": "Comparing it to school buses helps you picture the size."
+            },
+            {
+              "id": "g4.u4.w1.d2.q2",
+              "type": "choose",
+              "prompt": "Pick the words that introduce examples.",
+              "sentence": "Many animals live in the desert, ___ camels, lizards and scorpions.",
+              "blanks": [
+                {
+                  "options": [
+                    "such as",
+                    "because"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Such as' introduces a list of examples."
+            },
+            {
+              "id": "g4.u4.w1.d2.q3",
+              "type": "mc",
+              "prompt": "Topic: 'Recycling saves resources.' Which is the best example?",
+              "options": [
+                "Recycling paper means fewer trees are cut down.",
+                "Recycling is good.",
+                "I have a recycling bin."
+              ],
+              "answer": 0,
+              "why": "It shows exactly which resource is saved."
+            },
+            {
+              "id": "g4.u4.w1.d2.q4",
+              "type": "mc",
+              "prompt": "Which words introduce an example?",
+              "options": [
+                "for example",
+                "in conclusion",
+                "however"
+              ],
+              "answer": 0,
+              "why": "'For example' tells the reader an example is coming."
+            },
+            {
+              "id": "g4.u4.w1.d2.q5",
+              "type": "fix",
+              "prompt": "Add a comma after the linking words.",
+              "sentence": "For example many birds fly south in winter.",
+              "answers": [
+                "For example, many birds fly south in winter."
+              ],
+              "why": "Put a comma after an introductory phrase like 'For example'."
+            },
+            {
+              "id": "g4.u4.w1.d2.q6",
+              "type": "fix",
+              "prompt": "Fix the verb after the modal.",
+              "sentence": "A kangaroo can jumps very far.",
+              "answers": [
+                "A kangaroo can jump very far."
+              ],
+              "why": "The verb after a modal never gets -s.",
+              "reviewOf": "g4.u3.w2.d1"
+            }
+          ]
+        },
+        {
+          "id": "g4.u4.w1.d3",
+          "kind": "practice",
+          "title": "Using a Source",
+          "standards": [
+            "W.4.2b"
+          ],
+          "rule": "Good informative writers get facts from reliable sources, like nonfiction books, encyclopedias and websites from museums, schools or science groups. Put facts in your own words, and tell the reader where they came from.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "According to a book about the ocean, octopuses have three hearts."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u4.w1.d3.q1",
+              "type": "mc",
+              "prompt": "Which is the most reliable source for a report on volcanoes?",
+              "options": [
+                "A science museum's website",
+                "A comic book",
+                "A friend's guess"
+              ],
+              "answer": 0,
+              "why": "Science museums check their facts carefully."
+            },
+            {
+              "id": "g4.u4.w1.d3.q2",
+              "type": "mc",
+              "prompt": "What does it mean to put a fact in your own words?",
+              "options": [
+                "Explain it differently than the book does",
+                "Copy it word for word",
+                "Leave it out"
+              ],
+              "answer": 0,
+              "why": "Use your own sentence to say the same fact."
+            },
+            {
+              "id": "g4.u4.w1.d3.q3",
+              "type": "mc",
+              "prompt": "The book says: 'Sea otters wrap themselves in kelp so they don't drift away while sleeping.' Which sentence is in the writer's own words?",
+              "options": [
+                "To stay in place while they sleep, sea otters tangle themselves in seaweed.",
+                "Sea otters wrap themselves in kelp so they don't drift away while sleeping.",
+                "Otters."
+              ],
+              "answer": 0,
+              "why": "It keeps the fact but uses new words."
+            },
+            {
+              "id": "g4.u4.w1.d3.q4",
+              "type": "mc",
+              "prompt": "Why tell the reader where a fact came from?",
+              "options": [
+                "So they know it's trustworthy",
+                "To make it confusing",
+                "Because it's funny"
+              ],
+              "answer": 0,
+              "why": "Naming a source shows the fact can be checked."
+            },
+            {
+              "id": "g4.u4.w1.d3.q5",
+              "type": "mc",
+              "prompt": "Which source would NOT be reliable for facts?",
+              "options": [
+                "A made-up story about a talking whale",
+                "An encyclopedia",
+                "A nonfiction book about whales"
+              ],
+              "answer": 0,
+              "why": "Made-up stories aren't sources of facts."
+            },
+            {
+              "id": "g4.u4.w1.d3.q6",
+              "type": "choose",
+              "prompt": "Pick the verb.",
+              "sentence": "Every winter, our town ___ a snow festival.",
+              "blanks": [
+                {
+                  "options": [
+                    "holds",
+                    "is holding"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Every winter' means it happens regularly, so use the simple tense.",
+              "reviewOf": "g4.u3.w3.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g4.u4.w1.write",
+        "title": "How Something Works: Draft",
+        "standards": [
+          "W.4.2a",
+          "W.4.2b"
+        ],
+        "prompt": "Keep building your 'How Something Works' essay. Your plan and introduction are here. Now add a body paragraph for each subtopic with facts, definitions and examples, and a short conclusion. Start each paragraph on a new line.",
+        "sample": "Have you ever wondered how a bicycle moves? A bike turns the push of your legs into forward motion. This report explains how the pedals, the chain and the wheels work together.\nFirst, the pedals start the motion. When you push down on a pedal, it turns a gear called the chainring.\nNext, the chain carries the power to the back wheel. The chain wraps around the chainring and a smaller gear on the back wheel, so when one turns, the other turns too.\nFinally, the wheels roll the bike forward. The back wheel pushes against the ground, and the front wheel lets you steer.\nAs you can see, every part of a bicycle has an important job.",
+        "plan": {
+          "topicPrompt": "Write a topic sentence that names what you will explain, like how a bicycle works.",
+          "detailCount": 3
+        },
+        "continues": "g4.u3.w4.write",
+        "autoChecks": [
+          {
+            "label": "At least 4 paragraphs (start each on a new line)",
+            "kind": "minParagraphs",
+            "value": 4
+          },
+          {
+            "label": "At least 8 sentences",
+            "kind": "minSentences",
+            "value": 8
+          },
+          {
+            "label": "At least 2 linking words (first, next, also, for example…)",
+            "kind": "countWords",
+            "words": [
+              "first",
+              "next",
+              "then",
+              "finally",
+              "also",
+              "for example",
+              "another",
+              "as a result",
+              "however",
+              "in addition"
+            ],
+            "min": 2
+          }
+        ],
+        "selfChecks": [
+          "Each subtopic has its own paragraph.",
+          "I used facts, definitions and examples.",
+          "I explained the facts in my own words."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g4.u4.w2",
+      "number": 14,
+      "theme": "Quotations",
+      "lessons": [
+        {
+          "id": "g4.u4.w2.d1",
+          "kind": "practice",
+          "title": "Quoting a Text",
+          "standards": [
+            "L.4.2b",
+            "W.4.2b"
+          ],
+          "rule": "A quotation is the exact words from a book or article. Put quotation marks around the exact words, and copy them carefully. Quote only the most important or interesting part.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The book says that a hummingbird's heart \"can beat more than 1,000 times a minute.\""
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u4.w2.d1.q1",
+              "type": "mc",
+              "prompt": "The text says: \"Giraffes sleep only about two hours a day.\" Which sentence quotes it correctly?",
+              "options": [
+                "The article says, \"Giraffes sleep only about two hours a day.\"",
+                "The article says giraffes sleep \"a lot.\"",
+                "The article says, Giraffes sleep only about two hours a day."
+              ],
+              "answer": 0,
+              "why": "The exact words are inside quotation marks."
+            },
+            {
+              "id": "g4.u4.w2.d1.q2",
+              "type": "mc",
+              "prompt": "What do quotation marks show in a report?",
+              "options": [
+                "The exact words from a source",
+                "A made-up fact",
+                "A heading"
+              ],
+              "answer": 0,
+              "why": "Quotation marks promise the reader these are the source's exact words."
+            },
+            {
+              "id": "g4.u4.w2.d1.q3",
+              "type": "fix",
+              "prompt": "The exact words from the book are: sloths move so slowly that algae grows on their fur. Add quotation marks around them.",
+              "sentence": "The book says that sloths move so slowly that algae grows on their fur.",
+              "answers": [
+                "The book says that \"sloths move so slowly that algae grows on their fur.\""
+              ],
+              "why": "The quotation marks go around only the book's exact words."
+            },
+            {
+              "id": "g4.u4.w2.d1.q4",
+              "type": "mc",
+              "prompt": "When should you use a quotation?",
+              "options": [
+                "When the exact words are important or interesting",
+                "For every sentence",
+                "Never"
+              ],
+              "answer": 0,
+              "why": "Most facts go in your own words. Save quotations for the best parts."
+            },
+            {
+              "id": "g4.u4.w2.d1.q5",
+              "type": "mc",
+              "prompt": "Why can't you change the words inside quotation marks?",
+              "options": [
+                "Quotation marks promise the exact words.",
+                "There's no reason.",
+                "It makes the report too short."
+              ],
+              "answer": 0,
+              "why": "Changing them would tell the reader something that isn't true."
+            },
+            {
+              "id": "g4.u4.w2.d1.q6",
+              "type": "mc",
+              "prompt": "Which sentence gives a definition?",
+              "options": [
+                "A glacier is a huge, slow-moving river of ice.",
+                "Glaciers are cold."
+              ],
+              "answer": 0,
+              "why": "It explains what a glacier is.",
+              "reviewOf": "g4.u4.w1.d1"
+            }
+          ]
+        },
+        {
+          "id": "g4.u4.w2.d2",
+          "kind": "practice",
+          "title": "Commas with Quotations",
+          "standards": [
+            "L.4.2b"
+          ],
+          "rule": "Use a comma after words like says, writes or explains when a full-sentence quotation follows. Start the quotation with a capital letter, and put the end mark inside the closing quotation mark.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The scientist explains, \"Ants can carry many times their own weight.\""
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u4.w2.d2.q1",
+              "type": "mc",
+              "prompt": "Which one is punctuated correctly?",
+              "options": [
+                "The guide says, \"Penguins cannot fly.\"",
+                "The guide says \"penguins cannot fly\".",
+                "The guide says, \"Penguins cannot fly\"."
+              ],
+              "answer": 0,
+              "why": "Comma after 'says', capital P, period inside the quotation marks."
+            },
+            {
+              "id": "g4.u4.w2.d2.q2",
+              "type": "fix",
+              "prompt": "Add the missing comma.",
+              "sentence": "The author writes \"Sharks have lived on Earth for millions of years.\"",
+              "answers": [
+                "The author writes, \"Sharks have lived on Earth for millions of years.\""
+              ],
+              "why": "Put a comma after 'writes'."
+            },
+            {
+              "id": "g4.u4.w2.d2.q3",
+              "type": "fix",
+              "prompt": "Move the period inside the quotation marks.",
+              "sentence": "The article explains, \"Tornadoes spin very fast\".",
+              "answers": [
+                "The article explains, \"Tornadoes spin very fast.\""
+              ],
+              "why": "The end mark goes inside the closing quotation mark."
+            },
+            {
+              "id": "g4.u4.w2.d2.q4",
+              "type": "mc",
+              "prompt": "Where does the end mark go when a quotation ends the sentence?",
+              "options": [
+                "Inside the closing quotation mark",
+                "Outside the quotation marks",
+                "Nowhere"
+              ],
+              "answer": 0,
+              "why": "The period or other end mark goes inside."
+            },
+            {
+              "id": "g4.u4.w2.d2.q5",
+              "type": "fix",
+              "prompt": "Capitalize the first word of the quotation.",
+              "sentence": "The museum sign says, \"dinosaurs lived long ago.\"",
+              "answers": [
+                "The museum sign says, \"Dinosaurs lived long ago.\""
+              ],
+              "why": "A full-sentence quotation starts with a capital."
+            },
+            {
+              "id": "g4.u4.w2.d2.q6",
+              "type": "choose",
+              "prompt": "Pick the words that introduce examples.",
+              "sentence": "Some birds can't fly, ___ ostriches and penguins.",
+              "blanks": [
+                {
+                  "options": [
+                    "such as",
+                    "because"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Such as' introduces examples.",
+              "reviewOf": "g4.u4.w1.d2"
+            }
+          ]
+        },
+        {
+          "id": "g4.u4.w2.d3",
+          "kind": "practice",
+          "title": "According to…",
+          "standards": [
+            "W.4.2b",
+            "L.4.2b"
+          ],
+          "rule": "You can share a fact from a source without quoting it. Start with According to and name the source: According to our science book, the sun is a star. Put a comma after the source.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "According to the city zoo's website, red pandas sleep in trees."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u4.w2.d3.q1",
+              "type": "fix",
+              "prompt": "Add the missing comma.",
+              "sentence": "According to the encyclopedia the Nile is the longest river in Africa.",
+              "answers": [
+                "According to the encyclopedia, the Nile is the longest river in Africa."
+              ],
+              "why": "Put a comma after the source."
+            },
+            {
+              "id": "g4.u4.w2.d3.q2",
+              "type": "mc",
+              "prompt": "What does 'According to' tell the reader?",
+              "options": [
+                "Where the information came from",
+                "How the story ends",
+                "Who is talking in a story"
+              ],
+              "answer": 0,
+              "why": "It names the source of a fact."
+            },
+            {
+              "id": "g4.u4.w2.d3.q3",
+              "type": "mc",
+              "prompt": "Which sentence correctly names a source?",
+              "options": [
+                "According to a book about space, Mars has two moons.",
+                "According to me, Mars is red I think.",
+                "Mars, according."
+              ],
+              "answer": 0,
+              "why": "It names a source and gives a fact, with a comma after the source."
+            },
+            {
+              "id": "g4.u4.w2.d3.q4",
+              "type": "combine",
+              "prompt": "Combine the sentences to name the source.",
+              "sentences": [
+                "The museum guide said this.",
+                "Some dinosaurs had feathers."
+              ],
+              "hint": "Start with According to",
+              "answers": [
+                "According to the museum guide, some dinosaurs had feathers."
+              ],
+              "why": "Name the source first, add a comma, then give the fact."
+            },
+            {
+              "id": "g4.u4.w2.d3.q5",
+              "type": "mc",
+              "prompt": "Which of these would you name with 'According to' in a report?",
+              "options": [
+                "a nonfiction book",
+                "a dream",
+                "a rumor"
+              ],
+              "answer": 0,
+              "why": "Only reliable sources belong in a report."
+            },
+            {
+              "id": "g4.u4.w2.d3.q6",
+              "type": "mc",
+              "prompt": "Which is the most reliable source for facts about weather?",
+              "options": [
+                "A weather scientist's website",
+                "A cartoon",
+                "A guess"
+              ],
+              "answer": 0,
+              "why": "Scientists study and check weather facts.",
+              "reviewOf": "g4.u4.w1.d3"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g4.u4.w2.write",
+        "title": "Ocean Facts from a Passage",
+        "standards": [
+          "W.4.2b",
+          "L.4.2b"
+        ],
+        "prompt": "Read this passage: \"Coral reefs cover less than one percent of the ocean floor, but they are home to about one quarter of all ocean animals. Many fish hide in coral to stay safe from predators.\" Write a paragraph of at least 5 sentences about coral reefs. Use one quotation in quotation marks and one fact that starts with According to.",
+        "sample": "Coral reefs are some of the busiest places in the ocean. According to the passage, coral reefs cover less than one percent of the ocean floor. Even so, the passage says that reefs are \"home to about one quarter of all ocean animals.\" Fish use the coral as a hiding place. The passage explains, \"Many fish hide in coral to stay safe from predators.\" Coral reefs are small, but they are very important.",
+        "plan": {
+          "topicPrompt": "Write a topic sentence about what the passage teaches.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 5 sentences",
+            "kind": "minSentences",
+            "value": 5
+          },
+          {
+            "label": "A quotation in quotation marks",
+            "kind": "contains",
+            "text": "\""
+          },
+          {
+            "label": "A source named with According to",
+            "kind": "countWords",
+            "words": [
+              "according to"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "I copied the quotation exactly and used quotation marks.",
+          "I named my source with According to.",
+          "All my facts are about coral reefs."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g4.u4.w3",
+      "number": 15,
+      "theme": "Linking Ideas",
+      "lessons": [
+        {
+          "id": "g4.u4.w3.d1",
+          "kind": "practice",
+          "title": "Linking Words",
+          "standards": [
+            "W.4.2c"
+          ],
+          "rule": "In informative writing, linking words connect ideas within and between paragraphs: another, for example, also, because, in addition, however and as a result.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Bats eat insects. As a result, they help farmers protect their crops."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u4.w3.d1.q1",
+              "type": "choose",
+              "prompt": "Pick the linking words.",
+              "sentence": "Earthworms help gardens. ___, they make tunnels that let air into the soil.",
+              "blanks": [
+                {
+                  "options": [
+                    "For example",
+                    "However"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Making tunnels is an example of how earthworms help."
+            },
+            {
+              "id": "g4.u4.w3.d1.q2",
+              "type": "choose",
+              "prompt": "Pick the linking word.",
+              "sentence": "Snakes have no legs. ___, they can move very quickly.",
+              "blanks": [
+                {
+                  "options": [
+                    "However",
+                    "Also"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Moving quickly without legs is a surprise, so use however."
+            },
+            {
+              "id": "g4.u4.w3.d1.q3",
+              "type": "choose",
+              "prompt": "Pick the linking words.",
+              "sentence": "The river flooded. ___, many roads were closed.",
+              "blanks": [
+                {
+                  "options": [
+                    "As a result",
+                    "For example"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "The closed roads were caused by the flood."
+            },
+            {
+              "id": "g4.u4.w3.d1.q4",
+              "type": "mc",
+              "prompt": "Which linking word shows a contrast?",
+              "options": [
+                "however",
+                "also",
+                "another"
+              ],
+              "answer": 0,
+              "why": "'However' shows that the next idea is different."
+            },
+            {
+              "id": "g4.u4.w3.d1.q5",
+              "type": "mc",
+              "prompt": "Which linking words show cause and effect?",
+              "options": [
+                "as a result",
+                "for example",
+                "in addition"
+              ],
+              "answer": 0,
+              "why": "'As a result' tells what happened because of something."
+            },
+            {
+              "id": "g4.u4.w3.d1.q6",
+              "type": "fix",
+              "prompt": "Add the missing comma.",
+              "sentence": "The ranger explains \"Bears can smell food from miles away.\"",
+              "answers": [
+                "The ranger explains, \"Bears can smell food from miles away.\""
+              ],
+              "why": "Put a comma after 'explains'.",
+              "reviewOf": "g4.u4.w2.d2"
+            }
+          ]
+        },
+        {
+          "id": "g4.u4.w3.d2",
+          "kind": "practice",
+          "title": "Topic Words",
+          "standards": [
+            "W.4.2d"
+          ],
+          "rule": "Every topic has its own special words, called domain-specific vocabulary. A report on weather might use precipitation, humidity and forecast. Using topic words, and explaining them, makes your writing sound like an expert's.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Precipitation, which is rain, snow, sleet or hail, falls from clouds."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u4.w3.d2.q1",
+              "type": "mc",
+              "prompt": "Which word belongs in a report about plants?",
+              "options": [
+                "photosynthesis",
+                "touchdown",
+                "melody"
+              ],
+              "answer": 0,
+              "why": "Photosynthesis is how plants make food."
+            },
+            {
+              "id": "g4.u4.w3.d2.q2",
+              "type": "mc",
+              "prompt": "Which word belongs in a report about space?",
+              "options": [
+                "orbit",
+                "recipe",
+                "dribble"
+              ],
+              "answer": 0,
+              "why": "Planets and moons orbit."
+            },
+            {
+              "id": "g4.u4.w3.d2.q3",
+              "type": "choose",
+              "prompt": "Pick the topic word.",
+              "sentence": "Water vapor cools and forms tiny droplets. This process is called ___.",
+              "blanks": [
+                {
+                  "options": [
+                    "condensation",
+                    "celebration"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Condensation is when a gas cools and becomes liquid."
+            },
+            {
+              "id": "g4.u4.w3.d2.q4",
+              "type": "mc",
+              "prompt": "A report about weather uses the word 'humidity.' What should the writer do?",
+              "options": [
+                "Explain what humidity means",
+                "Hide the word",
+                "Use it in every sentence"
+              ],
+              "answer": 0,
+              "why": "Explain topic words so readers can follow."
+            },
+            {
+              "id": "g4.u4.w3.d2.q5",
+              "type": "mc",
+              "prompt": "Which sentence uses a topic word AND explains it?",
+              "options": [
+                "Herbivores, animals that eat only plants, have flat teeth.",
+                "Herbivores are herbivores.",
+                "Animals eat."
+              ],
+              "answer": 0,
+              "why": "It uses 'herbivores' and tells what it means."
+            },
+            {
+              "id": "g4.u4.w3.d2.q6",
+              "type": "fix",
+              "prompt": "Add the missing comma.",
+              "sentence": "According to the scientists the glacier is melting.",
+              "answers": [
+                "According to the scientists, the glacier is melting."
+              ],
+              "why": "Put a comma after the source.",
+              "reviewOf": "g4.u4.w2.d3"
+            }
+          ]
+        },
+        {
+          "id": "g4.u4.w3.d3",
+          "kind": "practice",
+          "title": "Concluding Section",
+          "standards": [
+            "W.4.2e"
+          ],
+          "rule": "An informative essay ends with a concluding section that sums up the main ideas and leaves the reader with something to think about, like why the topic matters.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Bees are small, but without them, many of the foods we love would disappear."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u4.w3.d3.q1",
+              "type": "mc",
+              "prompt": "Which is the best conclusion for a report on recycling?",
+              "options": [
+                "Recycling takes a little effort, but it helps protect our planet for the future.",
+                "Recycling bins are blue.",
+                "What is your favorite color?"
+              ],
+              "answer": 0,
+              "why": "It sums up the topic and tells why it matters."
+            },
+            {
+              "id": "g4.u4.w3.d3.q2",
+              "type": "mc",
+              "prompt": "What should a conclusion NOT do?",
+              "options": [
+                "Add a brand-new topic",
+                "Sum up the main ideas",
+                "Explain why the topic matters"
+              ],
+              "answer": 0,
+              "why": "New topics belong in the body, not the ending."
+            },
+            {
+              "id": "g4.u4.w3.d3.q3",
+              "type": "mc",
+              "prompt": "Which words can start a conclusion?",
+              "options": [
+                "In conclusion",
+                "For example",
+                "However"
+              ],
+              "answer": 0,
+              "why": "'In conclusion' tells the reader you are wrapping up."
+            },
+            {
+              "id": "g4.u4.w3.d3.q4",
+              "type": "order",
+              "prompt": "Put the ending of the report in order.",
+              "items": [
+                "In conclusion, volcanoes shape our planet.",
+                "They build new land and make soil rich.",
+                "Learning about them helps scientists keep people safe."
+              ],
+              "why": "Restate the topic, sum up, then tell why it matters."
+            },
+            {
+              "id": "g4.u4.w3.d3.q5",
+              "type": "mc",
+              "prompt": "Which conclusion tells why the topic matters?",
+              "options": [
+                "Wetlands clean our water and protect towns from floods, so we must protect them.",
+                "Wetlands are wet.",
+                "The end."
+              ],
+              "answer": 0,
+              "why": "It explains why wetlands are important."
+            },
+            {
+              "id": "g4.u4.w3.d3.q6",
+              "type": "mc",
+              "prompt": "Which sentence has the most concrete detail?",
+              "options": [
+                "Hummingbirds are small.",
+                "A hummingbird weighs less than a nickel."
+              ],
+              "answer": 1,
+              "why": "Comparing it to a nickel helps you picture how small it is.",
+              "reviewOf": "g4.u4.w1.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g4.u4.w3.write",
+        "title": "How Weather Works",
+        "standards": [
+          "W.4.2c",
+          "W.4.2d",
+          "W.4.2e"
+        ],
+        "prompt": "Choose one weather event and explain how it happens. Plan first. Then write at least 6 sentences with at least 2 topic words that you explain, linking words and a concluding sentence.",
+        "sample": "Rain is part of a giant cycle that moves water around Earth. First, the sun heats water in oceans and lakes. The water turns into a gas called water vapor, which rises into the sky. As a result, the vapor cools and forms tiny droplets in clouds. This process is called condensation. When the droplets get too heavy, they fall as precipitation, which is rain, snow, sleet or hail. In conclusion, every raindrop has taken an amazing journey.",
+        "plan": {
+          "topicPrompt": "Write a topic sentence about one weather event you will explain, like rain, snow, thunder or wind.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 6 sentences",
+            "kind": "minSentences",
+            "value": 6
+          },
+          {
+            "label": "At least 2 linking words (first, next, also, for example…)",
+            "kind": "countWords",
+            "words": [
+              "first",
+              "next",
+              "then",
+              "finally",
+              "also",
+              "for example",
+              "another",
+              "as a result",
+              "however",
+              "in addition"
+            ],
+            "min": 2
+          },
+          {
+            "label": "A concluding phrase (In conclusion, As you can see…)",
+            "kind": "countWords",
+            "words": [
+              "in conclusion",
+              "as you can see",
+              "overall",
+              "that is why"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "I used topic words and explained them.",
+          "I used linking words to connect my ideas.",
+          "My conclusion sums up the main idea."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g4.u4.w4",
+      "number": 16,
+      "theme": "Revising Informative Writing",
+      "lessons": [
+        {
+          "id": "g4.u4.w4.d1",
+          "kind": "practice",
+          "title": "Combining Choppy Sentences",
+          "standards": [
+            "W.4.5",
+            "L.4.3a"
+          ],
+          "rule": "Too many short sentences in a row sound choppy. Combine them by joining subjects, joining predicates, or using a conjunction or a relative pronoun like who or which.",
+          "examples": [
+            {
+              "ok": false,
+              "text": "Owls hunt at night. Owls eat mice. Owls have sharp claws."
+            },
+            {
+              "ok": true,
+              "text": "Owls, which have sharp claws, hunt mice at night."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u4.w4.d1.q1",
+              "type": "combine",
+              "prompt": "Combine the sentences by joining the predicates.",
+              "sentences": [
+                "Bats sleep in caves.",
+                "Bats hunt at night."
+              ],
+              "hint": "Use and",
+              "answers": [
+                "Bats sleep in caves and hunt at night."
+              ],
+              "why": "Both actions belong to bats, so join them with 'and'."
+            },
+            {
+              "id": "g4.u4.w4.d1.q2",
+              "type": "combine",
+              "prompt": "Combine the sentences by joining the subjects.",
+              "sentences": [
+                "Frogs live in ponds.",
+                "Turtles live in ponds."
+              ],
+              "hint": "Use and",
+              "answers": [
+                "Frogs and turtles live in ponds."
+              ],
+              "why": "Both animals do the same thing, so join the subjects."
+            },
+            {
+              "id": "g4.u4.w4.d1.q3",
+              "type": "combine",
+              "prompt": "Combine the sentences with 'which'. Put the extra information between commas.",
+              "sentences": [
+                "The Pacific is the largest ocean.",
+                "It covers about one third of Earth."
+              ],
+              "hint": "Use , which",
+              "answers": [
+                "The Pacific, which covers about one third of Earth, is the largest ocean."
+              ],
+              "why": "'Which covers about one third of Earth' adds extra information about the Pacific."
+            },
+            {
+              "id": "g4.u4.w4.d1.q4",
+              "type": "mc",
+              "prompt": "Which is the best combination of 'Ants are small. Ants are strong.'?",
+              "options": [
+                "Ants are small but strong.",
+                "Ants are small. Ants are strong.",
+                "Small ants strong."
+              ],
+              "answer": 0,
+              "why": "It joins both ideas smoothly."
+            },
+            {
+              "id": "g4.u4.w4.d1.q5",
+              "type": "combine",
+              "prompt": "Combine the sentences with 'who'. Put the extra information between commas.",
+              "sentences": [
+                "Our science teacher studied whales.",
+                "She lived in Alaska."
+              ],
+              "hint": "Use , who",
+              "answers": [
+                "Our science teacher, who lived in Alaska, studied whales.",
+                "Our science teacher, who studied whales, lived in Alaska."
+              ],
+              "why": "'Who' adds extra information about the teacher."
+            },
+            {
+              "id": "g4.u4.w4.d1.q6",
+              "type": "choose",
+              "prompt": "Pick the linking word.",
+              "sentence": "Volcanoes can be dangerous. ___, they also create new land.",
+              "blanks": [
+                {
+                  "options": [
+                    "However",
+                    "For example"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Creating land is a contrast with being dangerous.",
+              "reviewOf": "g4.u4.w3.d1"
+            }
+          ]
+        },
+        {
+          "id": "g4.u4.w4.d2",
+          "kind": "practice",
+          "title": "Formal Language",
+          "standards": [
+            "L.4.3c"
+          ],
+          "rule": "Informative writing uses formal language: complete sentences, exact words and no slang. Leave out your opinions, and let the facts do the talking.",
+          "examples": [
+            {
+              "ok": false,
+              "text": "Volcanoes are super cool and kinda scary lol."
+            },
+            {
+              "ok": true,
+              "text": "Volcanoes can erupt with hot ash and lava."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u4.w4.d2.q1",
+              "type": "mc",
+              "prompt": "Which sentence is the most formal?",
+              "options": [
+                "Tornadoes are totally wild!",
+                "Tornadoes are spinning columns of air.",
+                "OMG tornadoes."
+              ],
+              "answer": 1,
+              "why": "It's a clear, exact fact with no slang."
+            },
+            {
+              "id": "g4.u4.w4.d2.q2",
+              "type": "mc",
+              "prompt": "Which one is slang?",
+              "options": [
+                "awesome-sauce",
+                "enormous",
+                "rapidly"
+              ],
+              "answer": 0,
+              "why": "Slang belongs in casual talk, not reports."
+            },
+            {
+              "id": "g4.u4.w4.d2.q3",
+              "type": "mc",
+              "prompt": "Which sentence belongs in an informative report?",
+              "options": [
+                "I think bats are creepy.",
+                "Bats are the only mammals that can truly fly."
+              ],
+              "answer": 1,
+              "why": "It's a fact. 'I think' shows an opinion."
+            },
+            {
+              "id": "g4.u4.w4.d2.q4",
+              "type": "fix",
+              "prompt": "Make it formal. Change 'A ton of' to 'Many'.",
+              "sentence": "A ton of animals live in the rain forest.",
+              "answers": [
+                "Many animals live in the rain forest."
+              ],
+              "why": "'Many' is the formal choice."
+            },
+            {
+              "id": "g4.u4.w4.d2.q5",
+              "type": "mc",
+              "prompt": "Why do reports use formal language?",
+              "options": [
+                "It sounds clear and trustworthy.",
+                "It's more fun.",
+                "It's shorter."
+              ],
+              "answer": 0,
+              "why": "Formal language helps readers trust the facts."
+            },
+            {
+              "id": "g4.u4.w4.d2.q6",
+              "type": "mc",
+              "prompt": "Which word belongs in a report about the human body?",
+              "options": [
+                "skeleton",
+                "goalie",
+                "chorus"
+              ],
+              "answer": 0,
+              "why": "The skeleton is part of the body.",
+              "reviewOf": "g4.u4.w3.d2"
+            }
+          ]
+        },
+        {
+          "id": "g4.u4.w4.d3",
+          "kind": "practice",
+          "title": "Editing Checklist",
+          "standards": [
+            "W.4.5",
+            "L.4.2a",
+            "L.4.2b"
+          ],
+          "rule": "Before you publish, check capitals in names and headings, commas in compound sentences and after introductory words, quotation marks around exact words, complete sentences and correct verb forms.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "For example, the chain connects two gears."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u4.w4.d3.q1",
+              "type": "fix",
+              "prompt": "Edit the heading.",
+              "sentence": "how the chain works",
+              "answers": [
+                "How the Chain Works"
+              ],
+              "why": "Capitalize the first word and the important words. 'the' stays small in the middle."
+            },
+            {
+              "id": "g4.u4.w4.d3.q2",
+              "type": "fix",
+              "prompt": "Edit: add a comma after the introductory words.",
+              "sentence": "For example the chain connects two gears.",
+              "answers": [
+                "For example, the chain connects two gears."
+              ],
+              "why": "Put a comma after 'For example'."
+            },
+            {
+              "id": "g4.u4.w4.d3.q3",
+              "type": "fix",
+              "prompt": "Edit the verb.",
+              "sentence": "The scientists has studied the reef for years.",
+              "answers": [
+                "The scientists have studied the reef for years."
+              ],
+              "why": "'Scientists' is more than one, so use have."
+            },
+            {
+              "id": "g4.u4.w4.d3.q4",
+              "type": "fix",
+              "prompt": "Edit the fragment by joining it.",
+              "sentence": "Bikes are efficient. Because they turn almost all of your energy into motion.",
+              "answers": [
+                "Bikes are efficient because they turn almost all of your energy into motion."
+              ],
+              "why": "Take out the period and make 'because' small."
+            },
+            {
+              "id": "g4.u4.w4.d3.q5",
+              "type": "fix",
+              "prompt": "Edit the quotation punctuation.",
+              "sentence": "The manual says \"Check your brakes before every ride\".",
+              "answers": [
+                "The manual says, \"Check your brakes before every ride.\""
+              ],
+              "why": "Add a comma after 'says', and put the period inside the quotation marks."
+            },
+            {
+              "id": "g4.u4.w4.d3.q6",
+              "type": "mc",
+              "prompt": "What should a conclusion do?",
+              "options": [
+                "Sum up the main ideas",
+                "Add a new topic"
+              ],
+              "answer": 0,
+              "why": "It wraps up the essay.",
+              "reviewOf": "g4.u4.w3.d3"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g4.u4.w4.write",
+        "title": "How Something Works: Final",
+        "standards": [
+          "W.4.2",
+          "W.4.5",
+          "L.4.3c"
+        ],
+        "prompt": "Revise and edit your 'How Something Works' essay. Combine choppy sentences, use topic words, keep the language formal and use the editing checklist. When it's your best work, tap I'm finished.",
+        "sample": "Have you ever wondered how a bicycle moves? A bike turns the push of your legs into forward motion. This report explains how the pedals, the chain and the wheels work together.\nFirst, the pedals start the motion. When a rider pushes down on a pedal, it turns a large gear called the chainring.\nNext, the chain carries that power to the back wheel. The chain, which wraps around the chainring and a smaller rear gear, makes both gears turn together.\nFinally, the wheels roll the bike forward. The back wheel pushes against the ground, and the front wheel lets the rider steer.\nAs you can see, every part of a bicycle has an important job, and together they make riding possible.",
+        "plan": {
+          "topicPrompt": "Write a topic sentence that names what you will explain, like how a bicycle works.",
+          "detailCount": 3
+        },
+        "continues": "g4.u4.w1.write",
+        "autoChecks": [
+          {
+            "label": "At least 4 paragraphs (start each on a new line)",
+            "kind": "minParagraphs",
+            "value": 4
+          },
+          {
+            "label": "At least 8 sentences",
+            "kind": "minSentences",
+            "value": 8
+          },
+          {
+            "label": "At least 2 linking words (first, next, also, for example…)",
+            "kind": "countWords",
+            "words": [
+              "first",
+              "next",
+              "then",
+              "finally",
+              "also",
+              "for example",
+              "another",
+              "as a result",
+              "however",
+              "in addition"
+            ],
+            "min": 2
+          }
+        ],
+        "selfChecks": [
+          "I combined choppy sentences.",
+          "I used formal language and topic words.",
+          "I checked capitals, commas, verbs and quotations."
+        ]
+      },
+      "review": {
+        "id": "g4.u4.w4.review",
+        "kind": "review",
+        "title": "Unit 4 Review",
+        "standards": [
+          "W.4.2b",
+          "W.4.2c",
+          "L.4.2b",
+          "L.4.3c"
+        ],
+        "rule": "This review mixes all of Unit 4: facts, definitions and examples, sources and quotations, linking words, conclusions and revising.",
+        "examples": [
+          {
+            "ok": true,
+            "text": "According to the ranger, elephants use their trunks to drink, which means a trunk works like a straw."
+          }
+        ],
+        "questions": [
+          {
+            "id": "g4.u4.w4.review.q1",
+            "type": "mc",
+            "prompt": "Which sentence gives a definition?",
+            "options": [
+              "Lava is melted rock that flows from a volcano.",
+              "Lava is scary."
+            ],
+            "answer": 0,
+            "why": "It explains what lava is.",
+            "reviewOf": "g4.u4.w1.d1"
+          },
+          {
+            "id": "g4.u4.w4.review.q2",
+            "type": "fix",
+            "prompt": "Add the missing comma.",
+            "sentence": "The guide says \"Elephants use their trunks to drink.\"",
+            "answers": [
+              "The guide says, \"Elephants use their trunks to drink.\""
+            ],
+            "why": "Put a comma after 'says'.",
+            "reviewOf": "g4.u4.w2.d2"
+          },
+          {
+            "id": "g4.u4.w4.review.q3",
+            "type": "fix",
+            "prompt": "Add the missing comma.",
+            "sentence": "According to the map the trail is three miles long.",
+            "answers": [
+              "According to the map, the trail is three miles long."
+            ],
+            "why": "Put a comma after the source.",
+            "reviewOf": "g4.u4.w2.d3"
+          },
+          {
+            "id": "g4.u4.w4.review.q4",
+            "type": "choose",
+            "prompt": "Pick the linking words.",
+            "sentence": "Cactuses store water. ___, they can survive long dry spells.",
+            "blanks": [
+              {
+                "options": [
+                  "As a result",
+                  "However"
+                ],
+                "answer": 0
+              }
+            ],
+            "why": "Surviving dry spells is a result of storing water.",
+            "reviewOf": "g4.u4.w3.d1"
+          },
+          {
+            "id": "g4.u4.w4.review.q5",
+            "type": "combine",
+            "prompt": "Combine the sentences by joining the predicates.",
+            "sentences": [
+              "Squirrels gather nuts.",
+              "Squirrels bury them."
+            ],
+            "hint": "Use and",
+            "answers": [
+              "Squirrels gather nuts and bury them."
+            ],
+            "why": "Both actions belong to the squirrels.",
+            "reviewOf": "g4.u4.w4.d1"
+          },
+          {
+            "id": "g4.u4.w4.review.q6",
+            "type": "mc",
+            "prompt": "Which sentence is formal?",
+            "options": [
+              "Sharks are super creepy!",
+              "Sharks have several rows of teeth."
+            ],
+            "answer": 1,
+            "why": "It's an exact fact with no slang.",
+            "reviewOf": "g4.u4.w4.d2"
+          }
+        ]
+      }
+    }
+  ]
+}
