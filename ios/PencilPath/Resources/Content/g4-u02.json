@@ -1,0 +1,1499 @@
+{
+  "schemaVersion": 1,
+  "grade": 4,
+  "unit": 2,
+  "id": "g4.u2",
+  "title": "Opinions with Reasons",
+  "weeks": [
+    {
+      "id": "g4.u2.w1",
+      "number": 5,
+      "theme": "Relative Pronouns",
+      "lessons": [
+        {
+          "id": "g4.u2.w1.d1",
+          "kind": "practice",
+          "title": "who, whom, whose",
+          "standards": [
+            "L.4.1a"
+          ],
+          "rule": "Relative pronouns connect extra information to a noun. Use who for a person doing the action: the girl who sings. Use whom for a person receiving the action, often after a word like to or for: the coach to whom I wrote. Use whose to show ownership: the boy whose dog barked.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The girl who won the race is my cousin."
+            },
+            {
+              "ok": true,
+              "text": "The neighbor whose cat is lost put up signs."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u2.w1.d1.q1",
+              "type": "choose",
+              "prompt": "Pick the relative pronoun.",
+              "sentence": "The artist ___ painted this mural lives nearby.",
+              "blanks": [
+                {
+                  "options": [
+                    "who",
+                    "whose"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "The artist is doing the action (painting), so use who."
+            },
+            {
+              "id": "g4.u2.w1.d1.q2",
+              "type": "choose",
+              "prompt": "Pick the relative pronoun.",
+              "sentence": "The boy ___ bike was stolen got it back.",
+              "blanks": [
+                {
+                  "options": [
+                    "who",
+                    "whose"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "The bike belongs to the boy, so use whose."
+            },
+            {
+              "id": "g4.u2.w1.d1.q3",
+              "type": "choose",
+              "prompt": "Pick the relative pronoun.",
+              "sentence": "The coach to ___ I wrote sent a reply.",
+              "blanks": [
+                {
+                  "options": [
+                    "who",
+                    "whom"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "After 'to', use whom. The coach receives the letter."
+            },
+            {
+              "id": "g4.u2.w1.d1.q4",
+              "type": "tap",
+              "prompt": "Tap the relative pronoun.",
+              "sentence": "The firefighter who visited our class was brave.",
+              "answer": [
+                2
+              ],
+              "why": "'who' connects extra information about the firefighter."
+            },
+            {
+              "id": "g4.u2.w1.d1.q5",
+              "type": "combine",
+              "prompt": "Combine the sentences with 'who'. Put the extra information between commas.",
+              "sentences": [
+                "Ms. Okafor teaches science.",
+                "She has a pet snake."
+              ],
+              "hint": "Use , who",
+              "answers": [
+                "Ms. Okafor, who has a pet snake, teaches science.",
+                "Ms. Okafor, who teaches science, has a pet snake."
+              ],
+              "why": "'Who has a pet snake' adds extra information about Ms. Okafor, so commas set it off."
+            },
+            {
+              "id": "g4.u2.w1.d1.q6",
+              "type": "mc",
+              "prompt": "Which one is a fragment?",
+              "options": [
+                "Who lives next door.",
+                "My neighbor lives next door."
+              ],
+              "answer": 0,
+              "why": "'Who lives next door' doesn't say who. It's only a piece of a sentence.",
+              "reviewOf": "g4.u1.w1.d2"
+            }
+          ]
+        },
+        {
+          "id": "g4.u2.w1.d2",
+          "kind": "practice",
+          "title": "which and that",
+          "standards": [
+            "L.4.1a"
+          ],
+          "rule": "Use which and that for animals, places and things, not people. That gives information you need to know which thing you mean: the book that I borrowed. Which adds extra information and is set off with commas: My bike, which is blue, has a flat tire.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The cookies that Grandma baked are gone."
+            },
+            {
+              "ok": true,
+              "text": "Our car, which is very old, still runs."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u2.w1.d2.q1",
+              "type": "choose",
+              "prompt": "Pick the relative pronoun.",
+              "sentence": "The dog ___ barks all night lives next door.",
+              "blanks": [
+                {
+                  "options": [
+                    "who",
+                    "that"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "Use that for animals."
+            },
+            {
+              "id": "g4.u2.w1.d2.q2",
+              "type": "choose",
+              "prompt": "Pick the relative pronoun.",
+              "sentence": "The library, ___ opened in 1950, is getting a new roof.",
+              "blanks": [
+                {
+                  "options": [
+                    "which",
+                    "that"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Extra information set off with commas uses which."
+            },
+            {
+              "id": "g4.u2.w1.d2.q3",
+              "type": "mc",
+              "prompt": "Which sentence is correct?",
+              "options": [
+                "The teacher that helped me is kind.",
+                "The teacher who helped me is kind."
+              ],
+              "answer": 1,
+              "why": "Use who for people. That and which are for animals, places and things."
+            },
+            {
+              "id": "g4.u2.w1.d2.q4",
+              "type": "fix",
+              "prompt": "Add commas around the extra information.",
+              "sentence": "The Nile River which is very long flows through Egypt.",
+              "answers": [
+                "The Nile River, which is very long, flows through Egypt."
+              ],
+              "why": "'Which is very long' is extra information, so set it off with commas."
+            },
+            {
+              "id": "g4.u2.w1.d2.q5",
+              "type": "tap",
+              "prompt": "Tap the relative pronoun.",
+              "sentence": "The game that we played was fun.",
+              "answer": [
+                2
+              ],
+              "why": "'that' tells which game we mean."
+            },
+            {
+              "id": "g4.u2.w1.d2.q6",
+              "type": "fix",
+              "prompt": "Fix the capitals.",
+              "sentence": "the nile flows north through egypt.",
+              "answers": [
+                "The Nile flows north through Egypt."
+              ],
+              "why": "'The' starts the sentence. The Nile is a river's name and Egypt is a country.",
+              "reviewOf": "g4.u1.w4.d2"
+            }
+          ]
+        },
+        {
+          "id": "g4.u2.w1.d3",
+          "kind": "practice",
+          "title": "where, when, why",
+          "standards": [
+            "L.4.1a"
+          ],
+          "rule": "Relative adverbs connect extra information too. Where tells about a place: the park where we play. When tells about a time: the day when it snowed. Why tells a reason: the reason why I laughed.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "This is the beach where I found a sand dollar."
+            },
+            {
+              "ok": true,
+              "text": "I'll never forget the night when the power went out."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u2.w1.d3.q1",
+              "type": "choose",
+              "prompt": "Pick the relative adverb.",
+              "sentence": "I remember the day ___ my sister was born.",
+              "blanks": [
+                {
+                  "options": [
+                    "where",
+                    "when"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "It tells about a time, so use when."
+            },
+            {
+              "id": "g4.u2.w1.d3.q2",
+              "type": "choose",
+              "prompt": "Pick the relative adverb.",
+              "sentence": "That's the cafe ___ we ate pancakes.",
+              "blanks": [
+                {
+                  "options": [
+                    "where",
+                    "why"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "It tells about a place, so use where."
+            },
+            {
+              "id": "g4.u2.w1.d3.q3",
+              "type": "choose",
+              "prompt": "Pick the relative adverb.",
+              "sentence": "Do you know the reason ___ the game was canceled?",
+              "blanks": [
+                {
+                  "options": [
+                    "why",
+                    "when"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "It tells a reason, so use why."
+            },
+            {
+              "id": "g4.u2.w1.d3.q4",
+              "type": "tap",
+              "prompt": "Tap the relative adverb.",
+              "sentence": "Summer is the season when we go camping.",
+              "answer": [
+                4
+              ],
+              "why": "'when' tells about a time: the season."
+            },
+            {
+              "id": "g4.u2.w1.d3.q5",
+              "type": "combine",
+              "prompt": "Combine the sentences with 'where'.",
+              "sentences": [
+                "This is the field.",
+                "We play soccer there."
+              ],
+              "hint": "Use where",
+              "answers": [
+                "This is the field where we play soccer."
+              ],
+              "why": "'Where' replaces 'there' and connects the place to the activity."
+            },
+            {
+              "id": "g4.u2.w1.d3.q6",
+              "type": "fix",
+              "prompt": "Fix the run-on with a comma and 'so'.",
+              "sentence": "The museum was crowded we came back later.",
+              "answers": [
+                "The museum was crowded, so we came back later."
+              ],
+              "why": "Add a comma and 'so' between the two sentences.",
+              "reviewOf": "g4.u1.w2.d3"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g4.u2.w1.write",
+        "title": "A Person Who Inspires Me",
+        "standards": [
+          "W.4.2",
+          "L.4.1a"
+        ],
+        "prompt": "Write about a person who inspires you. Plan first. Then write at least 6 sentences, and use at least 3 relative words: who, whose, whom, which, that, where, when or why.",
+        "sample": "My aunt Lucia, who is a nurse, inspires me every day. She works at a hospital where many children get care. Lucia is someone whose kindness makes scared kids feel calm. She told me about the night when she helped a baby breathe again. That is the reason why I want to help people too. Aunt Lucia is a hero that I look up to.",
+        "plan": {
+          "topicPrompt": "Write a topic sentence that names the person and tells why they inspire you.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 6 sentences",
+            "kind": "minSentences",
+            "value": 6
+          },
+          {
+            "label": "At least 3 relative words (who, which, that, where…)",
+            "kind": "countWords",
+            "words": [
+              "who",
+              "whom",
+              "whose",
+              "which",
+              "that",
+              "where",
+              "when",
+              "why"
+            ],
+            "min": 3
+          }
+        ],
+        "selfChecks": [
+          "I used who, whose and whom for people.",
+          "I used which, that, where, when and why correctly.",
+          "Every detail shows why this person inspires me."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g4.u2.w2",
+      "number": 6,
+      "theme": "Opinion Writing",
+      "lessons": [
+        {
+          "id": "g4.u2.w2.d1",
+          "kind": "practice",
+          "title": "Introducing an Opinion",
+          "standards": [
+            "W.4.1a"
+          ],
+          "rule": "An opinion essay starts with an introduction. It hooks the reader, gives a little background, and states your opinion clearly in one sentence. That sentence is your opinion statement.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Have you ever wished your town had more places to play? I believe our town should build a skate park."
+            },
+            {
+              "ok": false,
+              "text": "This essay is about parks."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u2.w2.d1.q1",
+              "type": "mc",
+              "prompt": "Which is the clearest opinion statement?",
+              "options": [
+                "Parks are things in towns.",
+                "I believe our town should build a skate park.",
+                "Maybe parks are okay, I guess."
+              ],
+              "answer": 1,
+              "why": "It says exactly what the writer thinks should happen."
+            },
+            {
+              "id": "g4.u2.w2.d1.q2",
+              "type": "mc",
+              "prompt": "Which sentence would hook the reader at the start of an opinion essay?",
+              "options": [
+                "Imagine a school where every kid gets a garden plot.",
+                "This essay is about gardens.",
+                "Gardens."
+              ],
+              "answer": 0,
+              "why": "It asks the reader to picture something interesting."
+            },
+            {
+              "id": "g4.u2.w2.d1.q3",
+              "type": "order",
+              "prompt": "Put the introduction in order.",
+              "items": [
+                "Have you ever been bored on a rainy weekend?",
+                "Many families spend those days stuck inside.",
+                "I believe every town needs an indoor play center."
+              ],
+              "why": "Hook first, then background, then the opinion statement."
+            },
+            {
+              "id": "g4.u2.w2.d1.q4",
+              "type": "mc",
+              "prompt": "Where does the opinion statement usually go?",
+              "options": [
+                "At the end of the introduction",
+                "In the middle of the conclusion",
+                "It doesn't matter"
+              ],
+              "answer": 0,
+              "why": "The hook comes first, and the introduction builds up to your opinion."
+            },
+            {
+              "id": "g4.u2.w2.d1.q5",
+              "type": "mc",
+              "prompt": "Which opinion statement is too weak?",
+              "options": [
+                "I think homework should be optional.",
+                "Homework is kind of maybe not great sometimes.",
+                "Schools should start later in the morning."
+              ],
+              "answer": 1,
+              "why": "It doesn't say clearly what the writer thinks."
+            },
+            {
+              "id": "g4.u2.w2.d1.q6",
+              "type": "choose",
+              "prompt": "Pick the relative pronoun.",
+              "sentence": "The student ___ project won first place will present it.",
+              "blanks": [
+                {
+                  "options": [
+                    "who",
+                    "whose"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "The project belongs to the student, so use whose.",
+              "reviewOf": "g4.u2.w1.d1"
+            }
+          ]
+        },
+        {
+          "id": "g4.u2.w2.d2",
+          "kind": "practice",
+          "title": "Reasons with Facts and Details",
+          "standards": [
+            "W.4.1b"
+          ],
+          "rule": "Each reason needs support. Back up your reasons with facts, examples or details so the reader believes you. A reason without support is just another opinion.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Reason: A skate park keeps kids active. Support: Doctors say kids need an hour of exercise every day."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u2.w2.d2.q1",
+              "type": "mc",
+              "prompt": "Opinion: 'Our school should have a garden.' Which best supports the reason 'Gardens teach science'?",
+              "options": [
+                "Students can watch seeds sprout and measure the plants each week.",
+                "Gardens are pretty.",
+                "I like flowers."
+              ],
+              "answer": 0,
+              "why": "It gives an example of the science students would do."
+            },
+            {
+              "id": "g4.u2.w2.d2.q2",
+              "type": "mc",
+              "prompt": "Which detail best supports 'Recycling helps the planet'?",
+              "options": [
+                "Making new cans from old ones uses less energy than making them from scratch.",
+                "Recycling is the best.",
+                "I recycle sometimes."
+              ],
+              "answer": 0,
+              "why": "It's a fact that explains how recycling helps."
+            },
+            {
+              "id": "g4.u2.w2.d2.q3",
+              "type": "mc",
+              "prompt": "Which reason does NOT support 'Kids should learn to cook'?",
+              "options": [
+                "Cooking teaches measuring and fractions.",
+                "Kids can make healthy snacks.",
+                "Kids like cartoons."
+              ],
+              "answer": 2,
+              "why": "Liking cartoons has nothing to do with cooking."
+            },
+            {
+              "id": "g4.u2.w2.d2.q4",
+              "type": "mc",
+              "prompt": "What makes a reason convincing?",
+              "options": [
+                "Facts and examples that back it up",
+                "Saying it louder",
+                "Repeating it three times"
+              ],
+              "answer": 0,
+              "why": "Support is what makes a reader believe you."
+            },
+            {
+              "id": "g4.u2.w2.d2.q5",
+              "type": "combine",
+              "prompt": "Add the support to the reason. Start the second sentence with 'For example,'.",
+              "sentences": [
+                "Libraries help families save money.",
+                "They lend books for free."
+              ],
+              "hint": "Use For example,",
+              "answers": [
+                "Libraries help families save money. For example, they lend books for free."
+              ],
+              "why": "'For example' shows that the second sentence supports the first."
+            },
+            {
+              "id": "g4.u2.w2.d2.q6",
+              "type": "choose",
+              "prompt": "Pick the relative pronoun.",
+              "sentence": "Our town's old mill, ___ was built long ago, is now a museum.",
+              "blanks": [
+                {
+                  "options": [
+                    "which",
+                    "that"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Extra information set off with commas uses which.",
+              "reviewOf": "g4.u2.w1.d2"
+            }
+          ]
+        },
+        {
+          "id": "g4.u2.w2.d3",
+          "kind": "practice",
+          "title": "Grouping Reasons into Paragraphs",
+          "standards": [
+            "W.4.1b"
+          ],
+          "rule": "In a longer opinion essay, each reason gets its own body paragraph. Start each body paragraph with a sentence that names the reason, then add its facts and details.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Paragraph 2: First, a skate park keeps kids active. (facts about exercise)"
+            },
+            {
+              "ok": true,
+              "text": "Paragraph 3: Also, it gives teens a safe place to meet. (details about safety)"
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u2.w2.d3.q1",
+              "type": "mc",
+              "prompt": "How many body paragraphs should an essay with 3 reasons have?",
+              "options": [
+                "1",
+                "3",
+                "10"
+              ],
+              "answer": 1,
+              "why": "One body paragraph for each reason."
+            },
+            {
+              "id": "g4.u2.w2.d3.q2",
+              "type": "mc",
+              "prompt": "Which sentence best starts a body paragraph about the reason 'saves money'?",
+              "options": [
+                "Another reason to bike to school is that it saves money.",
+                "Bikes have two wheels.",
+                "In conclusion, bikes are great."
+              ],
+              "answer": 0,
+              "why": "It names the reason this paragraph will explain."
+            },
+            {
+              "id": "g4.u2.w2.d3.q3",
+              "type": "mc",
+              "prompt": "Which detail belongs in the paragraph about 'Pets teach responsibility'?",
+              "options": [
+                "Kids have to feed and walk their dog every day.",
+                "Cats can see in the dark.",
+                "Our vet's office is on Pine Street."
+              ],
+              "answer": 0,
+              "why": "Feeding and walking a dog are responsibilities."
+            },
+            {
+              "id": "g4.u2.w2.d3.q4",
+              "type": "order",
+              "prompt": "Put the parts of an opinion essay in order.",
+              "items": [
+                "Introduction with your opinion",
+                "Body paragraph for reason 1",
+                "Body paragraph for reason 2",
+                "Conclusion"
+              ],
+              "why": "The introduction comes first, a body paragraph for each reason, then the conclusion."
+            },
+            {
+              "id": "g4.u2.w2.d3.q5",
+              "type": "mc",
+              "prompt": "Why does each reason get its own paragraph?",
+              "options": [
+                "It makes the essay easier to follow.",
+                "It makes the essay shorter.",
+                "It hides the opinion."
+              ],
+              "answer": 0,
+              "why": "Readers can see each reason and its support clearly."
+            },
+            {
+              "id": "g4.u2.w2.d3.q6",
+              "type": "choose",
+              "prompt": "Pick the relative adverb.",
+              "sentence": "Saturday is the day ___ the farmers market opens.",
+              "blanks": [
+                {
+                  "options": [
+                    "when",
+                    "where"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "It tells about a time, so use when.",
+              "reviewOf": "g4.u2.w1.d3"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g4.u2.w2.write",
+        "title": "Best Field Trip: Plan",
+        "standards": [
+          "W.4.1a"
+        ],
+        "prompt": "Plan an opinion essay about the best place for a class field trip. In your plan, write your opinion statement and 3 reasons. Then write your introduction paragraph: a hook, a little background and your opinion statement.",
+        "sample": "Have you ever touched a sea star? Our class could do that and much more at the Harbor Aquarium. Field trips should be fun, but they should also help us learn. I believe the Harbor Aquarium is the best place for our class field trip.",
+        "plan": {
+          "topicPrompt": "Write your opinion statement: where should your class go on a field trip, and why?",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 3 sentences",
+            "kind": "minSentences",
+            "value": 3
+          },
+          {
+            "label": "An opinion statement (I believe, I think, should…)",
+            "kind": "countWords",
+            "words": [
+              "I believe",
+              "I think",
+              "in my opinion",
+              "I strongly believe",
+              "should"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "My introduction starts with a hook.",
+          "My opinion statement is clear and strong.",
+          "My plan has 3 reasons."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g4.u2.w3",
+      "number": 7,
+      "theme": "Opinion Writing",
+      "lessons": [
+        {
+          "id": "g4.u2.w3.d1",
+          "kind": "practice",
+          "title": "Linking Words",
+          "standards": [
+            "W.4.1c"
+          ],
+          "rule": "Linking words connect your opinion to your reasons, and your reasons to their support. For instance and for example give an example. In addition, also and another reason add a reason. In order to and because explain why.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "In addition, a skate park would bring families together."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u2.w3.d1.q1",
+              "type": "choose",
+              "prompt": "Pick the linking words.",
+              "sentence": "Pets teach kids responsibility. ___, my brother walks our dog every morning.",
+              "blanks": [
+                {
+                  "options": [
+                    "For instance",
+                    "In addition"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Walking the dog is an example of responsibility."
+            },
+            {
+              "id": "g4.u2.w3.d1.q2",
+              "type": "choose",
+              "prompt": "Pick the linking words.",
+              "sentence": "Gardens teach science. ___, they give us fresh vegetables.",
+              "blanks": [
+                {
+                  "options": [
+                    "In addition",
+                    "For instance"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Fresh vegetables are a second, separate reason."
+            },
+            {
+              "id": "g4.u2.w3.d1.q3",
+              "type": "choose",
+              "prompt": "Pick the linking words.",
+              "sentence": "We should plant trees ___ keep our playground shady.",
+              "blanks": [
+                {
+                  "options": [
+                    "in order to",
+                    "for instance"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'In order to' explains why."
+            },
+            {
+              "id": "g4.u2.w3.d1.q4",
+              "type": "mc",
+              "prompt": "Which linking words add a new reason?",
+              "options": [
+                "Another reason is",
+                "For instance",
+                "In order to"
+              ],
+              "answer": 0,
+              "why": "'Another reason is' tells the reader a new reason is coming."
+            },
+            {
+              "id": "g4.u2.w3.d1.q5",
+              "type": "mc",
+              "prompt": "Which sentence uses linking words correctly?",
+              "options": [
+                "For instance, our class read twelve books last month.",
+                "For instance our class.",
+                "In order to, books."
+              ],
+              "answer": 0,
+              "why": "It's a complete sentence, and the comma follows the linking words."
+            },
+            {
+              "id": "g4.u2.w3.d1.q6",
+              "type": "mc",
+              "prompt": "Opinion: 'Kids should get more recess.' Which is the best support?",
+              "options": [
+                "Studies show kids focus better after active play.",
+                "Recess is fun.",
+                "I like the swings."
+              ],
+              "answer": 0,
+              "why": "It's a fact that backs up the opinion.",
+              "reviewOf": "g4.u2.w2.d2"
+            }
+          ]
+        },
+        {
+          "id": "g4.u2.w3.d2",
+          "kind": "practice",
+          "title": "Concluding Section",
+          "standards": [
+            "W.4.1d"
+          ],
+          "rule": "An opinion essay ends with a concluding paragraph. Restate your opinion in new words, sum up your reasons, and leave the reader with a final thought or a call to action.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "For all these reasons, a skate park would make our town healthier and happier. Let's ask the town council to build one!"
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u2.w3.d2.q1",
+              "type": "mc",
+              "prompt": "Which is the best way to start a concluding paragraph?",
+              "options": [
+                "For all these reasons, our school should start a garden.",
+                "First, gardens are fun.",
+                "Have you ever seen a carrot?"
+              ],
+              "answer": 0,
+              "why": "It signals the ending and restates the opinion."
+            },
+            {
+              "id": "g4.u2.w3.d2.q2",
+              "type": "mc",
+              "prompt": "What does a call to action do?",
+              "options": [
+                "Asks the reader to do something",
+                "Starts a new reason",
+                "Tells a joke"
+              ],
+              "answer": 0,
+              "why": "'Let's vote!' and 'Write to the mayor!' are calls to action."
+            },
+            {
+              "id": "g4.u2.w3.d2.q3",
+              "type": "mc",
+              "prompt": "Which sentence restates 'Kids should learn to swim' in NEW words?",
+              "options": [
+                "Every child deserves the chance to become a strong swimmer.",
+                "Kids should learn to swim.",
+                "Swimming pools have water."
+              ],
+              "answer": 0,
+              "why": "Same opinion, new words."
+            },
+            {
+              "id": "g4.u2.w3.d2.q4",
+              "type": "order",
+              "prompt": "Put the conclusion in order.",
+              "items": [
+                "In conclusion, a class pet would make our room a better place.",
+                "It would teach us responsibility, calm us down and help us learn about animals.",
+                "Let's vote to bring home a guinea pig!"
+              ],
+              "why": "Restate the opinion, sum up the reasons, then the call to action."
+            },
+            {
+              "id": "g4.u2.w3.d2.q5",
+              "type": "mc",
+              "prompt": "What should NOT go in a conclusion?",
+              "options": [
+                "A brand-new reason with no support",
+                "Your opinion in new words",
+                "A summary of your reasons"
+              ],
+              "answer": 0,
+              "why": "New reasons belong in the body, where you can support them."
+            },
+            {
+              "id": "g4.u2.w3.d2.q6",
+              "type": "mc",
+              "prompt": "Which sentence best starts a body paragraph?",
+              "options": [
+                "One reason to visit the science museum is its hands-on exhibits.",
+                "Museums.",
+                "The end."
+              ],
+              "answer": 0,
+              "why": "It names the reason the paragraph will explain.",
+              "reviewOf": "g4.u2.w2.d3"
+            }
+          ]
+        },
+        {
+          "id": "g4.u2.w3.d3",
+          "kind": "practice",
+          "title": "Formal or Informal?",
+          "standards": [
+            "L.4.3c"
+          ],
+          "rule": "Formal language is for school writing, essays and letters to adults. It uses complete sentences and polite, exact words. Informal language is for texting and talking with friends. Opinion essays use formal language.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Formal: I strongly believe the cafeteria should offer more fruit."
+            },
+            {
+              "ok": false,
+              "text": "Informal: The cafeteria food is sooo gross lol."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u2.w3.d3.q1",
+              "type": "mc",
+              "prompt": "Which sentence is formal?",
+              "options": [
+                "This book is totally awesome!!!",
+                "This book is exciting and well written."
+              ],
+              "answer": 1,
+              "why": "It uses exact words and a calm tone."
+            },
+            {
+              "id": "g4.u2.w3.d3.q2",
+              "type": "mc",
+              "prompt": "When would you use informal language?",
+              "options": [
+                "In a text to your best friend",
+                "In a letter to the principal",
+                "In a science report"
+              ],
+              "answer": 0,
+              "why": "Informal language is for friends and family."
+            },
+            {
+              "id": "g4.u2.w3.d3.q3",
+              "type": "fix",
+              "prompt": "Make it formal. Change 'gonna' to 'going to'.",
+              "sentence": "Our class is gonna win the reading challenge.",
+              "answers": [
+                "Our class is going to win the reading challenge."
+              ],
+              "why": "Formal writing uses 'going to', not 'gonna'."
+            },
+            {
+              "id": "g4.u2.w3.d3.q4",
+              "type": "mc",
+              "prompt": "Which is the most formal way to disagree?",
+              "options": [
+                "That's a dumb idea.",
+                "I respectfully disagree for two reasons.",
+                "Nope!"
+              ],
+              "answer": 1,
+              "why": "It's polite and promises reasons."
+            },
+            {
+              "id": "g4.u2.w3.d3.q5",
+              "type": "mc",
+              "prompt": "Which word is too informal for an essay?",
+              "options": [
+                "kinda",
+                "because",
+                "however"
+              ],
+              "answer": 0,
+              "why": "In an essay, write 'kind of' or choose a more exact word."
+            },
+            {
+              "id": "g4.u2.w3.d3.q6",
+              "type": "fix",
+              "prompt": "Split the run-on into two sentences.",
+              "sentence": "Field trips are fun they also help us learn.",
+              "answers": [
+                "Field trips are fun. They also help us learn."
+              ],
+              "why": "Put a period after 'fun', then a capital T.",
+              "reviewOf": "g4.u1.w2.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g4.u2.w3.write",
+        "title": "Best Field Trip: Draft",
+        "standards": [
+          "W.4.1b",
+          "W.4.1c",
+          "W.4.1d"
+        ],
+        "prompt": "Keep building your field trip essay. Your plan and introduction are here. Now add a body paragraph for each reason with facts or examples, then a concluding paragraph. Start each new paragraph on a new line.",
+        "sample": "Have you ever touched a sea star? I believe the Harbor Aquarium is the best place for our class field trip.\nFirst, the aquarium would help us learn science. We are studying ocean habitats, and the guides teach lessons about them. For instance, students can watch divers feed the sharks.\nIn addition, the touch tank lets us learn with our hands. Kids can gently hold crabs and sea stars.\nAnother reason is that the trip is close and costs very little. The aquarium is only twenty minutes away, and school groups get in for free.\nFor all these reasons, the Harbor Aquarium is the perfect field trip. Let's vote to go this spring!",
+        "plan": {
+          "topicPrompt": "Write your opinion statement: where should your class go on a field trip, and why?",
+          "detailCount": 3
+        },
+        "continues": "g4.u2.w2.write",
+        "autoChecks": [
+          {
+            "label": "At least 4 paragraphs (start each on a new line)",
+            "kind": "minParagraphs",
+            "value": 4
+          },
+          {
+            "label": "At least 8 sentences",
+            "kind": "minSentences",
+            "value": 8
+          },
+          {
+            "label": "At least 2 linking words (for instance, in addition…)",
+            "kind": "countWords",
+            "words": [
+              "for instance",
+              "for example",
+              "in addition",
+              "another reason",
+              "also",
+              "first"
+            ],
+            "min": 2
+          },
+          {
+            "label": "A concluding phrase (For all these reasons, In conclusion…)",
+            "kind": "countWords",
+            "words": [
+              "for all these reasons",
+              "in conclusion",
+              "that is why"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "Each reason has its own paragraph with facts or examples.",
+          "I used linking words like for instance and in addition.",
+          "My conclusion restates my opinion and ends with a call to action."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g4.u2.w4",
+      "number": 8,
+      "theme": "Revising Opinions",
+      "lessons": [
+        {
+          "id": "g4.u2.w4.d1",
+          "kind": "practice",
+          "title": "Precise Nouns and Verbs",
+          "standards": [
+            "L.4.3a"
+          ],
+          "rule": "Precise words make writing clear and convincing. Swap general nouns for exact ones (dog becomes beagle, place becomes aquarium), and weak verbs for strong ones (got becomes earned, said becomes argued, went becomes hurried).",
+          "examples": [
+            {
+              "ok": false,
+              "text": "The kids got a prize at the place."
+            },
+            {
+              "ok": true,
+              "text": "The fourth graders earned a trophy at the science fair."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u2.w4.d1.q1",
+              "type": "mc",
+              "prompt": "Which word is more precise than 'went'?",
+              "options": [
+                "sprinted",
+                "did",
+                "moved"
+              ],
+              "answer": 0,
+              "why": "'Sprinted' tells exactly how someone went."
+            },
+            {
+              "id": "g4.u2.w4.d1.q2",
+              "type": "mc",
+              "prompt": "Which noun is the most precise?",
+              "options": [
+                "thing",
+                "vehicle",
+                "fire truck"
+              ],
+              "answer": 2,
+              "why": "'Fire truck' names exactly what it is."
+            },
+            {
+              "id": "g4.u2.w4.d1.q3",
+              "type": "choose",
+              "prompt": "Pick the more precise verb.",
+              "sentence": "Our class ___ the most money for the animal shelter.",
+              "blanks": [
+                {
+                  "options": [
+                    "got",
+                    "raised"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "'Raised' tells exactly how the class got the money."
+            },
+            {
+              "id": "g4.u2.w4.d1.q4",
+              "type": "mc",
+              "prompt": "Which sentence is the most precise?",
+              "options": [
+                "The person did a good thing.",
+                "The lifeguard rescued a swimmer.",
+                "Someone helped."
+              ],
+              "answer": 1,
+              "why": "It names exactly who did what."
+            },
+            {
+              "id": "g4.u2.w4.d1.q5",
+              "type": "fix",
+              "prompt": "Replace 'said' with 'argued'.",
+              "sentence": "Lena said that recess should be longer.",
+              "answers": [
+                "Lena argued that recess should be longer."
+              ],
+              "why": "'Argued' shows Lena was giving reasons for her opinion."
+            },
+            {
+              "id": "g4.u2.w4.d1.q6",
+              "type": "mc",
+              "prompt": "Which sentence is formal?",
+              "options": [
+                "The aquarium is super cool.",
+                "The aquarium offers fascinating exhibits."
+              ],
+              "answer": 1,
+              "why": "It uses exact, polite words.",
+              "reviewOf": "g4.u2.w3.d3"
+            }
+          ]
+        },
+        {
+          "id": "g4.u2.w4.d2",
+          "kind": "practice",
+          "title": "Revising for Stronger Reasons",
+          "standards": [
+            "W.4.1b",
+            "W.4.5"
+          ],
+          "rule": "When you revise an opinion essay, make sure every reason supports your opinion, every reason has a fact or example, and your strongest reason is easy to find. Cut anything that's off topic.",
+          "examples": [
+            {
+              "ok": false,
+              "text": "Gardens are good. My cousin has a trampoline."
+            },
+            {
+              "ok": true,
+              "text": "Gardens are good for schools because students learn where food comes from."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u2.w4.d2.q1",
+              "type": "mc",
+              "prompt": "Opinion: 'Our school should have a garden.' Which sentence should be CUT?",
+              "options": [
+                "Gardens teach us where food comes from.",
+                "My cousin has a trampoline.",
+                "Students would eat more vegetables."
+              ],
+              "answer": 1,
+              "why": "A trampoline is off topic."
+            },
+            {
+              "id": "g4.u2.w4.d2.q2",
+              "type": "mc",
+              "prompt": "Which reason is strongest for 'Kids should read every day'?",
+              "options": [
+                "Reading every day builds vocabulary and makes school easier.",
+                "Books have pages.",
+                "Reading is a thing kids do."
+              ],
+              "answer": 0,
+              "why": "It explains a real benefit."
+            },
+            {
+              "id": "g4.u2.w4.d2.q3",
+              "type": "mc",
+              "prompt": "A reason has no support. What should you add?",
+              "options": [
+                "A fact or an example",
+                "A joke",
+                "A new opinion"
+              ],
+              "answer": 0,
+              "why": "Facts and examples make a reason convincing."
+            },
+            {
+              "id": "g4.u2.w4.d2.q4",
+              "type": "combine",
+              "prompt": "Revise: join the reason and its support with 'because'.",
+              "sentences": [
+                "Bikes are good for the environment.",
+                "They don't burn gas."
+              ],
+              "hint": "Use because",
+              "answers": [
+                "Bikes are good for the environment because they don't burn gas."
+              ],
+              "why": "'Because' connects the reason to its support."
+            },
+            {
+              "id": "g4.u2.w4.d2.q5",
+              "type": "mc",
+              "prompt": "Where should your strongest reason usually go?",
+              "options": [
+                "First or last, where readers notice it",
+                "Hidden in the middle of a sentence",
+                "In the title"
+              ],
+              "answer": 0,
+              "why": "Readers remember what comes first and last."
+            },
+            {
+              "id": "g4.u2.w4.d2.q6",
+              "type": "choose",
+              "prompt": "Pick the linking words.",
+              "sentence": "We stayed late ___ finish the mural.",
+              "blanks": [
+                {
+                  "options": [
+                    "in order to",
+                    "for instance"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'In order to' explains why we stayed.",
+              "reviewOf": "g4.u2.w3.d1"
+            }
+          ]
+        },
+        {
+          "id": "g4.u2.w4.d3",
+          "kind": "practice",
+          "title": "Editing an Opinion Essay",
+          "standards": [
+            "W.4.5",
+            "L.4.1f",
+            "L.4.2a"
+          ],
+          "rule": "Edit last. Check capitals, commas in compound sentences, run-ons and fragments, relative pronouns and spelling. Reading your essay aloud helps you catch mistakes.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Last April, our class visited the Denver Zoo, and we saw a snow leopard."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u2.w4.d3.q1",
+              "type": "fix",
+              "prompt": "Edit the run-on.",
+              "sentence": "The aquarium is close it costs very little.",
+              "answers": [
+                "The aquarium is close, and it costs very little.",
+                "The aquarium is close. It costs very little."
+              ],
+              "why": "Join the sentences with a comma and 'and', or split them with a period."
+            },
+            {
+              "id": "g4.u2.w4.d3.q2",
+              "type": "fix",
+              "prompt": "Edit the fragment by joining it.",
+              "sentence": "We should visit the museum. Because it has dinosaur bones.",
+              "answers": [
+                "We should visit the museum because it has dinosaur bones."
+              ],
+              "why": "Take out the period and make 'because' small."
+            },
+            {
+              "id": "g4.u2.w4.d3.q3",
+              "type": "fix",
+              "prompt": "Edit the capitals.",
+              "sentence": "last april we visited the denver zoo.",
+              "answers": [
+                "Last April we visited the Denver Zoo.",
+                "Last April, we visited the Denver Zoo."
+              ],
+              "why": "April is a month, and the Denver Zoo is the name of a place."
+            },
+            {
+              "id": "g4.u2.w4.d3.q4",
+              "type": "choose",
+              "prompt": "Pick the relative pronoun.",
+              "sentence": "The guide ___ led our tour was funny.",
+              "blanks": [
+                {
+                  "options": [
+                    "which",
+                    "who"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "The guide is a person, so use who."
+            },
+            {
+              "id": "g4.u2.w4.d3.q5",
+              "type": "fix",
+              "prompt": "Add the missing comma.",
+              "sentence": "The trip was short but we learned a lot.",
+              "answers": [
+                "The trip was short, but we learned a lot."
+              ],
+              "why": "It joins two complete sentences, so put a comma before 'but'."
+            },
+            {
+              "id": "g4.u2.w4.d3.q6",
+              "type": "fix",
+              "prompt": "Fix the title.",
+              "sentence": "the secret life of tide pools",
+              "answers": [
+                "The Secret Life of Tide Pools"
+              ],
+              "why": "Capitalize the first word and the important words. 'of' stays small.",
+              "reviewOf": "g4.u1.w4.d3"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g4.u2.w4.write",
+        "title": "Best Field Trip: Final",
+        "standards": [
+          "W.4.1",
+          "W.4.5",
+          "L.4.3a"
+        ],
+        "prompt": "Revise and edit your field trip essay. Use precise words, make sure every reason has support, cut anything off topic, and fix capitals, commas, run-ons and fragments. When it's your best work, tap I'm finished.",
+        "sample": "Have you ever held a sea star in your hand? I strongly believe the Harbor Aquarium is the best destination for our class field trip.\nFirst, the aquarium would deepen what we are learning in science. We are studying ocean habitats, and the guides teach lessons that match our unit. For instance, students can watch divers feed the sharks and learn what they eat.\nIn addition, the touch tank lets us explore with our hands. Kids can gently hold hermit crabs and sea stars while a marine biologist answers questions.\nAnother reason is that the trip is close and affordable. The aquarium is only twenty minutes from school, and school groups get in for free.\nFor all these reasons, the Harbor Aquarium is the perfect field trip. Let's vote to go this spring!",
+        "plan": {
+          "topicPrompt": "Write your opinion statement: where should your class go on a field trip, and why?",
+          "detailCount": 3
+        },
+        "continues": "g4.u2.w3.write",
+        "autoChecks": [
+          {
+            "label": "At least 4 paragraphs (start each on a new line)",
+            "kind": "minParagraphs",
+            "value": 4
+          },
+          {
+            "label": "At least 8 sentences",
+            "kind": "minSentences",
+            "value": 8
+          },
+          {
+            "label": "At least 2 linking words (for instance, in addition…)",
+            "kind": "countWords",
+            "words": [
+              "for instance",
+              "for example",
+              "in addition",
+              "another reason",
+              "also",
+              "first"
+            ],
+            "min": 2
+          },
+          {
+            "label": "A concluding phrase (For all these reasons, In conclusion…)",
+            "kind": "countWords",
+            "words": [
+              "for all these reasons",
+              "in conclusion",
+              "that is why"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "I replaced weak words with precise nouns and verbs.",
+          "Every reason has support, and nothing is off topic.",
+          "I checked capitals, commas, run-ons and fragments."
+        ]
+      },
+      "review": {
+        "id": "g4.u2.w4.review",
+        "kind": "review",
+        "title": "Unit 2 Review",
+        "standards": [
+          "L.4.1a",
+          "W.4.1a",
+          "W.4.1b",
+          "W.4.1c",
+          "L.4.3a"
+        ],
+        "rule": "This review mixes all of Unit 2: relative pronouns and adverbs, opinion statements, reasons and support, linking words and precise, formal language.",
+        "examples": [
+          {
+            "ok": true,
+            "text": "I believe our town needs a library where kids can build robots, which would make learning exciting."
+          }
+        ],
+        "questions": [
+          {
+            "id": "g4.u2.w4.review.q1",
+            "type": "choose",
+            "prompt": "Pick the relative pronoun.",
+            "sentence": "The scientist ___ discovered the comet gave a talk.",
+            "blanks": [
+              {
+                "options": [
+                  "who",
+                  "which"
+                ],
+                "answer": 0
+              }
+            ],
+            "why": "A scientist is a person, so use who.",
+            "reviewOf": "g4.u2.w1.d1"
+          },
+          {
+            "id": "g4.u2.w4.review.q2",
+            "type": "fix",
+            "prompt": "Add commas around the extra information.",
+            "sentence": "Lake Tahoe which is very deep attracts many visitors.",
+            "answers": [
+              "Lake Tahoe, which is very deep, attracts many visitors."
+            ],
+            "why": "'Which is very deep' is extra information, so set it off with commas.",
+            "reviewOf": "g4.u2.w1.d2"
+          },
+          {
+            "id": "g4.u2.w4.review.q3",
+            "type": "choose",
+            "prompt": "Pick the relative adverb.",
+            "sentence": "This is the town ___ my mom grew up.",
+            "blanks": [
+              {
+                "options": [
+                  "where",
+                  "when"
+                ],
+                "answer": 0
+              }
+            ],
+            "why": "It tells about a place, so use where.",
+            "reviewOf": "g4.u2.w1.d3"
+          },
+          {
+            "id": "g4.u2.w4.review.q4",
+            "type": "mc",
+            "prompt": "Which is the best opinion statement?",
+            "options": [
+              "I believe every school should have a library dog.",
+              "Dogs are animals.",
+              "Some schools."
+            ],
+            "answer": 0,
+            "why": "It clearly states what the writer thinks should happen.",
+            "reviewOf": "g4.u2.w2.d1"
+          },
+          {
+            "id": "g4.u2.w4.review.q5",
+            "type": "choose",
+            "prompt": "Pick the linking words.",
+            "sentence": "Libraries help kids. ___, ours lends tablets as well as books.",
+            "blanks": [
+              {
+                "options": [
+                  "For instance",
+                  "In order to"
+                ],
+                "answer": 0
+              }
+            ],
+            "why": "Lending tablets is an example of how libraries help.",
+            "reviewOf": "g4.u2.w3.d1"
+          },
+          {
+            "id": "g4.u2.w4.review.q6",
+            "type": "mc",
+            "prompt": "Which word is the most precise?",
+            "options": [
+              "thing",
+              "object",
+              "telescope"
+            ],
+            "answer": 2,
+            "why": "'Telescope' names exactly what it is.",
+            "reviewOf": "g4.u2.w4.d1"
+          }
+        ]
+      }
+    }
+  ]
+}
