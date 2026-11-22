@@ -177,7 +177,7 @@ Each week: Days 1–3 practice (rule, examples, 6 questions, 1–2 of them spira
 
 ### Grade 4
 
-Writing challenges marked *plan* include the planning step (topic sentence + 3 details). From Unit 2 on, each unit's writing builds toward one multi-paragraph piece: plan → draft → revise.
+Every Grade 4 writing challenge starts with the planning step (topic sentence + 3 details). Multi-paragraph pieces are chains of challenges (Plan → Draft → Final) linked with `continues`, so the child's work carries forward from week to week.
 
 | Wk | Unit | Theme | Day 1 | Day 2 | Day 3 | Day 4: Writing | Standards |
 |---|---|---|---|---|---|---|---|
@@ -186,33 +186,33 @@ Writing challenges marked *plan* include the planning step (topic sentence + 3 d
 | 3 | 1 | Compound Sentences | The FANBOYS Words | Comma Before the Conjunction | Compound or Not? | Morning vs. Night | L.4.2c |
 | 4 | 1 | Capitalization | Proper Nouns Review | Places, Languages and Events | Titles of Books and Songs | A Holiday My Family Celebrates · **Unit Review** | L.4.2a |
 | 5 | 2 Opinions with Reasons | Relative Pronouns | who, whom, whose | which and that | where, when, why | A Person Who Inspires Me | L.4.1a |
-| 6 | 2 | Opinion Writing | Introducing an Opinion | Reasons with Facts and Details | Grouping Reasons into Paragraphs | Best Field Trip (*plan*) | W.4.1a, W.4.1b |
-| 7 | 2 | Opinion Writing | Linking Words (for instance, in addition) | Concluding Section | Formal or Informal? | Best Field Trip (draft) | W.4.1c, W.4.1d, L.4.3c |
-| 8 | 2 | Revising Opinions | Precise Nouns and Verbs | Revising for Stronger Reasons | Editing an Opinion Essay | Best Field Trip (final) · **Unit Review** | L.4.3a, W.4.5 |
+| 6 | 2 | Opinion Writing | Introducing an Opinion | Reasons with Facts and Details | Grouping Reasons into Paragraphs | Best Field Trip: Plan | W.4.1a, W.4.1b |
+| 7 | 2 | Opinion Writing | Linking Words (for instance, in addition) | Concluding Section | Formal or Informal? | Best Field Trip: Draft | W.4.1c, W.4.1d, L.4.3c |
+| 8 | 2 | Revising Opinions | Precise Nouns and Verbs | Revising for Stronger Reasons | Editing an Opinion Essay | Best Field Trip: Final · **Unit Review** | L.4.3a, W.4.5 |
 | 9 | 3 Verbs in Time | Progressive Tenses | Present Progressive | Past Progressive | Future Progressive | Right Now in My House | L.4.1b |
 | 10 | 3 | Modal Verbs | can and could | may and might | must, should, will | Rules for a Class Pet | L.4.1c |
 | 11 | 3 | Choosing Verbs | Irregular Verbs Review | Simple or Progressive? | Helping Verbs | A Busy Morning | L.4.1b, L.3.1d |
-| 12 | 3 | Informative Writing | Introducing a Topic | Grouping Information | Headings and Sections | How Something Works (*plan*) · **Unit Review** | W.4.2a |
-| 13 | 4 Explain It | Developing a Topic | Facts and Definitions | Details and Examples | Using a Source | How Something Works (draft) | W.4.2b |
+| 12 | 3 | Informative Writing | Introducing a Topic | Grouping Information | Headings and Sections | How Something Works: Plan · **Unit Review** | W.4.2a |
+| 13 | 4 Explain It | Developing a Topic | Facts and Definitions | Details and Examples | Using a Source | How Something Works: Draft | W.4.2b |
 | 14 | 4 | Quotations | Quoting a Text | Commas with Quotations | "According to…" | Ocean Facts from a Passage | L.4.2b |
 | 15 | 4 | Linking Ideas | Linking Words (another, for example) | Topic Words | Concluding Section | How Weather Works | W.4.2c–e |
-| 16 | 4 | Revising Informative | Combining Choppy Sentences | Formal Language | Editing Checklist | An Invention That Helps (final) · **Unit Review** | W.4.5, L.4.3c |
+| 16 | 4 | Revising Informative | Combining Choppy Sentences | Formal Language | Editing Checklist | How Something Works: Final · **Unit Review** | W.4.5, L.4.3c |
 | 17 | 5 Painting with Words | Order of Adjectives | Number and Opinion First | Size, Age, Shape, Color | Origin, Material, Purpose | Describe a Treasure | L.4.1d |
 | 18 | 5 | Prepositional Phrases | Prepositions | Prepositional Phrases | Phrases That Add Detail | A Map of My Room | L.4.1e |
 | 19 | 5 | Precise Words | Precise Nouns | Vivid Verbs | Sensory Details | A Storm Is Coming | L.4.3a, W.4.3d |
-| 20 | 5 | Narrative Setup | Narrator and Characters | Setting the Scene | Time Transitions | A Surprising Discovery (*plan*) · **Unit Review** | W.4.3a, W.4.3c |
+| 20 | 5 | Narrative Setup | Narrator and Characters | Setting the Scene | Time Transitions | A Surprising Discovery: Plan · **Unit Review** | W.4.3a, W.4.3c |
 | 21 | 6 Stories That Speak | Direct Speech | Quotation Marks Review | Commas Before and After Speech | Split Quotations | A Conversation with a Robot | L.4.2b |
-| 22 | 6 | Narrative Writing | Dialogue That Moves the Story | Showing Reactions | Event Sequence | A Surprising Discovery (draft) | W.4.3b, W.4.3c |
+| 22 | 6 | Narrative Writing | Dialogue That Moves the Story | Showing Reactions | Event Sequence | A Surprising Discovery: Draft | W.4.3b, W.4.3c |
 | 23 | 6 | Narrative Writing | Punctuation for Effect | The Middle: Problem and Tries | Strong Conclusions | Lost in the Museum | L.4.3b, W.4.3e |
-| 24 | 6 | Revising Stories | Show, Don't Tell | Character Voice | Editing Dialogue | The Day Everything Changed (final) · **Unit Review** | W.4.5, L.4.3c |
+| 24 | 6 | Revising Stories | Show, Don't Tell | Character Voice | Editing Dialogue | A Surprising Discovery: Final · **Unit Review** | W.4.5, L.4.3c |
 | 25 | 7 Tricky Words | Confused Words | to, too, two | there, their, they're | your/you're, its/it's | Packing for a Trip | L.4.1g |
 | 26 | 7 | More Confused Words | hear/here, know/no | then/than, lose/loose | whose/who's, were/we're | A Note to a Neighbor | L.4.1g |
 | 27 | 7 | Spelling | Prefixes and Suffixes | Tricky Words (because, friend, believe) | Homophone Hunt | A Recipe for a Good Day | L.4.2d |
 | 28 | 7 | Formal Writing | Fragment or Sentence? | Run-on Repair | Formal Letters | A Letter to the Principal · **Unit Review** | L.4.1f, L.4.3c |
 | 29 | 8 Year in Review | Punctuation Power | Commas Everywhere | Quotation Mark Review | End Marks for Effect | A Thrilling Moment | L.4.2b, L.4.2c, L.4.3b |
 | 30 | 8 | Grammar Review | Relative Pronouns and Adverbs | Progressive and Modal Verbs | Adjective Order and Prepositions | The Best Thing I Learned | L.4.1 (mixed) |
-| 31 | 8 | Writing Review | Opinion Check | Informative Check | Narrative Check | Choose Your Form (*plan*) | W.4.1–W.4.3 |
-| 32 | 8 | Final Edit | Capitals and Commas | Words and Spelling | Sentences | My Best Essay (final) · **Unit Review** | W.4.4, W.4.5 |
+| 31 | 8 | Writing Review | Opinion Check | Informative Check | Narrative Check | My Best Writing: Plan | W.4.1–W.4.3 |
+| 32 | 8 | Final Edit | Capitals and Commas | Words and Spelling | Sentences | My Best Writing: Final · **Unit Review** | W.4.4, W.4.5 |
 
 ### Grade 5
 
