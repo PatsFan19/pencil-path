@@ -63,9 +63,7 @@ struct WritingView: View {
     private var editor: some View {
         Group {
             if challenge.plan != nil {
-                Button("See my plan") { planning = true }
-                    .font(Theme.font(.callout, weight: .bold))
-                    .buttonStyle(PillButtonStyle())
+                PlanSummary(record: record) { planning = true }
             }
             ZStack(alignment: .topLeading) {
                 if record.text.isEmpty {
@@ -213,6 +211,48 @@ struct SelfCheckRow: View {
         .buttonStyle(.plain)
         .accessibilityLabel(text)
         .accessibilityValue(isOn ? "checked" : "not checked")
+    }
+}
+
+/// The child's plan, kept in view above the editor while they draft.
+struct PlanSummary: View {
+    let record: WritingRecord
+    let onEdit: () -> Void
+
+    var body: some View {
+        let details = record.planDetails.filter { !$0.isBlank }
+        VStack(alignment: .leading, spacing: 6) {
+            Eyebrow("My plan")
+            if !record.planTopic.isBlank {
+                Text(record.planTopic)
+                    .font(Theme.font(.body, weight: .bold))
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            ForEach(Array(details.enumerated()), id: \.offset) { _, detail in
+                Label(detail, systemImage: "circle.fill")
+                    .labelStyle(BulletLabelStyle())
+                    .font(Theme.font(.body))
+            }
+            Button("Edit my plan", action: onEdit)
+                .font(Theme.font(.callout, weight: .bold))
+                .buttonStyle(PillButtonStyle())
+        }
+        .foregroundColor(Theme.ink)
+        .padding(12)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(RoundedRectangle(cornerRadius: 12).fill(Theme.chip))
+        .accessibilityElement(children: .contain)
+        .accessibilityIdentifier("planSummary")
+    }
+}
+
+/// A small dot instead of a full-size icon, for plan details.
+private struct BulletLabelStyle: LabelStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        HStack(alignment: .firstTextBaseline, spacing: 8) {
+            configuration.icon.font(.system(size: 6)).foregroundColor(Theme.soft)
+            configuration.title.fixedSize(horizontal: false, vertical: true)
+        }
     }
 }
 
