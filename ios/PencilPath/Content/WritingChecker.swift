@@ -10,6 +10,12 @@ enum WritingChecker {
             .count
     }
 
+    /// Paragraphs are lines with writing on them. Kids start a new paragraph by pressing return,
+    /// with or without a blank line between, so blank lines are simply skipped.
+    static func paragraphCount(_ raw: String) -> Int {
+        raw.components(separatedBy: .newlines).filter { $0.rangeOfCharacter(from: .letters) != nil }.count
+    }
+
     static func wordCount(_ text: String) -> Int {
         text.split(whereSeparator: { $0.isWhitespace }).filter { $0.contains(where: { $0.isLetter }) }.count
     }
@@ -26,6 +32,7 @@ enum WritingChecker {
         switch check.kind {
         case .minSentences: return sentenceCount(text) >= (check.value ?? 1)
         case .minWords: return wordCount(text) >= (check.value ?? 1)
+        case .minParagraphs: return paragraphCount(raw) >= (check.value ?? 1)
         case .contains: return text.contains(check.text ?? "")
         case .countWords: return countWords(check.words ?? [], in: text) >= (check.min ?? 1)
         case .regex: return matches(check.pattern ?? "", in: text) > 0

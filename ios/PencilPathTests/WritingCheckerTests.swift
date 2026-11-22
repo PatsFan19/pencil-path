@@ -47,6 +47,14 @@ final class WritingCheckerTests: XCTestCase {
         XCTAssertTrue(WritingChecker.passes(c, text: "Now there are four."))
     }
 
+    func testMinParagraphs() {
+        let c = check(#"{"label":"paras","kind":"minParagraphs","value":3}"#)
+        XCTAssertFalse(WritingChecker.passes(c, text: "One paragraph only. Still one."))
+        XCTAssertTrue(WritingChecker.passes(c, text: "First paragraph.\nSecond paragraph.\nThird paragraph."))
+        XCTAssertTrue(WritingChecker.passes(c, text: "First.\n\nSecond.\n\n  \nThird."), "blank lines between paragraphs are fine")
+        XCTAssertEqual(WritingChecker.paragraphCount("Intro.\n\n\nBody."), 2)
+    }
+
     func testWarnings() {
         XCTAssertEqual(WritingChecker.warnings(""), [])
         XCTAssertEqual(WritingChecker.warnings("I like dogs."), [])

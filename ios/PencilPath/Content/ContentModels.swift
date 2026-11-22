@@ -64,7 +64,7 @@ struct WritingPlan: Decodable, Hashable {
 
 struct AutoCheck: Decodable, Hashable {
     enum Kind: String, Decodable, Hashable {
-        case minSentences, contains, countWords, regex, minWords
+        case minSentences, contains, countWords, regex, minWords, minParagraphs
     }
     let label: String
     let kind: Kind

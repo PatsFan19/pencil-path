@@ -233,7 +233,7 @@ enum ContentValidator {
         for c in w.autoChecks {
             if c.label.isBlank { bad("an automatic check has no label") }
             switch c.kind {
-            case .minSentences, .minWords: if (c.value ?? 0) < 1 { bad("\(c.kind.rawValue) check needs a value of 1 or more") }
+            case .minSentences, .minWords, .minParagraphs: if (c.value ?? 0) < 1 { bad("\(c.kind.rawValue) check needs a value of 1 or more") }
             case .contains: if (c.text ?? "").isEmpty { bad("contains check needs text") }
             case .countWords: if (c.words ?? []).isEmpty || (c.min ?? 0) < 1 { bad("countWords check needs words and min") }
             case .regex:

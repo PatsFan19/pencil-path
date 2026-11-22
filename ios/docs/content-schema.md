@@ -100,6 +100,7 @@ A multi-week essay is written as a chain of challenges: one to plan, one to draf
 |---|---|---|
 | `minSentences` | `value` | at least `value` sentences (pieces between `. ! ?` that contain a letter) |
 | `minWords` | `value` | at least `value` words |
+| `minParagraphs` | `value` | at least `value` paragraphs (lines with writing on them; blank lines are skipped) |
 | `contains` | `text` | the text contains `text` exactly |
 | `countWords` | `words`, `min` | the listed words appear at least `min` times in total, as whole words, ignoring case |
 | `regex` | `pattern` | the ICU regex matches anywhere |
