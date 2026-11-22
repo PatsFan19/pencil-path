@@ -1,0 +1,1390 @@
+{
+  "schemaVersion": 1,
+  "grade": 4,
+  "unit": 6,
+  "id": "g4.u6",
+  "title": "Stories That Speak",
+  "weeks": [
+    {
+      "id": "g4.u6.w1",
+      "number": 21,
+      "theme": "Direct Speech",
+      "lessons": [
+        {
+          "id": "g4.u6.w1.d1",
+          "kind": "practice",
+          "title": "Quotation Marks Review",
+          "standards": [
+            "L.4.2b"
+          ],
+          "rule": "Quotation marks go around a speaker's exact words. The first spoken word gets a capital. End marks that belong to the speaker go inside the closing quotation mark. Start a new paragraph each time the speaker changes.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "\"Is anyone home?\" called Jamal."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u6.w1.d1.q1",
+              "type": "mc",
+              "prompt": "Which one is correct?",
+              "options": [
+                "\"Watch your step,\" warned the guide.",
+                "\"Watch your step\", warned the guide.",
+                "Watch your step, \"warned the guide.\""
+              ],
+              "answer": 0,
+              "why": "The comma goes inside the closing quotation mark, and the quotation marks hug only the spoken words."
+            },
+            {
+              "id": "g4.u6.w1.d1.q2",
+              "type": "fix",
+              "prompt": "Add quotation marks around the spoken words.",
+              "sentence": "Can we keep it? asked Priya.",
+              "answers": [
+                "\"Can we keep it?\" asked Priya."
+              ],
+              "why": "Priya's exact words, with her question mark, go inside the quotation marks."
+            },
+            {
+              "id": "g4.u6.w1.d1.q3",
+              "type": "mc",
+              "prompt": "When should you start a new paragraph in dialogue?",
+              "options": [
+                "Each time a new character speaks",
+                "After every sentence",
+                "Never"
+              ],
+              "answer": 0,
+              "why": "A new paragraph for each speaker helps readers keep track."
+            },
+            {
+              "id": "g4.u6.w1.d1.q4",
+              "type": "fix",
+              "prompt": "Fix the capital and move the exclamation point inside.",
+              "sentence": "\"we found it\"! shouted Sam.",
+              "answers": [
+                "\"We found it!\" shouted Sam."
+              ],
+              "why": "Start with a capital, and the exclamation point goes inside the quotation marks."
+            },
+            {
+              "id": "g4.u6.w1.d1.q5",
+              "type": "mc",
+              "prompt": "Which sentence does NOT need quotation marks?",
+              "options": [
+                "Grandma said that she would visit soon.",
+                "Grandma said, I will visit soon."
+              ],
+              "answer": 0,
+              "why": "It tells what she said without her exact words."
+            },
+            {
+              "id": "g4.u6.w1.d1.q6",
+              "type": "choose",
+              "prompt": "Pick the transition.",
+              "sentence": "We set up the tent. ___, it started to rain.",
+              "blanks": [
+                {
+                  "options": [
+                    "A few minutes later",
+                    "Before"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'A few minutes later' shows a little time has passed.",
+              "reviewOf": "g4.u5.w4.d3"
+            }
+          ]
+        },
+        {
+          "id": "g4.u6.w1.d2",
+          "kind": "practice",
+          "title": "Commas Before and After Speech",
+          "standards": [
+            "L.4.2b"
+          ],
+          "rule": "When the speaker tag comes first, put a comma after it: Mom said, \"Let's go.\" When the speaker tag comes after, put a comma inside the closing quotation mark instead of a period: \"Let's go,\" Mom said. A question mark or exclamation point takes the comma's place.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Mom said, \"Let's go.\""
+            },
+            {
+              "ok": true,
+              "text": "\"Let's go,\" Mom said."
+            },
+            {
+              "ok": false,
+              "text": "\"Let's go.\" Mom said."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u6.w1.d2.q1",
+              "type": "fix",
+              "prompt": "Add the missing comma.",
+              "sentence": "Leo whispered \"Follow me.\"",
+              "answers": [
+                "Leo whispered, \"Follow me.\""
+              ],
+              "why": "The speaker tag comes first, so put a comma after it."
+            },
+            {
+              "id": "g4.u6.w1.d2.q2",
+              "type": "fix",
+              "prompt": "Change the period to a comma.",
+              "sentence": "\"I'm ready.\" said Ana.",
+              "answers": [
+                "\"I'm ready,\" said Ana."
+              ],
+              "why": "The sentence keeps going after the quotation, so use a comma instead of a period."
+            },
+            {
+              "id": "g4.u6.w1.d2.q3",
+              "type": "mc",
+              "prompt": "Which one is correct?",
+              "options": [
+                "\"Where are you going?\" asked Dad.",
+                "\"Where are you going?,\" asked Dad.",
+                "\"Where are you going,\" asked Dad?"
+              ],
+              "answer": 0,
+              "why": "The question mark takes the comma's place, inside the quotation marks."
+            },
+            {
+              "id": "g4.u6.w1.d2.q4",
+              "type": "mc",
+              "prompt": "Which one is correct?",
+              "options": [
+                "The coach yelled, \"Run!\"",
+                "The coach yelled \"Run\"!",
+                "The coach, yelled \"Run!\""
+              ],
+              "answer": 0,
+              "why": "Comma after the tag, and the exclamation point inside."
+            },
+            {
+              "id": "g4.u6.w1.d2.q5",
+              "type": "fix",
+              "prompt": "Add the missing comma.",
+              "sentence": "\"This map is very old\" said the librarian.",
+              "answers": [
+                "\"This map is very old,\" said the librarian."
+              ],
+              "why": "The comma goes inside the closing quotation mark."
+            },
+            {
+              "id": "g4.u6.w1.d2.q6",
+              "type": "mc",
+              "prompt": "Which point of view is this?",
+              "sentence": "He opened the door and gasped.",
+              "options": [
+                "First person",
+                "Third person"
+              ],
+              "answer": 1,
+              "why": "The narrator tells about 'he' from outside the story.",
+              "reviewOf": "g4.u5.w4.d1"
+            }
+          ]
+        },
+        {
+          "id": "g4.u6.w1.d3",
+          "kind": "practice",
+          "title": "Split Quotations",
+          "standards": [
+            "L.4.2b"
+          ],
+          "rule": "Sometimes the speaker tag interrupts a quotation. If it splits one sentence, use commas on both sides and don't capitalize the second part: \"I think,\" said Kai, \"we're lost.\" If the second part is a new sentence, put a period after the tag and use a capital: \"We're lost,\" said Kai. \"Let's turn back.\"",
+          "examples": [
+            {
+              "ok": true,
+              "text": "\"I think,\" said Kai, \"we're lost.\""
+            },
+            {
+              "ok": true,
+              "text": "\"We're lost,\" said Kai. \"Let's turn back.\""
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u6.w1.d3.q1",
+              "type": "mc",
+              "prompt": "Which one is correct?",
+              "options": [
+                "\"After lunch,\" said Mia, \"we can swim.\"",
+                "\"After lunch,\" said Mia, \"We can swim.\"",
+                "\"After lunch\" said Mia \"we can swim.\""
+              ],
+              "answer": 0,
+              "why": "One sentence is split, so the second part starts with a small letter."
+            },
+            {
+              "id": "g4.u6.w1.d3.q2",
+              "type": "fix",
+              "prompt": "Fix the capital in the second part.",
+              "sentence": "\"If it rains,\" said Dad, \"We will stay home.\"",
+              "answers": [
+                "\"If it rains,\" said Dad, \"we will stay home.\""
+              ],
+              "why": "It's one sentence split in two, so 'we' stays small."
+            },
+            {
+              "id": "g4.u6.w1.d3.q3",
+              "type": "mc",
+              "prompt": "Which one is correct?",
+              "options": [
+                "\"I'm hungry,\" said Noah. \"Let's eat.\"",
+                "\"I'm hungry,\" said Noah, \"let's eat.\""
+              ],
+              "answer": 0,
+              "why": "'Let's eat' is a new sentence, so use a period after the tag and a capital L."
+            },
+            {
+              "id": "g4.u6.w1.d3.q4",
+              "type": "fix",
+              "prompt": "Add the missing comma after the speaker tag.",
+              "sentence": "\"When the bell rings,\" said Ms. Ruiz \"line up quietly.\"",
+              "answers": [
+                "\"When the bell rings,\" said Ms. Ruiz, \"line up quietly.\""
+              ],
+              "why": "A split sentence needs a comma on both sides of the speaker tag."
+            },
+            {
+              "id": "g4.u6.w1.d3.q5",
+              "type": "mc",
+              "prompt": "In a split quotation of ONE sentence, does the second part start with a capital?",
+              "options": [
+                "No, unless it's a name or I",
+                "Yes, always"
+              ],
+              "answer": 0,
+              "why": "It's the middle of the same sentence, so no capital."
+            },
+            {
+              "id": "g4.u6.w1.d3.q6",
+              "type": "mc",
+              "prompt": "Which sentence uses the sense of hearing?",
+              "options": [
+                "The floorboards creaked under my feet.",
+                "The floor was brown."
+              ],
+              "answer": 0,
+              "why": "You hear floorboards creak.",
+              "reviewOf": "g4.u5.w3.d3"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g4.u6.w1.write",
+        "title": "A Conversation with a Robot",
+        "standards": [
+          "W.4.3b",
+          "L.4.2b"
+        ],
+        "prompt": "Write a conversation between you and a friendly robot. Plan first. Then write at least 6 lines of dialogue. Use speaker tags before and after quotations, and at least one split quotation. Start a new line for each speaker.",
+        "sample": "\"Hello, human,\" beeped the robot. \"My name is Bolt.\"\n\"Hi, Bolt,\" I said. \"What can you do?\"\n\"I can clean your whole room,\" said Bolt, \"in exactly four minutes.\"\n\"That sounds amazing!\" I said.\nBolt asked, \"Where should I start?\"\n\"Start under the bed,\" I answered, \"but watch out for socks.\"",
+        "plan": {
+          "topicPrompt": "Write a sentence that tells who is talking and what the conversation is about.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 6 lines of dialogue (one per line)",
+            "kind": "minParagraphs",
+            "value": 6
+          },
+          {
+            "label": "Dialogue in quotation marks",
+            "kind": "contains",
+            "text": "\""
+          },
+          {
+            "label": "A split quotation (\"…,\" said Bolt, \"…\")",
+            "kind": "regex",
+            "pattern": "\"[^\"]+,\" [^\"]+, \"[a-z]"
+          }
+        ],
+        "selfChecks": [
+          "I put quotation marks around each speaker's exact words.",
+          "I used commas correctly with speaker tags.",
+          "I started a new line each time the speaker changed."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g4.u6.w2",
+      "number": 22,
+      "theme": "Narrative Writing",
+      "lessons": [
+        {
+          "id": "g4.u6.w2.d1",
+          "kind": "practice",
+          "title": "Dialogue That Moves the Story",
+          "standards": [
+            "W.4.3b"
+          ],
+          "rule": "Good dialogue does a job. It shows what characters want, how they feel or what will happen next. Skip boring talk like 'Hi.' 'Hi.' 'How are you?' 'Fine.'",
+          "examples": [
+            {
+              "ok": true,
+              "text": "\"If we don't find the key before sunset, we'll be locked out all night!\" cried Tess."
+            },
+            {
+              "ok": false,
+              "text": "\"Hi,\" said Tess. \"Hi,\" said Jo."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u6.w2.d1.q1",
+              "type": "mc",
+              "prompt": "Which line of dialogue moves the story forward?",
+              "options": [
+                "\"If we don't find the key before sunset, we'll be locked out all night!\" cried Tess.",
+                "\"Hi,\" said Tess.",
+                "\"Okay,\" said Tess."
+              ],
+              "answer": 0,
+              "why": "It reveals a problem and a deadline."
+            },
+            {
+              "id": "g4.u6.w2.d1.q2",
+              "type": "mc",
+              "prompt": "'\"I'm not scared,\" Leo said, but his voice shook.' What does this dialogue show?",
+              "options": [
+                "Leo is scared but hiding it",
+                "Leo is bored",
+                "Leo is hungry"
+              ],
+              "answer": 0,
+              "why": "His words and his shaking voice don't match. He's hiding his fear."
+            },
+            {
+              "id": "g4.u6.w2.d1.q3",
+              "type": "mc",
+              "prompt": "Which dialogue tells the reader about a problem?",
+              "options": [
+                "\"The bridge is out! How will we cross?\"",
+                "\"Nice weather today.\""
+              ],
+              "answer": 0,
+              "why": "It reveals a problem the characters must solve."
+            },
+            {
+              "id": "g4.u6.w2.d1.q4",
+              "type": "mc",
+              "prompt": "Why cut boring dialogue?",
+              "options": [
+                "It slows the story down.",
+                "It makes the story exciting.",
+                "It adds action."
+              ],
+              "answer": 0,
+              "why": "Every line should keep the story moving."
+            },
+            {
+              "id": "g4.u6.w2.d1.q5",
+              "type": "mc",
+              "prompt": "Which speaker tag shows HOW the character speaks?",
+              "options": [
+                "whispered",
+                "said",
+                "told"
+              ],
+              "answer": 0,
+              "why": "'Whispered' tells the reader how the words sounded."
+            },
+            {
+              "id": "g4.u6.w2.d1.q6",
+              "type": "fix",
+              "prompt": "Add the missing comma.",
+              "sentence": "Grandpa said \"Hold on tight.\"",
+              "answers": [
+                "Grandpa said, \"Hold on tight.\""
+              ],
+              "why": "The speaker tag comes first, so put a comma after it.",
+              "reviewOf": "g4.u6.w1.d2"
+            }
+          ]
+        },
+        {
+          "id": "g4.u6.w2.d2",
+          "kind": "practice",
+          "title": "Showing Reactions",
+          "standards": [
+            "W.4.3b"
+          ],
+          "rule": "Show how characters react with actions, expressions and thoughts instead of naming the feeling. 'My heart pounded and my hands felt sweaty' shows nervousness better than 'I was nervous.'",
+          "examples": [
+            {
+              "ok": false,
+              "text": "Jada was surprised."
+            },
+            {
+              "ok": true,
+              "text": "Jada's mouth dropped open, and her spoon clattered to the floor."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u6.w2.d2.q1",
+              "type": "mc",
+              "prompt": "Which sentence SHOWS surprise?",
+              "options": [
+                "Jada's mouth dropped open, and she dropped her spoon.",
+                "Jada was surprised."
+              ],
+              "answer": 0,
+              "why": "Her actions show the surprise."
+            },
+            {
+              "id": "g4.u6.w2.d2.q2",
+              "type": "mc",
+              "prompt": "How does Theo feel?",
+              "sentence": "Theo clenched his fists, and his face turned red.",
+              "options": [
+                "Angry",
+                "Calm",
+                "Sleepy"
+              ],
+              "answer": 0,
+              "why": "Clenched fists and a red face show anger."
+            },
+            {
+              "id": "g4.u6.w2.d2.q3",
+              "type": "mc",
+              "prompt": "Which sentence shows that a character is proud?",
+              "options": [
+                "Mira stood tall and grinned as she held up her trophy.",
+                "Mira had a trophy."
+              ],
+              "answer": 0,
+              "why": "Standing tall and grinning show pride."
+            },
+            {
+              "id": "g4.u6.w2.d2.q4",
+              "type": "mc",
+              "prompt": "Which one shows a character's thought?",
+              "options": [
+                "I hope nobody notices my muddy shoes, Kai thought.",
+                "Kai walked in."
+              ],
+              "answer": 0,
+              "why": "It lets the reader hear what Kai is thinking."
+            },
+            {
+              "id": "g4.u6.w2.d2.q5",
+              "type": "mc",
+              "prompt": "Which sentence shows relief?",
+              "options": [
+                "Ben let out a long breath and slumped into the chair.",
+                "Ben was relieved."
+              ],
+              "answer": 0,
+              "why": "A long breath and slumping show the worry is over."
+            },
+            {
+              "id": "g4.u6.w2.d2.q6",
+              "type": "fix",
+              "prompt": "Fix the capital in the second part.",
+              "sentence": "\"Before we go,\" said Aunt May, \"Grab your hats.\"",
+              "answers": [
+                "\"Before we go,\" said Aunt May, \"grab your hats.\""
+              ],
+              "why": "It's one sentence split in two, so 'grab' stays small.",
+              "reviewOf": "g4.u6.w1.d3"
+            }
+          ]
+        },
+        {
+          "id": "g4.u6.w2.d3",
+          "kind": "practice",
+          "title": "Event Sequence",
+          "standards": [
+            "W.4.3c"
+          ],
+          "rule": "A story's events should unfold in an order that makes sense: a beginning that introduces the problem, a middle where the character tries to solve it, and an ending where it's solved. Transitions help readers follow along.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Beginning: the kite gets stuck. Middle: shaking the branch doesn't work. End: a rake tugs it free."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u6.w2.d3.q1",
+              "type": "order",
+              "prompt": "Put the story events in order.",
+              "items": [
+                "Lina's kite got stuck high in an oak tree.",
+                "She tried shaking the branch, but it didn't budge.",
+                "Then her brother brought a long rake from the shed.",
+                "Together they gently tugged the kite free."
+              ],
+              "why": "Problem, a try that fails, a new idea, then the solution."
+            },
+            {
+              "id": "g4.u6.w2.d3.q2",
+              "type": "mc",
+              "prompt": "Where does the problem usually appear?",
+              "options": [
+                "In the beginning",
+                "Only in the last sentence",
+                "Nowhere"
+              ],
+              "answer": 0,
+              "why": "The problem gets the story started."
+            },
+            {
+              "id": "g4.u6.w2.d3.q3",
+              "type": "mc",
+              "prompt": "What happens in the middle of a story?",
+              "options": [
+                "The character tries to solve the problem.",
+                "The story ends.",
+                "The title is shown."
+              ],
+              "answer": 0,
+              "why": "The middle is full of tries and tension."
+            },
+            {
+              "id": "g4.u6.w2.d3.q4",
+              "type": "mc",
+              "prompt": "Which transition best starts the ending?",
+              "options": [
+                "At last",
+                "At first",
+                "Meanwhile"
+              ],
+              "answer": 0,
+              "why": "'At last' tells the reader the problem is about to be solved."
+            },
+            {
+              "id": "g4.u6.w2.d3.q5",
+              "type": "mc",
+              "prompt": "Which event does NOT fit a story about a lost dog?",
+              "options": [
+                "The family put up posters around the block.",
+                "A neighbor called about a dog in her yard.",
+                "Dad bought a new toaster."
+              ],
+              "answer": 2,
+              "why": "A toaster has nothing to do with finding the dog."
+            },
+            {
+              "id": "g4.u6.w2.d3.q6",
+              "type": "mc",
+              "prompt": "What does 'Before sunrise' tell?",
+              "sentence": "Before sunrise, the birds began to sing.",
+              "options": [
+                "When",
+                "Where",
+                "Which one"
+              ],
+              "answer": 0,
+              "why": "It tells when the birds sang.",
+              "reviewOf": "g4.u5.w2.d3"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g4.u6.w2.write",
+        "title": "A Surprising Discovery: Draft",
+        "standards": [
+          "W.4.3b",
+          "W.4.3c"
+        ],
+        "prompt": "Keep building your 'Surprising Discovery' story. Your plan and opening are here. Now write the middle and the end. Use dialogue that moves the story, show how characters react, and use transitions. Start each new paragraph or speaker on a new line.",
+        "sample": "On the first warm Saturday of spring, I was digging in Grandpa's garden. The soil smelled rich and damp, and a robin hopped along the fence. I was hunting for worms when my shovel hit something hard. It made a hollow clunk, like the lid of a box.\nI dropped to my knees and brushed away the dirt. A rusty metal tin with a faded map on the lid stared back at me.\n\"Grandpa!\" I shouted. \"Come look at this!\"\nGrandpa hurried over, and his eyes grew wide. \"I buried that when I was your age,\" he whispered. \"I forgot all about it.\"\nTogether we pried open the lid. Inside were old marbles, a baseball card and a note that said, \"To whoever finds this: have an adventure!\"\nThat afternoon, Grandpa and I buried a new time capsule for the next kid to find.",
+        "plan": {
+          "topicPrompt": "Write one sentence that tells what your character discovers.",
+          "detailCount": 3
+        },
+        "continues": "g4.u5.w4.write",
+        "autoChecks": [
+          {
+            "label": "At least 5 paragraphs (start each on a new line)",
+            "kind": "minParagraphs",
+            "value": 5
+          },
+          {
+            "label": "At least 10 sentences",
+            "kind": "minSentences",
+            "value": 10
+          },
+          {
+            "label": "Dialogue in quotation marks",
+            "kind": "contains",
+            "text": "\""
+          },
+          {
+            "label": "A time transition (suddenly, then, that afternoon…)",
+            "kind": "countWords",
+            "words": [
+              "suddenly",
+              "then",
+              "later",
+              "that afternoon",
+              "that night",
+              "finally",
+              "at last",
+              "meanwhile",
+              "the next"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "My dialogue shows what characters want or feel.",
+          "I showed reactions with actions and thoughts.",
+          "My events go in an order that makes sense."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g4.u6.w3",
+      "number": 23,
+      "theme": "Narrative Writing",
+      "lessons": [
+        {
+          "id": "g4.u6.w3.d1",
+          "kind": "practice",
+          "title": "Punctuation for Effect",
+          "standards": [
+            "L.4.3b"
+          ],
+          "rule": "Punctuation changes how a sentence sounds. An exclamation point shows strong feeling. A question pulls the reader in. A dash (—) creates a sudden pause. An ellipsis (…) shows trailing off or suspense. Use them carefully, not in every sentence.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "I opened the box and found—a snake!"
+            },
+            {
+              "ok": true,
+              "text": "The footsteps stopped right outside my door..."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u6.w3.d1.q1",
+              "type": "mc",
+              "prompt": "Which punctuation shows suspense or trailing off?",
+              "options": [
+                "an ellipsis (...)",
+                "a period",
+                "a comma"
+              ],
+              "answer": 0,
+              "why": "Three dots make the reader wait."
+            },
+            {
+              "id": "g4.u6.w3.d1.q2",
+              "type": "mc",
+              "prompt": "Which sentence shows strong feeling?",
+              "options": [
+                "We won the championship!",
+                "We won the championship."
+              ],
+              "answer": 0,
+              "why": "The exclamation point shows excitement."
+            },
+            {
+              "id": "g4.u6.w3.d1.q3",
+              "type": "mc",
+              "prompt": "Which sentence uses a dash for a sudden surprise?",
+              "options": [
+                "I opened the box and found—a snake!",
+                "I opened the box, and I found a snake."
+              ],
+              "answer": 0,
+              "why": "The dash makes the reader pause before the surprise."
+            },
+            {
+              "id": "g4.u6.w3.d1.q4",
+              "type": "mc",
+              "prompt": "Why shouldn't every sentence end with an exclamation point?",
+              "options": [
+                "Then none of them would stand out.",
+                "It's against the rules.",
+                "They look too small."
+              ],
+              "answer": 0,
+              "why": "Save them for the moments that matter."
+            },
+            {
+              "id": "g4.u6.w3.d1.q5",
+              "type": "choose",
+              "prompt": "Pick the punctuation that builds suspense.",
+              "sentence": "I reached for the door handle and slowly turned it___",
+              "blanks": [
+                {
+                  "options": [
+                    "...",
+                    "?"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "An ellipsis makes the reader wonder what happens next."
+            },
+            {
+              "id": "g4.u6.w3.d1.q6",
+              "type": "mc",
+              "prompt": "Which sentence SHOWS fear?",
+              "options": [
+                "My knees shook as I backed away from the growl.",
+                "I was scared."
+              ],
+              "answer": 0,
+              "why": "Shaking knees show the fear.",
+              "reviewOf": "g4.u6.w2.d2"
+            }
+          ]
+        },
+        {
+          "id": "g4.u6.w3.d2",
+          "kind": "practice",
+          "title": "The Middle: Problem and Tries",
+          "standards": [
+            "W.4.3c"
+          ],
+          "rule": "The middle of a story builds tension. The character faces a problem and tries to solve it, often failing at first. Each try should make the reader wonder what will happen.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Zoe threw her shoe at the stuck airplane, but now the shoe was stuck too!"
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u6.w3.d2.q1",
+              "type": "mc",
+              "prompt": "Problem: Zoe's paper airplane is stuck on the roof. Which is a good first try?",
+              "options": [
+                "Zoe throws her shoe at it, but the shoe gets stuck too.",
+                "Zoe eats lunch.",
+                "The end."
+              ],
+              "answer": 0,
+              "why": "A try that makes things worse builds tension."
+            },
+            {
+              "id": "g4.u6.w3.d2.q2",
+              "type": "mc",
+              "prompt": "Why do characters often fail on their first try?",
+              "options": [
+                "It builds tension and keeps readers interested.",
+                "It makes the story shorter.",
+                "Authors forget."
+              ],
+              "answer": 0,
+              "why": "Readers keep reading to find out what will work."
+            },
+            {
+              "id": "g4.u6.w3.d2.q3",
+              "type": "order",
+              "prompt": "Put the middle of the story in order.",
+              "items": [
+                "The dog ran off with Dev's homework.",
+                "Dev chased him around the yard, but the dog was too fast.",
+                "Next, Dev tried calling him with a treat.",
+                "The dog finally dropped the homework and gobbled the treat."
+              ],
+              "why": "Problem, a failed try, a new try, then success."
+            },
+            {
+              "id": "g4.u6.w3.d2.q4",
+              "type": "mc",
+              "prompt": "Which sentence builds tension?",
+              "options": [
+                "The footsteps came closer and closer.",
+                "The day was normal."
+              ],
+              "answer": 0,
+              "why": "Readers wonder who is coming."
+            },
+            {
+              "id": "g4.u6.w3.d2.q5",
+              "type": "mc",
+              "prompt": "What is the problem? 'The power went out the night before Kira's science project was due.'",
+              "options": [
+                "Kira can't finish her project.",
+                "Kira is hungry.",
+                "Kira lost her dog."
+              ],
+              "answer": 0,
+              "why": "Without power, the project is in trouble."
+            },
+            {
+              "id": "g4.u6.w3.d2.q6",
+              "type": "mc",
+              "prompt": "Where does a story's problem usually appear?",
+              "options": [
+                "In the beginning",
+                "Only at the very end"
+              ],
+              "answer": 0,
+              "why": "The problem gets the story going.",
+              "reviewOf": "g4.u6.w2.d3"
+            }
+          ]
+        },
+        {
+          "id": "g4.u6.w3.d3",
+          "kind": "practice",
+          "title": "Strong Conclusions",
+          "standards": [
+            "W.4.3e"
+          ],
+          "rule": "A strong story ending solves the problem and shows how the character feels or what they learned. It shouldn't stop suddenly ('Then I woke up. The end.') or bring in a new problem.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "As the bus pulled away, Nia hugged her new friend and promised to write every week."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u6.w3.d3.q1",
+              "type": "mc",
+              "prompt": "Which is the strongest ending?",
+              "options": [
+                "As the bus pulled away, Nia hugged her new friend and promised to write every week.",
+                "The end.",
+                "Then I woke up, and it was all a dream."
+              ],
+              "answer": 0,
+              "why": "It wraps up the story and shows a feeling."
+            },
+            {
+              "id": "g4.u6.w3.d3.q2",
+              "type": "mc",
+              "prompt": "Which ending shows what the character learned?",
+              "options": [
+                "From then on, Sam always double-checked his backpack.",
+                "Sam went home."
+              ],
+              "answer": 0,
+              "why": "It shows a lesson Sam learned."
+            },
+            {
+              "id": "g4.u6.w3.d3.q3",
+              "type": "mc",
+              "prompt": "What should a story ending NOT do?",
+              "options": [
+                "Start a brand-new problem",
+                "Solve the problem",
+                "Show feelings"
+              ],
+              "answer": 0,
+              "why": "A new problem at the end leaves readers confused."
+            },
+            {
+              "id": "g4.u6.w3.d3.q4",
+              "type": "mc",
+              "prompt": "The story starts with a kite stuck in a tree. Which ending connects back to the beginning?",
+              "options": [
+                "Lina flew her kite again, far away from any trees.",
+                "Lina ate soup."
+              ],
+              "answer": 0,
+              "why": "It ties the ending to the problem from the start."
+            },
+            {
+              "id": "g4.u6.w3.d3.q5",
+              "type": "mc",
+              "prompt": "Why is 'It was all a dream' usually a weak ending?",
+              "options": [
+                "It erases everything that happened.",
+                "It is too exciting.",
+                "It's too long."
+              ],
+              "answer": 0,
+              "why": "Readers feel cheated when nothing really happened."
+            },
+            {
+              "id": "g4.u6.w3.d3.q6",
+              "type": "mc",
+              "prompt": "Which sentence is direct speech?",
+              "options": [
+                "Ravi said, \"I'll help.\"",
+                "Ravi said he would help."
+              ],
+              "answer": 0,
+              "why": "It gives Ravi's exact words in quotation marks.",
+              "reviewOf": "g4.u6.w1.d1"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g4.u6.w3.write",
+        "title": "Lost in the Museum",
+        "standards": [
+          "W.4.3e",
+          "L.4.3b"
+        ],
+        "prompt": "Write a story about a character who gets lost in a museum. Plan first. Then write at least 8 sentences. Build tension in the middle with tries that don't work, use punctuation for effect, and end with a strong conclusion.",
+        "sample": "Mateo stared up at the giant dinosaur skeleton, and when he turned around, his class was gone. The hallway stretched in both directions, silent and dim. He hurried toward the gift shop, but it was closed. Next, he followed a sign to the exit—and ended up in a room full of mummies! His heart pounded as a shadow moved behind a glass case... It was Ms. Park, holding a flashlight. \"There you are!\" she said with a huge sigh. From then on, Mateo stayed right next to his buddy on every field trip.",
+        "plan": {
+          "topicPrompt": "Write one sentence that tells how your character gets lost in a museum.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 8 sentences",
+            "kind": "minSentences",
+            "value": 8
+          },
+          {
+            "label": "Punctuation for effect (! or … or —)",
+            "kind": "regex",
+            "pattern": "!|…|—|\\.\\.\\."
+          },
+          {
+            "label": "An ending phrase (From then on, At last…)",
+            "kind": "countWords",
+            "words": [
+              "from then on",
+              "at last",
+              "finally",
+              "in the end"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "The middle builds tension with tries that don't work.",
+          "I used punctuation for effect, but not too much.",
+          "My ending solves the problem and shows a feeling or lesson."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g4.u6.w4",
+      "number": 24,
+      "theme": "Revising Stories",
+      "lessons": [
+        {
+          "id": "g4.u6.w4.d1",
+          "kind": "practice",
+          "title": "Show, Don't Tell",
+          "standards": [
+            "W.4.3d",
+            "W.4.5"
+          ],
+          "rule": "When you revise a story, look for sentences that just TELL a feeling or a fact (She was cold), and rewrite them to SHOW it with actions and details (She shivered and pulled her hood tight).",
+          "examples": [
+            {
+              "ok": false,
+              "text": "She was cold."
+            },
+            {
+              "ok": true,
+              "text": "She shivered and pulled her hood tight."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u6.w4.d1.q1",
+              "type": "mc",
+              "prompt": "Which sentence SHOWS instead of tells?",
+              "options": [
+                "The puppy was excited.",
+                "The puppy spun in circles and yipped."
+              ],
+              "answer": 1,
+              "why": "Spinning and yipping show the excitement."
+            },
+            {
+              "id": "g4.u6.w4.d1.q2",
+              "type": "mc",
+              "prompt": "Which revision shows 'The room was messy'?",
+              "options": [
+                "Clothes, comic books and cereal bowls covered every inch of the floor.",
+                "The room was very messy."
+              ],
+              "answer": 0,
+              "why": "The details help you see the mess."
+            },
+            {
+              "id": "g4.u6.w4.d1.q3",
+              "type": "mc",
+              "prompt": "Which sentence shows that it was hot?",
+              "options": [
+                "Sweat dripped down my neck, and the sidewalk burned my feet.",
+                "It was hot."
+              ],
+              "answer": 0,
+              "why": "Sweat and a burning sidewalk show the heat."
+            },
+            {
+              "id": "g4.u6.w4.d1.q4",
+              "type": "mc",
+              "prompt": "Which feeling does this show? 'Lucy yawned, rubbed her eyes and rested her head on the desk.'",
+              "options": [
+                "Tired",
+                "Angry",
+                "Excited"
+              ],
+              "answer": 0,
+              "why": "Yawning and resting her head show tiredness."
+            },
+            {
+              "id": "g4.u6.w4.d1.q5",
+              "type": "mc",
+              "prompt": "Which sentence still TELLS?",
+              "options": [
+                "Max was nervous.",
+                "Max chewed his pencil and tapped his foot."
+              ],
+              "answer": 0,
+              "why": "It names the feeling instead of showing it."
+            },
+            {
+              "id": "g4.u6.w4.d1.q6",
+              "type": "mc",
+              "prompt": "Which punctuation creates a sudden pause?",
+              "options": [
+                "a dash (—)",
+                "a period"
+              ],
+              "answer": 0,
+              "why": "A dash makes the reader stop short.",
+              "reviewOf": "g4.u6.w3.d1"
+            }
+          ]
+        },
+        {
+          "id": "g4.u6.w4.d2",
+          "kind": "practice",
+          "title": "Character Voice",
+          "standards": [
+            "L.4.3c"
+          ],
+          "rule": "Characters can talk in their own voices. A pirate, a toddler and a principal all sound different. Characters may use informal words in dialogue, but the narration around the dialogue should still be clear and correct.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "\"Arr, that treasure be mine!\" growled the pirate."
+            },
+            {
+              "ok": true,
+              "text": "\"Please take your seats,\" said the principal."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u6.w4.d2.q1",
+              "type": "mc",
+              "prompt": "Which line sounds like a toddler?",
+              "options": [
+                "\"Me want cookie!\"",
+                "\"I would appreciate a cookie, please.\""
+              ],
+              "answer": 0,
+              "why": "Toddlers use short, simple words."
+            },
+            {
+              "id": "g4.u6.w4.d2.q2",
+              "type": "mc",
+              "prompt": "Which line sounds like a principal speaking to the whole school?",
+              "options": [
+                "\"Good morning, students. Please take your seats.\"",
+                "\"Yo, sit down!\""
+              ],
+              "answer": 0,
+              "why": "A principal uses formal, polite language."
+            },
+            {
+              "id": "g4.u6.w4.d2.q3",
+              "type": "mc",
+              "prompt": "Where is informal language okay in a story?",
+              "options": [
+                "Inside a character's dialogue",
+                "In a science report",
+                "In a formal letter"
+              ],
+              "answer": 0,
+              "why": "Characters can talk the way real people talk."
+            },
+            {
+              "id": "g4.u6.w4.d2.q4",
+              "type": "mc",
+              "prompt": "Which line sounds like an excited friend?",
+              "options": [
+                "\"No way! That's awesome!\"",
+                "\"That is acceptable.\""
+              ],
+              "answer": 0,
+              "why": "Friends speak in a casual, excited way."
+            },
+            {
+              "id": "g4.u6.w4.d2.q5",
+              "type": "mc",
+              "prompt": "Why give characters different voices?",
+              "options": [
+                "It makes them feel real and easy to tell apart.",
+                "It confuses readers.",
+                "It makes the story shorter."
+              ],
+              "answer": 0,
+              "why": "Readers can tell who is talking by how they sound."
+            },
+            {
+              "id": "g4.u6.w4.d2.q6",
+              "type": "mc",
+              "prompt": "What happens in the middle of a story?",
+              "options": [
+                "The character tries to solve the problem.",
+                "The story ends."
+              ],
+              "answer": 0,
+              "why": "The middle builds tension.",
+              "reviewOf": "g4.u6.w3.d2"
+            }
+          ]
+        },
+        {
+          "id": "g4.u6.w4.d3",
+          "kind": "practice",
+          "title": "Editing Dialogue",
+          "standards": [
+            "L.4.2b",
+            "W.4.5"
+          ],
+          "rule": "When editing dialogue, check for quotation marks around exact words, commas with speaker tags, capitals at the start of quotations, end marks inside the quotation marks, and a new line for each new speaker.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Nina asked, \"Where is my sketchbook?\""
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u6.w4.d3.q1",
+              "type": "fix",
+              "prompt": "Edit the dialogue.",
+              "sentence": "Nina asked \"where is my sketchbook?\"",
+              "answers": [
+                "Nina asked, \"Where is my sketchbook?\""
+              ],
+              "why": "Add a comma after the tag, and start the quotation with a capital."
+            },
+            {
+              "id": "g4.u6.w4.d3.q2",
+              "type": "fix",
+              "prompt": "Edit the dialogue.",
+              "sentence": "\"It's under the couch\" said her brother.",
+              "answers": [
+                "\"It's under the couch,\" said her brother."
+              ],
+              "why": "Add a comma inside the closing quotation mark."
+            },
+            {
+              "id": "g4.u6.w4.d3.q3",
+              "type": "fix",
+              "prompt": "Edit the split quotation.",
+              "sentence": "\"Thanks,\" said Nina \"you're the best.\"",
+              "answers": [
+                "\"Thanks,\" said Nina, \"you're the best.\""
+              ],
+              "why": "A split sentence needs a comma on both sides of the speaker tag."
+            },
+            {
+              "id": "g4.u6.w4.d3.q4",
+              "type": "mc",
+              "prompt": "Which one is punctuated correctly?",
+              "options": [
+                "\"Hurry up!\" called Dad.",
+                "\"Hurry up\"! called Dad.",
+                "\"Hurry up!,\" called Dad."
+              ],
+              "answer": 0,
+              "why": "The exclamation point goes inside and replaces the comma."
+            },
+            {
+              "id": "g4.u6.w4.d3.q5",
+              "type": "mc",
+              "prompt": "What should you do each time a new character speaks?",
+              "options": [
+                "Start a new line",
+                "Use a semicolon",
+                "Skip the quotation marks"
+              ],
+              "answer": 0,
+              "why": "A new line helps readers follow the conversation."
+            },
+            {
+              "id": "g4.u6.w4.d3.q6",
+              "type": "mc",
+              "prompt": "Which is the strongest story ending?",
+              "options": [
+                "At last, Omar found his grandmother's ring and slipped it safely into his pocket.",
+                "Then it was over."
+              ],
+              "answer": 0,
+              "why": "It solves the problem with a satisfying moment.",
+              "reviewOf": "g4.u6.w3.d3"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g4.u6.w4.write",
+        "title": "A Surprising Discovery: Final",
+        "standards": [
+          "W.4.3",
+          "W.4.5",
+          "L.4.3c"
+        ],
+        "prompt": "Revise and edit your 'Surprising Discovery' story. Show instead of tell, give characters their own voices, use punctuation for effect, and check every line of dialogue. When it's your best work, tap I'm finished.",
+        "sample": "On the first warm Saturday of spring, I was digging in Grandpa's vegetable garden. The soil smelled rich and damp, and a robin hopped along the fence. I was hunting for worms when my shovel struck something hard. Clunk! It sounded hollow, like the lid of a box.\nI dropped to my knees and brushed away the dirt with shaking hands. A rusty metal tin with a faded map on the lid stared back at me.\n\"Grandpa!\" I shouted. \"Come look at this!\"\nGrandpa hurried over, wiping his hands on his overalls. His eyes grew wide. \"Well, I'll be,\" he whispered. \"I buried that when I was your age.\"\nTogether we pried open the squeaky lid. Inside were six glass marbles, a baseball card and a note that said, \"To whoever finds this: have an adventure!\"\nThat afternoon, Grandpa and I buried a brand-new time capsule for the next kid to discover.",
+        "plan": {
+          "topicPrompt": "Write one sentence that tells what your character discovers.",
+          "detailCount": 3
+        },
+        "continues": "g4.u6.w2.write",
+        "autoChecks": [
+          {
+            "label": "At least 5 paragraphs (start each on a new line)",
+            "kind": "minParagraphs",
+            "value": 5
+          },
+          {
+            "label": "At least 10 sentences",
+            "kind": "minSentences",
+            "value": 10
+          },
+          {
+            "label": "Dialogue in quotation marks",
+            "kind": "contains",
+            "text": "\""
+          },
+          {
+            "label": "A time transition (suddenly, then, that afternoon…)",
+            "kind": "countWords",
+            "words": [
+              "suddenly",
+              "then",
+              "later",
+              "that afternoon",
+              "that night",
+              "finally",
+              "at last",
+              "meanwhile",
+              "the next"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "I showed feelings instead of telling them.",
+          "Each character sounds like themselves.",
+          "Every line of dialogue is punctuated correctly."
+        ]
+      },
+      "review": {
+        "id": "g4.u6.w4.review",
+        "kind": "review",
+        "title": "Unit 6 Review",
+        "standards": [
+          "L.4.2b",
+          "L.4.3b",
+          "W.4.3b",
+          "W.4.3e"
+        ],
+        "rule": "This review mixes all of Unit 6: punctuating dialogue, split quotations, dialogue that moves the story, showing feelings, punctuation for effect and strong endings.",
+        "examples": [
+          {
+            "ok": true,
+            "text": "\"Wait,\" whispered Leo, \"did you hear that?\""
+          }
+        ],
+        "questions": [
+          {
+            "id": "g4.u6.w4.review.q1",
+            "type": "fix",
+            "prompt": "Add quotation marks and a comma.",
+            "sentence": "Look at the moon said Hana.",
+            "answers": [
+              "\"Look at the moon,\" said Hana.",
+              "\"Look at the moon!\" said Hana."
+            ],
+            "why": "Hana's exact words go inside quotation marks, with a comma or exclamation point inside.",
+            "reviewOf": "g4.u6.w1.d1"
+          },
+          {
+            "id": "g4.u6.w4.review.q2",
+            "type": "mc",
+            "prompt": "Which one is correct?",
+            "options": [
+              "\"Tomorrow,\" said Kai, \"we leave for camp.\"",
+              "\"Tomorrow,\" said Kai, \"We leave for camp.\""
+            ],
+            "answer": 0,
+            "why": "One sentence is split, so 'we' stays small.",
+            "reviewOf": "g4.u6.w1.d3"
+          },
+          {
+            "id": "g4.u6.w4.review.q3",
+            "type": "mc",
+            "prompt": "Which line of dialogue moves the story forward?",
+            "options": [
+              "\"The boat is leaking—we need to get back to shore!\"",
+              "\"Hello.\""
+            ],
+            "answer": 0,
+            "why": "It reveals a problem and raises the tension.",
+            "reviewOf": "g4.u6.w2.d1"
+          },
+          {
+            "id": "g4.u6.w4.review.q4",
+            "type": "mc",
+            "prompt": "Which sentence SHOWS excitement?",
+            "options": [
+              "Rosa bounced on her toes and squealed.",
+              "Rosa was excited."
+            ],
+            "answer": 0,
+            "why": "Bouncing and squealing show the feeling.",
+            "reviewOf": "g4.u6.w4.d1"
+          },
+          {
+            "id": "g4.u6.w4.review.q5",
+            "type": "mc",
+            "prompt": "Which punctuation shows suspense?",
+            "options": [
+              "...",
+              "."
+            ],
+            "answer": 0,
+            "why": "An ellipsis makes the reader wait.",
+            "reviewOf": "g4.u6.w3.d1"
+          },
+          {
+            "id": "g4.u6.w4.review.q6",
+            "type": "mc",
+            "prompt": "Which is the strongest ending?",
+            "options": [
+              "Ben finally found his voice and sang his solo, grinning at the cheering crowd.",
+              "Ben woke up. It was a dream."
+            ],
+            "answer": 0,
+            "why": "It solves the problem and shows how Ben feels.",
+            "reviewOf": "g4.u6.w3.d3"
+          }
+        ]
+      }
+    }
+  ]
+}
