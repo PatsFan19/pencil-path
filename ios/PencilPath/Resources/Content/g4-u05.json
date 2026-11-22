@@ -1,0 +1,1452 @@
+{
+  "schemaVersion": 1,
+  "grade": 4,
+  "unit": 5,
+  "id": "g4.u5",
+  "title": "Painting with Words",
+  "weeks": [
+    {
+      "id": "g4.u5.w1",
+      "number": 17,
+      "theme": "Order of Adjectives",
+      "lessons": [
+        {
+          "id": "g4.u5.w1.d1",
+          "kind": "practice",
+          "title": "Number and Opinion First",
+          "standards": [
+            "L.4.1d"
+          ],
+          "rule": "When you use more than one adjective, they follow a usual order: number, opinion, size, age, shape, color, origin, material, purpose, and then the noun. Number and opinion words come first: three beautiful birds, two delicious apples.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "two friendly dogs"
+            },
+            {
+              "ok": false,
+              "text": "friendly two dogs"
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u5.w1.d1.q1",
+              "type": "mc",
+              "prompt": "Which phrase is in the right order?",
+              "options": [
+                "three cute kittens",
+                "cute three kittens"
+              ],
+              "answer": 0,
+              "why": "Number comes before opinion: three, then cute."
+            },
+            {
+              "id": "g4.u5.w1.d1.q2",
+              "type": "choose",
+              "prompt": "Pick the phrase in the right order.",
+              "sentence": "We saw ___ dolphins.",
+              "blanks": [
+                {
+                  "options": [
+                    "two playful",
+                    "playful two"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Number comes first: two playful dolphins."
+            },
+            {
+              "id": "g4.u5.w1.d1.q3",
+              "type": "mc",
+              "prompt": "Which word is an opinion adjective?",
+              "options": [
+                "wonderful",
+                "round",
+                "wooden"
+              ],
+              "answer": 0,
+              "why": "'Wonderful' tells what someone thinks. 'Round' is a shape and 'wooden' is a material."
+            },
+            {
+              "id": "g4.u5.w1.d1.q4",
+              "type": "fix",
+              "prompt": "Put the adjectives in order.",
+              "sentence": "We ate delicious four tacos.",
+              "answers": [
+                "We ate four delicious tacos."
+              ],
+              "why": "Number comes before opinion: four delicious tacos."
+            },
+            {
+              "id": "g4.u5.w1.d1.q5",
+              "type": "mc",
+              "prompt": "Which phrase is in the usual order?",
+              "options": [
+                "a lovely small garden",
+                "a small lovely garden"
+              ],
+              "answer": 0,
+              "why": "Opinion (lovely) comes before size (small)."
+            },
+            {
+              "id": "g4.u5.w1.d1.q6",
+              "type": "mc",
+              "prompt": "Which word belongs in a report about the ocean?",
+              "options": [
+                "tide",
+                "touchdown",
+                "recipe"
+              ],
+              "answer": 0,
+              "why": "Tides are part of the ocean topic.",
+              "reviewOf": "g4.u4.w3.d2"
+            }
+          ]
+        },
+        {
+          "id": "g4.u5.w1.d2",
+          "kind": "practice",
+          "title": "Size, Age, Shape and Color",
+          "standards": [
+            "L.4.1d"
+          ],
+          "rule": "After number and opinion come size, then age, then shape, then color: a big old round red ball. Say the phrase out loud. The right order usually sounds natural.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "a huge old gray elephant"
+            },
+            {
+              "ok": false,
+              "text": "a gray old huge elephant"
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u5.w1.d2.q1",
+              "type": "mc",
+              "prompt": "Which phrase is in the right order?",
+              "options": [
+                "a little old cottage",
+                "an old little cottage"
+              ],
+              "answer": 0,
+              "why": "Size (little) comes before age (old)."
+            },
+            {
+              "id": "g4.u5.w1.d2.q2",
+              "type": "choose",
+              "prompt": "Pick the phrase in the right order.",
+              "sentence": "She wore a ___ scarf.",
+              "blanks": [
+                {
+                  "options": [
+                    "long blue",
+                    "blue long"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Size (long) comes before color (blue)."
+            },
+            {
+              "id": "g4.u5.w1.d2.q3",
+              "type": "fix",
+              "prompt": "Put the adjectives in order.",
+              "sentence": "The baby held a red tiny ball.",
+              "answers": [
+                "The baby held a tiny red ball."
+              ],
+              "why": "Size (tiny) comes before color (red)."
+            },
+            {
+              "id": "g4.u5.w1.d2.q4",
+              "type": "mc",
+              "prompt": "Which comes first, size or color?",
+              "options": [
+                "Size",
+                "Color"
+              ],
+              "answer": 0,
+              "why": "Size comes before color: a big red barn."
+            },
+            {
+              "id": "g4.u5.w1.d2.q5",
+              "type": "choose",
+              "prompt": "Pick the phrase in the right order.",
+              "sentence": "We found a ___ shell on the beach.",
+              "blanks": [
+                {
+                  "options": [
+                    "small round white",
+                    "white round small"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Size, then shape, then color."
+            },
+            {
+              "id": "g4.u5.w1.d2.q6",
+              "type": "fix",
+              "prompt": "Add the missing comma.",
+              "sentence": "According to the article whales sing songs.",
+              "answers": [
+                "According to the article, whales sing songs."
+              ],
+              "why": "Put a comma after the source.",
+              "reviewOf": "g4.u4.w2.d3"
+            }
+          ]
+        },
+        {
+          "id": "g4.u5.w1.d3",
+          "kind": "practice",
+          "title": "Origin, Material and Purpose",
+          "standards": [
+            "L.4.1d"
+          ],
+          "rule": "Next come origin (where something is from), material (what it's made of) and purpose (what it's for), right before the noun: an old Italian leather riding boot. Most sentences use only two or three adjectives at a time.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "a shiny Japanese silk scarf"
+            },
+            {
+              "ok": true,
+              "text": "a wooden rocking chair"
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u5.w1.d3.q1",
+              "type": "mc",
+              "prompt": "Which phrase is in the right order?",
+              "options": [
+                "a wooden kitchen table",
+                "a kitchen wooden table"
+              ],
+              "answer": 0,
+              "why": "Material (wooden) comes before purpose (kitchen)."
+            },
+            {
+              "id": "g4.u5.w1.d3.q2",
+              "type": "choose",
+              "prompt": "Pick the phrase in the right order.",
+              "sentence": "Grandpa has an ___ clock.",
+              "blanks": [
+                {
+                  "options": [
+                    "old Swiss",
+                    "Swiss old"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Age (old) comes before origin (Swiss)."
+            },
+            {
+              "id": "g4.u5.w1.d3.q3",
+              "type": "fix",
+              "prompt": "Put the adjectives in order.",
+              "sentence": "I bought a cotton new shirt.",
+              "answers": [
+                "I bought a new cotton shirt."
+              ],
+              "why": "Age (new) comes before material (cotton)."
+            },
+            {
+              "id": "g4.u5.w1.d3.q4",
+              "type": "mc",
+              "prompt": "In 'sleeping bag,' what kind of adjective is 'sleeping'?",
+              "options": [
+                "Purpose",
+                "Color",
+                "Size"
+              ],
+              "answer": 0,
+              "why": "It tells what the bag is for, so it goes right before the noun."
+            },
+            {
+              "id": "g4.u5.w1.d3.q5",
+              "type": "mc",
+              "prompt": "Which phrase is in the usual order?",
+              "options": [
+                "a big brown leather jacket",
+                "a leather brown big jacket",
+                "a brown big leather jacket"
+              ],
+              "answer": 0,
+              "why": "Size, then color, then material."
+            },
+            {
+              "id": "g4.u5.w1.d3.q6",
+              "type": "choose",
+              "prompt": "Pick the phrase in the right order.",
+              "sentence": "Look at those ___ puppies!",
+              "blanks": [
+                {
+                  "options": [
+                    "three adorable",
+                    "adorable three"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Number comes before opinion.",
+              "reviewOf": "g4.u5.w1.d1"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g4.u5.w1.write",
+        "title": "Describe a Treasure",
+        "standards": [
+          "W.4.2",
+          "L.4.1d"
+        ],
+        "prompt": "Describe a treasure: a special object you own or would love to own. Plan first. Then write at least 5 sentences, and use at least 3 phrases with two or more adjectives in the right order.",
+        "sample": "My greatest treasure is a small wooden music box. It was a gift from my grandmother in Mexico. The lid has a beautiful painted bird on it. When I open the box, a sweet little song plays. I keep two shiny silver rings inside it.",
+        "plan": {
+          "topicPrompt": "Write a topic sentence that names a special object you own or would love to own.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 5 sentences",
+            "kind": "minSentences",
+            "value": 5
+          },
+          {
+            "label": "A material or color word (wooden, silver, red…)",
+            "kind": "countWords",
+            "words": [
+              "wooden",
+              "silver",
+              "gold",
+              "leather",
+              "glass",
+              "metal",
+              "cotton",
+              "plastic",
+              "red",
+              "blue",
+              "green",
+              "yellow",
+              "purple",
+              "black",
+              "white",
+              "brown",
+              "pink",
+              "orange"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "I used two or more adjectives together.",
+          "My adjectives are in the usual order.",
+          "My details describe my treasure clearly."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g4.u5.w2",
+      "number": 18,
+      "theme": "Prepositional Phrases",
+      "lessons": [
+        {
+          "id": "g4.u5.w2.d1",
+          "kind": "practice",
+          "title": "Prepositions",
+          "standards": [
+            "L.4.1e"
+          ],
+          "rule": "A preposition shows how a noun relates to another word, often by place or time: in, on, under, behind, between, before, after, during, with and across.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The cat slept under the bed."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u5.w2.d1.q1",
+              "type": "tap",
+              "prompt": "Tap the preposition.",
+              "sentence": "The ball rolled under the porch.",
+              "answer": [
+                3
+              ],
+              "why": "'under' shows where the ball rolled."
+            },
+            {
+              "id": "g4.u5.w2.d1.q2",
+              "type": "tap",
+              "prompt": "Tap the preposition.",
+              "sentence": "We ate popcorn during the movie.",
+              "answer": [
+                3
+              ],
+              "why": "'during' shows when we ate popcorn."
+            },
+            {
+              "id": "g4.u5.w2.d1.q3",
+              "type": "mc",
+              "prompt": "Which word is a preposition?",
+              "options": [
+                "behind",
+                "jump",
+                "happy"
+              ],
+              "answer": 0,
+              "why": "'Behind' shows place, like 'behind the door'."
+            },
+            {
+              "id": "g4.u5.w2.d1.q4",
+              "type": "choose",
+              "prompt": "Pick the preposition.",
+              "sentence": "The bridge goes ___ the river.",
+              "blanks": [
+                {
+                  "options": [
+                    "across",
+                    "quickly"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Across' shows where the bridge goes."
+            },
+            {
+              "id": "g4.u5.w2.d1.q5",
+              "type": "mc",
+              "prompt": "Which preposition tells about time?",
+              "options": [
+                "after",
+                "under",
+                "between"
+              ],
+              "answer": 0,
+              "why": "'After school' tells when."
+            },
+            {
+              "id": "g4.u5.w2.d1.q6",
+              "type": "choose",
+              "prompt": "Pick the phrase in the right order.",
+              "sentence": "He wore ___ boots.",
+              "blanks": [
+                {
+                  "options": [
+                    "big black",
+                    "black big"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Size comes before color.",
+              "reviewOf": "g4.u5.w1.d2"
+            }
+          ]
+        },
+        {
+          "id": "g4.u5.w2.d2",
+          "kind": "practice",
+          "title": "Prepositional Phrases",
+          "standards": [
+            "L.4.1e"
+          ],
+          "rule": "A prepositional phrase starts with a preposition and ends with a noun or pronoun, called the object: under the bed, after school, with my friends.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "We played soccer after school. (after school is the phrase)"
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u5.w2.d2.q1",
+              "type": "mc",
+              "prompt": "Which one is a prepositional phrase?",
+              "options": [
+                "across the street",
+                "ran quickly",
+                "the tall tree"
+              ],
+              "answer": 0,
+              "why": "It starts with a preposition (across) and ends with a noun (street)."
+            },
+            {
+              "id": "g4.u5.w2.d2.q2",
+              "type": "mc",
+              "prompt": "What is the prepositional phrase?",
+              "sentence": "The kite flew over the trees.",
+              "options": [
+                "over the trees",
+                "The kite flew",
+                "kite flew over"
+              ],
+              "answer": 0,
+              "why": "'Over the trees' starts with a preposition and ends with a noun."
+            },
+            {
+              "id": "g4.u5.w2.d2.q3",
+              "type": "tap",
+              "prompt": "Tap the 3 words in the prepositional phrase.",
+              "sentence": "We hiked up the mountain.",
+              "answer": [
+                2,
+                3,
+                4
+              ],
+              "why": "'up the mountain' starts with the preposition 'up' and ends with the noun 'mountain'."
+            },
+            {
+              "id": "g4.u5.w2.d2.q4",
+              "type": "mc",
+              "prompt": "What is the object of the preposition in 'beside the lake'?",
+              "options": [
+                "beside",
+                "the",
+                "lake"
+              ],
+              "answer": 2,
+              "why": "The object is the noun at the end of the phrase."
+            },
+            {
+              "id": "g4.u5.w2.d2.q5",
+              "type": "fix",
+              "prompt": "Add the prepositional phrase 'on the shelf' to the end.",
+              "sentence": "I put the book.",
+              "answers": [
+                "I put the book on the shelf."
+              ],
+              "why": "The phrase tells where the book went."
+            },
+            {
+              "id": "g4.u5.w2.d2.q6",
+              "type": "mc",
+              "prompt": "Which phrase is in the right order?",
+              "options": [
+                "a long wool winter coat",
+                "a winter wool long coat"
+              ],
+              "answer": 0,
+              "why": "Size, then material, then purpose.",
+              "reviewOf": "g4.u5.w1.d3"
+            }
+          ]
+        },
+        {
+          "id": "g4.u5.w2.d3",
+          "kind": "practice",
+          "title": "Phrases That Add Detail",
+          "standards": [
+            "L.4.1e",
+            "L.4.3a"
+          ],
+          "rule": "Prepositional phrases add details that tell where, when, how or which one. They make sentences clearer and more interesting. If a long phrase starts the sentence, put a comma after it.",
+          "examples": [
+            {
+              "ok": false,
+              "text": "The dog barked."
+            },
+            {
+              "ok": true,
+              "text": "The dog behind the fence barked at midnight."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u5.w2.d3.q1",
+              "type": "mc",
+              "prompt": "Which sentence gives the most detail?",
+              "options": [
+                "The bird sang.",
+                "The bird in the oak tree sang at sunrise."
+              ],
+              "answer": 1,
+              "why": "The phrases tell which bird and when it sang."
+            },
+            {
+              "id": "g4.u5.w2.d3.q2",
+              "type": "mc",
+              "prompt": "What does 'with the red backpack' tell?",
+              "sentence": "The girl with the red backpack won the race.",
+              "options": [
+                "Which girl",
+                "When",
+                "Where"
+              ],
+              "answer": 0,
+              "why": "It tells which girl won."
+            },
+            {
+              "id": "g4.u5.w2.d3.q3",
+              "type": "combine",
+              "prompt": "Combine the sentences by turning the second one into a phrase.",
+              "sentences": [
+                "We had a picnic.",
+                "It was beside the pond."
+              ],
+              "hint": "Use beside the pond",
+              "answers": [
+                "We had a picnic beside the pond."
+              ],
+              "why": "The phrase 'beside the pond' tells where."
+            },
+            {
+              "id": "g4.u5.w2.d3.q4",
+              "type": "mc",
+              "prompt": "What does 'After lunch' tell?",
+              "sentence": "After lunch, we went to the library.",
+              "options": [
+                "When",
+                "Where",
+                "Which one"
+              ],
+              "answer": 0,
+              "why": "It tells when we went."
+            },
+            {
+              "id": "g4.u5.w2.d3.q5",
+              "type": "fix",
+              "prompt": "Add a comma after the long introductory phrase.",
+              "sentence": "During the thunderstorm our lights flickered.",
+              "answers": [
+                "During the thunderstorm, our lights flickered."
+              ],
+              "why": "Put a comma after a long phrase at the start of a sentence."
+            },
+            {
+              "id": "g4.u5.w2.d3.q6",
+              "type": "tap",
+              "prompt": "Tap the preposition.",
+              "sentence": "The keys are inside the drawer.",
+              "answer": [
+                3
+              ],
+              "why": "'inside' shows where the keys are.",
+              "reviewOf": "g4.u5.w2.d1"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g4.u5.w2.write",
+        "title": "A Map of My Room",
+        "standards": [
+          "W.4.2",
+          "L.4.1e"
+        ],
+        "prompt": "Describe your room, or a favorite space, so well that a reader could draw a map of it. Plan first. Then write at least 6 sentences with at least 5 prepositional phrases that tell where things are.",
+        "sample": "My bedroom is small, but everything has its place. My bed sits against the wall under the window. Beside my bed is a wooden table with a lamp. My bookshelf stands in the corner near the door. A soft blue rug lies in the middle of the floor. On the ceiling above my bed, I stuck glow-in-the-dark stars.",
+        "plan": {
+          "topicPrompt": "Write a topic sentence that introduces your room or a favorite space.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 6 sentences",
+            "kind": "minSentences",
+            "value": 6
+          },
+          {
+            "label": "At least 5 place words (under, beside, on…)",
+            "kind": "countWords",
+            "words": [
+              "in",
+              "on",
+              "under",
+              "beside",
+              "behind",
+              "between",
+              "above",
+              "below",
+              "near",
+              "against",
+              "across",
+              "next to",
+              "inside",
+              "around"
+            ],
+            "min": 5
+          }
+        ],
+        "selfChecks": [
+          "I used prepositional phrases to tell where things are.",
+          "A reader could draw a map from my description.",
+          "I put commas after long phrases at the start of a sentence."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g4.u5.w3",
+      "number": 19,
+      "theme": "Precise Words",
+      "lessons": [
+        {
+          "id": "g4.u5.w3.d1",
+          "kind": "practice",
+          "title": "Precise Nouns",
+          "standards": [
+            "L.4.3a"
+          ],
+          "rule": "A precise noun names exactly what you mean. Instead of bird, write hawk. Instead of flower, write sunflower. Instead of food, write lasagna.",
+          "examples": [
+            {
+              "ok": false,
+              "text": "A bird sat on the plant."
+            },
+            {
+              "ok": true,
+              "text": "A hawk perched on the cactus."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u5.w3.d1.q1",
+              "type": "mc",
+              "prompt": "Which noun is the most precise?",
+              "options": [
+                "tree",
+                "plant",
+                "maple"
+              ],
+              "answer": 2,
+              "why": "'Maple' names exactly which kind of tree."
+            },
+            {
+              "id": "g4.u5.w3.d1.q2",
+              "type": "choose",
+              "prompt": "Pick the more precise noun.",
+              "sentence": "A ___ swam past our boat.",
+              "blanks": [
+                {
+                  "options": [
+                    "fish",
+                    "sea turtle"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "'Sea turtle' names exactly what swam by."
+            },
+            {
+              "id": "g4.u5.w3.d1.q3",
+              "type": "mc",
+              "prompt": "Which sentence uses precise nouns?",
+              "options": [
+                "The thing was on the stuff.",
+                "The kitten was on the quilt."
+              ],
+              "answer": 1,
+              "why": "'Kitten' and 'quilt' name exactly what the writer means."
+            },
+            {
+              "id": "g4.u5.w3.d1.q4",
+              "type": "fix",
+              "prompt": "Replace 'car' with 'taxi'.",
+              "sentence": "A car honked outside.",
+              "answers": [
+                "A taxi honked outside."
+              ],
+              "why": "'Taxi' is more precise than 'car'."
+            },
+            {
+              "id": "g4.u5.w3.d1.q5",
+              "type": "mc",
+              "prompt": "Which is a precise noun for a kind of shoe?",
+              "options": [
+                "sneakers",
+                "things",
+                "clothes"
+              ],
+              "answer": 0,
+              "why": "'Sneakers' names an exact kind of shoe."
+            },
+            {
+              "id": "g4.u5.w3.d1.q6",
+              "type": "mc",
+              "prompt": "What is the prepositional phrase?",
+              "sentence": "The frog jumped into the pond.",
+              "options": [
+                "into the pond",
+                "The frog jumped"
+              ],
+              "answer": 0,
+              "why": "It starts with 'into' and ends with 'pond'.",
+              "reviewOf": "g4.u5.w2.d2"
+            }
+          ]
+        },
+        {
+          "id": "g4.u5.w3.d2",
+          "kind": "practice",
+          "title": "Vivid Verbs",
+          "standards": [
+            "L.4.3a"
+          ],
+          "rule": "Vivid verbs show exactly how something happens. Instead of walked, try tiptoed, trudged or strutted. Instead of ate, try gobbled or nibbled. One vivid verb can replace a weak verb plus an adverb: ran quickly becomes raced.",
+          "examples": [
+            {
+              "ok": false,
+              "text": "The dog ate its food quickly."
+            },
+            {
+              "ok": true,
+              "text": "The dog gobbled its food."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u5.w3.d2.q1",
+              "type": "mc",
+              "prompt": "Which verb shows eating very fast?",
+              "options": [
+                "gobbled",
+                "nibbled",
+                "ate"
+              ],
+              "answer": 0,
+              "why": "'Gobbled' means ate quickly and greedily."
+            },
+            {
+              "id": "g4.u5.w3.d2.q2",
+              "type": "mc",
+              "prompt": "Which vivid verb could replace 'walked slowly and tiredly'?",
+              "options": [
+                "trudged",
+                "skipped",
+                "sprinted"
+              ],
+              "answer": 0,
+              "why": "'Trudged' means walked slowly with heavy steps."
+            },
+            {
+              "id": "g4.u5.w3.d2.q3",
+              "type": "choose",
+              "prompt": "Pick the more vivid verb.",
+              "sentence": "The kitten ___ the yarn across the floor.",
+              "blanks": [
+                {
+                  "options": [
+                    "batted",
+                    "moved"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Batted' shows exactly how the kitten moved the yarn."
+            },
+            {
+              "id": "g4.u5.w3.d2.q4",
+              "type": "fix",
+              "prompt": "Replace 'said loudly' with 'shouted'.",
+              "sentence": "Coach said loudly that practice was over.",
+              "answers": [
+                "Coach shouted that practice was over."
+              ],
+              "why": "One vivid verb does the job of two words."
+            },
+            {
+              "id": "g4.u5.w3.d2.q5",
+              "type": "mc",
+              "prompt": "Which sentence has the most vivid verb?",
+              "options": [
+                "The leaf fell.",
+                "The leaf drifted to the ground.",
+                "The leaf went down."
+              ],
+              "answer": 1,
+              "why": "'Drifted' shows the leaf floating gently."
+            },
+            {
+              "id": "g4.u5.w3.d2.q6",
+              "type": "fix",
+              "prompt": "Add a comma after the introductory phrase.",
+              "sentence": "Before the big game the team stretched.",
+              "answers": [
+                "Before the big game, the team stretched."
+              ],
+              "why": "Put a comma after a phrase that starts the sentence.",
+              "reviewOf": "g4.u5.w2.d3"
+            }
+          ]
+        },
+        {
+          "id": "g4.u5.w3.d3",
+          "kind": "practice",
+          "title": "Sensory Details",
+          "standards": [
+            "W.4.3d",
+            "L.4.3a"
+          ],
+          "rule": "Sensory details tell what you see, hear, smell, taste and feel. They put the reader right inside the moment: The air smelled like wet pine needles.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Icy wind stung my cheeks as the snow crunched under my boots."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u5.w3.d3.q1",
+              "type": "mc",
+              "prompt": "Which sense does 'The thunder rumbled' use?",
+              "options": [
+                "Hearing",
+                "Taste",
+                "Smell"
+              ],
+              "answer": 0,
+              "why": "You hear thunder rumble."
+            },
+            {
+              "id": "g4.u5.w3.d3.q2",
+              "type": "mc",
+              "prompt": "Which sentence uses the sense of smell?",
+              "options": [
+                "The kitchen smelled like warm cinnamon.",
+                "The kitchen was big."
+              ],
+              "answer": 0,
+              "why": "Cinnamon is something you smell."
+            },
+            {
+              "id": "g4.u5.w3.d3.q3",
+              "type": "mc",
+              "prompt": "Which detail helps you FEEL the moment?",
+              "options": [
+                "Icy wind stung my cheeks.",
+                "It was winter.",
+                "We went outside."
+              ],
+              "answer": 0,
+              "why": "You can feel the icy wind on your skin."
+            },
+            {
+              "id": "g4.u5.w3.d3.q4",
+              "type": "mc",
+              "prompt": "Which sentence uses the most senses?",
+              "options": [
+                "The campfire crackled and smelled smoky as it warmed our hands.",
+                "There was a campfire."
+              ],
+              "answer": 0,
+              "why": "It uses hearing, smell and touch."
+            },
+            {
+              "id": "g4.u5.w3.d3.q5",
+              "type": "choose",
+              "prompt": "Pick the sensory word.",
+              "sentence": "The ___ lemonade made my mouth pucker.",
+              "blanks": [
+                {
+                  "options": [
+                    "sour",
+                    "nice"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Sour' is a taste."
+            },
+            {
+              "id": "g4.u5.w3.d3.q6",
+              "type": "mc",
+              "prompt": "Which noun is the most precise?",
+              "options": [
+                "dog",
+                "animal",
+                "beagle"
+              ],
+              "answer": 2,
+              "why": "'Beagle' names an exact kind of dog.",
+              "reviewOf": "g4.u5.w3.d1"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g4.u5.w3.write",
+        "title": "A Storm Is Coming",
+        "standards": [
+          "W.4.3d",
+          "L.4.3a"
+        ],
+        "prompt": "Describe the moments before and during a big storm. Plan first. Then write at least 6 sentences with precise nouns, vivid verbs and details for at least 3 senses.",
+        "sample": "The sky over our backyard turned the color of a bruise. A cold wind whipped through the oak trees and rattled the windows. I smelled rain on the hot sidewalk before the first drops fell. Suddenly, lightning split the clouds, and thunder boomed so loudly that our beagle dove under the couch. Fat raindrops pounded the roof like drums. I wrapped myself in a fuzzy blanket and watched the storm roar.",
+        "plan": {
+          "topicPrompt": "Write a topic sentence about the moment you notice a storm is coming.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 6 sentences",
+            "kind": "minSentences",
+            "value": 6
+          },
+          {
+            "label": "At least 2 sense words (smelled, cold, loud…)",
+            "kind": "countWords",
+            "words": [
+              "smelled",
+              "smell",
+              "heard",
+              "sound",
+              "felt",
+              "feel",
+              "tasted",
+              "cold",
+              "warm",
+              "loud",
+              "soft",
+              "fuzzy",
+              "boomed",
+              "crackled"
+            ],
+            "min": 2
+          }
+        ],
+        "selfChecks": [
+          "I used precise nouns and vivid verbs.",
+          "I included details for at least 3 senses.",
+          "A reader can picture the storm."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g4.u5.w4",
+      "number": 20,
+      "theme": "Narrative Setup",
+      "lessons": [
+        {
+          "id": "g4.u5.w4.d1",
+          "kind": "practice",
+          "title": "Narrator and Characters",
+          "standards": [
+            "W.4.3a"
+          ],
+          "rule": "A narrative is a story, and the narrator is the one telling it. In first person, the narrator is a character who says I and we. In third person, the narrator is outside the story and says he, she and they. Introduce your main character early.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "First person: I grabbed my flashlight."
+            },
+            {
+              "ok": true,
+              "text": "Third person: Maya grabbed her flashlight."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u5.w4.d1.q1",
+              "type": "mc",
+              "prompt": "Which point of view is this?",
+              "sentence": "I grabbed my flashlight and crept toward the noise.",
+              "options": [
+                "First person",
+                "Third person"
+              ],
+              "answer": 0,
+              "why": "The narrator says 'I', so it's first person."
+            },
+            {
+              "id": "g4.u5.w4.d1.q2",
+              "type": "mc",
+              "prompt": "Which point of view is this?",
+              "sentence": "Maya grabbed her flashlight and crept toward the noise.",
+              "options": [
+                "First person",
+                "Third person"
+              ],
+              "answer": 1,
+              "why": "The narrator tells about Maya from outside the story."
+            },
+            {
+              "id": "g4.u5.w4.d1.q3",
+              "type": "mc",
+              "prompt": "Which words show first person?",
+              "options": [
+                "I and we",
+                "he and she",
+                "they and them"
+              ],
+              "answer": 0,
+              "why": "A first-person narrator talks about I and we."
+            },
+            {
+              "id": "g4.u5.w4.d1.q4",
+              "type": "mc",
+              "prompt": "Which opening introduces a main character best?",
+              "options": [
+                "Ten-year-old Omar had never seen snow until the morning he moved to Vermont.",
+                "There was snow.",
+                "The end."
+              ],
+              "answer": 0,
+              "why": "It tells who Omar is and hints at what will happen."
+            },
+            {
+              "id": "g4.u5.w4.d1.q5",
+              "type": "fix",
+              "prompt": "Change it to first person. Replace 'Leo' with 'I'.",
+              "sentence": "Leo heard a strange scratching sound.",
+              "answers": [
+                "I heard a strange scratching sound."
+              ],
+              "why": "In first person, the narrator says I."
+            },
+            {
+              "id": "g4.u5.w4.d1.q6",
+              "type": "mc",
+              "prompt": "Which verb shows moving quietly on your toes?",
+              "options": [
+                "tiptoed",
+                "stomped",
+                "ran"
+              ],
+              "answer": 0,
+              "why": "'Tiptoed' means walked quietly on your toes.",
+              "reviewOf": "g4.u5.w3.d2"
+            }
+          ]
+        },
+        {
+          "id": "g4.u5.w4.d2",
+          "kind": "practice",
+          "title": "Setting the Scene",
+          "standards": [
+            "W.4.3a"
+          ],
+          "rule": "Orient the reader at the start of a story. Tell where and when it happens and what is going on. Use sensory details to make the setting feel real.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "On a foggy morning at Gull Harbor, the fishing boats creaked against the dock."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u5.w4.d2.q1",
+              "type": "mc",
+              "prompt": "Which sentence sets the scene best?",
+              "options": [
+                "On a foggy morning at Gull Harbor, the fishing boats creaked against the dock.",
+                "It was a day.",
+                "Something happened."
+              ],
+              "answer": 0,
+              "why": "It tells where, when and what it's like."
+            },
+            {
+              "id": "g4.u5.w4.d2.q2",
+              "type": "mc",
+              "prompt": "What two things does a setting tell?",
+              "options": [
+                "Where and when",
+                "Who and why",
+                "How much and how many"
+              ],
+              "answer": 0,
+              "why": "The setting is the place and the time."
+            },
+            {
+              "id": "g4.u5.w4.d2.q3",
+              "type": "mc",
+              "prompt": "Which detail makes the setting feel real?",
+              "options": [
+                "The old barn smelled like hay and rain.",
+                "The barn was there."
+              ],
+              "answer": 0,
+              "why": "A sensory detail helps the reader imagine the barn."
+            },
+            {
+              "id": "g4.u5.w4.d2.q4",
+              "type": "order",
+              "prompt": "Put the story opening in order.",
+              "items": [
+                "Late one October night, the wind howled around our farmhouse.",
+                "I was the only one awake.",
+                "Then I heard a knock at the barn door."
+              ],
+              "why": "Setting, then the character, then the first event."
+            },
+            {
+              "id": "g4.u5.w4.d2.q5",
+              "type": "mc",
+              "prompt": "Where should the setting usually be introduced?",
+              "options": [
+                "Near the beginning",
+                "Only at the end",
+                "Never"
+              ],
+              "answer": 0,
+              "why": "Readers need to know where they are right away."
+            },
+            {
+              "id": "g4.u5.w4.d2.q6",
+              "type": "mc",
+              "prompt": "Which detail uses the sense of touch?",
+              "options": [
+                "The sand burned my bare feet.",
+                "The sand was there."
+              ],
+              "answer": 0,
+              "why": "You can feel hot sand on your feet.",
+              "reviewOf": "g4.u5.w3.d3"
+            }
+          ]
+        },
+        {
+          "id": "g4.u5.w4.d3",
+          "kind": "practice",
+          "title": "Time Transitions",
+          "standards": [
+            "W.4.3c"
+          ],
+          "rule": "Transition words and phrases show how time passes in a story and keep events in order: at first, meanwhile, a few minutes later, suddenly, that night, the next morning and finally.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "At first, the cave was silent. Suddenly, bats swooped over our heads."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u5.w4.d3.q1",
+              "type": "choose",
+              "prompt": "Pick the transition.",
+              "sentence": "We searched all afternoon. ___, we found the lost puppy under the porch.",
+              "blanks": [
+                {
+                  "options": [
+                    "Finally",
+                    "Meanwhile"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Finally' shows this happened at the end of a long search."
+            },
+            {
+              "id": "g4.u5.w4.d3.q2",
+              "type": "choose",
+              "prompt": "Pick the transition.",
+              "sentence": "Mom was cooking dinner. ___, Dad was setting the table.",
+              "blanks": [
+                {
+                  "options": [
+                    "Meanwhile",
+                    "Finally"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Meanwhile' shows two things happening at the same time."
+            },
+            {
+              "id": "g4.u5.w4.d3.q3",
+              "type": "mc",
+              "prompt": "Which transition shows a sudden event?",
+              "options": [
+                "Suddenly",
+                "Later that week",
+                "At first"
+              ],
+              "answer": 0,
+              "why": "'Suddenly' signals a surprise."
+            },
+            {
+              "id": "g4.u5.w4.d3.q4",
+              "type": "order",
+              "prompt": "Put the events in order.",
+              "items": [
+                "At first, the cave was silent.",
+                "A few minutes later, we heard water dripping.",
+                "Suddenly, hundreds of bats swooped over our heads.",
+                "That night, I dreamed about bats."
+              ],
+              "why": "The transitions show the order: at first, a few minutes later, suddenly, that night."
+            },
+            {
+              "id": "g4.u5.w4.d3.q5",
+              "type": "mc",
+              "prompt": "Which transition shows that a lot of time has passed?",
+              "options": [
+                "The next summer",
+                "Then",
+                "Suddenly"
+              ],
+              "answer": 0,
+              "why": "'The next summer' jumps ahead months."
+            },
+            {
+              "id": "g4.u5.w4.d3.q6",
+              "type": "mc",
+              "prompt": "Which point of view is this?",
+              "sentence": "We raced to the treehouse before the rain started.",
+              "options": [
+                "First person",
+                "Third person"
+              ],
+              "answer": 0,
+              "why": "'We' shows a first-person narrator.",
+              "reviewOf": "g4.u5.w4.d1"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g4.u5.w4.write",
+        "title": "A Surprising Discovery: Plan",
+        "standards": [
+          "W.4.3a",
+          "W.4.3c"
+        ],
+        "prompt": "Plan a story about a character who discovers something surprising. In your plan, write the discovery and 3 events: beginning, middle and end. Then write the opening paragraph. Introduce the narrator and main character, and set the scene.",
+        "sample": "On the first warm Saturday of spring, I was digging in Grandpa's garden. The soil smelled rich and damp, and a robin hopped along the fence. I was hunting for worms when my shovel hit something hard. It made a hollow clunk, like the lid of a box.",
+        "plan": {
+          "topicPrompt": "Write one sentence that tells what your character discovers.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 3 sentences",
+            "kind": "minSentences",
+            "value": 3
+          },
+          {
+            "label": "A word that sets the time (morning, Saturday, spring…)",
+            "kind": "countWords",
+            "words": [
+              "morning",
+              "night",
+              "afternoon",
+              "evening",
+              "saturday",
+              "sunday",
+              "spring",
+              "summer",
+              "fall",
+              "winter",
+              "one day",
+              "once"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "My opening introduces the narrator and main character.",
+          "I told where and when the story happens.",
+          "My plan has a beginning, middle and end."
+        ]
+      },
+      "review": {
+        "id": "g4.u5.w4.review",
+        "kind": "review",
+        "title": "Unit 5 Review",
+        "standards": [
+          "L.4.1d",
+          "L.4.1e",
+          "L.4.3a",
+          "W.4.3a",
+          "W.4.3c"
+        ],
+        "rule": "This review mixes all of Unit 5: adjective order, prepositional phrases, precise nouns, vivid verbs, sensory details and story openings.",
+        "examples": [
+          {
+            "ok": true,
+            "text": "Suddenly, two huge gray owls swooped over the old stone bridge."
+          }
+        ],
+        "questions": [
+          {
+            "id": "g4.u5.w4.review.q1",
+            "type": "mc",
+            "prompt": "Which phrase is in the right order?",
+            "options": [
+              "two fluffy white clouds",
+              "white fluffy two clouds"
+            ],
+            "answer": 0,
+            "why": "Number, then opinion, then color.",
+            "reviewOf": "g4.u5.w1.d1"
+          },
+          {
+            "id": "g4.u5.w4.review.q2",
+            "type": "fix",
+            "prompt": "Put the adjectives in order.",
+            "sentence": "She carried a leather old bag.",
+            "answers": [
+              "She carried an old leather bag."
+            ],
+            "why": "Age comes before material. 'Old' starts with a vowel sound, so 'a' becomes 'an'.",
+            "reviewOf": "g4.u5.w1.d3"
+          },
+          {
+            "id": "g4.u5.w4.review.q3",
+            "type": "tap",
+            "prompt": "Tap the preposition.",
+            "sentence": "The cat hid behind the curtain.",
+            "answer": [
+              3
+            ],
+            "why": "'behind' shows where the cat hid.",
+            "reviewOf": "g4.u5.w2.d1"
+          },
+          {
+            "id": "g4.u5.w4.review.q4",
+            "type": "mc",
+            "prompt": "Which verb is the most vivid?",
+            "options": [
+              "went",
+              "dashed",
+              "moved"
+            ],
+            "answer": 1,
+            "why": "'Dashed' shows exactly how someone went.",
+            "reviewOf": "g4.u5.w3.d2"
+          },
+          {
+            "id": "g4.u5.w4.review.q5",
+            "type": "mc",
+            "prompt": "Which point of view is this?",
+            "sentence": "Ava and I tiptoed into the dark attic.",
+            "options": [
+              "First person",
+              "Third person"
+            ],
+            "answer": 0,
+            "why": "'I' shows a first-person narrator.",
+            "reviewOf": "g4.u5.w4.d1"
+          },
+          {
+            "id": "g4.u5.w4.review.q6",
+            "type": "choose",
+            "prompt": "Pick the transition.",
+            "sentence": "The lights went out. ___, a door slammed upstairs.",
+            "blanks": [
+              {
+                "options": [
+                  "Suddenly",
+                  "Finally"
+                ],
+                "answer": 0
+              }
+            ],
+            "why": "'Suddenly' signals a surprise.",
+            "reviewOf": "g4.u5.w4.d3"
+          }
+        ]
+      }
+    }
+  ]
+}
