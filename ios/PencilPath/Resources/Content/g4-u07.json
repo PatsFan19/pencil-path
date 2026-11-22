@@ -1,0 +1,1600 @@
+{
+  "schemaVersion": 1,
+  "grade": 4,
+  "unit": 7,
+  "id": "g4.u7",
+  "title": "Tricky Words",
+  "weeks": [
+    {
+      "id": "g4.u7.w1",
+      "number": 25,
+      "theme": "Confused Words",
+      "lessons": [
+        {
+          "id": "g4.u7.w1.d1",
+          "kind": "practice",
+          "title": "to, too, two",
+          "standards": [
+            "L.4.1g"
+          ],
+          "rule": "To shows direction or comes before a verb: to the park, to run. Too means also, or more than enough: me too, too hot. Two is the number 2.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The two of us want to go too."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u7.w1.d1.q1",
+              "type": "choose",
+              "prompt": "Pick the right word.",
+              "sentence": "We walked ___ the library.",
+              "blanks": [
+                {
+                  "options": [
+                    "to",
+                    "too",
+                    "two"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'To' shows direction."
+            },
+            {
+              "id": "g4.u7.w1.d1.q2",
+              "type": "choose",
+              "prompt": "Pick the right word.",
+              "sentence": "This soup is ___ hot to eat!",
+              "blanks": [
+                {
+                  "options": [
+                    "to",
+                    "too",
+                    "two"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "'Too' means more than enough."
+            },
+            {
+              "id": "g4.u7.w1.d1.q3",
+              "type": "choose",
+              "prompt": "Pick the right word.",
+              "sentence": "I have ___ brothers.",
+              "blanks": [
+                {
+                  "options": [
+                    "to",
+                    "too",
+                    "two"
+                  ],
+                  "answer": 2
+                }
+              ],
+              "why": "'Two' is the number 2."
+            },
+            {
+              "id": "g4.u7.w1.d1.q4",
+              "type": "choose",
+              "prompt": "Pick the right word for each blank.",
+              "sentence": "I want ___ go ___!",
+              "blanks": [
+                {
+                  "options": [
+                    "to",
+                    "too",
+                    "two"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "options": [
+                    "to",
+                    "too",
+                    "two"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "'To go' comes before a verb. 'Too' at the end means also."
+            },
+            {
+              "id": "g4.u7.w1.d1.q5",
+              "type": "fix",
+              "prompt": "Fix the word.",
+              "sentence": "Can I come two?",
+              "answers": [
+                "Can I come too?"
+              ],
+              "why": "'Too' means also."
+            },
+            {
+              "id": "g4.u7.w1.d1.q6",
+              "type": "fix",
+              "prompt": "Add the missing comma.",
+              "sentence": "\"Let's go\" said Ella.",
+              "answers": [
+                "\"Let's go,\" said Ella."
+              ],
+              "why": "The comma goes inside the closing quotation mark.",
+              "reviewOf": "g4.u6.w1.d2"
+            }
+          ]
+        },
+        {
+          "id": "g4.u7.w1.d2",
+          "kind": "practice",
+          "title": "there, their, they're",
+          "standards": [
+            "L.4.1g"
+          ],
+          "rule": "There tells about a place or starts a sentence: over there, there is. Their shows ownership: their dog. They're is short for they are: they're late.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "They're putting their bikes over there."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u7.w1.d2.q1",
+              "type": "choose",
+              "prompt": "Pick the right word.",
+              "sentence": "The kids put on ___ coats.",
+              "blanks": [
+                {
+                  "options": [
+                    "there",
+                    "their",
+                    "they're"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "The coats belong to the kids, so use their."
+            },
+            {
+              "id": "g4.u7.w1.d2.q2",
+              "type": "choose",
+              "prompt": "Pick the right word.",
+              "sentence": "___ going to the beach tomorrow.",
+              "blanks": [
+                {
+                  "options": [
+                    "There",
+                    "Their",
+                    "They're"
+                  ],
+                  "answer": 2
+                }
+              ],
+              "why": "You can say 'They are going', so use they're."
+            },
+            {
+              "id": "g4.u7.w1.d2.q3",
+              "type": "choose",
+              "prompt": "Pick the right word.",
+              "sentence": "Put the box over ___.",
+              "blanks": [
+                {
+                  "options": [
+                    "there",
+                    "their",
+                    "they're"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'There' tells about a place."
+            },
+            {
+              "id": "g4.u7.w1.d2.q4",
+              "type": "fix",
+              "prompt": "Fix the word.",
+              "sentence": "Their is a spider on the ceiling!",
+              "answers": [
+                "There is a spider on the ceiling!"
+              ],
+              "why": "'There is' starts the sentence. Nobody owns anything."
+            },
+            {
+              "id": "g4.u7.w1.d2.q5",
+              "type": "mc",
+              "prompt": "Which word means 'they are'?",
+              "options": [
+                "they're",
+                "their",
+                "there"
+              ],
+              "answer": 0,
+              "why": "The apostrophe stands for the missing letter a."
+            },
+            {
+              "id": "g4.u7.w1.d2.q6",
+              "type": "choose",
+              "prompt": "Pick the phrase in the right order.",
+              "sentence": "We stayed in a ___ cabin.",
+              "blanks": [
+                {
+                  "options": [
+                    "small old",
+                    "old small"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Size comes before age.",
+              "reviewOf": "g4.u5.w1.d2"
+            }
+          ]
+        },
+        {
+          "id": "g4.u7.w1.d3",
+          "kind": "practice",
+          "title": "your/you're, its/it's",
+          "standards": [
+            "L.4.1g"
+          ],
+          "rule": "Your shows ownership: your book. You're means you are. Its shows ownership: the dog wagged its tail. It's means it is or it has. Tip: if you can say 'you are' or 'it is', use the apostrophe.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "You're going to love your gift."
+            },
+            {
+              "ok": true,
+              "text": "It's time to feed the cat its dinner."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u7.w1.d3.q1",
+              "type": "choose",
+              "prompt": "Pick the right word.",
+              "sentence": "___ going to love this movie!",
+              "blanks": [
+                {
+                  "options": [
+                    "Your",
+                    "You're"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "You can say 'You are going', so use you're."
+            },
+            {
+              "id": "g4.u7.w1.d3.q2",
+              "type": "choose",
+              "prompt": "Pick the right word.",
+              "sentence": "Is this ___ jacket?",
+              "blanks": [
+                {
+                  "options": [
+                    "your",
+                    "you're"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "The jacket belongs to you, so use your."
+            },
+            {
+              "id": "g4.u7.w1.d3.q3",
+              "type": "choose",
+              "prompt": "Pick the right word.",
+              "sentence": "The bird built ___ nest in the gutter.",
+              "blanks": [
+                {
+                  "options": [
+                    "its",
+                    "it's"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "The nest belongs to the bird, so use its with no apostrophe."
+            },
+            {
+              "id": "g4.u7.w1.d3.q4",
+              "type": "choose",
+              "prompt": "Pick the right word.",
+              "sentence": "___ raining again.",
+              "blanks": [
+                {
+                  "options": [
+                    "Its",
+                    "It's"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "You can say 'It is raining', so use it's."
+            },
+            {
+              "id": "g4.u7.w1.d3.q5",
+              "type": "fix",
+              "prompt": "Fix both words.",
+              "sentence": "Your sure its time to go?",
+              "answers": [
+                "You're sure it's time to go?"
+              ],
+              "why": "'You are sure' and 'it is time', so both need apostrophes."
+            },
+            {
+              "id": "g4.u7.w1.d3.q6",
+              "type": "tap",
+              "prompt": "Tap the preposition.",
+              "sentence": "The cat sat beside the fireplace.",
+              "answer": [
+                3
+              ],
+              "why": "'beside' shows where the cat sat.",
+              "reviewOf": "g4.u5.w2.d1"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g4.u7.w1.write",
+        "title": "Packing for a Trip",
+        "standards": [
+          "W.4.3",
+          "L.4.1g"
+        ],
+        "prompt": "Write about packing for a trip with friends or family. Plan first. Then write at least 6 sentences, and correctly use at least 4 of these words: to, too, two, there, their, they're, your, you're, its, it's.",
+        "sample": "My cousins and I are going to the mountains for two whole weeks. I packed my hiking boots, and my cousins packed theirs too. They're bringing a tent, and their dad is bringing the cooler. It's going to be cold at night, so I packed a puffy jacket. When we get there, we'll set up camp by the lake. Mom says, \"You're going to have the best time!\"",
+        "plan": {
+          "topicPrompt": "Write a topic sentence about where you and your family or friends are going.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 6 sentences",
+            "kind": "minSentences",
+            "value": 6
+          },
+          {
+            "label": "At least 4 tricky words (to, too, there, their…)",
+            "kind": "countWords",
+            "words": [
+              "to",
+              "too",
+              "two",
+              "there",
+              "their",
+              "they're",
+              "your",
+              "you're",
+              "its",
+              "it's"
+            ],
+            "min": 4
+          }
+        ],
+        "selfChecks": [
+          "I chose the right word from each tricky pair.",
+          "I checked: could I say 'they are', 'you are' or 'it is'?",
+          "Every sentence starts with a capital and has an end mark."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g4.u7.w2",
+      "number": 26,
+      "theme": "More Confused Words",
+      "lessons": [
+        {
+          "id": "g4.u7.w2.d1",
+          "kind": "practice",
+          "title": "hear/here, know/no",
+          "standards": [
+            "L.4.1g"
+          ],
+          "rule": "Hear is what you do with your ear: I hear music. Here means this place: Come here. Know means to understand: I know the answer. No is the opposite of yes.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "I know you can hear me from here."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u7.w2.d1.q1",
+              "type": "choose",
+              "prompt": "Pick the right word.",
+              "sentence": "Can you ___ the birds?",
+              "blanks": [
+                {
+                  "options": [
+                    "hear",
+                    "here"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "You hear with your ear. Both words have 'ear' in them!"
+            },
+            {
+              "id": "g4.u7.w2.d1.q2",
+              "type": "choose",
+              "prompt": "Pick the right word.",
+              "sentence": "Please sit ___.",
+              "blanks": [
+                {
+                  "options": [
+                    "hear",
+                    "here"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "'Here' means this place."
+            },
+            {
+              "id": "g4.u7.w2.d1.q3",
+              "type": "choose",
+              "prompt": "Pick the right word.",
+              "sentence": "Do you ___ the way home?",
+              "blanks": [
+                {
+                  "options": [
+                    "know",
+                    "no"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Know' means understand."
+            },
+            {
+              "id": "g4.u7.w2.d1.q4",
+              "type": "choose",
+              "prompt": "Pick the right word for each blank.",
+              "sentence": "I ___ there are ___ cookies left.",
+              "blanks": [
+                {
+                  "options": [
+                    "know",
+                    "no"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "options": [
+                    "know",
+                    "no"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "'Know' means understand. 'No' means none."
+            },
+            {
+              "id": "g4.u7.w2.d1.q5",
+              "type": "fix",
+              "prompt": "Fix the word.",
+              "sentence": "Come over hear and look!",
+              "answers": [
+                "Come over here and look!"
+              ],
+              "why": "'Here' means this place."
+            },
+            {
+              "id": "g4.u7.w2.d1.q6",
+              "type": "choose",
+              "prompt": "Pick the right word.",
+              "sentence": "My dog is ___ excited to sit still.",
+              "blanks": [
+                {
+                  "options": [
+                    "to",
+                    "too",
+                    "two"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "'Too' means more than enough.",
+              "reviewOf": "g4.u7.w1.d1"
+            }
+          ]
+        },
+        {
+          "id": "g4.u7.w2.d2",
+          "kind": "practice",
+          "title": "then/than, lose/loose",
+          "standards": [
+            "L.4.1g"
+          ],
+          "rule": "Then tells about time: First we ate, then we played. Than compares: taller than me. Lose means to misplace something or not win: Don't lose your keys. Loose means not tight: a loose tooth.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "My tooth was looser than yours, and then it fell out!"
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u7.w2.d2.q1",
+              "type": "choose",
+              "prompt": "Pick the right word.",
+              "sentence": "My sister is older ___ me.",
+              "blanks": [
+                {
+                  "options": [
+                    "then",
+                    "than"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "'Than' compares two things."
+            },
+            {
+              "id": "g4.u7.w2.d2.q2",
+              "type": "choose",
+              "prompt": "Pick the right word.",
+              "sentence": "We swam, and ___ we ate lunch.",
+              "blanks": [
+                {
+                  "options": [
+                    "then",
+                    "than"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Then' tells about time."
+            },
+            {
+              "id": "g4.u7.w2.d2.q3",
+              "type": "choose",
+              "prompt": "Pick the right word.",
+              "sentence": "I have a ___ tooth!",
+              "blanks": [
+                {
+                  "options": [
+                    "lose",
+                    "loose"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "'Loose' means not tight."
+            },
+            {
+              "id": "g4.u7.w2.d2.q4",
+              "type": "choose",
+              "prompt": "Pick the right word.",
+              "sentence": "Don't ___ your library card.",
+              "blanks": [
+                {
+                  "options": [
+                    "lose",
+                    "loose"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Lose' means misplace."
+            },
+            {
+              "id": "g4.u7.w2.d2.q5",
+              "type": "fix",
+              "prompt": "Fix both words.",
+              "sentence": "This puzzle is harder then that one, and I don't want to loose.",
+              "answers": [
+                "This puzzle is harder than that one, and I don't want to lose."
+              ],
+              "why": "'Than' compares. 'Lose' means not win."
+            },
+            {
+              "id": "g4.u7.w2.d2.q6",
+              "type": "choose",
+              "prompt": "Pick the right word.",
+              "sentence": "The players high-fived ___ coach.",
+              "blanks": [
+                {
+                  "options": [
+                    "there",
+                    "their",
+                    "they're"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "The coach belongs to the players, so use their.",
+              "reviewOf": "g4.u7.w1.d2"
+            }
+          ]
+        },
+        {
+          "id": "g4.u7.w2.d3",
+          "kind": "practice",
+          "title": "whose/who's, were/we're",
+          "standards": [
+            "L.4.1g"
+          ],
+          "rule": "Whose asks or tells who owns something: Whose hat is this? Who's means who is or who has. Were is a past tense verb: We were late. We're means we are.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "We're asking whose umbrella this is."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u7.w2.d3.q1",
+              "type": "choose",
+              "prompt": "Pick the right word.",
+              "sentence": "___ backpack is on the floor?",
+              "blanks": [
+                {
+                  "options": [
+                    "Whose",
+                    "Who's"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "It asks who owns the backpack."
+            },
+            {
+              "id": "g4.u7.w2.d3.q2",
+              "type": "choose",
+              "prompt": "Pick the right word.",
+              "sentence": "___ ready for recess?",
+              "blanks": [
+                {
+                  "options": [
+                    "Whose",
+                    "Who's"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "You can say 'Who is ready', so use who's."
+            },
+            {
+              "id": "g4.u7.w2.d3.q3",
+              "type": "choose",
+              "prompt": "Pick the right word.",
+              "sentence": "___ going to the zoo tomorrow!",
+              "blanks": [
+                {
+                  "options": [
+                    "Were",
+                    "We're"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "You can say 'We are going', so use we're."
+            },
+            {
+              "id": "g4.u7.w2.d3.q4",
+              "type": "choose",
+              "prompt": "Pick the right word.",
+              "sentence": "They ___ tired after the game.",
+              "blanks": [
+                {
+                  "options": [
+                    "were",
+                    "we're"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Were' is a past tense verb."
+            },
+            {
+              "id": "g4.u7.w2.d3.q5",
+              "type": "fix",
+              "prompt": "Fix both words.",
+              "sentence": "Who's turn is it? Were waiting.",
+              "answers": [
+                "Whose turn is it? We're waiting."
+              ],
+              "why": "'Whose' asks about owning. 'We're' means we are."
+            },
+            {
+              "id": "g4.u7.w2.d3.q6",
+              "type": "choose",
+              "prompt": "Pick the right word.",
+              "sentence": "The cat licked ___ paw.",
+              "blanks": [
+                {
+                  "options": [
+                    "its",
+                    "it's"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "The paw belongs to the cat, so use its.",
+              "reviewOf": "g4.u7.w1.d3"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g4.u7.w2.write",
+        "title": "A Note to a Neighbor",
+        "standards": [
+          "W.4.4",
+          "L.4.1g"
+        ],
+        "prompt": "Write a friendly note to a neighbor, like a thank-you or an invitation. Plan first. Then write at least 5 sentences with a greeting and a closing, and correctly use at least 3 of these: hear, here, know, no, then, than, lose, loose, whose, who's, were, we're.",
+        "sample": "Dear Mr. Alvarez,\nThank you for finding our dog, Pepper, when she got loose last week. We were so worried, and we're grateful you called. I know she can be faster than a rabbit! We baked you some muffins, and they're on your porch. Please let us know if you ever need help with your garden.\nYour neighbor,\nJada",
+        "plan": {
+          "topicPrompt": "Write one sentence about why you are writing to your neighbor.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "A greeting with a comma (Dear ___,)",
+            "kind": "regex",
+            "pattern": "\\bDear [A-Za-z .]+,"
+          },
+          {
+            "label": "At least 5 sentences",
+            "kind": "minSentences",
+            "value": 5
+          },
+          {
+            "label": "A closing with a comma (Sincerely, Your friend,)",
+            "kind": "regex",
+            "pattern": "(Love|Your friend|Your neighbor|Sincerely|From|Best wishes|Respectfully|Thank you),"
+          },
+          {
+            "label": "At least 3 tricky words (know, than, were…)",
+            "kind": "countWords",
+            "words": [
+              "hear",
+              "here",
+              "know",
+              "no",
+              "then",
+              "than",
+              "lose",
+              "loose",
+              "whose",
+              "who's",
+              "were",
+              "we're"
+            ],
+            "min": 3
+          }
+        ],
+        "selfChecks": [
+          "I used each tricky word correctly.",
+          "My note has a greeting and a closing with commas.",
+          "My note is friendly and clear."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g4.u7.w3",
+      "number": 27,
+      "theme": "Spelling",
+      "lessons": [
+        {
+          "id": "g4.u7.w3.d1",
+          "kind": "practice",
+          "title": "Prefixes and Suffixes",
+          "standards": [
+            "L.4.2d"
+          ],
+          "rule": "Prefixes come before a base word: dis- (not), mis- (wrongly), re- (again), un- (not). Suffixes come after: -ful, -less, -able, -ment. Adding a prefix doesn't change the base word's spelling: dis + agree = disagree. Some suffixes do change it: happy + ness = happiness.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "It was disappointing to misplace my reusable bottle."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u7.w3.d1.q1",
+              "type": "mc",
+              "prompt": "What does 'misspell' mean?",
+              "options": [
+                "spell wrongly",
+                "spell again",
+                "not spell"
+              ],
+              "answer": 0,
+              "why": "mis- means wrongly."
+            },
+            {
+              "id": "g4.u7.w3.d1.q2",
+              "type": "mc",
+              "prompt": "Add dis- to 'appear'.",
+              "options": [
+                "disappear",
+                "dissappear",
+                "disapear"
+              ],
+              "answer": 0,
+              "why": "Just add dis- to appear. The base word doesn't change."
+            },
+            {
+              "id": "g4.u7.w3.d1.q3",
+              "type": "mc",
+              "prompt": "Add -ment to 'enjoy'.",
+              "options": [
+                "enjoyment",
+                "enjoyement",
+                "enjoiment"
+              ],
+              "answer": 0,
+              "why": "Enjoy ends in a vowel and y, so just add -ment."
+            },
+            {
+              "id": "g4.u7.w3.d1.q4",
+              "type": "fix",
+              "prompt": "Fix the spelling.",
+              "sentence": "That broken toy is not usefull.",
+              "answers": [
+                "That broken toy is not useful."
+              ],
+              "why": "The suffix -ful has only one l."
+            },
+            {
+              "id": "g4.u7.w3.d1.q5",
+              "type": "mc",
+              "prompt": "Which word means 'able to be washed'?",
+              "options": [
+                "washable",
+                "unwash",
+                "rewash"
+              ],
+              "answer": 0,
+              "why": "-able means able to be."
+            },
+            {
+              "id": "g4.u7.w3.d1.q6",
+              "type": "choose",
+              "prompt": "Pick the right word for each blank.",
+              "sentence": "I can ___ the ocean from ___.",
+              "blanks": [
+                {
+                  "options": [
+                    "hear",
+                    "here"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "options": [
+                    "hear",
+                    "here"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "You hear with your ear. 'Here' means this place.",
+              "reviewOf": "g4.u7.w2.d1"
+            }
+          ]
+        },
+        {
+          "id": "g4.u7.w3.d2",
+          "kind": "practice",
+          "title": "Tricky Words (because, friend, believe)",
+          "standards": [
+            "L.4.2d"
+          ],
+          "rule": "Some common words are tricky to spell. Learn their tricks: because (big elephants can always understand small elephants), friend (a friend to the end), believe (never believe a lie), separate (there's 'a rat' in separate), different, especially.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "My friend and I believe we are different because we like separate things."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u7.w3.d2.q1",
+              "type": "mc",
+              "prompt": "Which word is spelled correctly?",
+              "options": [
+                "becuase",
+                "because",
+                "becase"
+              ],
+              "answer": 1,
+              "why": "Big elephants can always understand small elephants: b-e-c-a-u-s-e."
+            },
+            {
+              "id": "g4.u7.w3.d2.q2",
+              "type": "mc",
+              "prompt": "Which word is spelled correctly?",
+              "options": [
+                "freind",
+                "friend",
+                "frend"
+              ],
+              "answer": 1,
+              "why": "A friend to the end: friend ends in e-n-d."
+            },
+            {
+              "id": "g4.u7.w3.d2.q3",
+              "type": "mc",
+              "prompt": "Which word is spelled correctly?",
+              "options": [
+                "beleive",
+                "believe",
+                "belive"
+              ],
+              "answer": 1,
+              "why": "Never believe a lie: there's 'lie' in believe."
+            },
+            {
+              "id": "g4.u7.w3.d2.q4",
+              "type": "fix",
+              "prompt": "Fix the spelling.",
+              "sentence": "Put the papers in seperate piles.",
+              "answers": [
+                "Put the papers in separate piles."
+              ],
+              "why": "There's 'a rat' in separate."
+            },
+            {
+              "id": "g4.u7.w3.d2.q5",
+              "type": "mc",
+              "prompt": "Which word is spelled correctly?",
+              "options": [
+                "diffrent",
+                "different",
+                "diferent"
+              ],
+              "answer": 1,
+              "why": "Different has two f's and an e in the middle: dif-fer-ent."
+            },
+            {
+              "id": "g4.u7.w3.d2.q6",
+              "type": "choose",
+              "prompt": "Pick the right word.",
+              "sentence": "A cheetah is faster ___ a lion.",
+              "blanks": [
+                {
+                  "options": [
+                    "then",
+                    "than"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "'Than' compares.",
+              "reviewOf": "g4.u7.w2.d2"
+            }
+          ]
+        },
+        {
+          "id": "g4.u7.w3.d3",
+          "kind": "practice",
+          "title": "Homophone Hunt",
+          "standards": [
+            "L.4.1g",
+            "L.4.2d"
+          ],
+          "rule": "Homophones sound the same but have different spellings and meanings: right and write, knight and night, flour and flower, piece and peace, weak and week. Use the meaning of the sentence to choose.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Write the right answer."
+            },
+            {
+              "ok": true,
+              "text": "I'd like a piece of peace and quiet!"
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u7.w3.d3.q1",
+              "type": "choose",
+              "prompt": "Pick the right homophone.",
+              "sentence": "Please ___ your name at the top.",
+              "blanks": [
+                {
+                  "options": [
+                    "right",
+                    "write"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "'Write' means to put words on paper."
+            },
+            {
+              "id": "g4.u7.w3.d3.q2",
+              "type": "choose",
+              "prompt": "Pick the right homophone.",
+              "sentence": "Mix the ___ with two eggs.",
+              "blanks": [
+                {
+                  "options": [
+                    "flour",
+                    "flower"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Flour' is what you bake with."
+            },
+            {
+              "id": "g4.u7.w3.d3.q3",
+              "type": "choose",
+              "prompt": "Pick the right homophone.",
+              "sentence": "May I have a ___ of pie?",
+              "blanks": [
+                {
+                  "options": [
+                    "peace",
+                    "piece"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "'Piece' means a part. Tip: a piece of pie!"
+            },
+            {
+              "id": "g4.u7.w3.d3.q4",
+              "type": "choose",
+              "prompt": "Pick the right homophone.",
+              "sentence": "We go camping next ___.",
+              "blanks": [
+                {
+                  "options": [
+                    "weak",
+                    "week"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "'Week' means seven days."
+            },
+            {
+              "id": "g4.u7.w3.d3.q5",
+              "type": "fix",
+              "prompt": "Fix the homophone.",
+              "sentence": "The night rode a white horse.",
+              "answers": [
+                "The knight rode a white horse."
+              ],
+              "why": "A 'knight' wears armor. 'Night' is when it's dark."
+            },
+            {
+              "id": "g4.u7.w3.d3.q6",
+              "type": "choose",
+              "prompt": "Pick the right word.",
+              "sentence": "___ shoes are by the door?",
+              "blanks": [
+                {
+                  "options": [
+                    "Whose",
+                    "Who's"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "It asks who owns the shoes.",
+              "reviewOf": "g4.u7.w2.d3"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g4.u7.w3.write",
+        "title": "A Recipe for a Good Day",
+        "standards": [
+          "W.4.2",
+          "L.4.2d"
+        ],
+        "prompt": "Write a pretend recipe for a good day, with ingredients like kindness and sunshine. Plan first. Then write at least 6 sentences with order words. Check your spelling of tricky words like because, friend, believe and different.",
+        "sample": "Here is my recipe for a really good day. First, mix one cup of sunshine with a spoonful of laughter. Next, add a friend who makes you smile, because friends make everything better. Then, sprinkle in some kindness for someone who seems lonely. Stir in a piece of your favorite music and let it bake all afternoon. Finally, believe in yourself, and your good day is ready to enjoy!",
+        "plan": {
+          "topicPrompt": "Write a topic sentence that introduces your recipe for a good day.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 6 sentences",
+            "kind": "minSentences",
+            "value": 6
+          },
+          {
+            "label": "At least 2 order words (first, next, then…)",
+            "kind": "countWords",
+            "words": [
+              "first",
+              "next",
+              "then",
+              "after that",
+              "finally",
+              "last"
+            ],
+            "min": 2
+          }
+        ],
+        "selfChecks": [
+          "I used order words like first, next and finally.",
+          "I spelled tricky words correctly.",
+          "I chose the right homophones."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g4.u7.w4",
+      "number": 28,
+      "theme": "Formal Writing",
+      "lessons": [
+        {
+          "id": "g4.u7.w4.d1",
+          "kind": "practice",
+          "title": "Fragment or Sentence?",
+          "standards": [
+            "L.4.1f"
+          ],
+          "rule": "A complete sentence has a subject and a predicate and expresses a whole thought. A fragment is missing one of those, or it starts with a word like since, because or although and doesn't finish the thought.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The library closes early on Fridays."
+            },
+            {
+              "ok": false,
+              "text": "Since the library closes early on Fridays."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u7.w4.d1.q1",
+              "type": "mc",
+              "prompt": "Which one is a complete sentence?",
+              "options": [
+                "Since the library closes early on Fridays.",
+                "The library closes early on Fridays."
+              ],
+              "answer": 1,
+              "why": "It has a subject and a predicate and finishes the thought."
+            },
+            {
+              "id": "g4.u7.w4.d1.q2",
+              "type": "mc",
+              "prompt": "Which one is a fragment?",
+              "options": [
+                "Wearing a bright yellow raincoat.",
+                "Grace wore a bright yellow raincoat."
+              ],
+              "answer": 0,
+              "why": "It doesn't say who was wearing the raincoat."
+            },
+            {
+              "id": "g4.u7.w4.d1.q3",
+              "type": "fix",
+              "prompt": "Fix the fragment by joining it.",
+              "sentence": "We stayed after school. To finish our mural.",
+              "answers": [
+                "We stayed after school to finish our mural."
+              ],
+              "why": "Take out the period and make 'to' small."
+            },
+            {
+              "id": "g4.u7.w4.d1.q4",
+              "type": "combine",
+              "prompt": "Join the fragment to the sentence.",
+              "sentences": [
+                "Although it was snowing.",
+                "School stayed open."
+              ],
+              "hint": "Put a comma after the first part.",
+              "answers": [
+                "Although it was snowing, school stayed open."
+              ],
+              "why": "The 'although' part can't stand alone, so it joins the sentence with a comma."
+            },
+            {
+              "id": "g4.u7.w4.d1.q5",
+              "type": "mc",
+              "prompt": "What is missing from 'Ran all the way to the corner store.'?",
+              "options": [
+                "A subject",
+                "A verb"
+              ],
+              "answer": 0,
+              "why": "We don't know who ran."
+            },
+            {
+              "id": "g4.u7.w4.d1.q6",
+              "type": "mc",
+              "prompt": "Which word is spelled correctly?",
+              "options": [
+                "beleive",
+                "believe"
+              ],
+              "answer": 1,
+              "why": "Never believe a lie.",
+              "reviewOf": "g4.u7.w3.d2"
+            }
+          ]
+        },
+        {
+          "id": "g4.u7.w4.d2",
+          "kind": "practice",
+          "title": "Run-on Repair",
+          "standards": [
+            "L.4.1f",
+            "L.4.2c"
+          ],
+          "rule": "Fix run-ons and comma splices in three ways: split them with a period, join them with a comma and a conjunction, or join them with a word like because, when or although.",
+          "examples": [
+            {
+              "ok": false,
+              "text": "The library is quiet it is a great place to study."
+            },
+            {
+              "ok": true,
+              "text": "The library is quiet, so it is a great place to study."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u7.w4.d2.q1",
+              "type": "fix",
+              "prompt": "Fix the run-on with a period.",
+              "sentence": "The library is quiet it is a great place to study.",
+              "answers": [
+                "The library is quiet. It is a great place to study."
+              ],
+              "why": "Put a period after 'quiet', then a capital I."
+            },
+            {
+              "id": "g4.u7.w4.d2.q2",
+              "type": "fix",
+              "prompt": "Fix the comma splice with a comma and 'so'.",
+              "sentence": "The roof leaks, the principal called a repair company.",
+              "answers": [
+                "The roof leaks, so the principal called a repair company."
+              ],
+              "why": "Keep the comma and add 'so'."
+            },
+            {
+              "id": "g4.u7.w4.d2.q3",
+              "type": "combine",
+              "prompt": "Join the sentences with 'because'.",
+              "sentences": [
+                "Our class wants a garden.",
+                "Plants help us learn about science."
+              ],
+              "hint": "Use because",
+              "answers": [
+                "Our class wants a garden because plants help us learn about science."
+              ],
+              "why": "'Because' joins the reason to the sentence."
+            },
+            {
+              "id": "g4.u7.w4.d2.q4",
+              "type": "mc",
+              "prompt": "Which one is NOT a run-on?",
+              "options": [
+                "The gym is old it needs new floors.",
+                "The gym is old, it needs new floors.",
+                "The gym is old, so it needs new floors."
+              ],
+              "answer": 2,
+              "why": "A comma and 'so' join the two sentences correctly."
+            },
+            {
+              "id": "g4.u7.w4.d2.q5",
+              "type": "fix",
+              "prompt": "Fix the comma splice with a period.",
+              "sentence": "Lunch is short, many students don't finish eating.",
+              "answers": [
+                "Lunch is short. Many students don't finish eating."
+              ],
+              "why": "Change the comma to a period, then a capital M."
+            },
+            {
+              "id": "g4.u7.w4.d2.q6",
+              "type": "choose",
+              "prompt": "Pick the right homophone.",
+              "sentence": "The ___ wore shining armor.",
+              "blanks": [
+                {
+                  "options": [
+                    "night",
+                    "knight"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "A knight wears armor.",
+              "reviewOf": "g4.u7.w3.d3"
+            }
+          ]
+        },
+        {
+          "id": "g4.u7.w4.d3",
+          "kind": "practice",
+          "title": "Formal Letters",
+          "standards": [
+            "L.4.3c",
+            "W.4.1"
+          ],
+          "rule": "A formal letter goes to an adult you don't know well, like a principal or a mayor. It has a greeting like Dear Principal Lee, a clear purpose, polite formal language, and a closing like Sincerely, followed by your name.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Dear Mayor Chen,"
+            },
+            {
+              "ok": true,
+              "text": "Sincerely,"
+            },
+            {
+              "ok": false,
+              "text": "Hey Mayor!"
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u7.w4.d3.q1",
+              "type": "mc",
+              "prompt": "Which greeting is best for a letter to the mayor?",
+              "options": [
+                "Dear Mayor Chen,",
+                "Hey Mayor!",
+                "Yo,"
+              ],
+              "answer": 0,
+              "why": "A formal greeting uses Dear, a title and a name, with a comma."
+            },
+            {
+              "id": "g4.u7.w4.d3.q2",
+              "type": "mc",
+              "prompt": "Which closing is formal?",
+              "options": [
+                "Sincerely,",
+                "See ya,",
+                "Later!"
+              ],
+              "answer": 0,
+              "why": "'Sincerely,' is a polite, formal closing."
+            },
+            {
+              "id": "g4.u7.w4.d3.q3",
+              "type": "mc",
+              "prompt": "Which sentence states a clear purpose?",
+              "options": [
+                "I am writing to ask for more bike racks at our school.",
+                "Bikes are cool.",
+                "Hi, it's me."
+              ],
+              "answer": 0,
+              "why": "It tells exactly why the letter was written."
+            },
+            {
+              "id": "g4.u7.w4.d3.q4",
+              "type": "fix",
+              "prompt": "Make it formal. Change 'gonna' to 'going to'.",
+              "sentence": "More bike racks are gonna help students.",
+              "answers": [
+                "More bike racks are going to help students."
+              ],
+              "why": "Formal writing uses 'going to'."
+            },
+            {
+              "id": "g4.u7.w4.d3.q5",
+              "type": "order",
+              "prompt": "Put the parts of a formal letter in order.",
+              "items": [
+                "Dear Principal Ortiz,",
+                "I am writing to suggest a school garden.",
+                "Thank you for considering my idea.",
+                "Sincerely,",
+                "Amira Haddad"
+              ],
+              "why": "Greeting, purpose, a polite ending, closing, then your name."
+            },
+            {
+              "id": "g4.u7.w4.d3.q6",
+              "type": "choose",
+              "prompt": "Pick the right word.",
+              "sentence": "___ going to announce the winners soon.",
+              "blanks": [
+                {
+                  "options": [
+                    "They're",
+                    "Their",
+                    "There"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "You can say 'They are going', so use they're.",
+              "reviewOf": "g4.u7.w1.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g4.u7.w4.write",
+        "title": "A Letter to the Principal",
+        "standards": [
+          "W.4.1",
+          "L.4.1f",
+          "L.4.3c"
+        ],
+        "prompt": "Write a formal letter to your principal suggesting one change at school. Plan first. Then write at least 6 sentences with a formal greeting, a clear purpose, 2 reasons, polite language and a formal closing. Check for fragments and run-ons.",
+        "sample": "Dear Principal Ortiz,\nI am writing to suggest that our school start a garden. First, a garden would help students learn science by watching plants grow. In addition, students could taste fresh vegetables that they grew themselves. Many families have offered to donate seeds and tools. Thank you for considering my idea, and I hope we can plant this spring.\nSincerely,\nAmira Haddad",
+        "plan": {
+          "topicPrompt": "Write one sentence that states what you want to change at school and why.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "A greeting with a comma (Dear ___,)",
+            "kind": "regex",
+            "pattern": "\\bDear [A-Za-z .]+,"
+          },
+          {
+            "label": "At least 6 sentences",
+            "kind": "minSentences",
+            "value": 6
+          },
+          {
+            "label": "A closing with a comma (Sincerely, Your friend,)",
+            "kind": "regex",
+            "pattern": "(Love|Your friend|Your neighbor|Sincerely|From|Best wishes|Respectfully|Thank you),"
+          }
+        ],
+        "selfChecks": [
+          "My letter has a formal greeting and closing.",
+          "I stated my purpose and gave reasons.",
+          "I used polite, formal language with no fragments or run-ons."
+        ]
+      },
+      "review": {
+        "id": "g4.u7.w4.review",
+        "kind": "review",
+        "title": "Unit 7 Review",
+        "standards": [
+          "L.4.1f",
+          "L.4.1g",
+          "L.4.2d",
+          "L.4.3c"
+        ],
+        "rule": "This review mixes all of Unit 7: commonly confused words, tricky spellings, homophones, fragments, run-ons and formal letters.",
+        "examples": [
+          {
+            "ok": true,
+            "text": "They're sure it's too late to visit their friend today."
+          }
+        ],
+        "questions": [
+          {
+            "id": "g4.u7.w4.review.q1",
+            "type": "choose",
+            "prompt": "Pick the right word for each blank.",
+            "sentence": "I'm ___ tired ___ walk ___ more miles.",
+            "blanks": [
+              {
+                "options": [
+                  "to",
+                  "too",
+                  "two"
+                ],
+                "answer": 1
+              },
+              {
+                "options": [
+                  "to",
+                  "too",
+                  "two"
+                ],
+                "answer": 0
+              },
+              {
+                "options": [
+                  "to",
+                  "too",
+                  "two"
+                ],
+                "answer": 2
+              }
+            ],
+            "why": "Too means more than enough, to comes before a verb, and two is the number.",
+            "reviewOf": "g4.u7.w1.d1"
+          },
+          {
+            "id": "g4.u7.w4.review.q2",
+            "type": "choose",
+            "prompt": "Pick the right word for each blank.",
+            "sentence": "___ bringing ___ dog over ___.",
+            "blanks": [
+              {
+                "options": [
+                  "They're",
+                  "Their",
+                  "There"
+                ],
+                "answer": 0
+              },
+              {
+                "options": [
+                  "there",
+                  "their",
+                  "they're"
+                ],
+                "answer": 1
+              },
+              {
+                "options": [
+                  "there",
+                  "their",
+                  "they're"
+                ],
+                "answer": 0
+              }
+            ],
+            "why": "They're means they are, their shows owning, and there is a place.",
+            "reviewOf": "g4.u7.w1.d2"
+          },
+          {
+            "id": "g4.u7.w4.review.q3",
+            "type": "fix",
+            "prompt": "Fix the word.",
+            "sentence": "My shoelace is lose.",
+            "answers": [
+              "My shoelace is loose."
+            ],
+            "why": "'Loose' means not tight.",
+            "reviewOf": "g4.u7.w2.d2"
+          },
+          {
+            "id": "g4.u7.w4.review.q4",
+            "type": "mc",
+            "prompt": "Which word is spelled correctly?",
+            "options": [
+              "seperate",
+              "separate"
+            ],
+            "answer": 1,
+            "why": "There's 'a rat' in separate.",
+            "reviewOf": "g4.u7.w3.d2"
+          },
+          {
+            "id": "g4.u7.w4.review.q5",
+            "type": "fix",
+            "prompt": "Fix the comma splice with a comma and 'but'.",
+            "sentence": "The hallway is long, it has no benches.",
+            "answers": [
+              "The hallway is long, but it has no benches."
+            ],
+            "why": "Keep the comma and add 'but'.",
+            "reviewOf": "g4.u7.w4.d2"
+          },
+          {
+            "id": "g4.u7.w4.review.q6",
+            "type": "mc",
+            "prompt": "Which closing is formal?",
+            "options": [
+              "Sincerely,",
+              "Bye!"
+            ],
+            "answer": 0,
+            "why": "'Sincerely,' fits a formal letter.",
+            "reviewOf": "g4.u7.w4.d3"
+          }
+        ]
+      }
+    }
+  ]
+}
