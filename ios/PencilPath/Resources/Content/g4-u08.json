@@ -1,0 +1,1503 @@
+{
+  "schemaVersion": 1,
+  "grade": 4,
+  "unit": 8,
+  "id": "g4.u8",
+  "title": "Year in Review",
+  "weeks": [
+    {
+      "id": "g4.u8.w1",
+      "number": 29,
+      "theme": "Punctuation Power",
+      "lessons": [
+        {
+          "id": "g4.u8.w1.d1",
+          "kind": "practice",
+          "title": "Commas Everywhere",
+          "standards": [
+            "L.4.2c",
+            "L.4.2b"
+          ],
+          "rule": "Commas have many jobs: in a series (apples, pears, and plums), in dates and places (May 4, 2027; Reno, Nevada), after introductory words and phrases (After lunch,), before a conjunction in a compound sentence, and with dialogue.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "After lunch on May 4, 2027, we drove to Reno, Nevada, and saw a rodeo."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u8.w1.d1.q1",
+              "type": "fix",
+              "prompt": "Add commas to the series.",
+              "sentence": "We packed tents sleeping bags and lanterns.",
+              "answers": [
+                "We packed tents, sleeping bags, and lanterns.",
+                "We packed tents, sleeping bags and lanterns."
+              ],
+              "why": "Put a comma after each item before the last one."
+            },
+            {
+              "id": "g4.u8.w1.d1.q2",
+              "type": "fix",
+              "prompt": "Add the comma in the date.",
+              "sentence": "The fair opens on June 12 2027.",
+              "answers": [
+                "The fair opens on June 12, 2027."
+              ],
+              "why": "A comma goes between the day and the year."
+            },
+            {
+              "id": "g4.u8.w1.d1.q3",
+              "type": "fix",
+              "prompt": "Add a comma after the introductory phrase.",
+              "sentence": "After the long hike we rested by the stream.",
+              "answers": [
+                "After the long hike, we rested by the stream."
+              ],
+              "why": "Put a comma after a phrase that starts the sentence."
+            },
+            {
+              "id": "g4.u8.w1.d1.q4",
+              "type": "fix",
+              "prompt": "Add the comma before the conjunction.",
+              "sentence": "The trail was steep but the view was worth it.",
+              "answers": [
+                "The trail was steep, but the view was worth it."
+              ],
+              "why": "It joins two complete sentences, so put a comma before 'but'."
+            },
+            {
+              "id": "g4.u8.w1.d1.q5",
+              "type": "mc",
+              "prompt": "Which sentence uses commas correctly?",
+              "options": [
+                "Yes, we visited Austin, Texas, last spring.",
+                "Yes we visited, Austin Texas last spring."
+              ],
+              "answer": 0,
+              "why": "Commas go after 'Yes' and around the state."
+            },
+            {
+              "id": "g4.u8.w1.d1.q6",
+              "type": "choose",
+              "prompt": "Pick the right word.",
+              "sentence": "___ the best day ever!",
+              "blanks": [
+                {
+                  "options": [
+                    "Its",
+                    "It's"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "You can say 'It is the best day', so use it's.",
+              "reviewOf": "g4.u7.w1.d3"
+            }
+          ]
+        },
+        {
+          "id": "g4.u8.w1.d2",
+          "kind": "practice",
+          "title": "Quotation Mark Review",
+          "standards": [
+            "L.4.2b"
+          ],
+          "rule": "Use quotation marks for a speaker's exact words and for exact words quoted from a text. Remember the comma with the speaker tag, the capital at the start, and the end mark inside.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Grandma asked, \"Are you hungry?\""
+            },
+            {
+              "ok": true,
+              "text": "The article says, \"Volcanoes can create new islands.\""
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u8.w1.d2.q1",
+              "type": "fix",
+              "prompt": "Punctuate the dialogue.",
+              "sentence": "Grandma asked are you hungry",
+              "answers": [
+                "Grandma asked, \"Are you hungry?\""
+              ],
+              "why": "Comma after 'asked', quotation marks, a capital A and a question mark inside."
+            },
+            {
+              "id": "g4.u8.w1.d2.q2",
+              "type": "fix",
+              "prompt": "Punctuate the quotation from a text.",
+              "sentence": "The article says \"volcanoes can create new islands\".",
+              "answers": [
+                "The article says, \"Volcanoes can create new islands.\""
+              ],
+              "why": "Comma after 'says', a capital V and the period inside the quotation marks."
+            },
+            {
+              "id": "g4.u8.w1.d2.q3",
+              "type": "mc",
+              "prompt": "Which split quotation is correct?",
+              "options": [
+                "\"If you hurry,\" said Dad, \"you can catch the bus.\"",
+                "\"If you hurry,\" said Dad, \"You can catch the bus.\""
+              ],
+              "answer": 0,
+              "why": "It's one sentence split in two, so 'you' stays small."
+            },
+            {
+              "id": "g4.u8.w1.d2.q4",
+              "type": "mc",
+              "prompt": "Which sentence does NOT need quotation marks?",
+              "options": [
+                "Leo said that he was tired.",
+                "Leo said, I am tired."
+              ],
+              "answer": 0,
+              "why": "It reports what Leo said without his exact words."
+            },
+            {
+              "id": "g4.u8.w1.d2.q5",
+              "type": "fix",
+              "prompt": "Add quotation marks.",
+              "sentence": "Please pass the salt, said Omar.",
+              "answers": [
+                "\"Please pass the salt,\" said Omar."
+              ],
+              "why": "Omar's exact words, with the comma, go inside the quotation marks."
+            },
+            {
+              "id": "g4.u8.w1.d2.q6",
+              "type": "choose",
+              "prompt": "Pick the right word.",
+              "sentence": "___ ready for the spelling bee?",
+              "blanks": [
+                {
+                  "options": [
+                    "Whose",
+                    "Who's"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "You can say 'Who is ready', so use who's.",
+              "reviewOf": "g4.u7.w2.d3"
+            }
+          ]
+        },
+        {
+          "id": "g4.u8.w1.d3",
+          "kind": "practice",
+          "title": "End Marks for Effect",
+          "standards": [
+            "L.4.3b"
+          ],
+          "rule": "Choose end marks on purpose. A period makes a calm statement. A question mark asks something or makes the reader wonder. An exclamation point adds excitement or surprise. An ellipsis builds suspense.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "We won!"
+            },
+            {
+              "ok": true,
+              "text": "The door creaked open slowly..."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u8.w1.d3.q1",
+              "type": "mc",
+              "prompt": "Which version sounds most exciting?",
+              "options": [
+                "We won!",
+                "We won.",
+                "We won?"
+              ],
+              "answer": 0,
+              "why": "The exclamation point shows excitement."
+            },
+            {
+              "id": "g4.u8.w1.d3.q2",
+              "type": "mc",
+              "prompt": "Which version makes the reader wonder?",
+              "options": [
+                "What was hiding in the closet?",
+                "Something was in the closet."
+              ],
+              "answer": 0,
+              "why": "A question makes the reader curious."
+            },
+            {
+              "id": "g4.u8.w1.d3.q3",
+              "type": "mc",
+              "prompt": "Which version builds suspense?",
+              "options": [
+                "The door creaked open slowly...",
+                "The door opened."
+              ],
+              "answer": 0,
+              "why": "The ellipsis makes the reader wait."
+            },
+            {
+              "id": "g4.u8.w1.d3.q4",
+              "type": "choose",
+              "prompt": "Pick the end mark.",
+              "sentence": "Watch out for that falling branch___",
+              "blanks": [
+                {
+                  "options": [
+                    "!",
+                    "."
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "It's a warning with strong feeling."
+            },
+            {
+              "id": "g4.u8.w1.d3.q5",
+              "type": "mc",
+              "prompt": "Which one shows calm, plain information?",
+              "options": [
+                "The library opens at nine.",
+                "The library opens at nine!!!"
+              ],
+              "answer": 0,
+              "why": "A period fits a calm fact."
+            },
+            {
+              "id": "g4.u8.w1.d3.q6",
+              "type": "choose",
+              "prompt": "Pick the right homophone.",
+              "sentence": "I need to ___ a thank-you note.",
+              "blanks": [
+                {
+                  "options": [
+                    "right",
+                    "write"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "'Write' means to put words on paper.",
+              "reviewOf": "g4.u7.w3.d3"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g4.u8.w1.write",
+        "title": "A Thrilling Moment",
+        "standards": [
+          "W.4.3",
+          "L.4.2b",
+          "L.4.3b"
+        ],
+        "prompt": "Write about a thrilling moment, like a roller coaster ride or a big game. Plan first. Then write at least 6 sentences with dialogue, commas doing at least 3 different jobs, and end marks chosen for effect.",
+        "sample": "On July 4, 2026, my family rode the Thunder Loop at Pinewood Park. The car clicked slowly up the hill, and my stomach twisted into a knot. \"Are you scared?\" my brother asked. I gripped the bar and whispered, \"Maybe a little...\" Suddenly, we plunged down the track! When the ride ended, I laughed so hard that I asked to go again.",
+        "plan": {
+          "topicPrompt": "Write one sentence about the most thrilling moment you can remember, real or imagined.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 6 sentences",
+            "kind": "minSentences",
+            "value": 6
+          },
+          {
+            "label": "Dialogue in quotation marks",
+            "kind": "contains",
+            "text": "\""
+          },
+          {
+            "label": "An end mark for effect (! ? or …)",
+            "kind": "regex",
+            "pattern": "!|\\?|…|\\.\\.\\."
+          }
+        ],
+        "selfChecks": [
+          "I used commas for different jobs.",
+          "I punctuated dialogue correctly.",
+          "I chose end marks to create excitement or suspense."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g4.u8.w2",
+      "number": 30,
+      "theme": "Grammar Review",
+      "lessons": [
+        {
+          "id": "g4.u8.w2.d1",
+          "kind": "practice",
+          "title": "Relative Pronouns and Adverbs",
+          "standards": [
+            "L.4.1a"
+          ],
+          "rule": "Remember: who, whom and whose are for people. Which and that are for things and animals. Where, when and why tell about a place, a time and a reason. Use commas around extra information.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "My aunt, who lives in Maine, showed me the beach where she found sea glass."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u8.w2.d1.q1",
+              "type": "choose",
+              "prompt": "Pick the relative pronoun.",
+              "sentence": "The girl ___ painting won a prize is my neighbor.",
+              "blanks": [
+                {
+                  "options": [
+                    "who",
+                    "whose"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "The painting belongs to the girl, so use whose.",
+              "reviewOf": "g4.u2.w1.d1"
+            },
+            {
+              "id": "g4.u8.w2.d1.q2",
+              "type": "choose",
+              "prompt": "Pick the relative pronoun.",
+              "sentence": "My bike, ___ is red, has a bell.",
+              "blanks": [
+                {
+                  "options": [
+                    "which",
+                    "that"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Extra information set off with commas uses which.",
+              "reviewOf": "g4.u2.w1.d2"
+            },
+            {
+              "id": "g4.u8.w2.d1.q3",
+              "type": "choose",
+              "prompt": "Pick the relative adverb.",
+              "sentence": "I remember the summer ___ we went to Maine.",
+              "blanks": [
+                {
+                  "options": [
+                    "when",
+                    "where"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "It tells about a time, so use when.",
+              "reviewOf": "g4.u2.w1.d3"
+            },
+            {
+              "id": "g4.u8.w2.d1.q4",
+              "type": "choose",
+              "prompt": "Pick the relative pronoun.",
+              "sentence": "The teacher ___ helped me was kind.",
+              "blanks": [
+                {
+                  "options": [
+                    "who",
+                    "which"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "A teacher is a person, so use who.",
+              "reviewOf": "g4.u2.w1.d1"
+            },
+            {
+              "id": "g4.u8.w2.d1.q5",
+              "type": "fix",
+              "prompt": "Add commas around the extra information.",
+              "sentence": "Mount Rainier which is a volcano is in Washington.",
+              "answers": [
+                "Mount Rainier, which is a volcano, is in Washington."
+              ],
+              "why": "'Which is a volcano' is extra information, so set it off with commas.",
+              "reviewOf": "g4.u2.w1.d2"
+            },
+            {
+              "id": "g4.u8.w2.d1.q6",
+              "type": "choose",
+              "prompt": "Pick the relative adverb.",
+              "sentence": "This is the park ___ I learned to skate.",
+              "blanks": [
+                {
+                  "options": [
+                    "where",
+                    "why"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "It tells about a place, so use where.",
+              "reviewOf": "g4.u2.w1.d3"
+            }
+          ]
+        },
+        {
+          "id": "g4.u8.w2.d2",
+          "kind": "practice",
+          "title": "Progressive and Modal Verbs",
+          "standards": [
+            "L.4.1b",
+            "L.4.1c"
+          ],
+          "rule": "Remember: progressive verbs use am, is, are, was, were or will be plus an -ing verb. Modals like can, may, must and should change a verb's meaning, and the verb after a modal never gets -s.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "We were practicing when Coach said we should rest."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u8.w2.d2.q1",
+              "type": "choose",
+              "prompt": "Pick the verb.",
+              "sentence": "Listen! The choir ___.",
+              "blanks": [
+                {
+                  "options": [
+                    "is singing",
+                    "sings"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Listen!' means it's happening right now, so use the present progressive.",
+              "reviewOf": "g4.u3.w1.d1"
+            },
+            {
+              "id": "g4.u8.w2.d2.q2",
+              "type": "choose",
+              "prompt": "Pick the helping verb.",
+              "sentence": "We ___ hiking when it started to snow.",
+              "blanks": [
+                {
+                  "options": [
+                    "were",
+                    "was"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Use were with we.",
+              "reviewOf": "g4.u3.w1.d2"
+            },
+            {
+              "id": "g4.u8.w2.d2.q3",
+              "type": "fix",
+              "prompt": "Add the missing word.",
+              "sentence": "Tomorrow at noon, we will flying to Ohio.",
+              "answers": [
+                "Tomorrow at noon, we will be flying to Ohio."
+              ],
+              "why": "The future progressive needs will be.",
+              "reviewOf": "g4.u3.w1.d3"
+            },
+            {
+              "id": "g4.u8.w2.d2.q4",
+              "type": "choose",
+              "prompt": "It's a rule. Pick the modal verb.",
+              "sentence": "You ___ wear a helmet when you ride.",
+              "blanks": [
+                {
+                  "options": [
+                    "must",
+                    "might"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Rules use must.",
+              "reviewOf": "g4.u3.w2.d3"
+            },
+            {
+              "id": "g4.u8.w2.d2.q5",
+              "type": "choose",
+              "prompt": "Pick the modal verb.",
+              "sentence": "___ I borrow a pencil, please?",
+              "blanks": [
+                {
+                  "options": [
+                    "May",
+                    "Must"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Asking for permission uses may.",
+              "reviewOf": "g4.u3.w2.d2"
+            },
+            {
+              "id": "g4.u8.w2.d2.q6",
+              "type": "fix",
+              "prompt": "Fix the verb after the modal.",
+              "sentence": "Frogs can breathes through their skin.",
+              "answers": [
+                "Frogs can breathe through their skin."
+              ],
+              "why": "The verb after a modal never gets -s.",
+              "reviewOf": "g4.u3.w2.d1"
+            }
+          ]
+        },
+        {
+          "id": "g4.u8.w2.d3",
+          "kind": "practice",
+          "title": "Adjective Order and Prepositions",
+          "standards": [
+            "L.4.1d",
+            "L.4.1e"
+          ],
+          "rule": "Remember: adjectives go in order (number, opinion, size, age, shape, color, origin, material, purpose). Prepositional phrases add details about where, when and which one.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Two beautiful old blue vases sat on the shelf above the fireplace."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u8.w2.d3.q1",
+              "type": "mc",
+              "prompt": "Which phrase is in the right order?",
+              "options": [
+                "a beautiful old blue vase",
+                "a blue old beautiful vase"
+              ],
+              "answer": 0,
+              "why": "Opinion, then age, then color.",
+              "reviewOf": "g4.u5.w1.d2"
+            },
+            {
+              "id": "g4.u8.w2.d3.q2",
+              "type": "fix",
+              "prompt": "Put the adjectives in order.",
+              "sentence": "We found a silver tiny key.",
+              "answers": [
+                "We found a tiny silver key."
+              ],
+              "why": "Size comes before color or material.",
+              "reviewOf": "g4.u5.w1.d2"
+            },
+            {
+              "id": "g4.u8.w2.d3.q3",
+              "type": "choose",
+              "prompt": "Pick the phrase in the right order.",
+              "sentence": "I bought a ___ bag.",
+              "blanks": [
+                {
+                  "options": [
+                    "red cotton",
+                    "cotton red"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Color comes before material.",
+              "reviewOf": "g4.u5.w1.d3"
+            },
+            {
+              "id": "g4.u8.w2.d3.q4",
+              "type": "tap",
+              "prompt": "Tap the 3 words in the prepositional phrase.",
+              "sentence": "The ducks swam across the pond.",
+              "answer": [
+                3,
+                4,
+                5
+              ],
+              "why": "'across the pond' starts with a preposition and ends with a noun.",
+              "reviewOf": "g4.u5.w2.d2"
+            },
+            {
+              "id": "g4.u8.w2.d3.q5",
+              "type": "fix",
+              "prompt": "Add a comma after the introductory phrase.",
+              "sentence": "Under the bright stars we told stories.",
+              "answers": [
+                "Under the bright stars, we told stories."
+              ],
+              "why": "Put a comma after a phrase that starts the sentence.",
+              "reviewOf": "g4.u5.w2.d3"
+            },
+            {
+              "id": "g4.u8.w2.d3.q6",
+              "type": "mc",
+              "prompt": "What does 'in the green hat' tell?",
+              "sentence": "The boy in the green hat waved.",
+              "options": [
+                "Which boy",
+                "When",
+                "How"
+              ],
+              "answer": 0,
+              "why": "It tells which boy waved.",
+              "reviewOf": "g4.u5.w2.d3"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g4.u8.w2.write",
+        "title": "The Best Thing I Learned",
+        "standards": [
+          "W.4.2",
+          "L.4.1a",
+          "L.4.1b",
+          "L.4.1c"
+        ],
+        "prompt": "Write about the best thing you learned this year, in or out of school. Plan first. Then write at least 6 sentences that use a relative pronoun, a progressive verb, a modal verb and a prepositional phrase.",
+        "sample": "The best thing I learned this year was how to bake bread with my uncle, who is a chef. Every Sunday morning, we were kneading dough in his tiny kitchen. He showed me that bread must rise in a warm place. At first, my loaves were as flat as pancakes. Now I can bake a soft, golden loaf by myself. I am already planning to teach my little sister next summer.",
+        "plan": {
+          "topicPrompt": "Write a topic sentence that names the best thing you learned this year.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 6 sentences",
+            "kind": "minSentences",
+            "value": 6
+          },
+          {
+            "label": "A relative pronoun (who, which, that…)",
+            "kind": "countWords",
+            "words": [
+              "who",
+              "whom",
+              "whose",
+              "which",
+              "that",
+              "where",
+              "when",
+              "why"
+            ],
+            "min": 1
+          },
+          {
+            "label": "A progressive verb (was or were + -ing…)",
+            "kind": "regex",
+            "pattern": "\\b(am|is|are|was|were|be) [a-z]+ing\\b"
+          },
+          {
+            "label": "A modal verb (can, must, should…)",
+            "kind": "countWords",
+            "words": [
+              "can",
+              "could",
+              "may",
+              "might",
+              "must",
+              "should",
+              "will"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "I used a relative pronoun, a progressive verb and a modal verb.",
+          "My prepositional phrases add useful details.",
+          "My details explain why it was the best thing I learned."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g4.u8.w3",
+      "number": 31,
+      "theme": "Writing Review",
+      "lessons": [
+        {
+          "id": "g4.u8.w3.d1",
+          "kind": "practice",
+          "title": "Opinion Check",
+          "standards": [
+            "W.4.1"
+          ],
+          "rule": "Remember: an opinion essay has an introduction with a clear opinion, body paragraphs with supported reasons, linking words, formal language and a conclusion.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "I believe every student should learn an instrument. In addition, music builds teamwork."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u8.w3.d1.q1",
+              "type": "mc",
+              "prompt": "Which is the strongest opinion statement?",
+              "options": [
+                "I believe every student should learn to play an instrument.",
+                "Instruments make sounds."
+              ],
+              "answer": 0,
+              "why": "It clearly states what the writer thinks.",
+              "reviewOf": "g4.u2.w2.d1"
+            },
+            {
+              "id": "g4.u8.w3.d1.q2",
+              "type": "mc",
+              "prompt": "Opinion: 'Kids should walk to school when it's safe.' Which is the best support?",
+              "options": [
+                "Walking gives kids exercise before class.",
+                "My shoes are blue."
+              ],
+              "answer": 0,
+              "why": "It explains a real benefit.",
+              "reviewOf": "g4.u2.w2.d2"
+            },
+            {
+              "id": "g4.u8.w3.d1.q3",
+              "type": "choose",
+              "prompt": "Pick the linking words.",
+              "sentence": "Walking is healthy. ___, it's better for the air than driving.",
+              "blanks": [
+                {
+                  "options": [
+                    "In addition",
+                    "For instance"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Cleaner air is a second, separate reason.",
+              "reviewOf": "g4.u2.w3.d1"
+            },
+            {
+              "id": "g4.u8.w3.d1.q4",
+              "type": "mc",
+              "prompt": "Which conclusion has a call to action?",
+              "options": [
+                "Let's start a walk-to-school day this spring!",
+                "Walking is a thing."
+              ],
+              "answer": 0,
+              "why": "It asks the reader to do something.",
+              "reviewOf": "g4.u2.w3.d2"
+            },
+            {
+              "id": "g4.u8.w3.d1.q5",
+              "type": "mc",
+              "prompt": "Which sentence is formal?",
+              "options": [
+                "Walking to school is kinda awesome.",
+                "Walking to school has many benefits."
+              ],
+              "answer": 1,
+              "why": "It uses exact, polite words.",
+              "reviewOf": "g4.u2.w3.d3"
+            },
+            {
+              "id": "g4.u8.w3.d1.q6",
+              "type": "order",
+              "prompt": "Put the parts of the opinion essay in order.",
+              "items": [
+                "Introduction with opinion",
+                "Reason 1 with support",
+                "Reason 2 with support",
+                "Conclusion with call to action"
+              ],
+              "why": "Opinion, supported reasons, then the conclusion.",
+              "reviewOf": "g4.u2.w2.d3"
+            }
+          ]
+        },
+        {
+          "id": "g4.u8.w3.d2",
+          "kind": "practice",
+          "title": "Informative Check",
+          "standards": [
+            "W.4.2"
+          ],
+          "rule": "Remember: an informative essay introduces the topic, groups facts under headings, uses definitions, sources, linking words and topic words, and ends with a conclusion.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "According to the beekeeper, a hive can hold thousands of bees."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u8.w3.d2.q1",
+              "type": "mc",
+              "prompt": "Which introduction tells what the reader will learn?",
+              "options": [
+                "This report explains how honeybees make honey.",
+                "Bees!"
+              ],
+              "answer": 0,
+              "why": "It names the topic and what the reader will learn.",
+              "reviewOf": "g4.u3.w4.d1"
+            },
+            {
+              "id": "g4.u8.w3.d2.q2",
+              "type": "mc",
+              "prompt": "Which heading fits a section about what owls eat?",
+              "options": [
+                "Owl Diets",
+                "Owls Rule"
+              ],
+              "answer": 0,
+              "why": "It's short and matches the section.",
+              "reviewOf": "g4.u3.w4.d3"
+            },
+            {
+              "id": "g4.u8.w3.d2.q3",
+              "type": "mc",
+              "prompt": "Which sentence includes a definition?",
+              "options": [
+                "Nectar, a sweet liquid in flowers, is food for bees.",
+                "Nectar is yummy."
+              ],
+              "answer": 0,
+              "why": "It explains what nectar is.",
+              "reviewOf": "g4.u4.w1.d1"
+            },
+            {
+              "id": "g4.u8.w3.d2.q4",
+              "type": "fix",
+              "prompt": "Add the missing comma.",
+              "sentence": "According to the beekeeper a hive can hold thousands of bees.",
+              "answers": [
+                "According to the beekeeper, a hive can hold thousands of bees."
+              ],
+              "why": "Put a comma after the source.",
+              "reviewOf": "g4.u4.w2.d3"
+            },
+            {
+              "id": "g4.u8.w3.d2.q5",
+              "type": "choose",
+              "prompt": "Pick the linking words.",
+              "sentence": "Bees pollinate flowers. ___, many fruits and vegetables can grow.",
+              "blanks": [
+                {
+                  "options": [
+                    "As a result",
+                    "However"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Growing fruit is a result of pollination.",
+              "reviewOf": "g4.u4.w3.d1"
+            },
+            {
+              "id": "g4.u8.w3.d2.q6",
+              "type": "mc",
+              "prompt": "Which conclusion fits a report on bees?",
+              "options": [
+                "Without bees, many of our favorite foods would disappear.",
+                "I saw a bee."
+              ],
+              "answer": 0,
+              "why": "It sums up why bees matter.",
+              "reviewOf": "g4.u4.w3.d3"
+            }
+          ]
+        },
+        {
+          "id": "g4.u8.w3.d3",
+          "kind": "practice",
+          "title": "Narrative Check",
+          "standards": [
+            "W.4.3"
+          ],
+          "rule": "Remember: a narrative introduces a narrator, characters and a setting, uses dialogue and description, shows events in order with transitions, and ends by solving the problem.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "On a stormy night at Lighthouse Point, Nell heard a cry for help."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u8.w3.d3.q1",
+              "type": "mc",
+              "prompt": "Which opening best sets the scene?",
+              "options": [
+                "On a stormy night at Lighthouse Point, the waves crashed against the rocks.",
+                "Something happened."
+              ],
+              "answer": 0,
+              "why": "It tells where and when, with sensory details.",
+              "reviewOf": "g4.u5.w4.d2"
+            },
+            {
+              "id": "g4.u8.w3.d3.q2",
+              "type": "mc",
+              "prompt": "Which point of view is this?",
+              "sentence": "I grabbed the rope and pulled with all my strength.",
+              "options": [
+                "First person",
+                "Third person"
+              ],
+              "answer": 0,
+              "why": "The narrator says 'I'.",
+              "reviewOf": "g4.u5.w4.d1"
+            },
+            {
+              "id": "g4.u8.w3.d3.q3",
+              "type": "choose",
+              "prompt": "Pick the transition.",
+              "sentence": "The power went out. ___, a candle flickered in the hallway.",
+              "blanks": [
+                {
+                  "options": [
+                    "Suddenly",
+                    "Finally"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Suddenly' signals a surprise.",
+              "reviewOf": "g4.u5.w4.d3"
+            },
+            {
+              "id": "g4.u8.w3.d3.q4",
+              "type": "mc",
+              "prompt": "Which line of dialogue moves the story forward?",
+              "options": [
+                "\"The tide is coming in—we have to climb higher!\"",
+                "\"Hey.\""
+              ],
+              "answer": 0,
+              "why": "It reveals danger and what the characters must do.",
+              "reviewOf": "g4.u6.w2.d1"
+            },
+            {
+              "id": "g4.u8.w3.d3.q5",
+              "type": "mc",
+              "prompt": "Which sentence SHOWS fear?",
+              "options": [
+                "Her teeth chattered, and she clutched the railing.",
+                "She was afraid."
+              ],
+              "answer": 0,
+              "why": "Chattering teeth and clutching show the fear.",
+              "reviewOf": "g4.u6.w4.d1"
+            },
+            {
+              "id": "g4.u8.w3.d3.q6",
+              "type": "mc",
+              "prompt": "Which is the strongest ending?",
+              "options": [
+                "At last, the rescue boat appeared, and Nell finally let herself smile.",
+                "Then the story ended."
+              ],
+              "answer": 0,
+              "why": "It solves the problem and shows a feeling.",
+              "reviewOf": "g4.u6.w3.d3"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g4.u8.w3.write",
+        "title": "My Best Writing: Plan",
+        "standards": [
+          "W.4.1",
+          "W.4.2",
+          "W.4.3"
+        ],
+        "prompt": "This is the start of your best piece of the year. Choose opinion, informative or narrative writing. Plan your topic sentence and 3 details or reasons. Then write your opening paragraph.",
+        "sample": "I believe every school should have a reading buddy program. In a reading buddy program, older students read with younger students once a week. Reading buddies help young readers grow, build friendships and make older students feel like leaders.",
+        "plan": {
+          "topicPrompt": "Choose opinion, informative or narrative, and write your topic sentence or opinion statement.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 3 sentences",
+            "kind": "minSentences",
+            "value": 3
+          }
+        ],
+        "selfChecks": [
+          "I chose one form of writing.",
+          "My opening has a clear topic sentence or opinion statement.",
+          "My plan has 3 details or reasons."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g4.u8.w4",
+      "number": 32,
+      "theme": "Final Edit",
+      "lessons": [
+        {
+          "id": "g4.u8.w4.d1",
+          "kind": "practice",
+          "title": "Capitals and Commas",
+          "standards": [
+            "L.4.2a",
+            "L.4.2c"
+          ],
+          "rule": "Final edit, part 1: capitals for names, places, events and titles, and commas in compound sentences and after introductory phrases.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "On Presidents' Day, we visited the Lincoln Memorial, and it was huge."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u8.w4.d1.q1",
+              "type": "fix",
+              "prompt": "Fix the capitals.",
+              "sentence": "we visited the lincoln memorial on presidents' day.",
+              "answers": [
+                "We visited the Lincoln Memorial on Presidents' Day."
+              ],
+              "why": "Capitalize the start of the sentence, the name of the place and the holiday.",
+              "reviewOf": "g4.u1.w4.d2"
+            },
+            {
+              "id": "g4.u8.w4.d1.q2",
+              "type": "fix",
+              "prompt": "Fix the title.",
+              "sentence": "a map of the hidden kingdom",
+              "answers": [
+                "A Map of the Hidden Kingdom"
+              ],
+              "why": "Capitalize the first word and the important words. 'of' and 'the' stay small.",
+              "reviewOf": "g4.u1.w4.d3"
+            },
+            {
+              "id": "g4.u8.w4.d1.q3",
+              "type": "fix",
+              "prompt": "Add the missing comma.",
+              "sentence": "I wanted to swim but the pool was closed.",
+              "answers": [
+                "I wanted to swim, but the pool was closed."
+              ],
+              "why": "It joins two complete sentences, so put a comma before 'but'.",
+              "reviewOf": "g4.u1.w3.d2"
+            },
+            {
+              "id": "g4.u8.w4.d1.q4",
+              "type": "fix",
+              "prompt": "Take out the comma that doesn't belong.",
+              "sentence": "We laughed, and sang all the way home.",
+              "answers": [
+                "We laughed and sang all the way home."
+              ],
+              "why": "'Sang all the way home' has no subject, so no comma.",
+              "reviewOf": "g4.u1.w3.d3"
+            },
+            {
+              "id": "g4.u8.w4.d1.q5",
+              "type": "fix",
+              "prompt": "Add a comma after the introductory phrase.",
+              "sentence": "In the middle of the night the dog barked.",
+              "answers": [
+                "In the middle of the night, the dog barked."
+              ],
+              "why": "Put a comma after a long phrase that starts the sentence.",
+              "reviewOf": "g4.u5.w2.d3"
+            },
+            {
+              "id": "g4.u8.w4.d1.q6",
+              "type": "mc",
+              "prompt": "Which one is correct?",
+              "options": [
+                "Last spring we flew to Tokyo, Japan.",
+                "Last spring we flew to tokyo, japan."
+              ],
+              "answer": 0,
+              "why": "Cities and countries get capitals.",
+              "reviewOf": "g4.u1.w4.d2"
+            }
+          ]
+        },
+        {
+          "id": "g4.u8.w4.d2",
+          "kind": "practice",
+          "title": "Words and Spelling",
+          "standards": [
+            "L.4.1g",
+            "L.4.2d",
+            "L.4.3a"
+          ],
+          "rule": "Final edit, part 2: commonly confused words, tricky spellings, homophones and precise word choice.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "You're going to love your new puppy because it's so friendly."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u8.w4.d2.q1",
+              "type": "choose",
+              "prompt": "Pick the right word for each blank.",
+              "sentence": "___ going to love ___ new puppy!",
+              "blanks": [
+                {
+                  "options": [
+                    "You're",
+                    "Your"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "options": [
+                    "your",
+                    "you're"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'You are going', so you're. The puppy belongs to you, so your.",
+              "reviewOf": "g4.u7.w1.d3"
+            },
+            {
+              "id": "g4.u8.w4.d2.q2",
+              "type": "choose",
+              "prompt": "Pick the right word for each blank.",
+              "sentence": "The team won ___ game, and ___ celebrating now.",
+              "blanks": [
+                {
+                  "options": [
+                    "their",
+                    "there",
+                    "they're"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "options": [
+                    "their",
+                    "there",
+                    "they're"
+                  ],
+                  "answer": 2
+                }
+              ],
+              "why": "Their shows owning. They're means they are.",
+              "reviewOf": "g4.u7.w1.d2"
+            },
+            {
+              "id": "g4.u8.w4.d2.q3",
+              "type": "mc",
+              "prompt": "Which word is spelled correctly?",
+              "options": [
+                "becuase",
+                "because"
+              ],
+              "answer": 1,
+              "why": "Big elephants can always understand small elephants.",
+              "reviewOf": "g4.u7.w3.d2"
+            },
+            {
+              "id": "g4.u8.w4.d2.q4",
+              "type": "choose",
+              "prompt": "Pick the right word.",
+              "sentence": "My backpack is heavier ___ yours.",
+              "blanks": [
+                {
+                  "options": [
+                    "then",
+                    "than"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "'Than' compares.",
+              "reviewOf": "g4.u7.w2.d2"
+            },
+            {
+              "id": "g4.u8.w4.d2.q5",
+              "type": "mc",
+              "prompt": "Which word is the most precise?",
+              "options": [
+                "thing",
+                "object",
+                "compass"
+              ],
+              "answer": 2,
+              "why": "'Compass' names exactly what it is.",
+              "reviewOf": "g4.u2.w4.d1"
+            },
+            {
+              "id": "g4.u8.w4.d2.q6",
+              "type": "choose",
+              "prompt": "Pick the right homophone.",
+              "sentence": "Please ___ the answer on the board.",
+              "blanks": [
+                {
+                  "options": [
+                    "right",
+                    "write"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "'Write' means to put words down.",
+              "reviewOf": "g4.u7.w3.d3"
+            }
+          ]
+        },
+        {
+          "id": "g4.u8.w4.d3",
+          "kind": "practice",
+          "title": "Sentences",
+          "standards": [
+            "L.4.1f",
+            "W.4.5"
+          ],
+          "rule": "Final edit, part 3: complete sentences with no fragments, run-ons or comma splices, and smooth sentences instead of choppy ones.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "We cheered loudly when our team scored, and the crowd joined in."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g4.u8.w4.d3.q1",
+              "type": "fix",
+              "prompt": "Fix the fragment by joining it.",
+              "sentence": "We cheered loudly. When our team scored.",
+              "answers": [
+                "We cheered loudly when our team scored."
+              ],
+              "why": "Take out the period and make 'when' small.",
+              "reviewOf": "g4.u1.w1.d3"
+            },
+            {
+              "id": "g4.u8.w4.d3.q2",
+              "type": "fix",
+              "prompt": "Fix the run-on with a comma and 'so'.",
+              "sentence": "The bus was late we walked to school.",
+              "answers": [
+                "The bus was late, so we walked to school."
+              ],
+              "why": "Add a comma and 'so' between the two sentences.",
+              "reviewOf": "g4.u1.w2.d3"
+            },
+            {
+              "id": "g4.u8.w4.d3.q3",
+              "type": "combine",
+              "prompt": "Combine the choppy sentences.",
+              "sentences": [
+                "Dolphins are smart.",
+                "Dolphins are playful."
+              ],
+              "hint": "Use and",
+              "answers": [
+                "Dolphins are smart and playful."
+              ],
+              "why": "Both describe dolphins, so join the describing words.",
+              "reviewOf": "g4.u4.w4.d1"
+            },
+            {
+              "id": "g4.u8.w4.d3.q4",
+              "type": "mc",
+              "prompt": "Which one is a complete sentence?",
+              "options": [
+                "After the long, exciting game.",
+                "The long, exciting game ended at nine."
+              ],
+              "answer": 1,
+              "why": "It has a subject and a predicate.",
+              "reviewOf": "g4.u1.w1.d2"
+            },
+            {
+              "id": "g4.u8.w4.d3.q5",
+              "type": "fix",
+              "prompt": "Fix the comma splice with a period.",
+              "sentence": "The museum opened, we rushed inside.",
+              "answers": [
+                "The museum opened. We rushed inside."
+              ],
+              "why": "Change the comma to a period, then a capital W.",
+              "reviewOf": "g4.u1.w2.d2"
+            },
+            {
+              "id": "g4.u8.w4.d3.q6",
+              "type": "choose",
+              "prompt": "Pick the relative pronoun.",
+              "sentence": "The guide ___ led our tour knew everything about fossils.",
+              "blanks": [
+                {
+                  "options": [
+                    "who",
+                    "which"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "A guide is a person, so use who.",
+              "reviewOf": "g4.u2.w1.d1"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g4.u8.w4.write",
+        "title": "My Best Writing: Final",
+        "standards": [
+          "W.4.4",
+          "W.4.5"
+        ],
+        "prompt": "Finish your best piece of the year. Your plan and opening are here. Add body paragraphs and a strong ending, then revise and edit using everything you learned this year. When it's your best work, tap I'm finished.",
+        "sample": "I believe every school should have a reading buddy program. In a reading buddy program, older students read with younger students once a week. Reading buddies help young readers grow, build friendships and make older students feel like leaders.\nFirst, reading buddies help young readers improve. When a kindergartner reads aloud to a fourth grader, the older buddy can help with tricky words right away.\nIn addition, the program builds friendships across grades. Younger students feel safer at recess when they know a big kid who cares about them.\nFinally, older students become leaders. They practice patience and learn how to explain ideas clearly.\nFor all these reasons, our school should start a reading buddy program this year. Let's give every reader a buddy!",
+        "plan": {
+          "topicPrompt": "Choose opinion, informative or narrative, and write your topic sentence or opinion statement.",
+          "detailCount": 3
+        },
+        "continues": "g4.u8.w3.write",
+        "autoChecks": [
+          {
+            "label": "At least 4 paragraphs (start each on a new line)",
+            "kind": "minParagraphs",
+            "value": 4
+          },
+          {
+            "label": "At least 8 sentences",
+            "kind": "minSentences",
+            "value": 8
+          },
+          {
+            "label": "At least 2 linking words (first, in addition, finally…)",
+            "kind": "countWords",
+            "words": [
+              "first",
+              "next",
+              "then",
+              "finally",
+              "also",
+              "for example",
+              "for instance",
+              "another",
+              "in addition",
+              "as a result",
+              "however"
+            ],
+            "min": 2
+          }
+        ],
+        "selfChecks": [
+          "My writing has a strong beginning, middle and end.",
+          "I used what I learned about sentences, words and punctuation.",
+          "I revised and edited my work carefully."
+        ]
+      },
+      "review": {
+        "id": "g4.u8.w4.review",
+        "kind": "review",
+        "title": "Unit 8 Review",
+        "standards": [
+          "L.4.1a",
+          "L.4.1b",
+          "L.4.2b",
+          "L.4.2c",
+          "L.4.3b",
+          "W.4.1a"
+        ],
+        "rule": "This review mixes the whole year: punctuation, grammar and writing.",
+        "examples": [
+          {
+            "ok": true,
+            "text": "After the game, Coach said, \"You played with heart!\""
+          }
+        ],
+        "questions": [
+          {
+            "id": "g4.u8.w4.review.q1",
+            "type": "fix",
+            "prompt": "Add commas to the series.",
+            "sentence": "We saw owls hawks and eagles.",
+            "answers": [
+              "We saw owls, hawks, and eagles.",
+              "We saw owls, hawks and eagles."
+            ],
+            "why": "Put a comma after each item before the last one.",
+            "reviewOf": "g4.u8.w1.d1"
+          },
+          {
+            "id": "g4.u8.w4.review.q2",
+            "type": "fix",
+            "prompt": "Punctuate the dialogue.",
+            "sentence": "Mom said \"dinner is ready.\"",
+            "answers": [
+              "Mom said, \"Dinner is ready.\""
+            ],
+            "why": "Comma after 'said', and a capital D.",
+            "reviewOf": "g4.u8.w1.d2"
+          },
+          {
+            "id": "g4.u8.w4.review.q3",
+            "type": "mc",
+            "prompt": "Which version builds suspense?",
+            "options": [
+              "The lights flickered once... twice...",
+              "The lights flickered."
+            ],
+            "answer": 0,
+            "why": "The ellipses make the reader wait.",
+            "reviewOf": "g4.u8.w1.d3"
+          },
+          {
+            "id": "g4.u8.w4.review.q4",
+            "type": "choose",
+            "prompt": "Pick the relative pronoun.",
+            "sentence": "The puppy, ___ fur was muddy, needed a bath.",
+            "blanks": [
+              {
+                "options": [
+                  "whose",
+                  "who's"
+                ],
+                "answer": 0
+              }
+            ],
+            "why": "The fur belongs to the puppy, so use whose.",
+            "reviewOf": "g4.u8.w2.d1"
+          },
+          {
+            "id": "g4.u8.w4.review.q5",
+            "type": "choose",
+            "prompt": "Pick the verb.",
+            "sentence": "Right now, the twins ___ their room.",
+            "blanks": [
+              {
+                "options": [
+                  "are cleaning",
+                  "cleans"
+                ],
+                "answer": 0
+              }
+            ],
+            "why": "'Right now' calls for the present progressive.",
+            "reviewOf": "g4.u8.w2.d2"
+          },
+          {
+            "id": "g4.u8.w4.review.q6",
+            "type": "mc",
+            "prompt": "Which is the strongest opinion statement?",
+            "options": [
+              "I believe our town should build a public pool.",
+              "Pools have water."
+            ],
+            "answer": 0,
+            "why": "It clearly states the writer's opinion.",
+            "reviewOf": "g4.u8.w3.d1"
+          }
+        ]
+      }
+    }
+  ]
+}
