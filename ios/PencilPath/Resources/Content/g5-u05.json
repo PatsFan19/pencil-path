@@ -1,0 +1,1350 @@
+{
+  "schemaVersion": 1,
+  "grade": 5,
+  "unit": 5,
+  "id": "g5.u5",
+  "title": "Sentence Craft",
+  "weeks": [
+    {
+      "id": "g5.u5.w1",
+      "number": 17,
+      "theme": "Tense Shifts",
+      "lessons": [
+        {
+          "id": "g5.u5.w1.d1",
+          "kind": "practice",
+          "title": "Spotting Tense Shifts",
+          "standards": [
+            "L.5.1d"
+          ],
+          "rule": "A tense shift happens when a writer switches verb tenses for no reason: Yesterday we walk to the park and played tag. Keep verbs in the same tense unless the time really changes.",
+          "examples": [
+            {
+              "ok": false,
+              "text": "Yesterday we walk to the park and played tag."
+            },
+            {
+              "ok": true,
+              "text": "Yesterday we walked to the park and played tag."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u5.w1.d1.q1",
+              "type": "mc",
+              "prompt": "Which sentence has a tense shift that doesn't belong?",
+              "options": [
+                "Yesterday we walk to the park and played tag.",
+                "Yesterday we walked to the park and played tag."
+              ],
+              "answer": 0,
+              "why": "'Walk' is present, but 'played' and 'yesterday' are past."
+            },
+            {
+              "id": "g5.u5.w1.d1.q2",
+              "type": "tap",
+              "prompt": "Tap the verb that shifts tense.",
+              "sentence": "Last night the wind howled and the windows rattle.",
+              "answer": [
+                8
+              ],
+              "why": "The sentence is in the past, so it should be 'rattled'."
+            },
+            {
+              "id": "g5.u5.w1.d1.q3",
+              "type": "mc",
+              "prompt": "Which verb is in the wrong tense?",
+              "sentence": "Last week, the dog barks at the mail carrier and then hid under the bed.",
+              "options": [
+                "barks",
+                "hid"
+              ],
+              "answer": 0,
+              "why": "'Last week' is the past, so it should be 'barked'."
+            },
+            {
+              "id": "g5.u5.w1.d1.q4",
+              "type": "mc",
+              "prompt": "When is it okay to change tense?",
+              "options": [
+                "When the time of the action really changes",
+                "Whenever you want",
+                "Never"
+              ],
+              "answer": 0,
+              "why": "Shift only when the time actually changes."
+            },
+            {
+              "id": "g5.u5.w1.d1.q5",
+              "type": "mc",
+              "prompt": "Which sentence keeps the same tense?",
+              "options": [
+                "Every morning, I wake up, stretch and eat breakfast.",
+                "Every morning, I woke up, stretch and eat breakfast."
+              ],
+              "answer": 0,
+              "why": "All three verbs are in the present tense."
+            },
+            {
+              "id": "g5.u5.w1.d1.q6",
+              "type": "fix",
+              "prompt": "Add the comma.",
+              "sentence": "During the long car ride we played games.",
+              "answers": [
+                "During the long car ride, we played games."
+              ],
+              "why": "Put a comma after the introductory phrase.",
+              "reviewOf": "g5.u4.w1.d2"
+            }
+          ]
+        },
+        {
+          "id": "g5.u5.w1.d2",
+          "kind": "practice",
+          "title": "Fixing Tense Shifts",
+          "standards": [
+            "L.5.1d"
+          ],
+          "rule": "To fix a tense shift, find the main tense of the sentence or paragraph, then change the verb that doesn't match. Time words like yesterday, now and tomorrow are clues.",
+          "examples": [
+            {
+              "ok": false,
+              "text": "Yesterday Mia finds a wallet and returned it."
+            },
+            {
+              "ok": true,
+              "text": "Yesterday Mia found a wallet and returned it."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u5.w1.d2.q1",
+              "type": "fix",
+              "prompt": "Fix the tense shift.",
+              "sentence": "Yesterday Mia finds a wallet and returned it.",
+              "answers": [
+                "Yesterday Mia found a wallet and returned it."
+              ],
+              "why": "'Yesterday' is the past, so use found."
+            },
+            {
+              "id": "g5.u5.w1.d2.q2",
+              "type": "fix",
+              "prompt": "Fix the tense shift.",
+              "sentence": "Tomorrow we hiked to the lake and will swim.",
+              "answers": [
+                "Tomorrow we will hike to the lake and swim.",
+                "Tomorrow we will hike to the lake and will swim."
+              ],
+              "why": "'Tomorrow' is the future, so use will hike."
+            },
+            {
+              "id": "g5.u5.w1.d2.q3",
+              "type": "fix",
+              "prompt": "Fix the tense shift.",
+              "sentence": "The chef chopped the onions and stirs the soup.",
+              "answers": [
+                "The chef chopped the onions and stirred the soup."
+              ],
+              "why": "The sentence starts in the past, so use stirred."
+            },
+            {
+              "id": "g5.u5.w1.d2.q4",
+              "type": "mc",
+              "prompt": "Which word is a clue that a sentence is about the past?",
+              "options": [
+                "yesterday",
+                "tomorrow",
+                "now"
+              ],
+              "answer": 0,
+              "why": "Yesterday has already happened."
+            },
+            {
+              "id": "g5.u5.w1.d2.q5",
+              "type": "choose",
+              "prompt": "Pick the verb.",
+              "sentence": "Last summer, we ___ to the beach and built sandcastles.",
+              "blanks": [
+                {
+                  "options": [
+                    "went",
+                    "go"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Last summer' and 'built' are past, so use went."
+            },
+            {
+              "id": "g5.u5.w1.d2.q6",
+              "type": "mc",
+              "prompt": "Which sentence has a tense shift?",
+              "options": [
+                "She opened the box and gasps.",
+                "She opened the box and gasped."
+              ],
+              "answer": 0,
+              "why": "'Opened' is past, but 'gasps' is present.",
+              "reviewOf": "g5.u5.w1.d1"
+            }
+          ]
+        },
+        {
+          "id": "g5.u5.w1.d3",
+          "kind": "practice",
+          "title": "Tense in a Paragraph",
+          "standards": [
+            "L.5.1d",
+            "L.5.1c"
+          ],
+          "rule": "A whole paragraph should usually stay in one main tense. Stories are often told in the past tense. Explanations of facts usually use the present tense. Shift only for a reason, like a flashback or a prediction.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Lena smiled at the trophy. She had practiced for months. (a flashback with a reason)"
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u5.w1.d3.q1",
+              "type": "mc",
+              "prompt": "Which tense is best for a story about last weekend?",
+              "options": [
+                "Past",
+                "Future",
+                "Present"
+              ],
+              "answer": 0,
+              "why": "Last weekend already happened."
+            },
+            {
+              "id": "g5.u5.w1.d3.q2",
+              "type": "mc",
+              "prompt": "Which tense is best for explaining how bees make honey?",
+              "options": [
+                "Present",
+                "Past",
+                "Future"
+              ],
+              "answer": 0,
+              "why": "Facts that are always true use the present tense."
+            },
+            {
+              "id": "g5.u5.w1.d3.q3",
+              "type": "mc",
+              "prompt": "Which paragraph stays in one tense?",
+              "options": [
+                "We packed the car. We drove for hours. We arrived at sunset.",
+                "We packed the car. We drive for hours. We will arrive at sunset."
+              ],
+              "answer": 0,
+              "why": "Every verb is in the past."
+            },
+            {
+              "id": "g5.u5.w1.d3.q4",
+              "type": "fix",
+              "prompt": "Fix the verb that shifts.",
+              "sentence": "Bees collect nectar. They brought it back to the hive.",
+              "answers": [
+                "Bees collect nectar. They bring it back to the hive."
+              ],
+              "why": "Facts stay in the present: bring."
+            },
+            {
+              "id": "g5.u5.w1.d3.q5",
+              "type": "mc",
+              "prompt": "Which tense shift has a good reason?",
+              "options": [
+                "Lena smiled at the trophy. She had practiced for months.",
+                "Lena smiles at the trophy. She practiced for months."
+              ],
+              "answer": 0,
+              "why": "The past perfect flashes back to an earlier time."
+            },
+            {
+              "id": "g5.u5.w1.d3.q6",
+              "type": "fix",
+              "prompt": "Fix the tense shift.",
+              "sentence": "The crowd cheered and claps for the team.",
+              "answers": [
+                "The crowd cheered and clapped for the team."
+              ],
+              "why": "'Cheered' is past, so use clapped.",
+              "reviewOf": "g5.u5.w1.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g5.u5.w1.write",
+        "title": "The Field Day Report",
+        "standards": [
+          "W.5.2",
+          "L.5.1d"
+        ],
+        "prompt": "Write a news report about your school's field day, real or imagined. Plan first. Then write at least 6 sentences, all in the past tense, with no tense shifts.",
+        "sample": "Last Friday, Maple Grove Elementary held its best field day ever. The fourth graders won the tug-of-war after a long, muddy battle. Fifth graders raced in the three-legged race, and two teams tumbled across the finish line together. Teachers handed out cold watermelon at lunch. Later, the principal surprised everyone with a water balloon toss. Students went home tired, soaked and smiling.",
+        "plan": {
+          "topicPrompt": "Write a topic sentence that sums up your school's field day.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 6 sentences",
+            "kind": "minSentences",
+            "value": 6
+          },
+          {
+            "label": "Past tense verbs (-ed)",
+            "kind": "regex",
+            "pattern": "\\b[a-z]{2,}ed\\b"
+          }
+        ],
+        "selfChecks": [
+          "Every verb is in the past tense.",
+          "I didn't shift tenses without a reason.",
+          "My report tells what happened, in order."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g5.u5.w2",
+      "number": 18,
+      "theme": "Expanding Sentences",
+      "lessons": [
+        {
+          "id": "g5.u5.w2.d1",
+          "kind": "practice",
+          "title": "Adding Who, What, Where",
+          "standards": [
+            "L.5.3a"
+          ],
+          "rule": "Expand a short sentence by adding details that answer who, what and where. Use adjectives, specific nouns and prepositional phrases: The dog barked becomes The neighbor's beagle barked at the mail truck in the driveway.",
+          "examples": [
+            {
+              "ok": false,
+              "text": "The dog barked."
+            },
+            {
+              "ok": true,
+              "text": "The neighbor's beagle barked at the mail truck in the driveway."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u5.w2.d1.q1",
+              "type": "mc",
+              "prompt": "Which is the best expansion of 'The bird sang'?",
+              "options": [
+                "The red cardinal sang from the top of the maple tree.",
+                "The bird sang and sang."
+              ],
+              "answer": 0,
+              "why": "It tells what kind of bird and where it sang."
+            },
+            {
+              "id": "g5.u5.w2.d1.q2",
+              "type": "mc",
+              "prompt": "Which detail tells WHERE?",
+              "options": [
+                "in the garden",
+                "a curious",
+                "the rabbit"
+              ],
+              "answer": 0,
+              "why": "'In the garden' tells where."
+            },
+            {
+              "id": "g5.u5.w2.d1.q3",
+              "type": "combine",
+              "prompt": "Expand the sentence by adding the detail.",
+              "sentences": [
+                "The kite flew.",
+                "It flew above the beach."
+              ],
+              "hint": "Add above the beach",
+              "answers": [
+                "The kite flew above the beach."
+              ],
+              "why": "The phrase tells where the kite flew."
+            },
+            {
+              "id": "g5.u5.w2.d1.q4",
+              "type": "mc",
+              "prompt": "Which sentence tells WHO more specifically?",
+              "options": [
+                "My grandmother laughed.",
+                "Someone laughed."
+              ],
+              "answer": 0,
+              "why": "'My grandmother' names exactly who."
+            },
+            {
+              "id": "g5.u5.w2.d1.q5",
+              "type": "mc",
+              "prompt": "Which words could expand 'The car stopped' by telling WHAT KIND of car?",
+              "options": [
+                "The rusty old",
+                "At noon",
+                "Because of the light"
+              ],
+              "answer": 0,
+              "why": "Adjectives tell what kind."
+            },
+            {
+              "id": "g5.u5.w2.d1.q6",
+              "type": "mc",
+              "prompt": "Which tense is best for a report about how volcanoes form?",
+              "options": [
+                "Present",
+                "Future"
+              ],
+              "answer": 0,
+              "why": "Facts that are always true use the present.",
+              "reviewOf": "g5.u5.w1.d3"
+            }
+          ]
+        },
+        {
+          "id": "g5.u5.w2.d2",
+          "kind": "practice",
+          "title": "Adding When, Why, How",
+          "standards": [
+            "L.5.3a"
+          ],
+          "rule": "Add details that answer when, why and how with adverbs, phrases and clauses: We ran becomes After the bell rang, we ran quickly to the bus because it was leaving.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "After the bell rang, we ran quickly to the bus because it was leaving."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u5.w2.d2.q1",
+              "type": "mc",
+              "prompt": "Which detail tells WHY?",
+              "options": [
+                "because the storm was coming",
+                "at noon",
+                "quietly"
+              ],
+              "answer": 0,
+              "why": "'Because' gives a reason."
+            },
+            {
+              "id": "g5.u5.w2.d2.q2",
+              "type": "mc",
+              "prompt": "Which detail tells HOW?",
+              "options": [
+                "carefully",
+                "yesterday",
+                "because it broke"
+              ],
+              "answer": 0,
+              "why": "'Carefully' tells how something is done."
+            },
+            {
+              "id": "g5.u5.w2.d2.q3",
+              "type": "combine",
+              "prompt": "Expand the sentence by adding the 'when' detail at the start.",
+              "sentences": [
+                "The crickets began to chirp.",
+                "It was after sunset."
+              ],
+              "hint": "Start with After sunset,",
+              "answers": [
+                "After sunset, the crickets began to chirp."
+              ],
+              "why": "The phrase tells when, followed by a comma."
+            },
+            {
+              "id": "g5.u5.w2.d2.q4",
+              "type": "mc",
+              "prompt": "Which is the best expansion of 'She laughed'?",
+              "options": [
+                "When the puppy tripped over its ears, she laughed loudly.",
+                "She laughed a lot a lot."
+              ],
+              "answer": 0,
+              "why": "It tells when, why and how she laughed."
+            },
+            {
+              "id": "g5.u5.w2.d2.q5",
+              "type": "fix",
+              "prompt": "Add a comma after the 'when' detail.",
+              "sentence": "Before the game started the team huddled together.",
+              "answers": [
+                "Before the game started, the team huddled together."
+              ],
+              "why": "Put a comma after an introductory clause."
+            },
+            {
+              "id": "g5.u5.w2.d2.q6",
+              "type": "mc",
+              "prompt": "Which detail tells WHERE?",
+              "options": [
+                "under the bridge",
+                "sleepy"
+              ],
+              "answer": 0,
+              "why": "'Under the bridge' is a place.",
+              "reviewOf": "g5.u5.w2.d1"
+            }
+          ]
+        },
+        {
+          "id": "g5.u5.w2.d3",
+          "kind": "practice",
+          "title": "Expanding Without Overloading",
+          "standards": [
+            "L.5.3a"
+          ],
+          "rule": "Add details that matter, but don't pile on so many that the sentence becomes confusing. If a sentence gets too long, split it into two.",
+          "examples": [
+            {
+              "ok": false,
+              "text": "The big huge giant enormous dog ran fast quickly."
+            },
+            {
+              "ok": true,
+              "text": "The huge dog sprinted across the yard."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u5.w2.d3.q1",
+              "type": "mc",
+              "prompt": "Which sentence is overloaded?",
+              "options": [
+                "The big huge giant enormous large dog ran fast quickly speedily.",
+                "The huge dog sprinted across the yard."
+              ],
+              "answer": 0,
+              "why": "It piles on words that all mean the same thing."
+            },
+            {
+              "id": "g5.u5.w2.d3.q2",
+              "type": "mc",
+              "prompt": "What should you do with a sentence that has too many details?",
+              "options": [
+                "Split it or cut extra words",
+                "Add more details",
+                "Remove all punctuation"
+              ],
+              "answer": 0,
+              "why": "Keep only the details that matter."
+            },
+            {
+              "id": "g5.u5.w2.d3.q3",
+              "type": "mc",
+              "prompt": "Which expansion adds the most useful detail?",
+              "options": [
+                "The tired hikers rested beside the cool stream.",
+                "The very very tired hikers rested."
+              ],
+              "answer": 0,
+              "why": "It adds where they rested."
+            },
+            {
+              "id": "g5.u5.w2.d3.q4",
+              "type": "fix",
+              "prompt": "Take out the repeated adjectives.",
+              "sentence": "The tiny little small kitten slept.",
+              "answers": [
+                "The tiny kitten slept."
+              ],
+              "why": "Tiny, little and small mean the same thing."
+            },
+            {
+              "id": "g5.u5.w2.d3.q5",
+              "type": "mc",
+              "prompt": "Which version is clearest?",
+              "options": [
+                "After dinner, we walked to the park. We played tag until dark.",
+                "After dinner we walked to the park where we played tag and then we ran and then we hid until it was dark and late."
+              ],
+              "answer": 0,
+              "why": "Two clear sentences beat one overloaded one."
+            },
+            {
+              "id": "g5.u5.w2.d3.q6",
+              "type": "mc",
+              "prompt": "Which detail tells HOW?",
+              "options": [
+                "gently",
+                "tomorrow"
+              ],
+              "answer": 0,
+              "why": "'Gently' tells how something is done.",
+              "reviewOf": "g5.u5.w2.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g5.u5.w2.write",
+        "title": "A Photo Story",
+        "standards": [
+          "W.5.3",
+          "L.5.3a"
+        ],
+        "prompt": "Imagine a photo of an exciting moment, like a game, a trip or a celebration. Plan first. Then describe it in at least 6 expanded sentences that tell who, what, where, when, why and how.",
+        "sample": "In my favorite photo, my whole family is crowded around a birthday cake in Grandma's kitchen. My little cousin Lila is blowing out seven candles with puffed-up cheeks. Behind her, Uncle Raj is laughing so hard that his glasses are crooked. Grandma is holding a knife and waiting patiently to cut the first slice. The cake has pink frosting because pink is Lila's favorite color. Whenever I look at this picture, I remember how loud and happy that afternoon was.",
+        "plan": {
+          "topicPrompt": "Write a topic sentence about a photo or picture you will describe.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 6 sentences",
+            "kind": "minSentences",
+            "value": 6
+          },
+          {
+            "label": "At least 3 detail words (because, when, behind, in…)",
+            "kind": "countWords",
+            "words": [
+              "because",
+              "when",
+              "whenever",
+              "behind",
+              "in",
+              "on",
+              "after",
+              "before",
+              "while"
+            ],
+            "min": 3
+          }
+        ],
+        "selfChecks": [
+          "My sentences tell who, what, where, when, why and how.",
+          "My details matter, and none of my sentences are overloaded.",
+          "A reader can picture the photo."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g5.u5.w3",
+      "number": 19,
+      "theme": "Combining Sentences",
+      "lessons": [
+        {
+          "id": "g5.u5.w3.d1",
+          "kind": "practice",
+          "title": "With Conjunctions",
+          "standards": [
+            "L.5.3a"
+          ],
+          "rule": "Combine short, choppy sentences with conjunctions like and, but, or, so, because, although and when. Combining shows how ideas connect and makes writing flow.",
+          "examples": [
+            {
+              "ok": false,
+              "text": "The trail was steep. The view was amazing."
+            },
+            {
+              "ok": true,
+              "text": "The trail was steep, but the view was amazing."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u5.w3.d1.q1",
+              "type": "combine",
+              "prompt": "Combine the sentences with a comma and 'but'.",
+              "sentences": [
+                "The trail was steep.",
+                "The view was amazing."
+              ],
+              "hint": "Use , but",
+              "answers": [
+                "The trail was steep, but the view was amazing."
+              ],
+              "why": "'But' shows the contrast."
+            },
+            {
+              "id": "g5.u5.w3.d1.q2",
+              "type": "combine",
+              "prompt": "Combine the sentences with 'because'.",
+              "sentences": [
+                "We stayed inside.",
+                "It was storming."
+              ],
+              "hint": "Use because",
+              "answers": [
+                "We stayed inside because it was storming."
+              ],
+              "why": "'Because' gives the reason."
+            },
+            {
+              "id": "g5.u5.w3.d1.q3",
+              "type": "combine",
+              "prompt": "Combine the sentences. Start with 'Although'.",
+              "sentences": [
+                "The test was long.",
+                "I finished on time."
+              ],
+              "hint": "Start with Although",
+              "answers": [
+                "Although the test was long, I finished on time."
+              ],
+              "why": "The 'although' clause comes first, so a comma follows it."
+            },
+            {
+              "id": "g5.u5.w3.d1.q4",
+              "type": "mc",
+              "prompt": "Which is the best combination of 'Lena likes art. Lena likes music.'?",
+              "options": [
+                "Lena likes art and music.",
+                "Lena likes art, Lena likes music."
+              ],
+              "answer": 0,
+              "why": "Join the two things she likes."
+            },
+            {
+              "id": "g5.u5.w3.d1.q5",
+              "type": "mc",
+              "prompt": "Which combination is a comma splice?",
+              "options": [
+                "The bell rang, we left.",
+                "The bell rang, so we left."
+              ],
+              "answer": 0,
+              "why": "A comma alone can't join two sentences."
+            },
+            {
+              "id": "g5.u5.w3.d1.q6",
+              "type": "fix",
+              "prompt": "Take out the repeated adjectives.",
+              "sentence": "The cold freezing icy wind howled.",
+              "answers": [
+                "The icy wind howled."
+              ],
+              "why": "Cold, freezing and icy mean almost the same thing.",
+              "reviewOf": "g5.u5.w2.d3"
+            }
+          ]
+        },
+        {
+          "id": "g5.u5.w3.d2",
+          "kind": "practice",
+          "title": "With Phrases",
+          "standards": [
+            "L.5.3a"
+          ],
+          "rule": "Combine sentences by turning one into a phrase: The cabin is old. It sits by the lake. becomes The old cabin sits by the lake. Prepositional phrases and -ing phrases work well.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Humming a tune, Maya painted the fence."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u5.w3.d2.q1",
+              "type": "combine",
+              "prompt": "Combine into one sentence.",
+              "sentences": [
+                "The cabin is old.",
+                "It sits by the lake."
+              ],
+              "hint": "The old cabin …",
+              "answers": [
+                "The old cabin sits by the lake."
+              ],
+              "why": "'Old' moves in front of 'cabin'."
+            },
+            {
+              "id": "g5.u5.w3.d2.q2",
+              "type": "combine",
+              "prompt": "Combine using an -ing phrase at the start.",
+              "sentences": [
+                "Maya hummed a tune.",
+                "She painted the fence."
+              ],
+              "hint": "Start with Humming a tune,",
+              "answers": [
+                "Humming a tune, Maya painted the fence."
+              ],
+              "why": "The -ing phrase tells what Maya was doing at the same time."
+            },
+            {
+              "id": "g5.u5.w3.d2.q3",
+              "type": "combine",
+              "prompt": "Combine using a prepositional phrase.",
+              "sentences": [
+                "The cat slept.",
+                "It slept on the windowsill."
+              ],
+              "hint": "Use on the windowsill",
+              "answers": [
+                "The cat slept on the windowsill."
+              ],
+              "why": "The phrase tells where the cat slept."
+            },
+            {
+              "id": "g5.u5.w3.d2.q4",
+              "type": "mc",
+              "prompt": "Which is the best combination of 'A fox ran. It was red. It ran across the field.'?",
+              "options": [
+                "A red fox ran across the field.",
+                "A fox ran, it was red, it ran across the field."
+              ],
+              "answer": 0,
+              "why": "One smooth sentence holds all three ideas."
+            },
+            {
+              "id": "g5.u5.w3.d2.q5",
+              "type": "fix",
+              "prompt": "Add the comma after the -ing phrase.",
+              "sentence": "Holding the map Diego led the group.",
+              "answers": [
+                "Holding the map, Diego led the group."
+              ],
+              "why": "Put a comma after an introductory phrase."
+            },
+            {
+              "id": "g5.u5.w3.d2.q6",
+              "type": "mc",
+              "prompt": "Which combination is correct?",
+              "options": [
+                "It rained, so we went inside.",
+                "It rained, we went inside."
+              ],
+              "answer": 0,
+              "why": "A comma and 'so' join two sentences correctly.",
+              "reviewOf": "g5.u5.w3.d1"
+            }
+          ]
+        },
+        {
+          "id": "g5.u5.w3.d3",
+          "kind": "practice",
+          "title": "With who and which",
+          "standards": [
+            "L.5.3a"
+          ],
+          "rule": "Combine sentences with who (for people) or which (for things) to add information: My aunt lives in Ohio. She is a pilot. becomes My aunt, who is a pilot, lives in Ohio.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "My aunt, who is a pilot, lives in Ohio."
+            },
+            {
+              "ok": true,
+              "text": "The museum, which has a dinosaur hall, opened in 1990."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u5.w3.d3.q1",
+              "type": "combine",
+              "prompt": "Combine the sentences with 'who'. Put the extra information between commas.",
+              "sentences": [
+                "My aunt lives in Ohio.",
+                "She is a pilot."
+              ],
+              "hint": "Use , who …,",
+              "answers": [
+                "My aunt, who is a pilot, lives in Ohio.",
+                "My aunt, who lives in Ohio, is a pilot."
+              ],
+              "why": "'Who' adds information about a person."
+            },
+            {
+              "id": "g5.u5.w3.d3.q2",
+              "type": "combine",
+              "prompt": "Combine the sentences with 'which'. Put the extra information between commas.",
+              "sentences": [
+                "The museum opened in 1990.",
+                "It has a dinosaur hall."
+              ],
+              "hint": "Use , which …,",
+              "answers": [
+                "The museum, which has a dinosaur hall, opened in 1990.",
+                "The museum, which opened in 1990, has a dinosaur hall."
+              ],
+              "why": "'Which' adds information about a thing."
+            },
+            {
+              "id": "g5.u5.w3.d3.q3",
+              "type": "mc",
+              "prompt": "Which word do you use for a person?",
+              "options": [
+                "who",
+                "which"
+              ],
+              "answer": 0,
+              "why": "Who is for people. Which is for things."
+            },
+            {
+              "id": "g5.u5.w3.d3.q4",
+              "type": "mc",
+              "prompt": "Which combination is correct?",
+              "options": [
+                "Our coach, who played in college, taught us a new drill.",
+                "Our coach, which played in college, taught us a new drill."
+              ],
+              "answer": 0,
+              "why": "A coach is a person, so use who."
+            },
+            {
+              "id": "g5.u5.w3.d3.q5",
+              "type": "fix",
+              "prompt": "Add commas around the extra information.",
+              "sentence": "My neighbor who is a chef makes amazing bread.",
+              "answers": [
+                "My neighbor, who is a chef, makes amazing bread."
+              ],
+              "why": "Extra information about a person is set off with commas."
+            },
+            {
+              "id": "g5.u5.w3.d3.q6",
+              "type": "fix",
+              "prompt": "Add the comma after the -ing phrase.",
+              "sentence": "Laughing loudly the kids ran outside.",
+              "answers": [
+                "Laughing loudly, the kids ran outside."
+              ],
+              "why": "Put a comma after an introductory phrase.",
+              "reviewOf": "g5.u5.w3.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g5.u5.w3.write",
+        "title": "Rewrite a Choppy Paragraph",
+        "standards": [
+          "W.5.5",
+          "L.5.3a"
+        ],
+        "prompt": "Here is a choppy paragraph: \"We went to the zoo. It was sunny. We saw lions. The lions were sleeping. My sister liked the penguins. The penguins were swimming. We ate lunch. We went home.\" Rewrite it as at least 4 smooth sentences by combining sentences with conjunctions, phrases, who or which.",
+        "sample": "On a sunny Saturday, we went to the zoo. We saw lions, but they were sleeping in the shade. My sister, who loves birds, liked the penguins swimming in their pool. After we ate lunch, we went home.",
+        "plan": {
+          "topicPrompt": "Write one sentence about what the choppy paragraph is about.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 4 sentences",
+            "kind": "minSentences",
+            "value": 4
+          },
+          {
+            "label": "At least 3 combining words (and, but, who, after…)",
+            "kind": "countWords",
+            "words": [
+              "and",
+              "but",
+              "because",
+              "who",
+              "which",
+              "after",
+              "when",
+              "although",
+              "so"
+            ],
+            "min": 3
+          }
+        ],
+        "selfChecks": [
+          "I combined choppy sentences in different ways.",
+          "My new sentences keep all the important ideas.",
+          "My paragraph reads smoothly."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g5.u5.w4",
+      "number": 20,
+      "theme": "Reducing Sentences",
+      "lessons": [
+        {
+          "id": "g5.u5.w4.d1",
+          "kind": "practice",
+          "title": "Cutting Extra Words",
+          "standards": [
+            "L.5.3a"
+          ],
+          "rule": "Wordy sentences use more words than they need. Cut filler like really, very, actually, kind of and in order to. Replace long phrases with one word: at this point in time becomes now.",
+          "examples": [
+            {
+              "ok": false,
+              "text": "At this point in time, we are really ready."
+            },
+            {
+              "ok": true,
+              "text": "Now we are ready."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u5.w4.d1.q1",
+              "type": "mc",
+              "prompt": "Which is a shorter, clearer version of 'At this point in time, we are ready'?",
+              "options": [
+                "Now we are ready.",
+                "At this time point, we are ready."
+              ],
+              "answer": 0,
+              "why": "'Now' says the same thing in one word."
+            },
+            {
+              "id": "g5.u5.w4.d1.q2",
+              "type": "fix",
+              "prompt": "Cut the word 'really'.",
+              "sentence": "The movie was really very long.",
+              "answers": [
+                "The movie was very long."
+              ],
+              "why": "'Really very' says the same thing twice."
+            },
+            {
+              "id": "g5.u5.w4.d1.q3",
+              "type": "mc",
+              "prompt": "Which word can replace 'due to the fact that'?",
+              "options": [
+                "because",
+                "however",
+                "finally"
+              ],
+              "answer": 0,
+              "why": "'Because' is shorter and clearer."
+            },
+            {
+              "id": "g5.u5.w4.d1.q4",
+              "type": "fix",
+              "prompt": "Replace 'in order to' with 'to'.",
+              "sentence": "We left early in order to catch the bus.",
+              "answers": [
+                "We left early to catch the bus."
+              ],
+              "why": "'To' does the same job."
+            },
+            {
+              "id": "g5.u5.w4.d1.q5",
+              "type": "mc",
+              "prompt": "Which sentence is wordy?",
+              "options": [
+                "I actually kind of think that maybe we should go.",
+                "I think we should go."
+              ],
+              "answer": 0,
+              "why": "'Actually kind of' and 'maybe' are filler."
+            },
+            {
+              "id": "g5.u5.w4.d1.q6",
+              "type": "mc",
+              "prompt": "Which combination is correct?",
+              "options": [
+                "My uncle, who is a firefighter, visited our class.",
+                "My uncle, which is a firefighter, visited our class."
+              ],
+              "answer": 0,
+              "why": "Use who for people.",
+              "reviewOf": "g5.u5.w3.d3"
+            }
+          ]
+        },
+        {
+          "id": "g5.u5.w4.d2",
+          "kind": "practice",
+          "title": "Removing Repeats",
+          "standards": [
+            "L.5.3a"
+          ],
+          "rule": "Don't say the same thing twice. Cut repeated words and ideas: 'the round circle' becomes 'the circle'. 'We returned back home' becomes 'We returned home'.",
+          "examples": [
+            {
+              "ok": false,
+              "text": "We returned back home."
+            },
+            {
+              "ok": true,
+              "text": "We returned home."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u5.w4.d2.q1",
+              "type": "fix",
+              "prompt": "Cut the repeated idea.",
+              "sentence": "We returned back to the classroom.",
+              "answers": [
+                "We returned to the classroom."
+              ],
+              "why": "'Returned' already means 'went back'."
+            },
+            {
+              "id": "g5.u5.w4.d2.q2",
+              "type": "mc",
+              "prompt": "Which phrase repeats itself?",
+              "options": [
+                "free gift",
+                "new idea",
+                "big dog"
+              ],
+              "answer": 0,
+              "why": "A gift is already free."
+            },
+            {
+              "id": "g5.u5.w4.d2.q3",
+              "type": "fix",
+              "prompt": "Cut the repeated words.",
+              "sentence": "In my opinion, I think recess should be longer.",
+              "answers": [
+                "I think recess should be longer.",
+                "In my opinion, recess should be longer."
+              ],
+              "why": "'In my opinion' and 'I think' say the same thing."
+            },
+            {
+              "id": "g5.u5.w4.d2.q4",
+              "type": "mc",
+              "prompt": "Which sentence has no repeated idea?",
+              "options": [
+                "The sun rose.",
+                "The sun rose up in the early morning dawn."
+              ],
+              "answer": 0,
+              "why": "'Rose up' and 'early morning dawn' repeat ideas."
+            },
+            {
+              "id": "g5.u5.w4.d2.q5",
+              "type": "fix",
+              "prompt": "Cut the repeated word.",
+              "sentence": "The final end of the movie surprised everyone.",
+              "answers": [
+                "The end of the movie surprised everyone."
+              ],
+              "why": "The end is already final."
+            },
+            {
+              "id": "g5.u5.w4.d2.q6",
+              "type": "fix",
+              "prompt": "Replace 'due to the fact that' with 'because'.",
+              "sentence": "We stayed in due to the fact that it rained.",
+              "answers": [
+                "We stayed in because it rained."
+              ],
+              "why": "'Because' is shorter and clearer.",
+              "reviewOf": "g5.u5.w4.d1"
+            }
+          ]
+        },
+        {
+          "id": "g5.u5.w4.d3",
+          "kind": "practice",
+          "title": "Choosing the Best Version",
+          "standards": [
+            "L.5.3a",
+            "W.5.5"
+          ],
+          "rule": "Writers expand, combine and reduce sentences to make writing clear and interesting. Choose the version that says the most with the fewest, most precise words.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The hungry raccoon tipped over the trash can."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u5.w4.d3.q1",
+              "type": "mc",
+              "prompt": "Which version is the best?",
+              "options": [
+                "The hungry raccoon tipped over the trash can.",
+                "The raccoon, which was hungry and wanted food because it was hungry, tipped the can that held trash over.",
+                "Raccoon. Trash."
+              ],
+              "answer": 0,
+              "why": "It's clear, precise and not wordy."
+            },
+            {
+              "id": "g5.u5.w4.d3.q2",
+              "type": "mc",
+              "prompt": "Which version is the best?",
+              "options": [
+                "Although it was raining, the game continued.",
+                "It was raining. The game continued. It continued."
+              ],
+              "answer": 0,
+              "why": "One combined sentence shows how the ideas connect."
+            },
+            {
+              "id": "g5.u5.w4.d3.q3",
+              "type": "mc",
+              "prompt": "What is the goal of revising sentences?",
+              "options": [
+                "Clear, interesting writing",
+                "More words",
+                "More commas"
+              ],
+              "answer": 0,
+              "why": "Every change should help the reader."
+            },
+            {
+              "id": "g5.u5.w4.d3.q4",
+              "type": "mc",
+              "prompt": "Which version is best for a science report?",
+              "options": [
+                "Bees pollinate flowers, which helps fruit grow.",
+                "Bees do stuff to flowers and it's really, really helpful for fruit and things."
+              ],
+              "answer": 0,
+              "why": "It's precise and formal."
+            },
+            {
+              "id": "g5.u5.w4.d3.q5",
+              "type": "mc",
+              "prompt": "Which version is the clearest?",
+              "options": [
+                "My brother, who loves trains, built a model railroad.",
+                "My brother loves trains. My brother built a model. The model is a railroad."
+              ],
+              "answer": 0,
+              "why": "Combining removes the repeats."
+            },
+            {
+              "id": "g5.u5.w4.d3.q6",
+              "type": "fix",
+              "prompt": "Cut the repeated idea.",
+              "sentence": "Let's repeat that again.",
+              "answers": [
+                "Let's repeat that."
+              ],
+              "why": "'Repeat' already means 'do again'.",
+              "reviewOf": "g5.u5.w4.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g5.u5.w4.write",
+        "title": "Tighten It Up",
+        "standards": [
+          "W.5.5",
+          "L.5.3a"
+        ],
+        "prompt": "Here is a wordy paragraph: \"In my opinion, I think that our school library is really, really great. Due to the fact that it has lots and lots of books, students can actually find books that they like and enjoy. The librarian, who is a person who helps us, is very kind and nice.\" Rewrite it in at least 3 clear sentences. Cut the filler and repeats, and keep the important ideas.",
+        "sample": "I think our school library is wonderful. Because it has thousands of books, students can always find something they enjoy. Our librarian is kind and always ready to help.",
+        "plan": {
+          "topicPrompt": "Write one sentence about what the wordy paragraph is about.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 3 sentences",
+            "kind": "minSentences",
+            "value": 3
+          }
+        ],
+        "selfChecks": [
+          "I cut filler words like really and actually.",
+          "I removed repeated ideas.",
+          "I kept all the important ideas."
+        ]
+      },
+      "review": {
+        "id": "g5.u5.w4.review",
+        "kind": "review",
+        "title": "Unit 5 Review",
+        "standards": [
+          "L.5.1d",
+          "L.5.3a"
+        ],
+        "rule": "This review mixes all of Unit 5: tense shifts, and expanding, combining and reducing sentences.",
+        "examples": [
+          {
+            "ok": true,
+            "text": "After the storm passed, the kids, who had waited all morning, raced outside."
+          }
+        ],
+        "questions": [
+          {
+            "id": "g5.u5.w4.review.q1",
+            "type": "fix",
+            "prompt": "Fix the tense shift.",
+            "sentence": "Last week we painted the fence and wash the car.",
+            "answers": [
+              "Last week we painted the fence and washed the car."
+            ],
+            "why": "'Last week' is past, so use washed.",
+            "reviewOf": "g5.u5.w1.d2"
+          },
+          {
+            "id": "g5.u5.w4.review.q2",
+            "type": "mc",
+            "prompt": "Which detail tells WHY?",
+            "options": [
+              "because it was cold",
+              "on Tuesday"
+            ],
+            "answer": 0,
+            "why": "'Because' gives a reason.",
+            "reviewOf": "g5.u5.w2.d2"
+          },
+          {
+            "id": "g5.u5.w4.review.q3",
+            "type": "combine",
+            "prompt": "Combine the sentences with a comma and 'so'.",
+            "sentences": [
+              "The road was icy.",
+              "School was canceled."
+            ],
+            "hint": "Use , so",
+            "answers": [
+              "The road was icy, so school was canceled."
+            ],
+            "why": "'So' shows the result.",
+            "reviewOf": "g5.u5.w3.d1"
+          },
+          {
+            "id": "g5.u5.w4.review.q4",
+            "type": "combine",
+            "prompt": "Combine the sentences with 'who'. Put the extra information between commas.",
+            "sentences": [
+              "My cousin won the spelling bee.",
+              "She is nine."
+            ],
+            "hint": "Use , who …,",
+            "answers": [
+              "My cousin, who is nine, won the spelling bee."
+            ],
+            "why": "'Who' adds information about a person.",
+            "reviewOf": "g5.u5.w3.d3"
+          },
+          {
+            "id": "g5.u5.w4.review.q5",
+            "type": "fix",
+            "prompt": "Replace 'in order to' with 'to'.",
+            "sentence": "We practiced in order to improve.",
+            "answers": [
+              "We practiced to improve."
+            ],
+            "why": "'To' does the same job.",
+            "reviewOf": "g5.u5.w4.d1"
+          },
+          {
+            "id": "g5.u5.w4.review.q6",
+            "type": "mc",
+            "prompt": "Which version is the best?",
+            "options": [
+              "The excited crowd cheered as the runner crossed the finish line.",
+              "The crowd was excited. They cheered. The runner crossed. It was the finish line."
+            ],
+            "answer": 0,
+            "why": "One clear sentence connects all the ideas.",
+            "reviewOf": "g5.u5.w4.d3"
+          }
+        ]
+      }
+    }
+  ]
+}
