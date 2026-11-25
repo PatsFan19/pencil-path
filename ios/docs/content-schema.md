@@ -106,3 +106,22 @@ A multi-week essay is written as a chain of challenges: one to plan, one to draf
 | `regex` | `pattern` | the ICU regex matches anywhere |
 
 Every check also has a `label`, shown with a check mark when it passes. These warnings are always on and need no JSON: a sentence starting with a small letter, a small "i", and a missing final end mark.
+
+## Placement checks
+
+One file per grade: `placement-g3.json`, `placement-g4.json`, `placement-g5.json`.
+
+```jsonc
+{
+  "schemaVersion": 1,
+  "grade": 3,
+  "id": "p3",
+  "title": "Grade 3 Placement Check",
+  "items": [
+    { "unit": 1, "question": { "id": "p3.q1", "type": "fix", … } },   // any question type, as above
+    …                                                                  // exactly 10 items
+  ]
+}
+```
+
+Rules: exactly 10 items, in unit order, and every unit 1–8 must appear at least once. Question IDs are `p{grade}.q{n}`. After the check, the app suggests starting at the lowest unit with a missed question. If nothing was missed, it makes no suggestion.
