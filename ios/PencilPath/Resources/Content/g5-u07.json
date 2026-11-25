@@ -1,0 +1,1361 @@
+{
+  "schemaVersion": 1,
+  "grade": 5,
+  "unit": 7,
+  "id": "g5.u7",
+  "title": "Titles and Reviews",
+  "weeks": [
+    {
+      "id": "g5.u7.w1",
+      "number": 25,
+      "theme": "Titles of Works",
+      "lessons": [
+        {
+          "id": "g5.u7.w1.d1",
+          "kind": "practice",
+          "title": "Italics and Underlining (long works)",
+          "standards": [
+            "L.5.2d"
+          ],
+          "rule": "Titles of long works, like books, movies, magazines, newspapers and albums, are shown in italics when typed and underlined when handwritten. In this app you can't use italics, so just capitalize the title correctly.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "I read The Moon Garden. (typed in italics, or underlined by hand)"
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u7.w1.d1.q1",
+              "type": "mc",
+              "prompt": "Which kind of title should be in italics or underlined?",
+              "options": [
+                "A book",
+                "A poem",
+                "A song"
+              ],
+              "answer": 0,
+              "why": "Books are long works."
+            },
+            {
+              "id": "g5.u7.w1.d1.q2",
+              "type": "mc",
+              "prompt": "When you handwrite a book title, what do you do?",
+              "options": [
+                "Underline it",
+                "Put it in quotation marks",
+                "Write it in all capitals"
+              ],
+              "answer": 0,
+              "why": "Underlining is how you show italics by hand."
+            },
+            {
+              "id": "g5.u7.w1.d1.q3",
+              "type": "mc",
+              "prompt": "Which title is a long work?",
+              "options": [
+                "The Secret of Willow Creek (a novel)",
+                "\"Rain on the Roof\" (a poem)",
+                "\"Chapter One\" (a chapter)"
+              ],
+              "answer": 0,
+              "why": "A novel is a long work."
+            },
+            {
+              "id": "g5.u7.w1.d1.q4",
+              "type": "mc",
+              "prompt": "Which should be in italics?",
+              "options": [
+                "The name of a magazine",
+                "The name of an article in the magazine"
+              ],
+              "answer": 0,
+              "why": "The magazine is the long work. The article inside it is short."
+            },
+            {
+              "id": "g5.u7.w1.d1.q5",
+              "type": "mc",
+              "prompt": "Which one is a long work?",
+              "options": [
+                "a movie",
+                "a short story",
+                "a song"
+              ],
+              "answer": 0,
+              "why": "Movies are long works, like books."
+            },
+            {
+              "id": "g5.u7.w1.d1.q6",
+              "type": "fix",
+              "prompt": "Add the comma.",
+              "sentence": "Thank you Ms. Rivera.",
+              "answers": [
+                "Thank you, Ms. Rivera."
+              ],
+              "why": "Set off the name of the person you're speaking to.",
+              "reviewOf": "g5.u6.w1.d3"
+            }
+          ]
+        },
+        {
+          "id": "g5.u7.w1.d2",
+          "kind": "practice",
+          "title": "Quotation Marks (short works)",
+          "standards": [
+            "L.5.2d"
+          ],
+          "rule": "Titles of short works, like poems, songs, short stories, articles and chapters, go in quotation marks: My favorite poem is \"Rain on the Roof.\" Periods and commas go inside the closing quotation mark.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "My favorite poem is \"Rain on the Roof.\""
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u7.w1.d2.q1",
+              "type": "fix",
+              "prompt": "Add quotation marks around the song title.",
+              "sentence": "We sang Morning Light at the concert.",
+              "answers": [
+                "We sang \"Morning Light\" at the concert."
+              ],
+              "why": "Song titles go in quotation marks."
+            },
+            {
+              "id": "g5.u7.w1.d2.q2",
+              "type": "mc",
+              "prompt": "Which title belongs in quotation marks?",
+              "options": [
+                "a poem",
+                "a novel",
+                "a movie"
+              ],
+              "answer": 0,
+              "why": "Poems are short works."
+            },
+            {
+              "id": "g5.u7.w1.d2.q3",
+              "type": "mc",
+              "prompt": "Which one is punctuated correctly?",
+              "options": [
+                "My favorite poem is \"Rain on the Roof.\"",
+                "My favorite poem is \"Rain on the Roof\"."
+              ],
+              "answer": 0,
+              "why": "The period goes inside the closing quotation mark."
+            },
+            {
+              "id": "g5.u7.w1.d2.q4",
+              "type": "fix",
+              "prompt": "Add quotation marks around the article title.",
+              "sentence": "I read the article Saving the Sea Turtles in a magazine.",
+              "answers": [
+                "I read the article \"Saving the Sea Turtles\" in a magazine."
+              ],
+              "why": "Article titles go in quotation marks."
+            },
+            {
+              "id": "g5.u7.w1.d2.q5",
+              "type": "mc",
+              "prompt": "A chapter called The Hidden Door is in a book called The Lost Key. Which title goes in quotation marks?",
+              "options": [
+                "The Hidden Door",
+                "The Lost Key"
+              ],
+              "answer": 0,
+              "why": "A chapter is a short work."
+            },
+            {
+              "id": "g5.u7.w1.d2.q6",
+              "type": "mc",
+              "prompt": "Which title should be in italics or underlined?",
+              "options": [
+                "a newspaper",
+                "a poem"
+              ],
+              "answer": 0,
+              "why": "Newspapers are long works.",
+              "reviewOf": "g5.u7.w1.d1"
+            }
+          ]
+        },
+        {
+          "id": "g5.u7.w1.d3",
+          "kind": "practice",
+          "title": "Capitalizing Titles",
+          "standards": [
+            "L.5.2d"
+          ],
+          "rule": "Capitalize the first word, the last word and all important words in any title. Short words like a, an, the, and, but, of, in, on and to stay lowercase unless they come first or last.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Journey to the Edge of the Map"
+            },
+            {
+              "ok": false,
+              "text": "Journey To The Edge Of The Map"
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u7.w1.d3.q1",
+              "type": "fix",
+              "prompt": "Fix the capitals in the title.",
+              "sentence": "the girl who drew the stars",
+              "answers": [
+                "The Girl Who Drew the Stars"
+              ],
+              "why": "Capitalize the first word and the important words. 'the' stays small in the middle."
+            },
+            {
+              "id": "g5.u7.w1.d3.q2",
+              "type": "fix",
+              "prompt": "Fix the capitals in the song title.",
+              "sentence": "\"a song for the open road\"",
+              "answers": [
+                "\"A Song for the Open Road\""
+              ],
+              "why": "'A' is first. 'for' and 'the' are short words in the middle."
+            },
+            {
+              "id": "g5.u7.w1.d3.q3",
+              "type": "mc",
+              "prompt": "Which title is capitalized correctly?",
+              "options": [
+                "Journey to the Edge of the Map",
+                "Journey To The Edge Of The Map",
+                "journey to the edge of the map"
+              ],
+              "answer": 0,
+              "why": "Short words in the middle stay lowercase."
+            },
+            {
+              "id": "g5.u7.w1.d3.q4",
+              "type": "mc",
+              "prompt": "Why is 'Up' capitalized in 'What the Puppy Dug Up'?",
+              "options": [
+                "It's the last word.",
+                "It's a noun.",
+                "It's always capitalized."
+              ],
+              "answer": 0,
+              "why": "The last word of a title always gets a capital."
+            },
+            {
+              "id": "g5.u7.w1.d3.q5",
+              "type": "fix",
+              "prompt": "Fix the title.",
+              "sentence": "an ocean of secrets",
+              "answers": [
+                "An Ocean of Secrets"
+              ],
+              "why": "'An' is first, so it gets a capital. 'of' stays small."
+            },
+            {
+              "id": "g5.u7.w1.d3.q6",
+              "type": "fix",
+              "prompt": "Add quotation marks around the poem title.",
+              "sentence": "Our class read the poem Silver Moon today.",
+              "answers": [
+                "Our class read the poem \"Silver Moon\" today."
+              ],
+              "why": "Poem titles go in quotation marks.",
+              "reviewOf": "g5.u7.w1.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g5.u7.w1.write",
+        "title": "A Book I'd Recommend",
+        "standards": [
+          "W.5.1",
+          "L.5.2d"
+        ],
+        "prompt": "Recommend a book to a friend. You can use a real book or invent one. Plan first. Then write at least 5 sentences that include the book's title, capitalized correctly, and the title of a chapter or short story in quotation marks.",
+        "sample": "I recommend The Moon Garden to anyone who loves mysteries. It is about a girl who discovers a secret garden that only blooms at night. My favorite chapter is \"The Silver Gate,\" where she finally opens the hidden door. The author describes every flower so clearly that I could almost smell them. You should read it on a quiet night with a flashlight!",
+        "plan": {
+          "topicPrompt": "Write one sentence naming a book, real or made up, that you'd recommend, and why.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 5 sentences",
+            "kind": "minSentences",
+            "value": 5
+          },
+          {
+            "label": "A short title in quotation marks",
+            "kind": "contains",
+            "text": "\""
+          }
+        ],
+        "selfChecks": [
+          "I capitalized every title correctly.",
+          "I put short titles in quotation marks.",
+          "I explained why I recommend the book."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g5.u7.w2",
+      "number": 26,
+      "theme": "Spelling",
+      "lessons": [
+        {
+          "id": "g5.u7.w2.d1",
+          "kind": "practice",
+          "title": "Suffixes (-tion, -ous, -able)",
+          "standards": [
+            "L.5.2e"
+          ],
+          "rule": "Suffixes change a word's meaning and part of speech. -tion turns a verb into a noun: celebrate becomes celebration. -ous turns a noun into an adjective: danger becomes dangerous. -able means 'can be': enjoy becomes enjoyable. Drop a final silent e before most suffixes: create becomes creation.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The celebration was enjoyable but a little dangerous!"
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u7.w2.d1.q1",
+              "type": "mc",
+              "prompt": "Add -tion to 'educate'.",
+              "options": [
+                "education",
+                "educateion",
+                "educasion"
+              ],
+              "answer": 0,
+              "why": "Drop the final e, then add -tion."
+            },
+            {
+              "id": "g5.u7.w2.d1.q2",
+              "type": "mc",
+              "prompt": "Add -ous to 'adventure'.",
+              "options": [
+                "adventurous",
+                "adventureous",
+                "adventurus"
+              ],
+              "answer": 0,
+              "why": "Drop the final e, then add -ous."
+            },
+            {
+              "id": "g5.u7.w2.d1.q3",
+              "type": "mc",
+              "prompt": "Add -able to 'comfort'.",
+              "options": [
+                "comfortable",
+                "comfortible",
+                "comfortabel"
+              ],
+              "answer": 0,
+              "why": "Comfort ends in a consonant, so just add -able."
+            },
+            {
+              "id": "g5.u7.w2.d1.q4",
+              "type": "fix",
+              "prompt": "Fix the spelling.",
+              "sentence": "The fair was a big celebrateion.",
+              "answers": [
+                "The fair was a big celebration."
+              ],
+              "why": "Drop the e before -tion."
+            },
+            {
+              "id": "g5.u7.w2.d1.q5",
+              "type": "mc",
+              "prompt": "What does 'breakable' mean?",
+              "options": [
+                "can be broken",
+                "full of breaks",
+                "without breaks"
+              ],
+              "answer": 0,
+              "why": "-able means can be."
+            },
+            {
+              "id": "g5.u7.w2.d1.q6",
+              "type": "fix",
+              "prompt": "Fix the title.",
+              "sentence": "the dragon of hollow hill",
+              "answers": [
+                "The Dragon of Hollow Hill"
+              ],
+              "why": "Capitalize the first word and the important words.",
+              "reviewOf": "g5.u7.w1.d3"
+            }
+          ]
+        },
+        {
+          "id": "g5.u7.w2.d2",
+          "kind": "practice",
+          "title": "Tricky Words",
+          "standards": [
+            "L.5.2e"
+          ],
+          "rule": "Some fifth-grade words are often misspelled. Necessary has one c and two s's. Definitely has 'finite' in it. Environment has 'iron' in the middle. Government has 'govern' in it. Receive follows 'i before e, except after c'. Library has two r's.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "It is definitely necessary to protect the environment."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u7.w2.d2.q1",
+              "type": "mc",
+              "prompt": "Which word is spelled correctly?",
+              "options": [
+                "neccessary",
+                "necessary",
+                "necesary"
+              ],
+              "answer": 1,
+              "why": "One c, two s's: necessary."
+            },
+            {
+              "id": "g5.u7.w2.d2.q2",
+              "type": "mc",
+              "prompt": "Which word is spelled correctly?",
+              "options": [
+                "definately",
+                "definitely",
+                "definatly"
+              ],
+              "answer": 1,
+              "why": "Definitely has 'finite' in it."
+            },
+            {
+              "id": "g5.u7.w2.d2.q3",
+              "type": "mc",
+              "prompt": "Which word is spelled correctly?",
+              "options": [
+                "enviroment",
+                "environment",
+                "envirnment"
+              ],
+              "answer": 1,
+              "why": "There's 'iron' in the middle of environment."
+            },
+            {
+              "id": "g5.u7.w2.d2.q4",
+              "type": "fix",
+              "prompt": "Fix the spelling.",
+              "sentence": "Did you recieve my letter?",
+              "answers": [
+                "Did you receive my letter?"
+              ],
+              "why": "I before e, except after c: receive."
+            },
+            {
+              "id": "g5.u7.w2.d2.q5",
+              "type": "mc",
+              "prompt": "Which word is spelled correctly?",
+              "options": [
+                "libary",
+                "library",
+                "liberry"
+              ],
+              "answer": 1,
+              "why": "Library has two r's."
+            },
+            {
+              "id": "g5.u7.w2.d2.q6",
+              "type": "mc",
+              "prompt": "Add -ous to 'fame'.",
+              "options": [
+                "famous",
+                "fameous"
+              ],
+              "answer": 0,
+              "why": "Drop the final e, then add -ous.",
+              "reviewOf": "g5.u7.w2.d1"
+            }
+          ]
+        },
+        {
+          "id": "g5.u7.w2.d3",
+          "kind": "practice",
+          "title": "Homophones",
+          "standards": [
+            "L.5.2e"
+          ],
+          "rule": "Homophones sound alike but have different meanings and spellings. Principal (school leader) and principle (a rule or belief). Stationary (not moving) and stationery (writing paper). Capital (a city, or an uppercase letter) and capitol (a government building). Affect (a verb) and effect (a noun).",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The principal wrote on fancy stationery."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u7.w2.d3.q1",
+              "type": "choose",
+              "prompt": "Pick the right homophone.",
+              "sentence": "The ___ welcomed everyone to the assembly.",
+              "blanks": [
+                {
+                  "options": [
+                    "principal",
+                    "principle"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "The principal is the school leader. Tip: the principal is your pal!"
+            },
+            {
+              "id": "g5.u7.w2.d3.q2",
+              "type": "choose",
+              "prompt": "Pick the right homophone.",
+              "sentence": "The bike was ___ while I fixed the chain.",
+              "blanks": [
+                {
+                  "options": [
+                    "stationary",
+                    "stationery"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Stationary means not moving. Tip: stationAry stAys."
+            },
+            {
+              "id": "g5.u7.w2.d3.q3",
+              "type": "choose",
+              "prompt": "Pick the right homophone.",
+              "sentence": "Austin is the ___ of Texas.",
+              "blanks": [
+                {
+                  "options": [
+                    "capital",
+                    "capitol"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "The capital is the city. The capitol is the building."
+            },
+            {
+              "id": "g5.u7.w2.d3.q4",
+              "type": "choose",
+              "prompt": "Pick the right homophone for each blank.",
+              "sentence": "The rain will ___ our picnic plans, and the ___ might be a cancellation.",
+              "blanks": [
+                {
+                  "options": [
+                    "affect",
+                    "effect"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "options": [
+                    "affect",
+                    "effect"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "Affect is the verb (the action). Effect is the noun (the result)."
+            },
+            {
+              "id": "g5.u7.w2.d3.q5",
+              "type": "fix",
+              "prompt": "Fix the homophone.",
+              "sentence": "Grandma wrote me a note on fancy stationary.",
+              "answers": [
+                "Grandma wrote me a note on fancy stationery."
+              ],
+              "why": "Writing paper is stationEry. Tip: E for envelope."
+            },
+            {
+              "id": "g5.u7.w2.d3.q6",
+              "type": "mc",
+              "prompt": "Which word is spelled correctly?",
+              "options": [
+                "recieve",
+                "receive"
+              ],
+              "answer": 1,
+              "why": "I before e, except after c.",
+              "reviewOf": "g5.u7.w2.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g5.u7.w2.write",
+        "title": "Invent a Word",
+        "standards": [
+          "W.5.2",
+          "L.5.2e"
+        ],
+        "prompt": "Invent a new word by adding a suffix to a word you know, like 'snackable' or 'puddleous'. Plan first. Then write at least 5 sentences explaining what it means and using it in examples. Spell any tricky words carefully.",
+        "sample": "My new word is \"giggleous,\" which means full of giggles. I made it by adding the suffix -ous to the word giggle and dropping the final e. A giggleous afternoon is one where you can't stop laughing. My little brother is definitely the most giggleous person in our family. I think this word is necessary because regular words just aren't funny enough!",
+        "plan": {
+          "topicPrompt": "Write one sentence that introduces your new word and what it means.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 5 sentences",
+            "kind": "minSentences",
+            "value": 5
+          },
+          {
+            "label": "A word with -tion, -ous or -able",
+            "kind": "regex",
+            "pattern": "\\b[A-Za-z]{2,}(tion|ous|able)\\b"
+          }
+        ],
+        "selfChecks": [
+          "I explained how I built my word with a suffix.",
+          "I used my word in examples.",
+          "I spelled tricky words correctly."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g5.u7.w3",
+      "number": 27,
+      "theme": "Review Writing",
+      "lessons": [
+        {
+          "id": "g5.u7.w3.d1",
+          "kind": "practice",
+          "title": "Giving an Opinion About a Book",
+          "standards": [
+            "W.5.1a"
+          ],
+          "rule": "A book or movie review gives an opinion about a work and helps readers decide whether to read or watch it. Start with the title, a hook and a clear opinion: The Moon Garden is a gripping mystery that kept me reading past bedtime.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The Moon Garden is a gripping mystery that kept me reading past bedtime."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u7.w3.d1.q1",
+              "type": "mc",
+              "prompt": "Which is the strongest review opening?",
+              "options": [
+                "The Moon Garden is a gripping mystery that kept me reading past bedtime.",
+                "I read a book.",
+                "Books are good."
+              ],
+              "answer": 0,
+              "why": "It names the title and gives a clear opinion."
+            },
+            {
+              "id": "g5.u7.w3.d1.q2",
+              "type": "mc",
+              "prompt": "What is the purpose of a review?",
+              "options": [
+                "To help readers decide whether to read or watch something",
+                "To retell every detail",
+                "To list the author's birthday"
+              ],
+              "answer": 0,
+              "why": "A review helps other people choose."
+            },
+            {
+              "id": "g5.u7.w3.d1.q3",
+              "type": "mc",
+              "prompt": "Which opinion is the clearest?",
+              "options": [
+                "I recommend this movie for anyone who loves funny animal stories.",
+                "This movie was a movie."
+              ],
+              "answer": 0,
+              "why": "It says what the writer thinks and who would enjoy it."
+            },
+            {
+              "id": "g5.u7.w3.d1.q4",
+              "type": "mc",
+              "prompt": "What should a review include near the beginning?",
+              "options": [
+                "The title of the work",
+                "The last page",
+                "A recipe"
+              ],
+              "answer": 0,
+              "why": "Readers need to know what you're reviewing."
+            },
+            {
+              "id": "g5.u7.w3.d1.q5",
+              "type": "mc",
+              "prompt": "Which review sentence is formal?",
+              "options": [
+                "The illustrations are detailed and vivid.",
+                "The pics are sooo cool lol."
+              ],
+              "answer": 0,
+              "why": "It uses precise, formal words."
+            },
+            {
+              "id": "g5.u7.w3.d1.q6",
+              "type": "choose",
+              "prompt": "Pick the right homophone.",
+              "sentence": "The ___ of the storm was a power outage.",
+              "blanks": [
+                {
+                  "options": [
+                    "effect",
+                    "affect"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "The result is the effect, a noun.",
+              "reviewOf": "g5.u7.w2.d3"
+            }
+          ]
+        },
+        {
+          "id": "g5.u7.w3.d2",
+          "kind": "practice",
+          "title": "Summarizing Without Spoilers",
+          "standards": [
+            "W.5.1b"
+          ],
+          "rule": "A review briefly summarizes the beginning of the story (the main character, the setting and the problem) without giving away the ending. Readers want to discover the surprises themselves.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "When Leo finds a map in his attic, he sets off to find a lost treasure."
+            },
+            {
+              "ok": false,
+              "text": "Leo finds the treasure in the last chapter."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u7.w3.d2.q1",
+              "type": "mc",
+              "prompt": "Which summary avoids spoilers?",
+              "options": [
+                "When Leo finds a map in his attic, he sets off to find a lost treasure.",
+                "Leo finds the treasure in the last chapter and becomes rich."
+              ],
+              "answer": 0,
+              "why": "It sets up the problem without revealing the ending."
+            },
+            {
+              "id": "g5.u7.w3.d2.q2",
+              "type": "mc",
+              "prompt": "What should a review's summary include?",
+              "options": [
+                "The main character, setting and problem",
+                "The ending",
+                "Every chapter"
+              ],
+              "answer": 0,
+              "why": "Just enough to make readers curious."
+            },
+            {
+              "id": "g5.u7.w3.d2.q3",
+              "type": "mc",
+              "prompt": "Which sentence is a spoiler?",
+              "options": [
+                "In the end, the dog turns out to be the missing prince.",
+                "A loyal dog helps a girl on her journey."
+              ],
+              "answer": 0,
+              "why": "It gives away a big surprise."
+            },
+            {
+              "id": "g5.u7.w3.d2.q4",
+              "type": "mc",
+              "prompt": "How long should a review's summary be?",
+              "options": [
+                "Short, just a few sentences",
+                "As long as the book",
+                "One word"
+              ],
+              "answer": 0,
+              "why": "Keep it brief, then give your opinion."
+            },
+            {
+              "id": "g5.u7.w3.d2.q5",
+              "type": "mc",
+              "prompt": "Why avoid spoilers?",
+              "options": [
+                "So readers can enjoy the surprises themselves",
+                "To make reviews longer",
+                "Because spoilers are untrue"
+              ],
+              "answer": 0,
+              "why": "Surprises are part of the fun."
+            },
+            {
+              "id": "g5.u7.w3.d2.q6",
+              "type": "mc",
+              "prompt": "Which is the strongest review opening?",
+              "options": [
+                "Starlight Station is a funny, heartwarming space adventure.",
+                "This was a book about space."
+              ],
+              "answer": 0,
+              "why": "It names the title and gives an opinion.",
+              "reviewOf": "g5.u7.w3.d1"
+            }
+          ]
+        },
+        {
+          "id": "g5.u7.w3.d3",
+          "kind": "practice",
+          "title": "Supporting with Examples",
+          "standards": [
+            "W.5.1b"
+          ],
+          "rule": "Support your opinion with specific examples from the work: a favorite scene, a memorable character, a great line or striking illustrations. Explain why each example matters.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The chase scene is exciting because the author uses short sentences that make your heart race."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u7.w3.d3.q1",
+              "type": "mc",
+              "prompt": "Opinion: 'The characters feel real.' Which is the best support?",
+              "options": [
+                "When Nia argues with her brother and then apologizes, it feels just like real family life.",
+                "The book has characters."
+              ],
+              "answer": 0,
+              "why": "It gives a specific scene and explains it."
+            },
+            {
+              "id": "g5.u7.w3.d3.q2",
+              "type": "mc",
+              "prompt": "Which example explains WHY it matters?",
+              "options": [
+                "The chase scene is exciting because the author uses short sentences that make your heart race.",
+                "There is a chase scene."
+              ],
+              "answer": 0,
+              "why": "It explains how the scene creates excitement."
+            },
+            {
+              "id": "g5.u7.w3.d3.q3",
+              "type": "mc",
+              "prompt": "Which is a specific example from a movie?",
+              "options": [
+                "The scene where the robot learns to dance made the whole theater laugh.",
+                "The movie is good."
+              ],
+              "answer": 0,
+              "why": "It names a specific moment."
+            },
+            {
+              "id": "g5.u7.w3.d3.q4",
+              "type": "combine",
+              "prompt": "Connect the opinion and the example. Start the second sentence with 'For example,'.",
+              "sentences": [
+                "The author uses vivid language.",
+                "She describes the forest as a cathedral of whispering pines."
+              ],
+              "hint": "Use For example,",
+              "answers": [
+                "The author uses vivid language. For example, she describes the forest as a cathedral of whispering pines."
+              ],
+              "why": "'For example' shows that the second sentence supports the first."
+            },
+            {
+              "id": "g5.u7.w3.d3.q5",
+              "type": "mc",
+              "prompt": "How many examples should support a review?",
+              "options": [
+                "At least two",
+                "None",
+                "Fifty"
+              ],
+              "answer": 0,
+              "why": "Two or more examples make your opinion convincing."
+            },
+            {
+              "id": "g5.u7.w3.d3.q6",
+              "type": "mc",
+              "prompt": "Which summary avoids spoilers?",
+              "options": [
+                "A shy girl joins the robotics club and must build a robot in two weeks.",
+                "The robot wins the contest at the end."
+              ],
+              "answer": 0,
+              "why": "It sets up the story without the ending.",
+              "reviewOf": "g5.u7.w3.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g5.u7.w3.write",
+        "title": "A Book or Show Review: Plan",
+        "standards": [
+          "W.5.1a",
+          "W.5.1b"
+        ],
+        "prompt": "Plan a review of a book or show, real or invented. In your plan, write your opinion and 3 reasons or examples. Then write your opening paragraph: the title, a hook, a short summary with no spoilers, and your opinion.",
+        "sample": "What would you do if your best friend turned out to be a robot? That is the question at the heart of Starlight Station, a funny and heartwarming novel about a boy named Theo who lives on a space station orbiting Mars. When his new classmate starts acting strangely, Theo sets out to uncover her secret. I highly recommend Starlight Station to anyone who loves adventure, friendship and surprises.",
+        "plan": {
+          "topicPrompt": "Write your opinion statement: name the book or show and say what you think of it.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 4 sentences",
+            "kind": "minSentences",
+            "value": 4
+          },
+          {
+            "label": "An opinion word (recommend, I believe…)",
+            "kind": "countWords",
+            "words": [
+              "recommend",
+              "I believe",
+              "I think",
+              "should read",
+              "should watch"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "My opening names the title and hooks the reader.",
+          "My summary gives no spoilers.",
+          "My opinion is clear."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g5.u7.w4",
+      "number": 28,
+      "theme": "Revising Reviews",
+      "lessons": [
+        {
+          "id": "g5.u7.w4.d1",
+          "kind": "practice",
+          "title": "Formal Review Language",
+          "standards": [
+            "L.5.3a",
+            "W.5.1"
+          ],
+          "rule": "Reviews use formal, precise language so they sound trustworthy. Replace vague words like good, bad, cool and stuff with precise ones like suspenseful, heartwarming, confusing and vivid.",
+          "examples": [
+            {
+              "ok": false,
+              "text": "The plot is like super good and stuff."
+            },
+            {
+              "ok": true,
+              "text": "The plot is clever, and the ending is satisfying."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u7.w4.d1.q1",
+              "type": "mc",
+              "prompt": "Which word is the most precise for a review?",
+              "options": [
+                "suspenseful",
+                "good",
+                "cool"
+              ],
+              "answer": 0,
+              "why": "'Suspenseful' tells exactly how the story feels."
+            },
+            {
+              "id": "g5.u7.w4.d1.q2",
+              "type": "fix",
+              "prompt": "Replace 'cool' with 'imaginative'.",
+              "sentence": "The world the author created is cool.",
+              "answers": [
+                "The world the author created is imaginative."
+              ],
+              "why": "'Imaginative' is precise and formal."
+            },
+            {
+              "id": "g5.u7.w4.d1.q3",
+              "type": "mc",
+              "prompt": "Which sentence sounds the most trustworthy?",
+              "options": [
+                "The plot is clever, and the ending is satisfying.",
+                "The plot is like super good and stuff."
+              ],
+              "answer": 0,
+              "why": "Precise words sound thoughtful."
+            },
+            {
+              "id": "g5.u7.w4.d1.q4",
+              "type": "mc",
+              "prompt": "Which word could replace 'bad' to describe a plot that's hard to follow?",
+              "options": [
+                "confusing",
+                "bad",
+                "meh"
+              ],
+              "answer": 0,
+              "why": "'Confusing' explains what's wrong."
+            },
+            {
+              "id": "g5.u7.w4.d1.q5",
+              "type": "mc",
+              "prompt": "Which sentence is formal?",
+              "options": [
+                "I would recommend this book to readers ages 9 to 12.",
+                "U gotta read this!!!"
+              ],
+              "answer": 0,
+              "why": "It's complete and polite."
+            },
+            {
+              "id": "g5.u7.w4.d1.q6",
+              "type": "mc",
+              "prompt": "Which example explains why it matters?",
+              "options": [
+                "The cliffhanger at the end of each chapter makes it impossible to stop reading.",
+                "There are chapters."
+              ],
+              "answer": 0,
+              "why": "It explains the effect on the reader.",
+              "reviewOf": "g5.u7.w3.d3"
+            }
+          ]
+        },
+        {
+          "id": "g5.u7.w4.d2",
+          "kind": "practice",
+          "title": "Varying Sentence Beginnings",
+          "standards": [
+            "L.5.3a"
+          ],
+          "rule": "If every sentence starts the same way ('The book… The book… The book…'), writing sounds dull. Vary your beginnings with transitions, introductory phrases, clauses or different subjects.",
+          "examples": [
+            {
+              "ok": false,
+              "text": "The book is funny. The book is exciting. The book is long."
+            },
+            {
+              "ok": true,
+              "text": "In chapter one, Theo meets a robot. Later, he discovers her secret."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u7.w4.d2.q1",
+              "type": "mc",
+              "prompt": "Which set of sentence beginnings is the most varied?",
+              "options": [
+                "In chapter one… Later… Because Theo is curious…",
+                "The book… The book… The book…"
+              ],
+              "answer": 0,
+              "why": "Each sentence starts differently."
+            },
+            {
+              "id": "g5.u7.w4.d2.q2",
+              "type": "combine",
+              "prompt": "Revise by starting with an introductory clause.",
+              "sentences": [
+                "Theo discovers the secret.",
+                "He must decide whether to tell anyone."
+              ],
+              "hint": "Start with After Theo discovers the secret,",
+              "answers": [
+                "After Theo discovers the secret, he must decide whether to tell anyone."
+              ],
+              "why": "The clause adds variety and shows the order."
+            },
+            {
+              "id": "g5.u7.w4.d2.q3",
+              "type": "mc",
+              "prompt": "Which is a good way to begin a sentence differently?",
+              "options": [
+                "With a transition like However",
+                "With 'The book' every time",
+                "With no capital letter"
+              ],
+              "answer": 0,
+              "why": "Transitions add variety."
+            },
+            {
+              "id": "g5.u7.w4.d2.q4",
+              "type": "fix",
+              "prompt": "Add a comma after the introductory phrase.",
+              "sentence": "In the final chapter Theo makes a brave choice.",
+              "answers": [
+                "In the final chapter, Theo makes a brave choice."
+              ],
+              "why": "Put a comma after an introductory phrase."
+            },
+            {
+              "id": "g5.u7.w4.d2.q5",
+              "type": "mc",
+              "prompt": "Why vary sentence beginnings?",
+              "options": [
+                "It keeps readers interested.",
+                "It makes the review shorter.",
+                "It adds spoilers."
+              ],
+              "answer": 0,
+              "why": "Variety makes writing flow."
+            },
+            {
+              "id": "g5.u7.w4.d2.q6",
+              "type": "mc",
+              "prompt": "Which word is the most precise for a review?",
+              "options": [
+                "heartwarming",
+                "nice"
+              ],
+              "answer": 0,
+              "why": "'Heartwarming' tells exactly how the story feels.",
+              "reviewOf": "g5.u7.w4.d1"
+            }
+          ]
+        },
+        {
+          "id": "g5.u7.w4.d3",
+          "kind": "practice",
+          "title": "Editing",
+          "standards": [
+            "W.5.5",
+            "L.5.2d",
+            "L.5.2e"
+          ],
+          "rule": "Edit your review for titles (capitalized, with quotation marks around short works), commas, the spelling of tricky words and homophones, and complete sentences.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "I definitely recommend The Boy Who Painted the Sky, especially the chapter \"The Storm.\""
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u7.w4.d3.q1",
+              "type": "fix",
+              "prompt": "Edit the title.",
+              "sentence": "I just finished reading the boy who painted the sky.",
+              "answers": [
+                "I just finished reading The Boy Who Painted the Sky."
+              ],
+              "why": "Capitalize the important words in the title."
+            },
+            {
+              "id": "g5.u7.w4.d3.q2",
+              "type": "fix",
+              "prompt": "Edit the chapter title.",
+              "sentence": "My favorite chapter is The Storm.",
+              "answers": [
+                "My favorite chapter is \"The Storm.\""
+              ],
+              "why": "Chapter titles go in quotation marks, with the period inside."
+            },
+            {
+              "id": "g5.u7.w4.d3.q3",
+              "type": "fix",
+              "prompt": "Edit the spelling.",
+              "sentence": "I definately recommend this book.",
+              "answers": [
+                "I definitely recommend this book."
+              ],
+              "why": "Definitely has 'finite' in it."
+            },
+            {
+              "id": "g5.u7.w4.d3.q4",
+              "type": "fix",
+              "prompt": "Edit the commas.",
+              "sentence": "The book is funny exciting and wise.",
+              "answers": [
+                "The book is funny, exciting, and wise.",
+                "The book is funny, exciting and wise."
+              ],
+              "why": "Commas separate the items in a series."
+            },
+            {
+              "id": "g5.u7.w4.d3.q5",
+              "type": "fix",
+              "prompt": "Edit the homophone.",
+              "sentence": "The book had a big affect on me.",
+              "answers": [
+                "The book had a big effect on me."
+              ],
+              "why": "The noun is effect."
+            },
+            {
+              "id": "g5.u7.w4.d3.q6",
+              "type": "fix",
+              "prompt": "Add a comma after the introductory clause.",
+              "sentence": "When the movie ended everyone clapped.",
+              "answers": [
+                "When the movie ended, everyone clapped."
+              ],
+              "why": "Put a comma after an introductory clause.",
+              "reviewOf": "g5.u7.w4.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g5.u7.w4.write",
+        "title": "A Book or Show Review: Final",
+        "standards": [
+          "W.5.1",
+          "W.5.5",
+          "L.5.3a"
+        ],
+        "prompt": "Finish and polish your review. Your plan and opening are here. Add 2 body paragraphs with specific examples, and a conclusion that tells who would enjoy it. Use precise, formal words, vary your sentence beginnings, and edit titles, commas and spelling. Start each paragraph on a new line.",
+        "sample": "What would you do if your best friend turned out to be a robot? That is the question at the heart of Starlight Station, a funny and heartwarming novel about a boy named Theo who lives on a space station orbiting Mars. When his new classmate starts acting strangely, Theo sets out to uncover her secret. I highly recommend Starlight Station to anyone who loves adventure, friendship and surprises.\nFirst, the characters feel completely real. Theo is curious and stubborn, and his arguments with his older sister sound just like real family life. When he finally apologizes to her, I felt proud of him.\nIn addition, the author's descriptions are vivid. In the chapter \"Red Dust Rising,\" she describes a Martian sandstorm as \"a wall of rust swallowing the stars.\" Because of details like this, I could picture every scene.\nOverall, Starlight Station is a heartwarming adventure with a clever mystery at its center. Readers who enjoy space, friendship and surprises will definitely want to read it.",
+        "plan": {
+          "topicPrompt": "Write your opinion statement: name the book or show and say what you think of it.",
+          "detailCount": 3
+        },
+        "continues": "g5.u7.w3.write",
+        "autoChecks": [
+          {
+            "label": "At least 4 paragraphs (start each on a new line)",
+            "kind": "minParagraphs",
+            "value": 4
+          },
+          {
+            "label": "At least 9 sentences",
+            "kind": "minSentences",
+            "value": 9
+          },
+          {
+            "label": "At least 2 linking words (first, in addition, overall…)",
+            "kind": "countWords",
+            "words": [
+              "first",
+              "in addition",
+              "because",
+              "for example",
+              "overall",
+              "however",
+              "finally"
+            ],
+            "min": 2
+          },
+          {
+            "label": "A short title or quotation in quotation marks",
+            "kind": "contains",
+            "text": "\""
+          }
+        ],
+        "selfChecks": [
+          "I supported my opinion with specific examples.",
+          "I used precise, formal words and varied my sentence beginnings.",
+          "I edited titles, commas and spelling."
+        ]
+      },
+      "review": {
+        "id": "g5.u7.w4.review",
+        "kind": "review",
+        "title": "Unit 7 Review",
+        "standards": [
+          "L.5.2d",
+          "L.5.2e",
+          "W.5.1a",
+          "W.5.1b"
+        ],
+        "rule": "This review mixes all of Unit 7: titles, suffixes, tricky spellings, homophones and review writing.",
+        "examples": [
+          {
+            "ok": true,
+            "text": "In the novel The Moon Garden, my favorite chapter is \"The Silver Gate.\""
+          }
+        ],
+        "questions": [
+          {
+            "id": "g5.u7.w4.review.q1",
+            "type": "mc",
+            "prompt": "Which title belongs in quotation marks?",
+            "options": [
+              "a short story",
+              "a novel"
+            ],
+            "answer": 0,
+            "why": "Short works go in quotation marks.",
+            "reviewOf": "g5.u7.w1.d2"
+          },
+          {
+            "id": "g5.u7.w4.review.q2",
+            "type": "fix",
+            "prompt": "Fix the title.",
+            "sentence": "a garden in the clouds",
+            "answers": [
+              "A Garden in the Clouds"
+            ],
+            "why": "'A' is first. 'in' and 'the' are short words in the middle.",
+            "reviewOf": "g5.u7.w1.d3"
+          },
+          {
+            "id": "g5.u7.w4.review.q3",
+            "type": "mc",
+            "prompt": "Add -able to 'rely'.",
+            "options": [
+              "reliable",
+              "relyable"
+            ],
+            "answer": 0,
+            "why": "Change the y to i, then add -able.",
+            "reviewOf": "g5.u7.w2.d1"
+          },
+          {
+            "id": "g5.u7.w4.review.q4",
+            "type": "choose",
+            "prompt": "Pick the right homophone.",
+            "sentence": "Our school ___ gave a speech about kindness.",
+            "blanks": [
+              {
+                "options": [
+                  "principal",
+                  "principle"
+                ],
+                "answer": 0
+              }
+            ],
+            "why": "The principal is the school leader.",
+            "reviewOf": "g5.u7.w2.d3"
+          },
+          {
+            "id": "g5.u7.w4.review.q5",
+            "type": "mc",
+            "prompt": "Which summary avoids spoilers?",
+            "options": [
+              "Two friends find a mysterious key on the first day of summer.",
+              "In the last chapter, the key opens their grandmother's old diary."
+            ],
+            "answer": 0,
+            "why": "It sets up the story without the ending.",
+            "reviewOf": "g5.u7.w3.d2"
+          },
+          {
+            "id": "g5.u7.w4.review.q6",
+            "type": "mc",
+            "prompt": "Which word is the most precise for a review?",
+            "options": [
+              "suspenseful",
+              "good"
+            ],
+            "answer": 0,
+            "why": "'Suspenseful' tells exactly how the story feels.",
+            "reviewOf": "g5.u7.w4.d1"
+          }
+        ]
+      }
+    }
+  ]
+}
