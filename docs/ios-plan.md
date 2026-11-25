@@ -223,33 +223,33 @@ Every Grade 4 writing challenge starts with the planning step (topic sentence + 
 | 3 | 1 | Interjections | What Is an Interjection? | Punctuating Interjections | Parts of Speech Sort | A Comic Scene | L.5.1a |
 | 4 | 1 | Correlative Conjunctions | either/or, neither/nor | both/and, not only/but also | whether/or and Matching Pairs | Two Choices · **Unit Review** | L.5.1e |
 | 5 | 2 Opinion Essays | Commas in a Series | Commas Between Items | Series of Phrases | Avoiding Comma Mistakes | Three Things I'd Bring to Space | L.5.2a |
-| 6 | 2 | Opinion Essays | A Clear Opinion | Logically Ordered Reasons | Supporting Reasons with Facts | Should Schools Have Gardens? (*plan*) | W.5.1a, W.5.1b |
-| 7 | 2 | Opinion Essays | Linking Words (consequently, specifically) | Varying Transitions | Strong Conclusions | Should Schools Have Gardens? (draft) | W.5.1c, W.5.1d |
-| 8 | 2 | Revising Opinions | Revising for Evidence | Revising Transitions | Editing | Should Schools Have Gardens? (final) · **Unit Review** | W.5.4, W.5.5 |
+| 6 | 2 | Opinion Essays | A Clear Opinion | Logically Ordered Reasons | Supporting Reasons with Facts | School Gardens: Plan | W.5.1a, W.5.1b |
+| 7 | 2 | Opinion Essays | Linking Words (consequently, specifically) | Varying Transitions | Strong Conclusions | School Gardens: Draft | W.5.1c, W.5.1d |
+| 8 | 2 | Revising Opinions | Revising for Evidence | Revising Transitions | Editing | School Gardens: Final · **Unit Review** | W.5.4, W.5.5 |
 | 9 | 3 Perfect Tenses | Present Perfect | has/have + Past Participle | Irregular Past Participles | When to Use It | Things I Have Learned | L.5.1b |
 | 10 | 3 | Past Perfect | had + Past Participle | Which Happened First? | Past Perfect in Stories | Before the Bell Rang | L.5.1b, L.5.1c |
 | 11 | 3 | Future Perfect | will have + Past Participle | Planning Ahead | Perfect Tense Review | By the End of the Year | L.5.1b |
 | 12 | 3 | Tense for Time and Sequence | Showing Time | Showing Sequence | States and Conditions | A Timeline of My Life · **Unit Review** | L.5.1c |
 | 13 | 4 Informative Essays | Introductory Commas | After Introductory Words | After Introductory Phrases | After Introductory Clauses | My Morning, Step by Step | L.5.2b |
-| 14 | 4 | Informative Essays | A Clear Focus | Grouping Information Logically | Headings and Formatting | A Natural Wonder (*plan*) | W.5.2a |
-| 15 | 4 | Informative Essays | Facts, Definitions and Quotations | Linking Words (in contrast, especially) | Precise Language | A Natural Wonder (draft) | W.5.2b–d |
-| 16 | 4 | Revising Informative | Strong Conclusions | Revising for Clarity | Editing | A Natural Wonder (final) · **Unit Review** | W.5.2e, W.5.5 |
+| 14 | 4 | Informative Essays | A Clear Focus | Grouping Information Logically | Headings and Formatting | A Natural Wonder: Plan | W.5.2a |
+| 15 | 4 | Informative Essays | Facts, Definitions and Quotations | Linking Words (in contrast, especially) | Precise Language | A Natural Wonder: Draft | W.5.2b–d |
+| 16 | 4 | Revising Informative | Strong Conclusions | Revising for Clarity | Editing | A Natural Wonder: Final · **Unit Review** | W.5.2e, W.5.5 |
 | 17 | 5 Sentence Craft | Tense Shifts | Spotting Tense Shifts | Fixing Tense Shifts | Tense in a Paragraph | The Field Day Report | L.5.1d |
 | 18 | 5 | Expanding Sentences | Adding Who, What, Where | Adding When, Why, How | Expanding Without Overloading | A Photo Story | L.5.3a |
 | 19 | 5 | Combining Sentences | With Conjunctions | With Phrases | With who and which | Rewrite a Choppy Paragraph | L.5.3a |
 | 20 | 5 | Reducing Sentences | Cutting Extra Words | Removing Repeats | Choosing the Best Version | Tighten It Up · **Unit Review** | L.5.3a |
 | 21 | 6 Narratives | Commas That Talk | Yes and No | Tag Questions | Direct Address | A Conversation at Lunch | L.5.2c |
-| 22 | 6 | Narrative Writing | Situation and Narrator | Dialogue and Description | Pacing | An Unexpected Visitor (*plan*) | W.5.3a, W.5.3b |
-| 23 | 6 | Narrative Writing | Transitions for Time Shifts | Sensory Details and Precise Words | Conclusions That Follow | An Unexpected Visitor (draft) | W.5.3c–e |
-| 24 | 6 | Voices in Stories | Dialect and Informal Speech | Formal and Informal Registers | Revising a Narrative | An Unexpected Visitor (final) · **Unit Review** | L.5.3b, W.5.5 |
+| 22 | 6 | Narrative Writing | Situation and Narrator | Dialogue and Description | Pacing | An Unexpected Visitor: Plan | W.5.3a, W.5.3b |
+| 23 | 6 | Narrative Writing | Transitions for Time Shifts | Sensory Details and Precise Words | Conclusions That Follow | An Unexpected Visitor: Draft | W.5.3c–e |
+| 24 | 6 | Voices in Stories | Dialect and Informal Speech | Formal and Informal Registers | Revising a Narrative | An Unexpected Visitor: Final · **Unit Review** | L.5.3b, W.5.5 |
 | 25 | 7 Titles and Reviews | Titles of Works | Italics and Underlining (long works) | Quotation Marks (short works) | Capitalizing Titles | A Book I'd Recommend | L.5.2d |
 | 26 | 7 | Spelling | Suffixes (-tion, -ous, -able) | Tricky Words | Homophones | Invent a Word | L.5.2e |
-| 27 | 7 | Review Writing | Giving an Opinion About a Book | Summarizing Without Spoilers | Supporting with Examples | A Book or Show Review (*plan*) | W.5.1a, W.5.1b |
-| 28 | 7 | Revising Reviews | Formal Review Language | Varying Sentence Beginnings | Editing | A Book or Show Review (final) · **Unit Review** | W.5.5, L.5.3a |
+| 27 | 7 | Review Writing | Giving an Opinion About a Book | Summarizing Without Spoilers | Supporting with Examples | A Book or Show Review: Plan | W.5.1a, W.5.1b |
+| 28 | 7 | Revising Reviews | Formal Review Language | Varying Sentence Beginnings | Editing | A Book or Show Review: Final · **Unit Review** | W.5.5, L.5.3a |
 | 29 | 8 Polished Writer | Comma Review | Series and Introductory Commas | Yes/No, Tags, Direct Address | Commas in Dialogue | A Letter to a Future Fifth Grader | L.5.2a–c |
 | 30 | 8 | Grammar Review | Conjunctions, Prepositions, Interjections | Perfect Tenses | Tense Shifts | My Proudest Moment | L.5.1 (mixed) |
-| 31 | 8 | Writing Process | Planning | Drafting | Revising | Choose Your Form (*plan*) | W.5.4, W.5.5 |
-| 32 | 8 | Final Edit | Sentence Craft Review | Titles and Punctuation Review | Final Edit | My Best Essay (final) · **Unit Review** | L.5.2, L.5.3, W.5.5 |
+| 31 | 8 | Writing Process | Planning | Drafting | Revising | My Best Writing: Plan | W.5.4, W.5.5 |
+| 32 | 8 | Final Edit | Sentence Craft Review | Titles and Punctuation Review | Final Edit | My Best Writing: Final · **Unit Review** | L.5.2, L.5.3, W.5.5 |
 
 Book, show and song titles used in Grade 4 W4 and Grade 5 Unit 7 are invented (for example *The Moon Garden*), never real works.
 
