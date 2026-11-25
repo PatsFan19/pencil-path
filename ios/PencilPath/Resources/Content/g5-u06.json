@@ -1,0 +1,1377 @@
+{
+  "schemaVersion": 1,
+  "grade": 5,
+  "unit": 6,
+  "id": "g5.u6",
+  "title": "Narratives",
+  "weeks": [
+    {
+      "id": "g5.u6.w1",
+      "number": 21,
+      "theme": "Commas That Talk",
+      "lessons": [
+        {
+          "id": "g5.u6.w1.d1",
+          "kind": "practice",
+          "title": "Yes and No",
+          "standards": [
+            "L.5.2c"
+          ],
+          "rule": "Use a comma after yes or no at the start of a sentence: Yes, I finished my homework. No, the store isn't open yet.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Yes, I finished my homework."
+            },
+            {
+              "ok": false,
+              "text": "No the store isn't open yet."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u6.w1.d1.q1",
+              "type": "fix",
+              "prompt": "Add the comma.",
+              "sentence": "Yes I would love to come.",
+              "answers": [
+                "Yes, I would love to come."
+              ],
+              "why": "Put a comma after yes."
+            },
+            {
+              "id": "g5.u6.w1.d1.q2",
+              "type": "fix",
+              "prompt": "Add the comma.",
+              "sentence": "No the bus hasn't arrived yet.",
+              "answers": [
+                "No, the bus hasn't arrived yet."
+              ],
+              "why": "Put a comma after no."
+            },
+            {
+              "id": "g5.u6.w1.d1.q3",
+              "type": "mc",
+              "prompt": "Which one is correct?",
+              "options": [
+                "No, thank you.",
+                "No thank, you."
+              ],
+              "answer": 0,
+              "why": "The comma goes right after no."
+            },
+            {
+              "id": "g5.u6.w1.d1.q4",
+              "type": "mc",
+              "prompt": "Which sentence needs a comma?",
+              "options": [
+                "Yes we can.",
+                "We can say yes."
+              ],
+              "answer": 0,
+              "why": "'Yes' starts the sentence, so a comma follows it."
+            },
+            {
+              "id": "g5.u6.w1.d1.q5",
+              "type": "fix",
+              "prompt": "Add the comma inside the dialogue.",
+              "sentence": "\"Yes I remember,\" said Grandpa.",
+              "answers": [
+                "\"Yes, I remember,\" said Grandpa."
+              ],
+              "why": "Even inside a quotation, yes is followed by a comma."
+            },
+            {
+              "id": "g5.u6.w1.d1.q6",
+              "type": "fix",
+              "prompt": "Cut the repeated idea.",
+              "sentence": "The puppy was small in size.",
+              "answers": [
+                "The puppy was small."
+              ],
+              "why": "Small already describes size.",
+              "reviewOf": "g5.u5.w4.d2"
+            }
+          ]
+        },
+        {
+          "id": "g5.u6.w1.d2",
+          "kind": "practice",
+          "title": "Tag Questions",
+          "standards": [
+            "L.5.2c"
+          ],
+          "rule": "A tag question is a short question added to the end of a statement: It's cold today, isn't it? Put a comma before the tag and a question mark at the end.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "It's cold today, isn't it?"
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u6.w1.d2.q1",
+              "type": "fix",
+              "prompt": "Add the comma before the tag question.",
+              "sentence": "You finished the book didn't you?",
+              "answers": [
+                "You finished the book, didn't you?"
+              ],
+              "why": "A comma separates the statement from the tag."
+            },
+            {
+              "id": "g5.u6.w1.d2.q2",
+              "type": "mc",
+              "prompt": "Which one is punctuated correctly?",
+              "options": [
+                "That was fun, wasn't it?",
+                "That was fun wasn't it.",
+                "That was fun, wasn't it."
+              ],
+              "answer": 0,
+              "why": "Comma before the tag, question mark at the end."
+            },
+            {
+              "id": "g5.u6.w1.d2.q3",
+              "type": "mc",
+              "prompt": "Which part is the tag question in 'We're almost there, aren't we?'",
+              "options": [
+                "aren't we",
+                "We're almost there"
+              ],
+              "answer": 0,
+              "why": "The tag is the short question at the end."
+            },
+            {
+              "id": "g5.u6.w1.d2.q4",
+              "type": "fix",
+              "prompt": "Add the comma and the question mark.",
+              "sentence": "The game starts at noon right",
+              "answers": [
+                "The game starts at noon, right?"
+              ],
+              "why": "'Right' is a tag question here."
+            },
+            {
+              "id": "g5.u6.w1.d2.q5",
+              "type": "mc",
+              "prompt": "What end mark does a tag question need?",
+              "options": [
+                "A question mark",
+                "A period",
+                "An exclamation point"
+              ],
+              "answer": 0,
+              "why": "The tag asks something, so it ends with a question mark."
+            },
+            {
+              "id": "g5.u6.w1.d2.q6",
+              "type": "fix",
+              "prompt": "Add the comma.",
+              "sentence": "No I haven't seen your keys.",
+              "answers": [
+                "No, I haven't seen your keys."
+              ],
+              "why": "Put a comma after no.",
+              "reviewOf": "g5.u6.w1.d1"
+            }
+          ]
+        },
+        {
+          "id": "g5.u6.w1.d3",
+          "kind": "practice",
+          "title": "Direct Address",
+          "standards": [
+            "L.5.2c"
+          ],
+          "rule": "When you speak directly to someone by name, set the name off with commas: Maya, please pass the salt. Thank you, Mom. Can you help me, Leo, with this box?",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Maya, please pass the salt."
+            },
+            {
+              "ok": true,
+              "text": "Can you help me, Leo, with this box?"
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u6.w1.d3.q1",
+              "type": "fix",
+              "prompt": "Add the comma.",
+              "sentence": "Kai please close the door.",
+              "answers": [
+                "Kai, please close the door."
+              ],
+              "why": "The name is at the start, so a comma follows it."
+            },
+            {
+              "id": "g5.u6.w1.d3.q2",
+              "type": "fix",
+              "prompt": "Add the comma.",
+              "sentence": "Thanks for the ride Dad.",
+              "answers": [
+                "Thanks for the ride, Dad."
+              ],
+              "why": "The name is at the end, so a comma comes before it."
+            },
+            {
+              "id": "g5.u6.w1.d3.q3",
+              "type": "fix",
+              "prompt": "Add the commas.",
+              "sentence": "I think Mr. Ortiz that I finished early.",
+              "answers": [
+                "I think, Mr. Ortiz, that I finished early."
+              ],
+              "why": "A name in the middle gets a comma on each side."
+            },
+            {
+              "id": "g5.u6.w1.d3.q4",
+              "type": "mc",
+              "prompt": "Which sentence uses direct address?",
+              "options": [
+                "Lena, come see this!",
+                "Lena came to see this."
+              ],
+              "answer": 0,
+              "why": "The speaker is talking to Lena."
+            },
+            {
+              "id": "g5.u6.w1.d3.q5",
+              "type": "mc",
+              "prompt": "Why does the comma matter in 'Let's eat, Grandma!'?",
+              "options": [
+                "Without it, it sounds like we're eating Grandma!",
+                "It doesn't matter.",
+                "It makes it a question."
+              ],
+              "answer": 0,
+              "why": "Commas can save lives!"
+            },
+            {
+              "id": "g5.u6.w1.d3.q6",
+              "type": "fix",
+              "prompt": "Add the comma before the tag question.",
+              "sentence": "It's raining isn't it?",
+              "answers": [
+                "It's raining, isn't it?"
+              ],
+              "why": "A comma separates the statement from the tag.",
+              "reviewOf": "g5.u6.w1.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g5.u6.w1.write",
+        "title": "A Conversation at Lunch",
+        "standards": [
+          "W.5.3b",
+          "L.5.2c"
+        ],
+        "prompt": "Write a lunchtime conversation between two or three friends. Plan first. Then write at least 6 lines of dialogue that use yes or no, a tag question and direct address, all with correct commas. Start a new line for each speaker.",
+        "sample": "\"Jada, did you finish the science project?\" asked Omar.\n\"Yes, I finished it last night,\" said Jada.\n\"It was harder than we expected, wasn't it?\" Omar asked.\n\"No, I thought it was fun,\" Jada said with a grin.\n\"Well, you're a science genius, Jada,\" said Omar.\n\"Thanks, Omar. Now pass the crackers, please!\"",
+        "plan": {
+          "topicPrompt": "Write one sentence about who is talking at lunch and what they're talking about.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 6 lines of dialogue (one per line)",
+            "kind": "minParagraphs",
+            "value": 6
+          },
+          {
+            "label": "Dialogue in quotation marks",
+            "kind": "contains",
+            "text": "\""
+          },
+          {
+            "label": "A tag question (…, isn't it?)",
+            "kind": "regex",
+            "pattern": ", (isn't|aren't|wasn't|weren't|don't|doesn't|didn't|can't|won't|right)[a-z ]*\\?"
+          }
+        ],
+        "selfChecks": [
+          "I put commas after yes and no.",
+          "I put a comma before each tag question.",
+          "I set off names with commas when someone is spoken to."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g5.u6.w2",
+      "number": 22,
+      "theme": "Narrative Writing",
+      "lessons": [
+        {
+          "id": "g5.u6.w2.d1",
+          "kind": "practice",
+          "title": "Situation and Narrator",
+          "standards": [
+            "W.5.3a"
+          ],
+          "rule": "A strong story opening orients the reader. It introduces the narrator and characters, establishes the situation (what's going on) and hints at a problem. Choose first person (I) or third person (she, he, they), and stay consistent.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "On the morning of the big race, Nora discovered her bike had a flat tire."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u6.w2.d1.q1",
+              "type": "mc",
+              "prompt": "Which opening establishes a situation and a problem?",
+              "options": [
+                "On the morning of the big race, Nora discovered her bike had a flat tire.",
+                "Nora is a girl.",
+                "There was a race."
+              ],
+              "answer": 0,
+              "why": "We learn what's happening and what went wrong."
+            },
+            {
+              "id": "g5.u6.w2.d1.q2",
+              "type": "mc",
+              "prompt": "Which point of view is this?",
+              "sentence": "I peeked through the curtains and saw a stranger on our porch.",
+              "options": [
+                "First person",
+                "Third person"
+              ],
+              "answer": 0,
+              "why": "The narrator says 'I'."
+            },
+            {
+              "id": "g5.u6.w2.d1.q3",
+              "type": "fix",
+              "prompt": "Make the point of view consistent. Change 'I' to 'she'.",
+              "sentence": "Rosa opened the door, and I gasped.",
+              "answers": [
+                "Rosa opened the door, and she gasped."
+              ],
+              "why": "The sentence is told in third person, so stay with she."
+            },
+            {
+              "id": "g5.u6.w2.d1.q4",
+              "type": "mc",
+              "prompt": "What does it mean to orient the reader?",
+              "options": [
+                "Tell who, where, when and what's going on",
+                "End the story",
+                "List every character's age"
+              ],
+              "answer": 0,
+              "why": "Readers need to know where they are and what's happening."
+            },
+            {
+              "id": "g5.u6.w2.d1.q5",
+              "type": "mc",
+              "prompt": "Which opening hints at a problem?",
+              "options": [
+                "The letter had no return address, and it was addressed to my great-grandmother, who moved away fifty years ago.",
+                "The mail came today."
+              ],
+              "answer": 0,
+              "why": "A mysterious letter makes readers want to know more."
+            },
+            {
+              "id": "g5.u6.w2.d1.q6",
+              "type": "fix",
+              "prompt": "Add the comma.",
+              "sentence": "Ms. Patel may I go to the library?",
+              "answers": [
+                "Ms. Patel, may I go to the library?"
+              ],
+              "why": "Set off the name of the person you're speaking to.",
+              "reviewOf": "g5.u6.w1.d3"
+            }
+          ]
+        },
+        {
+          "id": "g5.u6.w2.d2",
+          "kind": "practice",
+          "title": "Dialogue and Description",
+          "standards": [
+            "W.5.3b"
+          ],
+          "rule": "Use dialogue to reveal what characters want and feel, and description to show what they do and notice. Mix them so the story moves: a line of dialogue, an action, a detail.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "\"Don't move,\" Eli whispered, his eyes fixed on the snake by the trail."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u6.w2.d2.q1",
+              "type": "mc",
+              "prompt": "Which line mixes dialogue and description?",
+              "options": [
+                "\"Don't move,\" Eli whispered, his eyes fixed on the snake by the trail.",
+                "\"Don't move.\""
+              ],
+              "answer": 0,
+              "why": "It shows what Eli says, how he says it and what he sees."
+            },
+            {
+              "id": "g5.u6.w2.d2.q2",
+              "type": "mc",
+              "prompt": "What does this description show? 'Mara's hands trembled as she unfolded the note.'",
+              "options": [
+                "She is nervous or excited.",
+                "She is bored.",
+                "She is asleep."
+              ],
+              "answer": 0,
+              "why": "Trembling hands show strong feelings."
+            },
+            {
+              "id": "g5.u6.w2.d2.q3",
+              "type": "mc",
+              "prompt": "Which description helps the reader picture the setting?",
+              "options": [
+                "Dust swirled through the abandoned barn, and sunlight leaked through the cracked boards.",
+                "It was a barn."
+              ],
+              "answer": 0,
+              "why": "Sensory details bring the barn to life."
+            },
+            {
+              "id": "g5.u6.w2.d2.q4",
+              "type": "mc",
+              "prompt": "Why mix dialogue with action?",
+              "options": [
+                "It keeps the story moving and shows characters' feelings.",
+                "It makes the story longer.",
+                "It confuses readers."
+              ],
+              "answer": 0,
+              "why": "Readers see and hear the characters at once."
+            },
+            {
+              "id": "g5.u6.w2.d2.q5",
+              "type": "fix",
+              "prompt": "Punctuate the dialogue.",
+              "sentence": "We need to hurry said Grandma, grabbing her coat.",
+              "answers": [
+                "\"We need to hurry,\" said Grandma, grabbing her coat."
+              ],
+              "why": "Put Grandma's exact words in quotation marks, with a comma inside."
+            },
+            {
+              "id": "g5.u6.w2.d2.q6",
+              "type": "mc",
+              "prompt": "Which point of view is this?",
+              "sentence": "She tiptoed toward the glowing box.",
+              "options": [
+                "Third person",
+                "First person"
+              ],
+              "answer": 0,
+              "why": "The narrator tells about 'she'.",
+              "reviewOf": "g5.u6.w2.d1"
+            }
+          ]
+        },
+        {
+          "id": "g5.u6.w2.d3",
+          "kind": "practice",
+          "title": "Pacing",
+          "standards": [
+            "W.5.3b"
+          ],
+          "rule": "Pacing is the speed of a story. Slow down for important moments with details and short sentences. Speed up through less important parts with a quick summary: Three days later, the package arrived.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Slow: The door creaked. A shadow crossed the floor. I held my breath."
+            },
+            {
+              "ok": true,
+              "text": "Fast: Two weeks passed before we heard any news."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u6.w2.d3.q1",
+              "type": "mc",
+              "prompt": "Which sentence speeds up time?",
+              "options": [
+                "Two weeks passed before we heard any news.",
+                "My heart pounded. I reached for the handle. It was cold."
+              ],
+              "answer": 0,
+              "why": "It skips over two weeks in one sentence."
+            },
+            {
+              "id": "g5.u6.w2.d3.q2",
+              "type": "mc",
+              "prompt": "Which sentences slow down an important moment?",
+              "options": [
+                "The door creaked. A shadow crossed the floor. I held my breath.",
+                "Later, we went home."
+              ],
+              "answer": 0,
+              "why": "Short sentences and details stretch out the moment."
+            },
+            {
+              "id": "g5.u6.w2.d3.q3",
+              "type": "mc",
+              "prompt": "When should a writer slow down?",
+              "options": [
+                "At the most exciting or important moments",
+                "During the boring parts",
+                "Never"
+              ],
+              "answer": 0,
+              "why": "Readers want to linger on the big moments."
+            },
+            {
+              "id": "g5.u6.w2.d3.q4",
+              "type": "mc",
+              "prompt": "Which transition skips ahead in time?",
+              "options": [
+                "The next morning",
+                "Suddenly",
+                "Slowly"
+              ],
+              "answer": 0,
+              "why": "It jumps past the night."
+            },
+            {
+              "id": "g5.u6.w2.d3.q5",
+              "type": "mc",
+              "prompt": "Why do short sentences slow down a scene?",
+              "options": [
+                "They make the reader pause and feel the tension.",
+                "They are easier to spell.",
+                "They save paper."
+              ],
+              "answer": 0,
+              "why": "Each short sentence is a little pause."
+            },
+            {
+              "id": "g5.u6.w2.d3.q6",
+              "type": "mc",
+              "prompt": "Which line mixes dialogue and action?",
+              "options": [
+                "\"Look!\" shouted Ty, pointing at the sky.",
+                "\"Look!\""
+              ],
+              "answer": 0,
+              "why": "It shows what Ty says and does.",
+              "reviewOf": "g5.u6.w2.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g5.u6.w2.write",
+        "title": "An Unexpected Visitor: Plan",
+        "standards": [
+          "W.5.3a"
+        ],
+        "prompt": "Plan a story about an unexpected visitor. In your plan, write who the visitor is and 3 events: beginning, middle and end. Then write the opening: introduce the narrator, establish the situation and hint at a problem.",
+        "sample": "On the rainiest night of the year, I was alone in the kitchen finishing my homework. Rain drummed on the windows, and the old house creaked with every gust of wind. Then, at exactly nine o'clock, someone knocked three times on the back door. Nobody ever used the back door.",
+        "plan": {
+          "topicPrompt": "Write one sentence about who the unexpected visitor is and why the visit matters.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 3 sentences",
+            "kind": "minSentences",
+            "value": 3
+          },
+          {
+            "label": "A word that sets the time (night, morning, o'clock…)",
+            "kind": "countWords",
+            "words": [
+              "night",
+              "morning",
+              "afternoon",
+              "evening",
+              "year",
+              "day",
+              "o'clock"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "My opening introduces the narrator and the situation.",
+          "I hinted at a problem.",
+          "My plan has a beginning, middle and end."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g5.u6.w3",
+      "number": 23,
+      "theme": "Narrative Writing",
+      "lessons": [
+        {
+          "id": "g5.u6.w3.d1",
+          "kind": "practice",
+          "title": "Transitions for Time Shifts",
+          "standards": [
+            "W.5.3c"
+          ],
+          "rule": "Use transitional words, phrases and clauses to manage the order of events and to show shifts in time or place: meanwhile, moments later, by the time we arrived, back at the house, the following summer.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "By the time the storm ended, the creek had overflowed. Meanwhile, back at the house, Dad was searching for candles."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u6.w3.d1.q1",
+              "type": "choose",
+              "prompt": "Pick the transition.",
+              "sentence": "Mom searched the attic. ___, Dad checked the garage.",
+              "blanks": [
+                {
+                  "options": [
+                    "Meanwhile",
+                    "Finally"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Both searches happened at the same time."
+            },
+            {
+              "id": "g5.u6.w3.d1.q2",
+              "type": "mc",
+              "prompt": "Which transition shows a shift in place?",
+              "options": [
+                "Back at the cabin,",
+                "Suddenly,",
+                "Then,"
+              ],
+              "answer": 0,
+              "why": "It moves the reader to a different place."
+            },
+            {
+              "id": "g5.u6.w3.d1.q3",
+              "type": "mc",
+              "prompt": "Which transition is a clause?",
+              "options": [
+                "By the time the storm ended,",
+                "Later,",
+                "Next,"
+              ],
+              "answer": 0,
+              "why": "It has a subject (the storm) and a verb (ended)."
+            },
+            {
+              "id": "g5.u6.w3.d1.q4",
+              "type": "order",
+              "prompt": "Put the events in order.",
+              "items": [
+                "That morning, Ana found a map in the attic.",
+                "Moments later, she heard footsteps on the stairs.",
+                "By the time Grandpa reached the top, Ana had hidden the map behind her back.",
+                "The following summer, they finally followed the map together."
+              ],
+              "why": "The transitions show the order."
+            },
+            {
+              "id": "g5.u6.w3.d1.q5",
+              "type": "choose",
+              "prompt": "Pick the transition.",
+              "sentence": "We hiked all day. ___, we reached the summit.",
+              "blanks": [
+                {
+                  "options": [
+                    "By sunset",
+                    "Meanwhile"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "It shows when we reached the top."
+            },
+            {
+              "id": "g5.u6.w3.d1.q6",
+              "type": "mc",
+              "prompt": "Which sentence speeds up time?",
+              "options": [
+                "A week later, the cast came off.",
+                "I winced. The doctor snipped. The cast cracked."
+              ],
+              "answer": 0,
+              "why": "It skips a whole week.",
+              "reviewOf": "g5.u6.w2.d3"
+            }
+          ]
+        },
+        {
+          "id": "g5.u6.w3.d2",
+          "kind": "practice",
+          "title": "Sensory Details and Precise Words",
+          "standards": [
+            "W.5.3d"
+          ],
+          "rule": "Use concrete words, precise verbs and sensory details to show events and experiences. Instead of 'the food was good', write 'the warm cornbread crumbled and melted on my tongue.'",
+          "examples": [
+            {
+              "ok": false,
+              "text": "The food was good."
+            },
+            {
+              "ok": true,
+              "text": "The warm cornbread crumbled and melted on my tongue."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u6.w3.d2.q1",
+              "type": "mc",
+              "prompt": "Which sentence uses the most precise, sensory language?",
+              "options": [
+                "The warm cornbread crumbled and melted on my tongue.",
+                "The food was good."
+              ],
+              "answer": 0,
+              "why": "You can almost taste it."
+            },
+            {
+              "id": "g5.u6.w3.d2.q2",
+              "type": "mc",
+              "prompt": "Which verb is the most precise?",
+              "options": [
+                "trudged",
+                "went",
+                "moved"
+              ],
+              "answer": 0,
+              "why": "'Trudged' shows slow, heavy steps."
+            },
+            {
+              "id": "g5.u6.w3.d2.q3",
+              "type": "mc",
+              "prompt": "Which sense does 'The bonfire crackled and popped' use?",
+              "options": [
+                "Hearing",
+                "Taste",
+                "Smell"
+              ],
+              "answer": 0,
+              "why": "You hear crackling and popping."
+            },
+            {
+              "id": "g5.u6.w3.d2.q4",
+              "type": "choose",
+              "prompt": "Pick the more precise verb.",
+              "sentence": "The puppy ___ through the tall grass.",
+              "blanks": [
+                {
+                  "options": [
+                    "bounded",
+                    "went"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Bounded' shows big, happy leaps."
+            },
+            {
+              "id": "g5.u6.w3.d2.q5",
+              "type": "fix",
+              "prompt": "Replace 'looked at' with 'glared at'.",
+              "sentence": "The cat looked at the barking dog.",
+              "answers": [
+                "The cat glared at the barking dog."
+              ],
+              "why": "'Glared' shows the cat's feelings."
+            },
+            {
+              "id": "g5.u6.w3.d2.q6",
+              "type": "choose",
+              "prompt": "Pick the transition.",
+              "sentence": "The kids built a snow fort. ___, their parents shoveled the driveway.",
+              "blanks": [
+                {
+                  "options": [
+                    "Meanwhile",
+                    "First"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Both happened at the same time.",
+              "reviewOf": "g5.u6.w3.d1"
+            }
+          ]
+        },
+        {
+          "id": "g5.u6.w3.d3",
+          "kind": "practice",
+          "title": "Conclusions That Follow",
+          "standards": [
+            "W.5.3e"
+          ],
+          "rule": "A strong ending follows from the events of the story. It resolves the problem, shows how the characters changed or what they learned, and doesn't introduce new problems.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "By the end of the summer, Maya was diving under the waves and laughing."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u6.w3.d3.q1",
+              "type": "mc",
+              "prompt": "Which ending follows from a story about a girl who was afraid of the ocean?",
+              "options": [
+                "By the end of the summer, Maya was diving under the waves and laughing.",
+                "Maya got a new bike."
+              ],
+              "answer": 0,
+              "why": "It resolves her fear."
+            },
+            {
+              "id": "g5.u6.w3.d3.q2",
+              "type": "mc",
+              "prompt": "What should an ending show?",
+              "options": [
+                "How the problem was resolved and how a character changed",
+                "A new mystery",
+                "The title"
+              ],
+              "answer": 0,
+              "why": "Endings tie up the story."
+            },
+            {
+              "id": "g5.u6.w3.d3.q3",
+              "type": "mc",
+              "prompt": "Which ending shows what a character learned?",
+              "options": [
+                "From then on, Leo always asked for help when he needed it.",
+                "Leo went to sleep."
+              ],
+              "answer": 0,
+              "why": "It shows a lasting change."
+            },
+            {
+              "id": "g5.u6.w3.d3.q4",
+              "type": "mc",
+              "prompt": "Which ending does NOT follow from the story?",
+              "options": [
+                "Suddenly, aliens landed, and the story ended.",
+                "After weeks of practice, Jo finally nailed her solo."
+              ],
+              "answer": 0,
+              "why": "Aliens come out of nowhere."
+            },
+            {
+              "id": "g5.u6.w3.d3.q5",
+              "type": "mc",
+              "prompt": "Why should an ending connect to the beginning?",
+              "options": [
+                "It makes the story feel complete.",
+                "It makes it longer.",
+                "It confuses readers."
+              ],
+              "answer": 0,
+              "why": "Readers like to see the story come full circle."
+            },
+            {
+              "id": "g5.u6.w3.d3.q6",
+              "type": "mc",
+              "prompt": "Which verb is the most precise?",
+              "options": [
+                "sprinted",
+                "went"
+              ],
+              "answer": 0,
+              "why": "'Sprinted' shows exactly how someone moved.",
+              "reviewOf": "g5.u6.w3.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g5.u6.w3.write",
+        "title": "An Unexpected Visitor: Draft",
+        "standards": [
+          "W.5.3b",
+          "W.5.3c",
+          "W.5.3d",
+          "W.5.3e"
+        ],
+        "prompt": "Keep building your 'Unexpected Visitor' story. Your plan and opening are here. Write the middle and the end. Use dialogue and description, manage time with transitions, slow down for the most important moment, and write an ending that follows from the events. Start each new paragraph or speaker on a new line.",
+        "sample": "On the rainiest night of the year, I was alone in the kitchen finishing my homework. Rain drummed on the windows, and the old house creaked with every gust of wind. Then, at exactly nine o'clock, someone knocked three times on the back door. Nobody ever used the back door.\nI crept to the door and peeked through the window. A tall woman in a dripping yellow raincoat stood on the step, holding a cardboard box.\n\"Is this the Delgado house?\" she called. \"I think something here belongs to you.\"\nMy hands shook as I opened the door. She set the box on the floor, and something inside it squeaked. I lifted the flap. Two shiny eyes blinked up at me. It was Biscuit, our hamster, who had escaped three days earlier!\n\"He was hiding in my garage,\" she explained with a smile. \"I saw your poster at the library.\"\nBy the time Mom got home, Biscuit was asleep in his cage, and I had a new friend next door. From then on, I never forgot to latch his cage.",
+        "plan": {
+          "topicPrompt": "Write one sentence about who the unexpected visitor is and why the visit matters.",
+          "detailCount": 3
+        },
+        "continues": "g5.u6.w2.write",
+        "autoChecks": [
+          {
+            "label": "At least 5 paragraphs (start each on a new line)",
+            "kind": "minParagraphs",
+            "value": 5
+          },
+          {
+            "label": "At least 12 sentences",
+            "kind": "minSentences",
+            "value": 12
+          },
+          {
+            "label": "Dialogue in quotation marks",
+            "kind": "contains",
+            "text": "\""
+          },
+          {
+            "label": "A time transition (moments later, by the time, from then on…)",
+            "kind": "countWords",
+            "words": [
+              "meanwhile",
+              "moments later",
+              "by the time",
+              "the next",
+              "then",
+              "from then on",
+              "later",
+              "suddenly"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "I used dialogue and description together.",
+          "I slowed down the most important moment.",
+          "My ending follows from the events."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g5.u6.w4",
+      "number": 24,
+      "theme": "Voices in Stories",
+      "lessons": [
+        {
+          "id": "g5.u6.w4.d1",
+          "kind": "practice",
+          "title": "Dialect and Informal Speech",
+          "standards": [
+            "L.5.3b"
+          ],
+          "rule": "Characters in stories, dramas and poems sometimes speak in a dialect, a way of speaking that belongs to a certain place or group: 'Y'all come back now' or 'I reckon it'll rain.' Dialect helps characters sound real. The narrator usually uses standard English.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "\"I reckon we oughta head home before the storm,\" said Grandpa Joe."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u6.w4.d1.q1",
+              "type": "mc",
+              "prompt": "Why might an author write a character's speech in dialect?",
+              "options": [
+                "To make the character sound real and show where they're from",
+                "Because the author can't spell",
+                "To confuse readers"
+              ],
+              "answer": 0,
+              "why": "Dialect gives characters a real voice."
+            },
+            {
+              "id": "g5.u6.w4.d1.q2",
+              "type": "mc",
+              "prompt": "Which line uses informal, regional speech?",
+              "options": [
+                "\"I reckon we oughta head home before the storm.\"",
+                "\"I believe we should go home before the storm.\""
+              ],
+              "answer": 0,
+              "why": "'Reckon' and 'oughta' are regional and informal."
+            },
+            {
+              "id": "g5.u6.w4.d1.q3",
+              "type": "mc",
+              "prompt": "In a story, who usually uses standard English?",
+              "options": [
+                "The narrator",
+                "Every character",
+                "No one"
+              ],
+              "answer": 0,
+              "why": "Characters can speak their own way, but the narrator usually doesn't."
+            },
+            {
+              "id": "g5.u6.w4.d1.q4",
+              "type": "mc",
+              "prompt": "What does 'y'all' mean?",
+              "options": [
+                "You all",
+                "Yesterday",
+                "Yellow"
+              ],
+              "answer": 0,
+              "why": "It's a short way to say 'you all'."
+            },
+            {
+              "id": "g5.u6.w4.d1.q5",
+              "type": "mc",
+              "prompt": "How should a good author use dialect?",
+              "options": [
+                "To show the character respectfully, as smart and real",
+                "To make fun of how the character talks"
+              ],
+              "answer": 0,
+              "why": "Every way of speaking deserves respect."
+            },
+            {
+              "id": "g5.u6.w4.d1.q6",
+              "type": "mc",
+              "prompt": "Which ending follows from a story about a boy who was scared to try out for the team?",
+              "options": [
+                "Sam made the team and couldn't stop grinning.",
+                "Sam bought a sandwich."
+              ],
+              "answer": 0,
+              "why": "It resolves his fear.",
+              "reviewOf": "g5.u6.w3.d3"
+            }
+          ]
+        },
+        {
+          "id": "g5.u6.w4.d2",
+          "kind": "practice",
+          "title": "Formal and Informal Registers",
+          "standards": [
+            "L.5.3b"
+          ],
+          "rule": "A register is the style of language used for a situation. Formal register is for reports, speeches and letters to adults. Informal register is for friends and family. Good writers, and good characters, switch registers depending on who they're talking to.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Formal: Good afternoon, Principal Lee. May I share an idea?"
+            },
+            {
+              "ok": true,
+              "text": "Informal: Hey, what's up? I've got an idea!"
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u6.w4.d2.q1",
+              "type": "mc",
+              "prompt": "Which one is formal?",
+              "options": [
+                "Good afternoon, Principal Lee. May I share an idea?",
+                "Hey, what's up? Got an idea."
+              ],
+              "answer": 0,
+              "why": "It's polite and complete."
+            },
+            {
+              "id": "g5.u6.w4.d2.q2",
+              "type": "mc",
+              "prompt": "Which situation calls for informal register?",
+              "options": [
+                "Texting your cousin",
+                "Giving a speech at an assembly",
+                "Writing a science report"
+              ],
+              "answer": 0,
+              "why": "Family and friends are informal situations."
+            },
+            {
+              "id": "g5.u6.w4.d2.q3",
+              "type": "mc",
+              "prompt": "A character speaks to the queen. Which line fits?",
+              "options": [
+                "\"Your Majesty, I bring urgent news.\"",
+                "\"Yo, Queen, listen up.\""
+              ],
+              "answer": 0,
+              "why": "Speaking to a queen calls for formal register."
+            },
+            {
+              "id": "g5.u6.w4.d2.q4",
+              "type": "fix",
+              "prompt": "Make it formal. Change 'gonna' to 'going to'.",
+              "sentence": "We're gonna present our project now.",
+              "answers": [
+                "We're going to present our project now."
+              ],
+              "why": "Formal register uses 'going to'."
+            },
+            {
+              "id": "g5.u6.w4.d2.q5",
+              "type": "mc",
+              "prompt": "Why might a story character switch registers?",
+              "options": [
+                "They're talking to different people in different situations.",
+                "The author made a mistake.",
+                "They forgot how to talk."
+              ],
+              "answer": 0,
+              "why": "People talk differently to a friend and to a judge."
+            },
+            {
+              "id": "g5.u6.w4.d2.q6",
+              "type": "mc",
+              "prompt": "Which line uses informal, regional speech?",
+              "options": [
+                "\"Them clouds look fixin' to pour.\"",
+                "\"Those clouds look like rain.\""
+              ],
+              "answer": 0,
+              "why": "'Fixin' to' is regional, informal speech.",
+              "reviewOf": "g5.u6.w4.d1"
+            }
+          ]
+        },
+        {
+          "id": "g5.u6.w4.d3",
+          "kind": "practice",
+          "title": "Revising a Narrative",
+          "standards": [
+            "W.5.5",
+            "W.5.3"
+          ],
+          "rule": "When you revise a story, check: Does the opening orient the reader? Is the pacing right? Do dialogue and description show feelings? Are the transitions clear? Does the ending follow from the events? Then edit the punctuation, especially in dialogue.",
+          "examples": [
+            {
+              "ok": false,
+              "text": "Theo was scared."
+            },
+            {
+              "ok": true,
+              "text": "Theo's stomach flipped as the roller coaster crept to the top."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u6.w4.d3.q1",
+              "type": "mc",
+              "prompt": "Which revision best shows a feeling?",
+              "options": [
+                "Theo's stomach flipped as the roller coaster crept to the top.",
+                "Theo was scared."
+              ],
+              "answer": 0,
+              "why": "A physical detail shows the fear."
+            },
+            {
+              "id": "g5.u6.w4.d3.q2",
+              "type": "mc",
+              "prompt": "Which part should you slow down when revising?",
+              "options": [
+                "The most important moment",
+                "The trip to the store",
+                "The weather report"
+              ],
+              "answer": 0,
+              "why": "Give the big moment room to breathe."
+            },
+            {
+              "id": "g5.u6.w4.d3.q3",
+              "type": "fix",
+              "prompt": "Edit the dialogue.",
+              "sentence": "Grandpa said \"come inside. its getting dark.\"",
+              "answers": [
+                "Grandpa said, \"Come inside. It's getting dark.\""
+              ],
+              "why": "Comma after 'said', capitals at the start of each sentence, and an apostrophe in it's."
+            },
+            {
+              "id": "g5.u6.w4.d3.q4",
+              "type": "fix",
+              "prompt": "Edit the direct address.",
+              "sentence": "Hurry up Sam or we'll miss the bus!",
+              "answers": [
+                "Hurry up, Sam, or we'll miss the bus!"
+              ],
+              "why": "Set off the name with commas."
+            },
+            {
+              "id": "g5.u6.w4.d3.q5",
+              "type": "mc",
+              "prompt": "Which question helps you revise an ending?",
+              "options": [
+                "Does the ending follow from what happened?",
+                "How many pages is it?"
+              ],
+              "answer": 0,
+              "why": "Endings should grow out of the story."
+            },
+            {
+              "id": "g5.u6.w4.d3.q6",
+              "type": "mc",
+              "prompt": "Which one is formal?",
+              "options": [
+                "Thank you for your time, Dr. Chen.",
+                "Thanks, doc!"
+              ],
+              "answer": 0,
+              "why": "It's polite and complete.",
+              "reviewOf": "g5.u6.w4.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g5.u6.w4.write",
+        "title": "An Unexpected Visitor: Final",
+        "standards": [
+          "W.5.3",
+          "W.5.5",
+          "L.5.3b"
+        ],
+        "prompt": "Revise and edit your 'Unexpected Visitor' story. Make sure the opening orients the reader, slow down the key moment, show feelings with dialogue and description, and check that the ending follows from the events. Then edit every line of dialogue. When it's your best work, tap I'm finished.",
+        "sample": "On the rainiest night of the year, I was alone in the kitchen finishing my homework. Rain drummed on the windows, and the old house creaked with every gust of wind. Then, at exactly nine o'clock, someone knocked three times on the back door. Nobody ever used the back door.\nI crept to the door and peeked through the fogged-up window. A tall woman in a dripping yellow raincoat stood on the step, hugging a soggy cardboard box.\n\"Is this the Delgado house?\" she called over the wind. \"I believe something here belongs to you.\"\nMy hands shook as I unlocked the door. She set the box on the mat, and something inside it squeaked. I lifted the flap. Two shiny black eyes blinked up at me. It was Biscuit, our hamster, who had escaped three days earlier!\n\"He was hiding in my garage,\" she explained with a warm smile. \"I saw your poster at the library.\"\nBy the time Mom got home, Biscuit was snoring in his cage, and I had a new friend next door. From then on, I always double-checked the latch on his cage.",
+        "plan": {
+          "topicPrompt": "Write one sentence about who the unexpected visitor is and why the visit matters.",
+          "detailCount": 3
+        },
+        "continues": "g5.u6.w3.write",
+        "autoChecks": [
+          {
+            "label": "At least 5 paragraphs (start each on a new line)",
+            "kind": "minParagraphs",
+            "value": 5
+          },
+          {
+            "label": "At least 12 sentences",
+            "kind": "minSentences",
+            "value": 12
+          },
+          {
+            "label": "Dialogue in quotation marks",
+            "kind": "contains",
+            "text": "\""
+          },
+          {
+            "label": "A time transition (moments later, by the time, from then on…)",
+            "kind": "countWords",
+            "words": [
+              "meanwhile",
+              "moments later",
+              "by the time",
+              "the next",
+              "then",
+              "from then on",
+              "later",
+              "suddenly"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "My opening orients the reader.",
+          "I slowed down the most important moment.",
+          "My dialogue is punctuated correctly, and my ending follows from the events."
+        ]
+      },
+      "review": {
+        "id": "g5.u6.w4.review",
+        "kind": "review",
+        "title": "Unit 6 Review",
+        "standards": [
+          "L.5.2c",
+          "L.5.3b",
+          "W.5.3a",
+          "W.5.3b",
+          "W.5.3c"
+        ],
+        "rule": "This review mixes all of Unit 6: commas with yes and no, tag questions and direct address, and narrative writing.",
+        "examples": [
+          {
+            "ok": true,
+            "text": "\"Yes, Grandma, we found the map, didn't we?\" said Ana."
+          }
+        ],
+        "questions": [
+          {
+            "id": "g5.u6.w4.review.q1",
+            "type": "fix",
+            "prompt": "Add the comma.",
+            "sentence": "Yes the library is open today.",
+            "answers": [
+              "Yes, the library is open today."
+            ],
+            "why": "Put a comma after yes.",
+            "reviewOf": "g5.u6.w1.d1"
+          },
+          {
+            "id": "g5.u6.w4.review.q2",
+            "type": "fix",
+            "prompt": "Add the comma and the question mark.",
+            "sentence": "You saw the eclipse didn't you",
+            "answers": [
+              "You saw the eclipse, didn't you?"
+            ],
+            "why": "Comma before the tag, question mark at the end.",
+            "reviewOf": "g5.u6.w1.d2"
+          },
+          {
+            "id": "g5.u6.w4.review.q3",
+            "type": "fix",
+            "prompt": "Add the comma.",
+            "sentence": "Dad can we stop for lunch?",
+            "answers": [
+              "Dad, can we stop for lunch?"
+            ],
+            "why": "Set off the name of the person you're speaking to.",
+            "reviewOf": "g5.u6.w1.d3"
+          },
+          {
+            "id": "g5.u6.w4.review.q4",
+            "type": "mc",
+            "prompt": "Which sentences slow down an important moment?",
+            "options": [
+              "The rope creaked. Mia gripped tighter. One more step.",
+              "Later, Mia climbed down."
+            ],
+            "answer": 0,
+            "why": "Short sentences stretch out the moment.",
+            "reviewOf": "g5.u6.w2.d3"
+          },
+          {
+            "id": "g5.u6.w4.review.q5",
+            "type": "choose",
+            "prompt": "Pick the transition.",
+            "sentence": "Lena raced home. ___, her brother set up a surprise party.",
+            "blanks": [
+              {
+                "options": [
+                  "Meanwhile",
+                  "Finally"
+                ],
+                "answer": 0
+              }
+            ],
+            "why": "Both happened at the same time.",
+            "reviewOf": "g5.u6.w3.d1"
+          },
+          {
+            "id": "g5.u6.w4.review.q6",
+            "type": "mc",
+            "prompt": "Which situation calls for formal register?",
+            "options": [
+              "A speech at graduation",
+              "A note to your best friend"
+            ],
+            "answer": 0,
+            "why": "Speeches to an audience are formal.",
+            "reviewOf": "g5.u6.w4.d2"
+          }
+        ]
+      }
+    }
+  ]
+}
