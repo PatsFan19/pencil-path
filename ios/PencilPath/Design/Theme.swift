@@ -121,8 +121,11 @@ struct StarRow: View {
     let filled: Int
     var max = 3
     var size: CGFloat = 20
+    /// Grows the stars with the reader's text size.
+    @ScaledMetric(relativeTo: .body) private var scale: CGFloat = 1
 
     var body: some View {
+        let size = self.size * scale
         HStack(spacing: 2) {
             ForEach(0..<max, id: \.self) { i in
                 Image(systemName: "star.fill")

@@ -9,6 +9,7 @@ struct HomeView: View {
     /// The grade being browsed. Starts at the writer's grade; switching here doesn't change the profile.
     @State private var browsingGrade: Int?
     @Environment(\.horizontalSizeClass) private var sizeClass
+    @Environment(\.sizeCategory) private var sizeCategory
 
     var body: some View {
         if let profile = store.profiles.first(where: { $0.id == profileID }) {
@@ -68,42 +69,60 @@ struct HomeView: View {
     }
 
     private func header(_ profile: Profile) -> some View {
-        HStack(spacing: 12) {
-            AvatarView(id: profile.avatar, size: 56)
-                .accessibilityHidden(true)
-            VStack(alignment: .leading, spacing: 2) {
-                Text("Hi, \(profile.name)!")
-                    .font(Theme.font(.title, weight: .heavy))
-                    .foregroundColor(Theme.ink)
-                    .lineLimit(2)
-                    .minimumScaleFactor(0.8)
-                Text("Pencil Path · Grade \(profile.grade)")
-                    .font(Theme.font(.subheadline))
-                    .foregroundColor(Theme.soft)
+        let switchButton = Button {
+            store.selectProfile(nil)
+        } label: {
+            // Icon only on narrow screens so the greeting keeps its room.
+            if sizeClass == .compact {
+                Image(systemName: "person.2.fill").font(Theme.font(.callout, weight: .bold))
+            } else {
+                Label("Switch", systemImage: "person.2.fill").font(Theme.font(.callout, weight: .bold))
             }
-            Spacer(minLength: 8)
-            Button {
-                store.selectProfile(nil)
-            } label: {
-                // Icon only on narrow screens so the greeting keeps its room.
-                if sizeClass == .compact {
-                    Image(systemName: "person.2.fill").font(Theme.font(.callout, weight: .bold))
-                } else {
-                    Label("Switch", systemImage: "person.2.fill").font(Theme.font(.callout, weight: .bold))
+        }
+        .buttonStyle(PillButtonStyle())
+        .accessibilityLabel("Switch writer")
+
+        let greeting = VStack(alignment: .leading, spacing: 2) {
+            Text("Hi, \(profile.name)!")
+                .font(Theme.font(.title, weight: .heavy))
+                .foregroundColor(Theme.ink)
+                .fixedSize(horizontal: false, vertical: true)
+            Text("Pencil Path · Grade \(profile.grade)")
+                .font(Theme.font(.subheadline))
+                .foregroundColor(Theme.soft)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+
+        // At the largest text sizes there's no room side by side, so stack the header.
+        return Group {
+            if sizeCategory.isAccessibilityCategory {
+                VStack(alignment: .leading, spacing: 10) {
+                    HStack {
+                        AvatarView(id: profile.avatar, size: 56).accessibilityHidden(true)
+                        Spacer()
+                        switchButton
+                    }
+                    greeting
+                }
+            } else {
+                HStack(spacing: 12) {
+                    AvatarView(id: profile.avatar, size: 56).accessibilityHidden(true)
+                    greeting
+                    Spacer(minLength: 8)
+                    switchButton
                 }
             }
-            .buttonStyle(PillButtonStyle())
-            .accessibilityLabel("Switch writer")
         }
     }
 
     private func tally(_ profile: Profile, next: PathStep?, steps: [PathStep]) -> some View {
         let streak = DayKey.streak(activeDays: profile.activeDays)
         let week = next?.weekNumber ?? steps.last?.weekNumber
-        return HStack(spacing: 10) {
-            TallyChip(value: "\(profile.totalStars)", label: "stars", symbol: "star.fill")
-            TallyChip(value: "\(streak)", label: "streak", symbol: "flame.fill")
-            if let week { TallyChip(value: "\(week)", label: "week", symbol: "calendar").accessibilityLabel("Week \(week)") }
+        var chips: [(String, String, String)] = [("\(profile.totalStars)", "stars", "star.fill"), ("\(streak)", "streak", "flame.fill")]
+        if let week { chips.append(("\(week)", "week", "calendar")) }
+        // Chips wrap onto a new line instead of squeezing their words on narrow screens.
+        return FlowLayout(count: chips.count, spacing: 10) { i in
+            TallyChip(value: chips[i].0, label: chips[i].1, symbol: chips[i].2).fixedSize()
         }
     }
 
@@ -133,13 +152,13 @@ struct HomeView: View {
     }
 
     private func gradePicker(selected: Int) -> some View {
-        HStack(spacing: 8) {
-            ForEach(ContentLibrary.supportedGrades, id: \.self) { g in
-                Button("Grade \(g)") { browsingGrade = g }
-                    .font(Theme.font(.headline, weight: .bold))
-                    .buttonStyle(OptionButtonStyle(mark: g == selected ? .selected : .none))
-                    .accessibilityAddTraits(g == selected ? .isSelected : [])
-            }
+        let grades = ContentLibrary.supportedGrades
+        return FlowLayout(count: grades.count, spacing: 8) { i in
+            Button("Grade \(grades[i])") { browsingGrade = grades[i] }
+                .font(Theme.font(.headline, weight: .bold))
+                .buttonStyle(OptionButtonStyle(mark: grades[i] == selected ? .selected : .none))
+                .fixedSize()
+                .accessibilityAddTraits(grades[i] == selected ? .isSelected : [])
         }
     }
 }
@@ -169,8 +188,11 @@ private struct UnitSection: View {
     let profile: Profile
     let nextID: String?
     @EnvironmentObject private var library: ContentLibrary
+    @Environment(\.sizeCategory) private var sizeCategory
 
-    private let columns = [GridItem(.adaptive(minimum: 140), spacing: 10)]
+    /// Card width grows with the text size, so big text gets fewer, wider columns instead of clipping.
+    @ScaledMetric(relativeTo: .headline) private var cardWidth: CGFloat = 140
+    private var columns: [GridItem] { [GridItem(.adaptive(minimum: cardWidth), spacing: 10)] }
 
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
@@ -193,6 +215,9 @@ private struct UnitSection: View {
                             DayCard(step: step, profile: profile, isNext: step.id == nextID)
                         }
                     }
+                    // Lazy grids keep old row heights when the text size changes while the app is open,
+                    // which can clip card text. A new identity per size forces a fresh layout.
+                    .id(sizeCategory)
                 }
             }
         }

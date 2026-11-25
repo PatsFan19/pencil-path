@@ -146,6 +146,30 @@ final class PencilPathUITests: XCTestCase {
         XCTAssertTrue(app.staticTexts["Hi, Robin!"].waitForExistence(timeout: 5))
     }
 
+    /// Xcode's built-in accessibility audit (labels, contrast, hit areas, Dynamic Type) on the main screens.
+    func testAccessibilityAudit() throws {
+        guard #available(iOS 17.0, *) else { throw XCTSkip("The audit API needs iOS 17 or later.") }
+        func audit(_ screen: String) throws {
+            try app.performAccessibilityAudit { issue in
+                let label = issue.element?.label ?? ""
+                print("AUDIT [\(screen)]:", issue.compactDescription, "|", label)
+                return false
+            }
+        }
+        try audit("home")
+        app.buttons["nextLesson"].tap()
+        XCTAssertTrue(app.buttons["startQuestions"].waitForExistence(timeout: 5))
+        try audit("rule")
+        app.buttons["startQuestions"].tap()
+        try audit("question")
+        app.navigationBars.buttons.element(boundBy: 0).tap()
+        let card = app.buttons["g3.u1.w1.write"]
+        XCTAssertTrue(card.waitForExistence(timeout: 5))
+        card.tap()
+        XCTAssertTrue(app.textViews["writingEditor"].waitForExistence(timeout: 5))
+        try audit("writing")
+    }
+
     func testWritingChallenge() {
         let card = app.buttons["g3.u1.w1.write"]
         XCTAssertTrue(card.waitForExistence(timeout: 5))

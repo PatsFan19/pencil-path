@@ -196,8 +196,8 @@ private struct ProgressDots: View {
                 Circle().fill(i < done ? Theme.pencil : Theme.starOff).frame(width: 12, height: 12)
             }
         }
-        .accessibilityElement(children: .ignore)
-        .accessibilityLabel("Question \(done + 1) of \(total)")
+        // Decorative: the "Question N of 6" label right below already says this to VoiceOver.
+        .accessibilityHidden(true)
     }
 }
 
