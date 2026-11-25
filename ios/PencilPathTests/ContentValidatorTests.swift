@@ -6,7 +6,7 @@ import XCTest
 final class ContentValidatorTests: XCTestCase {
 
     func testAllBundledContentIsValid() {
-        let files = ContentLibrary.contentFiles(in: appBundle)
+        let files = ContentLibrary.contentFiles(in: appBundle) + ContentLibrary.placementFiles(in: appBundle)
         XCTAssertFalse(files.isEmpty, "no content files found in the app bundle")
         let problems = ContentValidator.validate(files: files)
         XCTAssertTrue(problems.isEmpty, "Content problems:\n" + problems.joined(separator: "\n"))

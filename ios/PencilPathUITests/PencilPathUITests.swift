@@ -114,6 +114,38 @@ final class PencilPathUITests: XCTestCase {
         XCTAssertTrue(any("planSummary").exists, "the plan came along too")
     }
 
+    /// The parent area opens only after the gate question is answered correctly.
+    func testParentalGate() throws {
+        let grownUps = app.buttons["grownUps"]
+        var tries = 0
+        while !grownUps.isHittable && tries < 40 { app.swipeUp(); tries += 1 }
+        grownUps.tap()
+
+        let question = app.staticTexts["gateQuestion"]
+        XCTAssertTrue(question.waitForExistence(timeout: 5))
+        let answer = app.textFields["gateAnswer"]
+
+        // A wrong answer keeps the parent area locked and asks a new question.
+        answer.tap()
+        answer.typeText("1")
+        app.buttons["gateContinue"].tap()
+        XCTAssertFalse(app.navigationBars["Parent area"].exists)
+
+        // Solve the question shown, written in words like "fourteen times seventeen".
+        let words = ["twelve": 12, "thirteen": 13, "fourteen": 14, "fifteen": 15,
+                     "sixteen": 16, "seventeen": 17, "eighteen": 18, "nineteen": 19]
+        let found = question.label.lowercased().split(whereSeparator: { !$0.isLetter }).compactMap { words[String($0)] }
+        XCTAssertEqual(found.count, 2, "question: \(question.label)")
+        answer.tap()
+        answer.typeText(String(found[0] * found[1]))
+        app.buttons["gateContinue"].tap()
+
+        XCTAssertTrue(app.navigationBars["Parent area"].waitForExistence(timeout: 5))
+        XCTAssertTrue(any("parent-Robin").exists)
+        app.buttons["Done"].tap()
+        XCTAssertTrue(app.staticTexts["Hi, Robin!"].waitForExistence(timeout: 5))
+    }
+
     func testWritingChallenge() {
         let card = app.buttons["g3.u1.w1.write"]
         XCTAssertTrue(card.waitForExistence(timeout: 5))
