@@ -1,0 +1,1507 @@
+{
+  "schemaVersion": 1,
+  "grade": 5,
+  "unit": 1,
+  "id": "g5.u1",
+  "title": "Words at Work",
+  "weeks": [
+    {
+      "id": "g5.u1.w1",
+      "number": 1,
+      "theme": "Conjunctions",
+      "lessons": [
+        {
+          "id": "g5.u1.w1.d1",
+          "kind": "practice",
+          "title": "Coordinating Conjunctions",
+          "standards": [
+            "L.5.1a"
+          ],
+          "rule": "Conjunctions join words, phrases and clauses. Coordinating conjunctions (for, and, nor, but, or, yet, so) join things of equal importance: two nouns, two verbs or two complete sentences.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "We can hike or swim, but we can't do both."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u1.w1.d1.q1",
+              "type": "tap",
+              "prompt": "Tap the coordinating conjunction.",
+              "sentence": "The trail was muddy, yet we finished the hike.",
+              "answer": [
+                4
+              ],
+              "why": "'yet' joins two complete sentences and shows a contrast."
+            },
+            {
+              "id": "g5.u1.w1.d1.q2",
+              "type": "mc",
+              "prompt": "What does the conjunction join in 'Mia sang and danced'?",
+              "options": [
+                "Two verbs",
+                "Two sentences",
+                "Two nouns"
+              ],
+              "answer": 0,
+              "why": "'And' joins the verbs sang and danced."
+            },
+            {
+              "id": "g5.u1.w1.d1.q3",
+              "type": "choose",
+              "prompt": "Pick the conjunction.",
+              "sentence": "Do you want soup ___ salad?",
+              "blanks": [
+                {
+                  "options": [
+                    "or",
+                    "so"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Or' gives a choice."
+            },
+            {
+              "id": "g5.u1.w1.d1.q4",
+              "type": "combine",
+              "prompt": "Join the sentences with a comma and 'so'.",
+              "sentences": [
+                "The library was closed.",
+                "We read at the park."
+              ],
+              "hint": "Use , so",
+              "answers": [
+                "The library was closed, so we read at the park."
+              ],
+              "why": "'So' shows the result. The comma goes before it."
+            },
+            {
+              "id": "g5.u1.w1.d1.q5",
+              "type": "mc",
+              "prompt": "Which sentence joins two complete sentences?",
+              "options": [
+                "Leo and Max raced.",
+                "Leo raced, but Max walked.",
+                "Leo raced fast."
+              ],
+              "answer": 1,
+              "why": "'Leo raced' and 'Max walked' are both complete sentences."
+            },
+            {
+              "id": "g5.u1.w1.d1.q6",
+              "type": "choose",
+              "prompt": "Pick the conjunction.",
+              "sentence": "She was tired, ___ she kept practicing.",
+              "blanks": [
+                {
+                  "options": [
+                    "yet",
+                    "for"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Yet' means 'but still'."
+            }
+          ]
+        },
+        {
+          "id": "g5.u1.w1.d2",
+          "kind": "practice",
+          "title": "Subordinating Conjunctions",
+          "standards": [
+            "L.5.1a"
+          ],
+          "rule": "A subordinating conjunction starts a dependent clause: a group of words with a subject and a verb that can't stand alone. Examples: because, although, since, unless, while, after, before, if, when. When the dependent clause comes first, put a comma after it.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Although it rained, the game continued."
+            },
+            {
+              "ok": true,
+              "text": "The game continued although it rained."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u1.w1.d2.q1",
+              "type": "tap",
+              "prompt": "Tap the subordinating conjunction.",
+              "sentence": "Although it rained, the game continued.",
+              "answer": [
+                0
+              ],
+              "why": "'Although' starts a clause that can't stand alone."
+            },
+            {
+              "id": "g5.u1.w1.d2.q2",
+              "type": "mc",
+              "prompt": "Which one is a dependent clause?",
+              "options": [
+                "unless you hurry",
+                "the bus left",
+                "we cheered"
+              ],
+              "answer": 0,
+              "why": "'Unless you hurry' can't stand alone."
+            },
+            {
+              "id": "g5.u1.w1.d2.q3",
+              "type": "fix",
+              "prompt": "Add the comma after the dependent clause.",
+              "sentence": "Since the bridge was closed we took the ferry.",
+              "answers": [
+                "Since the bridge was closed, we took the ferry."
+              ],
+              "why": "The dependent clause comes first, so put a comma after it."
+            },
+            {
+              "id": "g5.u1.w1.d2.q4",
+              "type": "choose",
+              "prompt": "Pick the conjunction.",
+              "sentence": "You can't go outside ___ you finish your chores.",
+              "blanks": [
+                {
+                  "options": [
+                    "unless",
+                    "because"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Unless' shows a condition."
+            },
+            {
+              "id": "g5.u1.w1.d2.q5",
+              "type": "combine",
+              "prompt": "Join the sentences with 'while'.",
+              "sentences": [
+                "Dad cooked dinner.",
+                "I set the table."
+              ],
+              "hint": "Use while",
+              "answers": [
+                "Dad cooked dinner while I set the table.",
+                "While Dad cooked dinner, I set the table."
+              ],
+              "why": "'While' shows that both happened at the same time."
+            },
+            {
+              "id": "g5.u1.w1.d2.q6",
+              "type": "mc",
+              "prompt": "Which word is a coordinating conjunction?",
+              "options": [
+                "nor",
+                "because",
+                "although"
+              ],
+              "answer": 0,
+              "why": "'Nor' is one of the FANBOYS.",
+              "reviewOf": "g5.u1.w1.d1"
+            }
+          ]
+        },
+        {
+          "id": "g5.u1.w1.d3",
+          "kind": "practice",
+          "title": "Choosing the Best Conjunction",
+          "standards": [
+            "L.5.1a"
+          ],
+          "rule": "Each conjunction shows a different relationship. And adds. But, yet and although show contrast. So shows a result. Because and since give a reason. If and unless show a condition. Before, after and while show time.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Although she was nervous, Ana gave a great speech because she had practiced."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u1.w1.d3.q1",
+              "type": "choose",
+              "prompt": "Pick the conjunction.",
+              "sentence": "I studied hard, ___ I aced the test.",
+              "blanks": [
+                {
+                  "options": [
+                    "so",
+                    "but"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Acing the test was the result, so use so."
+            },
+            {
+              "id": "g5.u1.w1.d3.q2",
+              "type": "choose",
+              "prompt": "Pick the conjunction.",
+              "sentence": "___ she was nervous, Ana gave a great speech.",
+              "blanks": [
+                {
+                  "options": [
+                    "Although",
+                    "Because"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Being nervous contrasts with giving a great speech."
+            },
+            {
+              "id": "g5.u1.w1.d3.q3",
+              "type": "choose",
+              "prompt": "Pick the conjunction.",
+              "sentence": "We'll have a picnic ___ it doesn't rain.",
+              "blanks": [
+                {
+                  "options": [
+                    "if",
+                    "since"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'If' shows a condition."
+            },
+            {
+              "id": "g5.u1.w1.d3.q4",
+              "type": "mc",
+              "prompt": "Which conjunction gives a reason?",
+              "options": [
+                "because",
+                "although",
+                "or"
+              ],
+              "answer": 0,
+              "why": "'Because' tells why."
+            },
+            {
+              "id": "g5.u1.w1.d3.q5",
+              "type": "choose",
+              "prompt": "Pick the conjunction.",
+              "sentence": "Stretch ___ you run, not after.",
+              "blanks": [
+                {
+                  "options": [
+                    "before",
+                    "unless"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Before' shows time."
+            },
+            {
+              "id": "g5.u1.w1.d3.q6",
+              "type": "fix",
+              "prompt": "Add the comma after the dependent clause.",
+              "sentence": "When the alarm rang everyone lined up outside.",
+              "answers": [
+                "When the alarm rang, everyone lined up outside."
+              ],
+              "why": "The dependent clause comes first, so put a comma after it.",
+              "reviewOf": "g5.u1.w1.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g5.u1.w1.write",
+        "title": "My Ideal Weekend",
+        "standards": [
+          "W.5.3",
+          "L.5.1a"
+        ],
+        "prompt": "Describe your ideal weekend. Plan first. Then write at least 6 sentences that use at least 2 coordinating conjunctions and 2 subordinating conjunctions.",
+        "sample": "My ideal weekend would be full of adventure and rest. On Saturday, I would hike to a waterfall, and then I would swim in the cold pool below it. Although I love hiking, I would also want time to relax. When we got home, we would order pizza and watch a movie. On Sunday, I would sleep late because I'd be tired. Then I would read in the hammock until the sun went down.",
+        "plan": {
+          "topicPrompt": "Write a topic sentence about what your perfect weekend would be like.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 6 sentences",
+            "kind": "minSentences",
+            "value": 6
+          },
+          {
+            "label": "At least 2 coordinating conjunctions (and, but, so…)",
+            "kind": "countWords",
+            "words": [
+              "and",
+              "but",
+              "or",
+              "so",
+              "yet",
+              "for",
+              "nor"
+            ],
+            "min": 2
+          },
+          {
+            "label": "At least 2 subordinating conjunctions (because, although, when…)",
+            "kind": "countWords",
+            "words": [
+              "because",
+              "although",
+              "since",
+              "unless",
+              "while",
+              "after",
+              "before",
+              "if",
+              "when",
+              "until"
+            ],
+            "min": 2
+          }
+        ],
+        "selfChecks": [
+          "I used conjunctions that show the right relationship.",
+          "I put a comma after a dependent clause at the start of a sentence.",
+          "My details make the weekend sound ideal."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g5.u1.w2",
+      "number": 2,
+      "theme": "Prepositions",
+      "lessons": [
+        {
+          "id": "g5.u1.w2.d1",
+          "kind": "practice",
+          "title": "Prepositions and Their Objects",
+          "standards": [
+            "L.5.1a"
+          ],
+          "rule": "A preposition links a noun or pronoun, called its object, to the rest of the sentence: The map is under the desk. The preposition, its object and any words between them form a prepositional phrase.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The map is under the old desk. (under = preposition, desk = object)"
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u1.w2.d1.q1",
+              "type": "tap",
+              "prompt": "Tap the preposition.",
+              "sentence": "The squirrel scampered along the fence.",
+              "answer": [
+                3
+              ],
+              "why": "'along' links 'the fence' to the action."
+            },
+            {
+              "id": "g5.u1.w2.d1.q2",
+              "type": "mc",
+              "prompt": "What is the object of 'near'?",
+              "sentence": "We waited for the bus near the corner.",
+              "options": [
+                "corner",
+                "bus",
+                "waited"
+              ],
+              "answer": 0,
+              "why": "'Corner' is the noun that follows the preposition."
+            },
+            {
+              "id": "g5.u1.w2.d1.q3",
+              "type": "tap",
+              "prompt": "Tap the 2 prepositions.",
+              "sentence": "The cat jumped off the table and hid behind the couch.",
+              "answer": [
+                3,
+                8
+              ],
+              "why": "'off' and 'behind' each start a prepositional phrase."
+            },
+            {
+              "id": "g5.u1.w2.d1.q4",
+              "type": "mc",
+              "prompt": "Which word is NOT a preposition?",
+              "options": [
+                "through",
+                "quickly",
+                "beneath"
+              ],
+              "answer": 1,
+              "why": "'Quickly' is an adverb."
+            },
+            {
+              "id": "g5.u1.w2.d1.q5",
+              "type": "choose",
+              "prompt": "Pick the preposition.",
+              "sentence": "The plane flew ___ the clouds.",
+              "blanks": [
+                {
+                  "options": [
+                    "above",
+                    "happily"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Above' links 'the clouds' to where the plane flew."
+            },
+            {
+              "id": "g5.u1.w2.d1.q6",
+              "type": "choose",
+              "prompt": "Pick the conjunction.",
+              "sentence": "___ the movie was long, nobody fell asleep.",
+              "blanks": [
+                {
+                  "options": [
+                    "Although",
+                    "Because"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Although' shows a contrast.",
+              "reviewOf": "g5.u1.w1.d3"
+            }
+          ]
+        },
+        {
+          "id": "g5.u1.w2.d2",
+          "kind": "practice",
+          "title": "Phrases as Details",
+          "standards": [
+            "L.5.1a"
+          ],
+          "rule": "Prepositional phrases tell where, when, how and which one. They can describe a noun (the girl with braids) or a verb (ran across the field). Too many in a row make a sentence hard to read.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The girl with braids ran across the field after school."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u1.w2.d2.q1",
+              "type": "mc",
+              "prompt": "What does 'on the hill' describe?",
+              "sentence": "The house on the hill has a red door.",
+              "options": [
+                "Which house",
+                "When",
+                "How"
+              ],
+              "answer": 0,
+              "why": "It tells which house has the red door."
+            },
+            {
+              "id": "g5.u1.w2.d2.q2",
+              "type": "mc",
+              "prompt": "What does 'after dinner' tell?",
+              "sentence": "We swam after dinner.",
+              "options": [
+                "When",
+                "Where",
+                "Which one"
+              ],
+              "answer": 0,
+              "why": "It tells when we swam."
+            },
+            {
+              "id": "g5.u1.w2.d2.q3",
+              "type": "combine",
+              "prompt": "Combine the sentences by turning the second one into a phrase.",
+              "sentences": [
+                "The boy is my cousin.",
+                "He has a skateboard."
+              ],
+              "hint": "Use with",
+              "answers": [
+                "The boy with a skateboard is my cousin.",
+                "The boy with the skateboard is my cousin."
+              ],
+              "why": "'With a skateboard' tells which boy."
+            },
+            {
+              "id": "g5.u1.w2.d2.q4",
+              "type": "mc",
+              "prompt": "Which sentence has too many prepositional phrases?",
+              "options": [
+                "The book on the shelf in the room at the end of the hall by the stairs is mine.",
+                "The book on the shelf is mine."
+              ],
+              "answer": 0,
+              "why": "Five phrases in a row make the reader lose track."
+            },
+            {
+              "id": "g5.u1.w2.d2.q5",
+              "type": "fix",
+              "prompt": "Add a comma after the long introductory phrase.",
+              "sentence": "At the end of the long school day we raced home.",
+              "answers": [
+                "At the end of the long school day, we raced home."
+              ],
+              "why": "Put a comma after a long phrase that starts the sentence."
+            },
+            {
+              "id": "g5.u1.w2.d2.q6",
+              "type": "tap",
+              "prompt": "Tap the preposition.",
+              "sentence": "The ball rolled into the street.",
+              "answer": [
+                3
+              ],
+              "why": "'into' links 'the street' to where the ball rolled.",
+              "reviewOf": "g5.u1.w2.d1"
+            }
+          ]
+        },
+        {
+          "id": "g5.u1.w2.d3",
+          "kind": "practice",
+          "title": "Preposition or Adverb?",
+          "standards": [
+            "L.5.1a"
+          ],
+          "rule": "Some words, like inside, up, around and below, can be prepositions or adverbs. If the word has an object after it, it's a preposition: We went inside the tent. If it stands alone, it's an adverb: We went inside.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Preposition: We went inside the tent."
+            },
+            {
+              "ok": true,
+              "text": "Adverb: We went inside."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u1.w2.d3.q1",
+              "type": "mc",
+              "prompt": "Is 'outside' a preposition or an adverb?",
+              "sentence": "The puppy ran outside.",
+              "options": [
+                "Adverb",
+                "Preposition"
+              ],
+              "answer": 0,
+              "why": "Nothing follows it, so it's an adverb."
+            },
+            {
+              "id": "g5.u1.w2.d3.q2",
+              "type": "mc",
+              "prompt": "Is 'outside' a preposition or an adverb?",
+              "sentence": "The puppy ran outside the gate.",
+              "options": [
+                "Adverb",
+                "Preposition"
+              ],
+              "answer": 1,
+              "why": "It has an object, 'the gate', so it's a preposition."
+            },
+            {
+              "id": "g5.u1.w2.d3.q3",
+              "type": "mc",
+              "prompt": "In which sentence is 'up' a preposition?",
+              "options": [
+                "We climbed up the ladder.",
+                "Please look up."
+              ],
+              "answer": 0,
+              "why": "'Up the ladder' has an object."
+            },
+            {
+              "id": "g5.u1.w2.d3.q4",
+              "type": "mc",
+              "prompt": "How can you tell a preposition from an adverb?",
+              "options": [
+                "A preposition has an object after it.",
+                "An adverb always ends in -ly.",
+                "They are always the same."
+              ],
+              "answer": 0,
+              "why": "Look for a noun or pronoun after the word."
+            },
+            {
+              "id": "g5.u1.w2.d3.q5",
+              "type": "mc",
+              "prompt": "Is 'around' a preposition or an adverb?",
+              "sentence": "The kids played around the fountain.",
+              "options": [
+                "Adverb",
+                "Preposition"
+              ],
+              "answer": 1,
+              "why": "It has an object, 'the fountain', so it's a preposition."
+            },
+            {
+              "id": "g5.u1.w2.d3.q6",
+              "type": "mc",
+              "prompt": "What does 'Before sunrise' tell?",
+              "sentence": "Before sunrise, the birds began to sing.",
+              "options": [
+                "When",
+                "Which one"
+              ],
+              "answer": 0,
+              "why": "It tells when the birds sang.",
+              "reviewOf": "g5.u1.w2.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g5.u1.w2.write",
+        "title": "Directions to a Secret Spot",
+        "standards": [
+          "W.5.2",
+          "L.5.1a"
+        ],
+        "prompt": "Give directions to a secret spot, real or imagined. Plan first. Then write at least 6 sentences with at least 6 prepositional phrases that tell where to go.",
+        "sample": "Follow these directions to my secret reading spot. First, walk through the back gate of our yard. Turn left at the old maple tree and go past the vegetable garden. Climb over the low stone wall near the creek. Next, look under the willow branches beside the water. My hidden bench sits behind the curtain of leaves.",
+        "plan": {
+          "topicPrompt": "Write a topic sentence that introduces your secret spot.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 6 sentences",
+            "kind": "minSentences",
+            "value": 6
+          },
+          {
+            "label": "At least 6 place prepositions (through, past, under…)",
+            "kind": "countWords",
+            "words": [
+              "through",
+              "at",
+              "past",
+              "over",
+              "near",
+              "under",
+              "beside",
+              "behind",
+              "across",
+              "along",
+              "around",
+              "into",
+              "toward",
+              "between"
+            ],
+            "min": 6
+          }
+        ],
+        "selfChecks": [
+          "I used prepositional phrases to give clear directions.",
+          "My directions are in order.",
+          "A reader could follow them to find my spot."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g5.u1.w3",
+      "number": 3,
+      "theme": "Interjections",
+      "lessons": [
+        {
+          "id": "g5.u1.w3.d1",
+          "kind": "practice",
+          "title": "What Is an Interjection?",
+          "standards": [
+            "L.5.1a"
+          ],
+          "rule": "An interjection is a word or short phrase that shows sudden feeling: Wow! Oops! Hooray! Ouch! Oh no! Well, Hmm. Interjections aren't connected grammatically to the rest of the sentence.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Oops! I spilled my juice."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u1.w3.d1.q1",
+              "type": "tap",
+              "prompt": "Tap the interjection.",
+              "sentence": "Oops! I spilled my juice.",
+              "answer": [
+                0
+              ],
+              "why": "'Oops' shows a sudden feeling."
+            },
+            {
+              "id": "g5.u1.w3.d1.q2",
+              "type": "mc",
+              "prompt": "Which word is an interjection?",
+              "options": [
+                "hooray",
+                "under",
+                "because"
+              ],
+              "answer": 0,
+              "why": "'Hooray' shows excitement."
+            },
+            {
+              "id": "g5.u1.w3.d1.q3",
+              "type": "mc",
+              "prompt": "What feeling does 'Ouch' show?",
+              "sentence": "Ouch! That cactus is sharp.",
+              "options": [
+                "Pain",
+                "Joy",
+                "Boredom"
+              ],
+              "answer": 0,
+              "why": "People say ouch when something hurts."
+            },
+            {
+              "id": "g5.u1.w3.d1.q4",
+              "type": "choose",
+              "prompt": "Pick the interjection.",
+              "sentence": "___! We won the game!",
+              "blanks": [
+                {
+                  "options": [
+                    "Hooray",
+                    "Hmm"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Hooray' shows excitement about winning."
+            },
+            {
+              "id": "g5.u1.w3.d1.q5",
+              "type": "mc",
+              "prompt": "Which interjection shows thinking?",
+              "options": [
+                "Hmm",
+                "Yikes",
+                "Wow"
+              ],
+              "answer": 0,
+              "why": "People say hmm while they think."
+            },
+            {
+              "id": "g5.u1.w3.d1.q6",
+              "type": "mc",
+              "prompt": "Is 'inside' a preposition or an adverb?",
+              "sentence": "Come inside!",
+              "options": [
+                "Adverb",
+                "Preposition"
+              ],
+              "answer": 0,
+              "why": "Nothing follows it, so it's an adverb.",
+              "reviewOf": "g5.u1.w2.d3"
+            }
+          ]
+        },
+        {
+          "id": "g5.u1.w3.d2",
+          "kind": "practice",
+          "title": "Punctuating Interjections",
+          "standards": [
+            "L.5.1a"
+          ],
+          "rule": "A strong interjection takes an exclamation point and stands alone: Wow! That's huge. A mild interjection takes a comma and starts the sentence: Well, I think so. Oh, I forgot.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Wow! That's huge."
+            },
+            {
+              "ok": true,
+              "text": "Well, I think so."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u1.w3.d2.q1",
+              "type": "mc",
+              "prompt": "Which one is punctuated correctly?",
+              "options": [
+                "Wow! Look at that rainbow.",
+                "Wow look at that rainbow."
+              ],
+              "answer": 0,
+              "why": "A strong interjection takes an exclamation point."
+            },
+            {
+              "id": "g5.u1.w3.d2.q2",
+              "type": "fix",
+              "prompt": "Add a comma after the mild interjection.",
+              "sentence": "Well I guess we can try again.",
+              "answers": [
+                "Well, I guess we can try again."
+              ],
+              "why": "A mild interjection is followed by a comma."
+            },
+            {
+              "id": "g5.u1.w3.d2.q3",
+              "type": "mc",
+              "prompt": "Which one uses a mild interjection with a comma?",
+              "options": [
+                "Oh, I see what you mean.",
+                "Yikes! A spider!"
+              ],
+              "answer": 0,
+              "why": "'Oh' is mild here, so it takes a comma."
+            },
+            {
+              "id": "g5.u1.w3.d2.q4",
+              "type": "fix",
+              "prompt": "Add an exclamation point after the strong interjection.",
+              "sentence": "Yikes. The dog ate my homework.",
+              "answers": [
+                "Yikes! The dog ate my homework."
+              ],
+              "why": "'Yikes' shows strong feeling, so it takes an exclamation point."
+            },
+            {
+              "id": "g5.u1.w3.d2.q5",
+              "type": "mc",
+              "prompt": "When does an interjection get an exclamation point?",
+              "options": [
+                "When it shows strong feeling",
+                "Always",
+                "Never"
+              ],
+              "answer": 0,
+              "why": "Mild interjections take a comma instead."
+            },
+            {
+              "id": "g5.u1.w3.d2.q6",
+              "type": "tap",
+              "prompt": "Tap the subordinating conjunction.",
+              "sentence": "We stayed inside until the storm passed.",
+              "answer": [
+                3
+              ],
+              "why": "'until' starts a dependent clause.",
+              "reviewOf": "g5.u1.w1.d2"
+            }
+          ]
+        },
+        {
+          "id": "g5.u1.w3.d3",
+          "kind": "practice",
+          "title": "Parts of Speech Sort",
+          "standards": [
+            "L.5.1a"
+          ],
+          "rule": "Every word has a job. Nouns name, verbs act, adjectives and adverbs describe, pronouns replace nouns, prepositions link, conjunctions join and interjections exclaim. The same word can do different jobs in different sentences.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Wow! The quiet cat slept under the porch."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u1.w3.d3.q1",
+              "type": "mc",
+              "prompt": "What part of speech is 'Wow'?",
+              "sentence": "Wow! The library was empty.",
+              "options": [
+                "Interjection",
+                "Adjective",
+                "Noun"
+              ],
+              "answer": 0,
+              "why": "'Wow' shows sudden feeling."
+            },
+            {
+              "id": "g5.u1.w3.d3.q2",
+              "type": "mc",
+              "prompt": "What part of speech is 'and'?",
+              "sentence": "Lena and Sam studied quietly.",
+              "options": [
+                "Conjunction",
+                "Preposition",
+                "Verb"
+              ],
+              "answer": 0,
+              "why": "'And' joins Lena and Sam."
+            },
+            {
+              "id": "g5.u1.w3.d3.q3",
+              "type": "mc",
+              "prompt": "What part of speech is 'under'?",
+              "sentence": "The cat slept under the porch.",
+              "options": [
+                "Preposition",
+                "Adverb",
+                "Noun"
+              ],
+              "answer": 0,
+              "why": "It links 'the porch' to where the cat slept."
+            },
+            {
+              "id": "g5.u1.w3.d3.q4",
+              "type": "mc",
+              "prompt": "What part of speech is 'quietly'?",
+              "sentence": "Lena studied quietly.",
+              "options": [
+                "Adverb",
+                "Adjective",
+                "Verb"
+              ],
+              "answer": 0,
+              "why": "It tells how Lena studied."
+            },
+            {
+              "id": "g5.u1.w3.d3.q5",
+              "type": "mc",
+              "prompt": "In 'We fish on Saturdays,' what part of speech is 'fish'?",
+              "options": [
+                "Verb",
+                "Noun",
+                "Adjective"
+              ],
+              "answer": 0,
+              "why": "Here 'fish' is an action. In 'I caught a fish,' it's a noun."
+            },
+            {
+              "id": "g5.u1.w3.d3.q6",
+              "type": "fix",
+              "prompt": "Add a comma after the mild interjection.",
+              "sentence": "Oh I almost forgot my lunch.",
+              "answers": [
+                "Oh, I almost forgot my lunch."
+              ],
+              "why": "A mild interjection is followed by a comma.",
+              "reviewOf": "g5.u1.w3.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g5.u1.w3.write",
+        "title": "A Comic Scene",
+        "standards": [
+          "W.5.3",
+          "L.5.1a"
+        ],
+        "prompt": "Write a short, funny scene that could appear in a comic strip. Plan first. Then write at least 6 sentences with at least 3 interjections punctuated correctly, plus some dialogue.",
+        "sample": "\"Uh-oh,\" whispered Zeke as the science volcano began to bubble. \"Wow! It's working!\" shouted his sister. Suddenly, foam erupted all over the kitchen table. \"Yikes! Grab a towel!\" Zeke yelled. Mom walked in and stared at the purple goo. \"Well, I guess dinner will be a little late,\" she said with a laugh.",
+        "plan": {
+          "topicPrompt": "Write one sentence about what happens in your funny scene.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 6 sentences",
+            "kind": "minSentences",
+            "value": 6
+          },
+          {
+            "label": "Dialogue in quotation marks",
+            "kind": "contains",
+            "text": "\""
+          },
+          {
+            "label": "At least 3 interjections (wow, yikes, well…)",
+            "kind": "countWords",
+            "words": [
+              "wow",
+              "oops",
+              "yikes",
+              "uh-oh",
+              "hooray",
+              "ouch",
+              "well",
+              "oh",
+              "hmm",
+              "whoa"
+            ],
+            "min": 3
+          }
+        ],
+        "selfChecks": [
+          "I punctuated strong interjections with ! and mild ones with a comma.",
+          "My dialogue is punctuated correctly.",
+          "My scene is funny and easy to picture."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g5.u1.w4",
+      "number": 4,
+      "theme": "Correlative Conjunctions",
+      "lessons": [
+        {
+          "id": "g5.u1.w4.d1",
+          "kind": "practice",
+          "title": "either/or and neither/nor",
+          "standards": [
+            "L.5.1e"
+          ],
+          "rule": "Correlative conjunctions work in pairs. Either…or gives a choice. Neither…nor means not this and not that. With either…or and neither…nor, the verb matches the subject closer to it.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Either Mom or Dad will drive us."
+            },
+            {
+              "ok": true,
+              "text": "Neither the cats nor the dog is hungry."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u1.w4.d1.q1",
+              "type": "choose",
+              "prompt": "Pick the pair.",
+              "sentence": "You can ___ walk ___ ride your bike.",
+              "blanks": [
+                {
+                  "options": [
+                    "either",
+                    "neither"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "options": [
+                    "or",
+                    "nor"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Either…or gives a choice."
+            },
+            {
+              "id": "g5.u1.w4.d1.q2",
+              "type": "choose",
+              "prompt": "Pick the pair.",
+              "sentence": "___ my brother ___ my sister likes olives.",
+              "blanks": [
+                {
+                  "options": [
+                    "Neither",
+                    "Either"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "options": [
+                    "nor",
+                    "or"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Neither…nor means not one and not the other."
+            },
+            {
+              "id": "g5.u1.w4.d1.q3",
+              "type": "fix",
+              "prompt": "Fix the pair.",
+              "sentence": "Neither the coach or the players knew.",
+              "answers": [
+                "Neither the coach nor the players knew."
+              ],
+              "why": "Neither goes with nor."
+            },
+            {
+              "id": "g5.u1.w4.d1.q4",
+              "type": "mc",
+              "prompt": "Which sentence is correct?",
+              "options": [
+                "Either Mom or Dad will drive us.",
+                "Either Mom nor Dad will drive us."
+              ],
+              "answer": 0,
+              "why": "Either goes with or."
+            },
+            {
+              "id": "g5.u1.w4.d1.q5",
+              "type": "choose",
+              "prompt": "Pick the verb.",
+              "sentence": "Neither the cats nor the dog ___ hungry.",
+              "blanks": [
+                {
+                  "options": [
+                    "is",
+                    "are"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "The verb matches the closer subject, 'the dog', so use is."
+            },
+            {
+              "id": "g5.u1.w4.d1.q6",
+              "type": "mc",
+              "prompt": "What part of speech is 'inside'?",
+              "sentence": "We walked inside the museum.",
+              "options": [
+                "Preposition",
+                "Adverb"
+              ],
+              "answer": 0,
+              "why": "It has an object, 'the museum', so it's a preposition.",
+              "reviewOf": "g5.u1.w3.d3"
+            }
+          ]
+        },
+        {
+          "id": "g5.u1.w4.d2",
+          "kind": "practice",
+          "title": "both/and and not only/but also",
+          "standards": [
+            "L.5.1e"
+          ],
+          "rule": "Both…and joins two things together: Both lions and tigers are big cats. Not only…but also adds emphasis: She not only sings but also plays guitar. Keep the parts after each word parallel, meaning the same kind of word or phrase.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "She not only sings but also plays guitar."
+            },
+            {
+              "ok": false,
+              "text": "She likes both swimming and to run."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u1.w4.d2.q1",
+              "type": "choose",
+              "prompt": "Pick the pair.",
+              "sentence": "___ the teacher ___ the students laughed.",
+              "blanks": [
+                {
+                  "options": [
+                    "Both",
+                    "Either"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "options": [
+                    "and",
+                    "or"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Both…and joins the two together."
+            },
+            {
+              "id": "g5.u1.w4.d2.q2",
+              "type": "choose",
+              "prompt": "Pick the partner.",
+              "sentence": "Kai is not only fast ___ strong.",
+              "blanks": [
+                {
+                  "options": [
+                    "but also",
+                    "and also"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Not only goes with but also."
+            },
+            {
+              "id": "g5.u1.w4.d2.q3",
+              "type": "fix",
+              "prompt": "Make it parallel.",
+              "sentence": "She likes both swimming and to run.",
+              "answers": [
+                "She likes both swimming and running."
+              ],
+              "why": "'Swimming' and 'running' are the same kind of word."
+            },
+            {
+              "id": "g5.u1.w4.d2.q4",
+              "type": "mc",
+              "prompt": "Which sentence is correct?",
+              "options": [
+                "Not only did we win, but we also set a record.",
+                "Not only did we win, and we set a record."
+              ],
+              "answer": 0,
+              "why": "Not only goes with but also."
+            },
+            {
+              "id": "g5.u1.w4.d2.q5",
+              "type": "combine",
+              "prompt": "Combine the sentences with 'both…and'.",
+              "sentences": [
+                "Owls hunt at night.",
+                "Bats hunt at night."
+              ],
+              "hint": "Use Both … and",
+              "answers": [
+                "Both owls and bats hunt at night."
+              ],
+              "why": "Both…and joins the two subjects."
+            },
+            {
+              "id": "g5.u1.w4.d2.q6",
+              "type": "choose",
+              "prompt": "Pick the partner.",
+              "sentence": "Neither the bus ___ the train was on time.",
+              "blanks": [
+                {
+                  "options": [
+                    "nor",
+                    "or"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Neither goes with nor.",
+              "reviewOf": "g5.u1.w4.d1"
+            }
+          ]
+        },
+        {
+          "id": "g5.u1.w4.d3",
+          "kind": "practice",
+          "title": "whether/or and Matching Pairs",
+          "standards": [
+            "L.5.1e"
+          ],
+          "rule": "Whether…or shows two possibilities: I'm not sure whether to laugh or cry. Each correlative conjunction has its partner: either/or, neither/nor, both/and, not only/but also, whether/or. Don't mix up the partners.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Whether it snows or rains, we'll play inside."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u1.w4.d3.q1",
+              "type": "choose",
+              "prompt": "Pick the pair.",
+              "sentence": "I can't decide ___ to read ___ to draw.",
+              "blanks": [
+                {
+                  "options": [
+                    "whether",
+                    "neither"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "options": [
+                    "or",
+                    "nor"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Whether…or shows two possibilities."
+            },
+            {
+              "id": "g5.u1.w4.d3.q2",
+              "type": "mc",
+              "prompt": "What is the partner of 'neither'?",
+              "options": [
+                "nor",
+                "or",
+                "and"
+              ],
+              "answer": 0,
+              "why": "Neither goes with nor."
+            },
+            {
+              "id": "g5.u1.w4.d3.q3",
+              "type": "mc",
+              "prompt": "What is the partner of 'not only'?",
+              "options": [
+                "but also",
+                "or",
+                "nor"
+              ],
+              "answer": 0,
+              "why": "Not only goes with but also."
+            },
+            {
+              "id": "g5.u1.w4.d3.q4",
+              "type": "fix",
+              "prompt": "Fix the mixed-up pair.",
+              "sentence": "Both the hikers or the guide were tired.",
+              "answers": [
+                "Both the hikers and the guide were tired."
+              ],
+              "why": "Both goes with and."
+            },
+            {
+              "id": "g5.u1.w4.d3.q5",
+              "type": "mc",
+              "prompt": "Which sentence uses a pair correctly?",
+              "options": [
+                "Whether it snows or rains, we'll play inside.",
+                "Whether it snows nor rains, we'll play inside."
+              ],
+              "answer": 0,
+              "why": "Whether goes with or."
+            },
+            {
+              "id": "g5.u1.w4.d3.q6",
+              "type": "fix",
+              "prompt": "Make it parallel.",
+              "sentence": "Our dog loves both chasing balls and to dig holes.",
+              "answers": [
+                "Our dog loves both chasing balls and digging holes."
+              ],
+              "why": "'Chasing' and 'digging' are the same kind of word.",
+              "reviewOf": "g5.u1.w4.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g5.u1.w4.write",
+        "title": "Two Choices",
+        "standards": [
+          "W.5.3",
+          "L.5.1e"
+        ],
+        "prompt": "Write about a time you had to choose between two things. Plan first. Then write at least 6 sentences using at least 3 different correlative pairs: either/or, neither/nor, both/and, not only/but also, whether/or.",
+        "sample": "Last summer, I had to choose between soccer camp and art camp. Both camps sounded amazing, and both started the same week. I could either play soccer with my friends or learn to paint with real oils. Neither my mom nor my dad would choose for me. I wasn't sure whether to follow my friends or try something new. In the end, art camp was not only fun but also a great way to make new friends.",
+        "plan": {
+          "topicPrompt": "Write one sentence about a hard choice you had to make between two things.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 6 sentences",
+            "kind": "minSentences",
+            "value": 6
+          },
+          {
+            "label": "At least 3 correlative words (either, neither, both…)",
+            "kind": "countWords",
+            "words": [
+              "either",
+              "neither",
+              "both",
+              "not only",
+              "whether"
+            ],
+            "min": 3
+          }
+        ],
+        "selfChecks": [
+          "I used each correlative word with its partner.",
+          "The parts after each word are parallel.",
+          "My details explain the choice."
+        ]
+      },
+      "review": {
+        "id": "g5.u1.w4.review",
+        "kind": "review",
+        "title": "Unit 1 Review",
+        "standards": [
+          "L.5.1a",
+          "L.5.1e"
+        ],
+        "rule": "This review mixes all of Unit 1: conjunctions, prepositions, interjections and correlative conjunctions.",
+        "examples": [
+          {
+            "ok": true,
+            "text": "Wow! Both Ava and I swam across the lake before lunch."
+          }
+        ],
+        "questions": [
+          {
+            "id": "g5.u1.w4.review.q1",
+            "type": "choose",
+            "prompt": "Pick the conjunction.",
+            "sentence": "I wanted to go, ___ I had a fever.",
+            "blanks": [
+              {
+                "options": [
+                  "but",
+                  "so"
+                ],
+                "answer": 0
+              }
+            ],
+            "why": "Having a fever contrasts with wanting to go.",
+            "reviewOf": "g5.u1.w1.d1"
+          },
+          {
+            "id": "g5.u1.w4.review.q2",
+            "type": "fix",
+            "prompt": "Add the comma after the dependent clause.",
+            "sentence": "Because the river flooded the road was closed.",
+            "answers": [
+              "Because the river flooded, the road was closed."
+            ],
+            "why": "The dependent clause comes first, so put a comma after it.",
+            "reviewOf": "g5.u1.w1.d2"
+          },
+          {
+            "id": "g5.u1.w4.review.q3",
+            "type": "tap",
+            "prompt": "Tap the preposition.",
+            "sentence": "We hiked toward the old lighthouse.",
+            "answer": [
+              2
+            ],
+            "why": "'toward' links 'the old lighthouse' to where we hiked.",
+            "reviewOf": "g5.u1.w2.d1"
+          },
+          {
+            "id": "g5.u1.w4.review.q4",
+            "type": "fix",
+            "prompt": "Punctuate the strong interjection.",
+            "sentence": "Hooray we're going to the beach.",
+            "answers": [
+              "Hooray! We're going to the beach."
+            ],
+            "why": "A strong interjection takes an exclamation point.",
+            "reviewOf": "g5.u1.w3.d2"
+          },
+          {
+            "id": "g5.u1.w4.review.q5",
+            "type": "choose",
+            "prompt": "Pick the pair.",
+            "sentence": "___ the drums ___ the trumpets were too loud.",
+            "blanks": [
+              {
+                "options": [
+                  "Neither",
+                  "Either"
+                ],
+                "answer": 0
+              },
+              {
+                "options": [
+                  "nor",
+                  "or"
+                ],
+                "answer": 0
+              }
+            ],
+            "why": "Neither…nor means not one and not the other.",
+            "reviewOf": "g5.u1.w4.d1"
+          },
+          {
+            "id": "g5.u1.w4.review.q6",
+            "type": "mc",
+            "prompt": "Which sentence is correct?",
+            "options": [
+              "She is not only kind but also funny.",
+              "She is not only kind and funny."
+            ],
+            "answer": 0,
+            "why": "Not only goes with but also.",
+            "reviewOf": "g5.u1.w4.d2"
+          }
+        ]
+      }
+    }
+  ]
+}
