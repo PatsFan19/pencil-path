@@ -1,0 +1,1422 @@
+{
+  "schemaVersion": 1,
+  "grade": 5,
+  "unit": 8,
+  "id": "g5.u8",
+  "title": "Polished Writer",
+  "weeks": [
+    {
+      "id": "g5.u8.w1",
+      "number": 29,
+      "theme": "Comma Review",
+      "lessons": [
+        {
+          "id": "g5.u8.w1.d1",
+          "kind": "practice",
+          "title": "Series and Introductory Commas",
+          "standards": [
+            "L.5.2a",
+            "L.5.2b"
+          ],
+          "rule": "Remember: commas separate three or more items in a series, and a comma follows an introductory word, phrase or clause.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "After a long hike, we ate sandwiches, apples, and trail mix."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u8.w1.d1.q1",
+              "type": "fix",
+              "prompt": "Add commas to the series.",
+              "sentence": "We packed tents lanterns and sleeping bags.",
+              "answers": [
+                "We packed tents, lanterns, and sleeping bags.",
+                "We packed tents, lanterns and sleeping bags."
+              ],
+              "why": "Put a comma after each item before the last one.",
+              "reviewOf": "g5.u2.w1.d1"
+            },
+            {
+              "id": "g5.u8.w1.d1.q2",
+              "type": "fix",
+              "prompt": "Make the series parallel.",
+              "sentence": "Our class likes reading, painting, and to sing.",
+              "answers": [
+                "Our class likes reading, painting, and singing."
+              ],
+              "why": "'Singing' matches the other -ing words.",
+              "reviewOf": "g5.u2.w1.d2"
+            },
+            {
+              "id": "g5.u8.w1.d1.q3",
+              "type": "fix",
+              "prompt": "Take out the comma between two items.",
+              "sentence": "Bring a pencil, and an eraser.",
+              "answers": [
+                "Bring a pencil and an eraser."
+              ],
+              "why": "Two items don't need a comma.",
+              "reviewOf": "g5.u2.w1.d3"
+            },
+            {
+              "id": "g5.u8.w1.d1.q4",
+              "type": "fix",
+              "prompt": "Add the comma.",
+              "sentence": "Unfortunately the field trip was canceled.",
+              "answers": [
+                "Unfortunately, the field trip was canceled."
+              ],
+              "why": "Put a comma after an introductory word.",
+              "reviewOf": "g5.u4.w1.d1"
+            },
+            {
+              "id": "g5.u8.w1.d1.q5",
+              "type": "fix",
+              "prompt": "Add the comma.",
+              "sentence": "After a long day of hiking we slept soundly.",
+              "answers": [
+                "After a long day of hiking, we slept soundly."
+              ],
+              "why": "Put a comma after an introductory phrase.",
+              "reviewOf": "g5.u4.w1.d2"
+            },
+            {
+              "id": "g5.u8.w1.d1.q6",
+              "type": "fix",
+              "prompt": "Add the comma.",
+              "sentence": "If it snows tomorrow we'll build a fort.",
+              "answers": [
+                "If it snows tomorrow, we'll build a fort."
+              ],
+              "why": "Put a comma after an introductory clause.",
+              "reviewOf": "g5.u4.w1.d3"
+            }
+          ]
+        },
+        {
+          "id": "g5.u8.w1.d2",
+          "kind": "practice",
+          "title": "Yes/No, Tags and Direct Address",
+          "standards": [
+            "L.5.2c"
+          ],
+          "rule": "Remember: put a comma after yes or no, before a tag question, and around the name of the person you're speaking to.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Yes, Mom, I cleaned my room, didn't I?"
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u8.w1.d2.q1",
+              "type": "fix",
+              "prompt": "Add the comma.",
+              "sentence": "No I didn't take your pencil.",
+              "answers": [
+                "No, I didn't take your pencil."
+              ],
+              "why": "Put a comma after no.",
+              "reviewOf": "g5.u6.w1.d1"
+            },
+            {
+              "id": "g5.u8.w1.d2.q2",
+              "type": "fix",
+              "prompt": "Add the comma and the question mark.",
+              "sentence": "This is your jacket isn't it",
+              "answers": [
+                "This is your jacket, isn't it?"
+              ],
+              "why": "Comma before the tag, question mark at the end.",
+              "reviewOf": "g5.u6.w1.d2"
+            },
+            {
+              "id": "g5.u8.w1.d2.q3",
+              "type": "fix",
+              "prompt": "Add the comma.",
+              "sentence": "Priya can you hold the door?",
+              "answers": [
+                "Priya, can you hold the door?"
+              ],
+              "why": "Set off the name of the person you're speaking to.",
+              "reviewOf": "g5.u6.w1.d3"
+            },
+            {
+              "id": "g5.u8.w1.d2.q4",
+              "type": "fix",
+              "prompt": "Add the commas.",
+              "sentence": "I think Coach that we're ready.",
+              "answers": [
+                "I think, Coach, that we're ready."
+              ],
+              "why": "A name in the middle gets a comma on each side.",
+              "reviewOf": "g5.u6.w1.d3"
+            },
+            {
+              "id": "g5.u8.w1.d2.q5",
+              "type": "mc",
+              "prompt": "Which one is correct?",
+              "options": [
+                "Yes, Mom, I cleaned my room.",
+                "Yes Mom I cleaned my room."
+              ],
+              "answer": 0,
+              "why": "Commas after yes and around the name.",
+              "reviewOf": "g5.u6.w1.d1"
+            },
+            {
+              "id": "g5.u8.w1.d2.q6",
+              "type": "mc",
+              "prompt": "Which one is correct?",
+              "options": [
+                "We're almost done, aren't we?",
+                "We're almost done aren't we."
+              ],
+              "answer": 0,
+              "why": "Comma before the tag, question mark at the end.",
+              "reviewOf": "g5.u6.w1.d2"
+            }
+          ]
+        },
+        {
+          "id": "g5.u8.w1.d3",
+          "kind": "practice",
+          "title": "Commas in Dialogue",
+          "standards": [
+            "L.5.2c"
+          ],
+          "rule": "Remember: a comma separates the speaker tag from the quotation, and all the other comma rules still apply inside quotation marks.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "\"Yes, Dad, I'm ready,\" said Kai."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u8.w1.d3.q1",
+              "type": "fix",
+              "prompt": "Punctuate the dialogue.",
+              "sentence": "Grandpa said \"Let's go fishing.\"",
+              "answers": [
+                "Grandpa said, \"Let's go fishing.\""
+              ],
+              "why": "Put a comma after the speaker tag.",
+              "reviewOf": "g5.u6.w2.d2"
+            },
+            {
+              "id": "g5.u8.w1.d3.q2",
+              "type": "fix",
+              "prompt": "Add the comma inside the quotation marks.",
+              "sentence": "\"I found it\" said Leo.",
+              "answers": [
+                "\"I found it,\" said Leo."
+              ],
+              "why": "The comma goes inside the closing quotation mark.",
+              "reviewOf": "g5.u6.w2.d2"
+            },
+            {
+              "id": "g5.u8.w1.d3.q3",
+              "type": "mc",
+              "prompt": "Which split quotation is correct?",
+              "options": [
+                "\"When we get home,\" said Mom, \"we'll make pancakes.\"",
+                "\"When we get home,\" said Mom, \"We'll make pancakes.\""
+              ],
+              "answer": 0,
+              "why": "It's one sentence split in two, so 'we'll' stays small.",
+              "reviewOf": "g5.u6.w2.d2"
+            },
+            {
+              "id": "g5.u8.w1.d3.q4",
+              "type": "fix",
+              "prompt": "Add the commas.",
+              "sentence": "\"Yes Dad I'm ready\" said Kai.",
+              "answers": [
+                "\"Yes, Dad, I'm ready,\" said Kai."
+              ],
+              "why": "Commas after yes, around the name, and before the closing quotation mark.",
+              "reviewOf": "g5.u6.w1.d3"
+            },
+            {
+              "id": "g5.u8.w1.d3.q5",
+              "type": "mc",
+              "prompt": "Which one is correct?",
+              "options": [
+                "\"Wow!\" shouted Ana.",
+                "\"Wow!,\" shouted Ana."
+              ],
+              "answer": 0,
+              "why": "The exclamation point takes the comma's place.",
+              "reviewOf": "g5.u1.w3.d2"
+            },
+            {
+              "id": "g5.u8.w1.d3.q6",
+              "type": "fix",
+              "prompt": "Add the comma before the tag question.",
+              "sentence": "\"You're coming to the game aren't you?\" asked Mia.",
+              "answers": [
+                "\"You're coming to the game, aren't you?\" asked Mia."
+              ],
+              "why": "A tag question needs a comma before it, even in dialogue.",
+              "reviewOf": "g5.u6.w1.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g5.u8.w1.write",
+        "title": "A Letter to a Future Fifth Grader",
+        "standards": [
+          "W.5.4",
+          "L.5.2a",
+          "L.5.2b",
+          "L.5.2c"
+        ],
+        "prompt": "Write a friendly letter to a student who will be in fifth grade next year. Plan first. Then write at least 6 sentences with a greeting and a closing. Use commas in a series, after an introductory element, and in direct address.",
+        "sample": "Dear Future Fifth Grader,\nWelcome to the best year of elementary school! First, get ready to write essays, stories, and reviews. When you get stuck, ask your teacher for help. Trust me, friend, practice really does make writing easier. Yes, the work gets harder, but you will grow so much. Have a wonderful year, and enjoy every minute!\nYour friend,\nMarisol",
+        "plan": {
+          "topicPrompt": "Write one sentence about the most important advice you'd give a future fifth grader.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "A greeting with a comma (Dear ___,)",
+            "kind": "regex",
+            "pattern": "\\bDear [A-Za-z .]+,"
+          },
+          {
+            "label": "At least 6 sentences",
+            "kind": "minSentences",
+            "value": 6
+          },
+          {
+            "label": "A closing with a comma (Your friend, Sincerely,)",
+            "kind": "regex",
+            "pattern": "(Love|Your friend|Sincerely|From|Best wishes|Good luck),"
+          },
+          {
+            "label": "A series with commas (x, y, and z)",
+            "kind": "regex",
+            "pattern": "\\w+, [\\w ]+, (and|or) \\w+"
+          }
+        ],
+        "selfChecks": [
+          "My letter has a greeting and a closing.",
+          "I used commas in a series, after introductory elements and in direct address.",
+          "My advice is helpful and kind."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g5.u8.w2",
+      "number": 30,
+      "theme": "Grammar Review",
+      "lessons": [
+        {
+          "id": "g5.u8.w2.d1",
+          "kind": "practice",
+          "title": "Conjunctions, Prepositions and Interjections",
+          "standards": [
+            "L.5.1a",
+            "L.5.1e"
+          ],
+          "rule": "Remember: conjunctions join, prepositions link nouns to the sentence, interjections show feeling, and correlative conjunctions work in matching pairs.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Wow! Neither the rain nor the wind stopped us from hiking up the hill."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u8.w2.d1.q1",
+              "type": "choose",
+              "prompt": "Pick the conjunction.",
+              "sentence": "I wanted to swim, ___ the pool was closed.",
+              "blanks": [
+                {
+                  "options": [
+                    "but",
+                    "so"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "The closed pool contrasts with wanting to swim.",
+              "reviewOf": "g5.u1.w1.d1"
+            },
+            {
+              "id": "g5.u8.w2.d1.q2",
+              "type": "tap",
+              "prompt": "Tap the subordinating conjunction.",
+              "sentence": "We cheered when the team scored.",
+              "answer": [
+                2
+              ],
+              "why": "'when' starts a dependent clause.",
+              "reviewOf": "g5.u1.w1.d2"
+            },
+            {
+              "id": "g5.u8.w2.d1.q3",
+              "type": "tap",
+              "prompt": "Tap the preposition.",
+              "sentence": "The kite drifted above the trees.",
+              "answer": [
+                3
+              ],
+              "why": "'above' links 'the trees' to where the kite drifted.",
+              "reviewOf": "g5.u1.w2.d1"
+            },
+            {
+              "id": "g5.u8.w2.d1.q4",
+              "type": "fix",
+              "prompt": "Punctuate the strong interjection.",
+              "sentence": "Wow that dog can skateboard.",
+              "answers": [
+                "Wow! That dog can skateboard."
+              ],
+              "why": "A strong interjection takes an exclamation point.",
+              "reviewOf": "g5.u1.w3.d2"
+            },
+            {
+              "id": "g5.u8.w2.d1.q5",
+              "type": "choose",
+              "prompt": "Pick the pair.",
+              "sentence": "___ the cat ___ the dog wanted to go outside.",
+              "blanks": [
+                {
+                  "options": [
+                    "Neither",
+                    "Either"
+                  ],
+                  "answer": 0
+                },
+                {
+                  "options": [
+                    "nor",
+                    "or"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Neither goes with nor.",
+              "reviewOf": "g5.u1.w4.d1"
+            },
+            {
+              "id": "g5.u8.w2.d1.q6",
+              "type": "mc",
+              "prompt": "Which sentence is parallel?",
+              "options": [
+                "She is not only smart but also kind.",
+                "She is not only smart but also has kindness."
+              ],
+              "answer": 0,
+              "why": "'Smart' and 'kind' are the same kind of word.",
+              "reviewOf": "g5.u1.w4.d2"
+            }
+          ]
+        },
+        {
+          "id": "g5.u8.w2.d2",
+          "kind": "practice",
+          "title": "Perfect Tenses",
+          "standards": [
+            "L.5.1b",
+            "L.5.1c"
+          ],
+          "rule": "Remember: the present perfect uses has or have, the past perfect uses had, and the future perfect uses will have, each with a past participle.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "I have read it. I had read it before the movie. I will have read it twice by June."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u8.w2.d2.q1",
+              "type": "choose",
+              "prompt": "Pick the helping verb.",
+              "sentence": "We ___ visited the museum three times.",
+              "blanks": [
+                {
+                  "options": [
+                    "have",
+                    "has"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Use have with we.",
+              "reviewOf": "g5.u3.w1.d1"
+            },
+            {
+              "id": "g5.u8.w2.d2.q2",
+              "type": "fix",
+              "prompt": "Fix the verb.",
+              "sentence": "I have rode that roller coaster before.",
+              "answers": [
+                "I have ridden that roller coaster before."
+              ],
+              "why": "After have, use ridden.",
+              "reviewOf": "g5.u3.w1.d2"
+            },
+            {
+              "id": "g5.u8.w2.d2.q3",
+              "type": "choose",
+              "prompt": "Pick the helping verb.",
+              "sentence": "By the time we arrived, the movie ___ started.",
+              "blanks": [
+                {
+                  "options": [
+                    "had",
+                    "has"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "It started before we arrived, so use had.",
+              "reviewOf": "g5.u3.w2.d1"
+            },
+            {
+              "id": "g5.u8.w2.d2.q4",
+              "type": "choose",
+              "prompt": "Pick the helping verbs.",
+              "sentence": "By June, I ___ read thirty books.",
+              "blanks": [
+                {
+                  "options": [
+                    "will have",
+                    "had"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "It will be finished by a future time.",
+              "reviewOf": "g5.u3.w3.d1"
+            },
+            {
+              "id": "g5.u8.w2.d2.q5",
+              "type": "mc",
+              "prompt": "Which tense is this?",
+              "sentence": "She had finished her chores before the storm.",
+              "options": [
+                "Past perfect",
+                "Present perfect",
+                "Future perfect"
+              ],
+              "answer": 0,
+              "why": "Had plus finished.",
+              "reviewOf": "g5.u3.w3.d3"
+            },
+            {
+              "id": "g5.u8.w2.d2.q6",
+              "type": "choose",
+              "prompt": "Pick the verb.",
+              "sentence": "If I ___ a scientist, I would study volcanoes.",
+              "blanks": [
+                {
+                  "options": [
+                    "were",
+                    "was"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Imaginary conditions use were.",
+              "reviewOf": "g5.u3.w4.d3"
+            }
+          ]
+        },
+        {
+          "id": "g5.u8.w2.d3",
+          "kind": "practice",
+          "title": "Tense Shifts and Sentence Craft",
+          "standards": [
+            "L.5.1d",
+            "L.5.3a"
+          ],
+          "rule": "Remember: keep your tenses consistent, and expand, combine and reduce sentences to make your writing clear.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The library, which has a reading garden, opened in 1960."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u8.w2.d3.q1",
+              "type": "fix",
+              "prompt": "Fix the tense shift.",
+              "sentence": "Yesterday we climb the hill and watched the sunset.",
+              "answers": [
+                "Yesterday we climbed the hill and watched the sunset."
+              ],
+              "why": "'Yesterday' is past, so use climbed.",
+              "reviewOf": "g5.u5.w1.d2"
+            },
+            {
+              "id": "g5.u8.w2.d3.q2",
+              "type": "mc",
+              "prompt": "Which tense is best for explaining how plants make food?",
+              "options": [
+                "Present",
+                "Past"
+              ],
+              "answer": 0,
+              "why": "Facts that are always true use the present tense.",
+              "reviewOf": "g5.u5.w1.d3"
+            },
+            {
+              "id": "g5.u8.w2.d3.q3",
+              "type": "combine",
+              "prompt": "Combine the sentences with 'which'. Put the extra information between commas.",
+              "sentences": [
+                "The library opened in 1960.",
+                "It has a reading garden."
+              ],
+              "hint": "Use , which …,",
+              "answers": [
+                "The library, which has a reading garden, opened in 1960.",
+                "The library, which opened in 1960, has a reading garden."
+              ],
+              "why": "'Which' adds information about a thing.",
+              "reviewOf": "g5.u5.w3.d3"
+            },
+            {
+              "id": "g5.u8.w2.d3.q4",
+              "type": "fix",
+              "prompt": "Replace 'due to the fact that' with 'because'.",
+              "sentence": "We left early due to the fact that it was snowing.",
+              "answers": [
+                "We left early because it was snowing."
+              ],
+              "why": "'Because' is shorter and clearer.",
+              "reviewOf": "g5.u5.w4.d1"
+            },
+            {
+              "id": "g5.u8.w2.d3.q5",
+              "type": "mc",
+              "prompt": "Which sentence is overloaded?",
+              "options": [
+                "The big huge giant tree swayed and moved and rocked in the wind.",
+                "The giant oak swayed in the wind."
+              ],
+              "answer": 0,
+              "why": "It repeats the same ideas again and again.",
+              "reviewOf": "g5.u5.w2.d3"
+            },
+            {
+              "id": "g5.u8.w2.d3.q6",
+              "type": "mc",
+              "prompt": "Which sentence has a tense shift?",
+              "options": [
+                "She grabbed her coat and runs outside.",
+                "She grabbed her coat and ran outside."
+              ],
+              "answer": 0,
+              "why": "'Grabbed' is past, but 'runs' is present.",
+              "reviewOf": "g5.u5.w1.d1"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g5.u8.w2.write",
+        "title": "My Proudest Moment",
+        "standards": [
+          "W.5.3",
+          "L.5.1b",
+          "L.5.1e",
+          "L.5.3a"
+        ],
+        "prompt": "Write about your proudest moment. Plan first. Then write at least 7 sentences using at least one perfect tense, one correlative pair, and one sentence combined with who or which. Keep your tenses consistent.",
+        "sample": "My proudest moment happened at the regional science fair last spring. I had worked on my project, which tested how plants grow under colored lights, for three months. Both my mom and my teacher had helped me practice my presentation. When the judges stopped at my table, my hands were shaking. I explained my results not only clearly but also calmly. At the end of the day, they announced that I had won second place. I will never forget how proud I felt holding that ribbon.",
+        "plan": {
+          "topicPrompt": "Write a topic sentence that names your proudest moment.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 7 sentences",
+            "kind": "minSentences",
+            "value": 7
+          },
+          {
+            "label": "A perfect tense (has, have or had + verb)",
+            "kind": "regex",
+            "pattern": "\\b(has|have|had) [a-z]+\\b"
+          },
+          {
+            "label": "A correlative pair (both, either, neither, not only…)",
+            "kind": "countWords",
+            "words": [
+              "both",
+              "either",
+              "neither",
+              "not only",
+              "whether"
+            ],
+            "min": 1
+          },
+          {
+            "label": "A sentence combined with who or which",
+            "kind": "countWords",
+            "words": [
+              "who",
+              "which"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "I used a perfect tense and a correlative pair.",
+          "I combined sentences with who or which.",
+          "My tenses stay consistent."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g5.u8.w3",
+      "number": 31,
+      "theme": "Writing Process",
+      "lessons": [
+        {
+          "id": "g5.u8.w3.d1",
+          "kind": "practice",
+          "title": "Planning",
+          "standards": [
+            "W.5.4",
+            "W.5.5"
+          ],
+          "rule": "Before you write, choose your purpose (to persuade, inform or entertain) and think about your audience. Then plan your main idea and supporting details in a logical order.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Purpose: persuade. Audience: the principal. Main idea: our school needs a share table."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u8.w3.d1.q1",
+              "type": "mc",
+              "prompt": "What is the purpose of an opinion essay?",
+              "options": [
+                "To persuade",
+                "To entertain",
+                "To list facts only"
+              ],
+              "answer": 0,
+              "why": "An opinion essay tries to convince the reader."
+            },
+            {
+              "id": "g5.u8.w3.d1.q2",
+              "type": "mc",
+              "prompt": "What is the purpose of an informative essay?",
+              "options": [
+                "To inform or explain",
+                "To persuade",
+                "To tell a made-up story"
+              ],
+              "answer": 0,
+              "why": "It teaches the reader."
+            },
+            {
+              "id": "g5.u8.w3.d1.q3",
+              "type": "mc",
+              "prompt": "What is the purpose of a narrative?",
+              "options": [
+                "To entertain by telling a story",
+                "To persuade",
+                "To define words"
+              ],
+              "answer": 0,
+              "why": "Narratives tell stories."
+            },
+            {
+              "id": "g5.u8.w3.d1.q4",
+              "type": "mc",
+              "prompt": "Who is the audience for a letter to the mayor?",
+              "options": [
+                "The mayor",
+                "Your best friend",
+                "Yourself"
+              ],
+              "answer": 0,
+              "why": "The audience is whoever will read it."
+            },
+            {
+              "id": "g5.u8.w3.d1.q5",
+              "type": "order",
+              "prompt": "Put the planning steps in order.",
+              "items": [
+                "Choose your topic and purpose.",
+                "Think about your audience.",
+                "Write your main idea.",
+                "List supporting details in order."
+              ],
+              "why": "Topic and purpose, audience, main idea, then details."
+            },
+            {
+              "id": "g5.u8.w3.d1.q6",
+              "type": "mc",
+              "prompt": "Where should your strongest reason usually go?",
+              "options": [
+                "Last",
+                "Hidden in the middle"
+              ],
+              "answer": 0,
+              "why": "End strong so the reader remembers it.",
+              "reviewOf": "g5.u2.w2.d2"
+            }
+          ]
+        },
+        {
+          "id": "g5.u8.w3.d2",
+          "kind": "practice",
+          "title": "Drafting",
+          "standards": [
+            "W.5.4"
+          ],
+          "rule": "When you draft, get your ideas down in paragraphs that follow your plan. Don't worry about perfect spelling yet. Each paragraph should have one main idea.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Paragraph 1: introduction. Paragraph 2: first reason. Paragraph 3: second reason."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u8.w3.d2.q1",
+              "type": "mc",
+              "prompt": "What is the main goal of a first draft?",
+              "options": [
+                "Get your ideas down in order",
+                "Make it perfect",
+                "Check spelling"
+              ],
+              "answer": 0,
+              "why": "Drafting is about ideas, not perfection."
+            },
+            {
+              "id": "g5.u8.w3.d2.q2",
+              "type": "mc",
+              "prompt": "What should each paragraph have?",
+              "options": [
+                "One main idea",
+                "Five topics",
+                "No topic sentence"
+              ],
+              "answer": 0,
+              "why": "One main idea keeps a paragraph focused."
+            },
+            {
+              "id": "g5.u8.w3.d2.q3",
+              "type": "mc",
+              "prompt": "When should you fix small spelling mistakes?",
+              "options": [
+                "During editing, after drafting",
+                "Before you plan",
+                "Never"
+              ],
+              "answer": 0,
+              "why": "Editing comes at the end."
+            },
+            {
+              "id": "g5.u8.w3.d2.q4",
+              "type": "mc",
+              "prompt": "What should guide your draft?",
+              "options": [
+                "Your plan",
+                "Random ideas",
+                "The dictionary"
+              ],
+              "answer": 0,
+              "why": "Your plan is your map."
+            },
+            {
+              "id": "g5.u8.w3.d2.q5",
+              "type": "mc",
+              "prompt": "What should you do if you get stuck while drafting?",
+              "options": [
+                "Look back at your plan and keep going",
+                "Erase everything",
+                "Stop writing forever"
+              ],
+              "answer": 0,
+              "why": "The plan helps you find your next step."
+            },
+            {
+              "id": "g5.u8.w3.d2.q6",
+              "type": "mc",
+              "prompt": "Which order fits an essay about how a seed becomes a plant?",
+              "options": [
+                "Time order",
+                "Compare and contrast"
+              ],
+              "answer": 0,
+              "why": "Growth happens step by step.",
+              "reviewOf": "g5.u4.w2.d2"
+            }
+          ]
+        },
+        {
+          "id": "g5.u8.w3.d3",
+          "kind": "practice",
+          "title": "Revising",
+          "standards": [
+            "W.5.5"
+          ],
+          "rule": "Revising means improving your ideas and organization: adding details, cutting what doesn't belong, reordering, strengthening your opening and ending, and choosing precise words. Editing (fixing spelling and punctuation) comes after.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Revise: add a stronger example. Edit: fix a comma."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u8.w3.d3.q1",
+              "type": "mc",
+              "prompt": "Which one is a revising task?",
+              "options": [
+                "Adding a stronger example",
+                "Fixing a comma",
+                "Checking spelling"
+              ],
+              "answer": 0,
+              "why": "Revising improves ideas."
+            },
+            {
+              "id": "g5.u8.w3.d3.q2",
+              "type": "mc",
+              "prompt": "Which one is an editing task?",
+              "options": [
+                "Fixing a capital letter",
+                "Adding a new reason",
+                "Reordering paragraphs"
+              ],
+              "answer": 0,
+              "why": "Editing fixes mistakes in conventions."
+            },
+            {
+              "id": "g5.u8.w3.d3.q3",
+              "type": "mc",
+              "prompt": "Which comes first?",
+              "options": [
+                "Revising",
+                "Editing"
+              ],
+              "answer": 0,
+              "why": "Fix the big ideas before the small details."
+            },
+            {
+              "id": "g5.u8.w3.d3.q4",
+              "type": "mc",
+              "prompt": "A paragraph doesn't fit the topic. What should you do when revising?",
+              "options": [
+                "Cut it or move it",
+                "Leave it",
+                "Add more commas"
+              ],
+              "answer": 0,
+              "why": "Everything should support your main idea."
+            },
+            {
+              "id": "g5.u8.w3.d3.q5",
+              "type": "mc",
+              "prompt": "Which question helps you revise?",
+              "options": [
+                "Is my evidence strong enough to convince my reader?",
+                "Did I spell 'necessary' right?"
+              ],
+              "answer": 0,
+              "why": "Revising questions are about ideas."
+            },
+            {
+              "id": "g5.u8.w3.d3.q6",
+              "type": "mc",
+              "prompt": "What is the goal of revising sentences?",
+              "options": [
+                "Clear, interesting writing",
+                "More words"
+              ],
+              "answer": 0,
+              "why": "Every change should help the reader.",
+              "reviewOf": "g5.u5.w4.d3"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g5.u8.w3.write",
+        "title": "My Best Writing: Plan",
+        "standards": [
+          "W.5.4",
+          "W.5.5"
+        ],
+        "prompt": "This is the start of your best piece of the year. Choose an opinion essay, an informative essay or a narrative. Plan your purpose, audience, main idea and 3 supporting points. Then write your opening paragraph.",
+        "sample": "Every day, school cafeterias throw away food that was never even touched. Much of it is fruit, milk and snacks that students simply didn't want. I believe every school should start a share table, where students can leave unopened food for others to take.",
+        "plan": {
+          "topicPrompt": "Choose opinion, informative or narrative, and write your claim, focus statement or story idea.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 3 sentences",
+            "kind": "minSentences",
+            "value": 3
+          }
+        ],
+        "selfChecks": [
+          "I chose a purpose and an audience.",
+          "My opening states my main idea clearly.",
+          "My plan has 3 supporting points."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g5.u8.w4",
+      "number": 32,
+      "theme": "Final Edit",
+      "lessons": [
+        {
+          "id": "g5.u8.w4.d1",
+          "kind": "practice",
+          "title": "Sentence Craft Review",
+          "standards": [
+            "L.5.3a"
+          ],
+          "rule": "Final check, part 1: expand, combine and reduce sentences so your writing is clear and interesting.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Whistling a song, Ravi walked to school."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u8.w4.d1.q1",
+              "type": "combine",
+              "prompt": "Combine the sentences with a comma and 'but'.",
+              "sentences": [
+                "The puzzle was hard.",
+                "We finished it."
+              ],
+              "hint": "Use , but",
+              "answers": [
+                "The puzzle was hard, but we finished it."
+              ],
+              "why": "'But' shows the contrast.",
+              "reviewOf": "g5.u5.w3.d1"
+            },
+            {
+              "id": "g5.u8.w4.d1.q2",
+              "type": "combine",
+              "prompt": "Combine the sentences using an -ing phrase.",
+              "sentences": [
+                "Ravi whistled a song.",
+                "He walked to school."
+              ],
+              "hint": "Start with Whistling a song,",
+              "answers": [
+                "Whistling a song, Ravi walked to school."
+              ],
+              "why": "The -ing phrase shows what he did at the same time.",
+              "reviewOf": "g5.u5.w3.d2"
+            },
+            {
+              "id": "g5.u8.w4.d1.q3",
+              "type": "fix",
+              "prompt": "Cut the repeated idea.",
+              "sentence": "The two twins look alike.",
+              "answers": [
+                "The twins look alike."
+              ],
+              "why": "Twins are already two people.",
+              "reviewOf": "g5.u5.w4.d2"
+            },
+            {
+              "id": "g5.u8.w4.d1.q4",
+              "type": "combine",
+              "prompt": "Expand the sentence by adding the 'when' detail at the start.",
+              "sentences": [
+                "The owls began to hoot.",
+                "It was after midnight."
+              ],
+              "hint": "Start with After midnight,",
+              "answers": [
+                "After midnight, the owls began to hoot."
+              ],
+              "why": "The phrase tells when, followed by a comma.",
+              "reviewOf": "g5.u5.w2.d2"
+            },
+            {
+              "id": "g5.u8.w4.d1.q5",
+              "type": "fix",
+              "prompt": "Replace 'in order to' with 'to'.",
+              "sentence": "We saved money in order to buy a telescope.",
+              "answers": [
+                "We saved money to buy a telescope."
+              ],
+              "why": "'To' does the same job.",
+              "reviewOf": "g5.u5.w4.d1"
+            },
+            {
+              "id": "g5.u8.w4.d1.q6",
+              "type": "mc",
+              "prompt": "Which version is the best?",
+              "options": [
+                "The curious kitten batted at the dangling yarn.",
+                "The kitten was curious. The kitten batted. It batted the yarn. The yarn dangled."
+              ],
+              "answer": 0,
+              "why": "One clear sentence holds every idea.",
+              "reviewOf": "g5.u5.w4.d3"
+            }
+          ]
+        },
+        {
+          "id": "g5.u8.w4.d2",
+          "kind": "practice",
+          "title": "Titles and Punctuation Review",
+          "standards": [
+            "L.5.2a",
+            "L.5.2b",
+            "L.5.2c",
+            "L.5.2d"
+          ],
+          "rule": "Final check, part 2: titles, commas and quotation marks.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Yes, I've read The Secret of the Silver Key, and my favorite chapter is \"The Paper Lantern.\""
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u8.w4.d2.q1",
+              "type": "fix",
+              "prompt": "Fix the title.",
+              "sentence": "the secret of the silver key",
+              "answers": [
+                "The Secret of the Silver Key"
+              ],
+              "why": "Capitalize the first word and the important words.",
+              "reviewOf": "g5.u7.w1.d3"
+            },
+            {
+              "id": "g5.u8.w4.d2.q2",
+              "type": "fix",
+              "prompt": "Add quotation marks around the short story title.",
+              "sentence": "We read the short story The Paper Lantern.",
+              "answers": [
+                "We read the short story \"The Paper Lantern.\""
+              ],
+              "why": "Short story titles go in quotation marks, with the period inside.",
+              "reviewOf": "g5.u7.w1.d2"
+            },
+            {
+              "id": "g5.u8.w4.d2.q3",
+              "type": "mc",
+              "prompt": "Which should be in italics or underlined?",
+              "options": [
+                "a movie",
+                "a song"
+              ],
+              "answer": 0,
+              "why": "Movies are long works.",
+              "reviewOf": "g5.u7.w1.d1"
+            },
+            {
+              "id": "g5.u8.w4.d2.q4",
+              "type": "fix",
+              "prompt": "Add commas to the series.",
+              "sentence": "The museum has fossils gems and meteorites.",
+              "answers": [
+                "The museum has fossils, gems, and meteorites.",
+                "The museum has fossils, gems and meteorites."
+              ],
+              "why": "Put a comma after each item before the last one.",
+              "reviewOf": "g5.u2.w1.d1"
+            },
+            {
+              "id": "g5.u8.w4.d2.q5",
+              "type": "fix",
+              "prompt": "Add the comma.",
+              "sentence": "Yes I've read that book.",
+              "answers": [
+                "Yes, I've read that book."
+              ],
+              "why": "Put a comma after yes.",
+              "reviewOf": "g5.u6.w1.d1"
+            },
+            {
+              "id": "g5.u8.w4.d2.q6",
+              "type": "fix",
+              "prompt": "Add the comma.",
+              "sentence": "Because the trail was muddy we wore boots.",
+              "answers": [
+                "Because the trail was muddy, we wore boots."
+              ],
+              "why": "Put a comma after an introductory clause.",
+              "reviewOf": "g5.u4.w1.d3"
+            }
+          ]
+        },
+        {
+          "id": "g5.u8.w4.d3",
+          "kind": "practice",
+          "title": "Final Edit",
+          "standards": [
+            "L.5.1",
+            "L.5.2e",
+            "W.5.5"
+          ],
+          "rule": "Final check, part 3: verbs, correlative pairs, spelling, homophones and commas.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Thank you, Mr. Lee, for your help. It was necessary, and it definitely made a difference."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u8.w4.d3.q1",
+              "type": "fix",
+              "prompt": "Edit the verb.",
+              "sentence": "Scientists have discover a new kind of frog.",
+              "answers": [
+                "Scientists have discovered a new kind of frog."
+              ],
+              "why": "After have, use the past participle: discovered.",
+              "reviewOf": "g5.u3.w1.d2"
+            },
+            {
+              "id": "g5.u8.w4.d3.q2",
+              "type": "fix",
+              "prompt": "Edit the verb.",
+              "sentence": "Either the bus or the train are late.",
+              "answers": [
+                "Either the bus or the train is late."
+              ],
+              "why": "The verb matches the closer subject, 'the train', so use is.",
+              "reviewOf": "g5.u1.w4.d1"
+            },
+            {
+              "id": "g5.u8.w4.d3.q3",
+              "type": "fix",
+              "prompt": "Edit the spelling.",
+              "sentence": "It is neccessary to protect the enviroment.",
+              "answers": [
+                "It is necessary to protect the environment."
+              ],
+              "why": "One c and two s's in necessary, and 'iron' in environment.",
+              "reviewOf": "g5.u7.w2.d2"
+            },
+            {
+              "id": "g5.u8.w4.d3.q4",
+              "type": "fix",
+              "prompt": "Edit the homophone.",
+              "sentence": "The principle of our school gave a speech.",
+              "answers": [
+                "The principal of our school gave a speech."
+              ],
+              "why": "The school leader is the principal.",
+              "reviewOf": "g5.u7.w2.d3"
+            },
+            {
+              "id": "g5.u8.w4.d3.q5",
+              "type": "fix",
+              "prompt": "Edit the tense shift.",
+              "sentence": "The crowd stood up and cheers.",
+              "answers": [
+                "The crowd stood up and cheered."
+              ],
+              "why": "'Stood' is past, so use cheered.",
+              "reviewOf": "g5.u5.w1.d2"
+            },
+            {
+              "id": "g5.u8.w4.d3.q6",
+              "type": "fix",
+              "prompt": "Edit the direct address.",
+              "sentence": "Thank you Mr. Lee for your help.",
+              "answers": [
+                "Thank you, Mr. Lee, for your help."
+              ],
+              "why": "A name in the middle gets a comma on each side.",
+              "reviewOf": "g5.u6.w1.d3"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g5.u8.w4.write",
+        "title": "My Best Writing: Final",
+        "standards": [
+          "W.5.4",
+          "W.5.5"
+        ],
+        "prompt": "Finish your best piece of the year. Your plan and opening are here. Draft the body and ending, revise for ideas and organization, then edit using everything you've learned in fifth grade. When it's your best work, tap I'm finished.",
+        "sample": "Every day, school cafeterias throw away food that was never even touched. Much of it is fruit, milk and snacks that students simply didn't want. I believe every school should start a share table, where students can leave unopened food for others to take.\nFirst, a share table reduces waste. Instead of throwing away an unopened apple or carton of milk, a student can leave it on the table. As a result, less food ends up in the trash.\nIn addition, a share table helps students who are still hungry. Some students skip breakfast, and an extra banana can help them focus in class.\nMost importantly, a share table teaches kindness. When students see classmates sharing, they learn that small choices can make a big difference.\nFor all these reasons, every school should start a share table. Let's ask our principal to try one this spring!",
+        "plan": {
+          "topicPrompt": "Choose opinion, informative or narrative, and write your claim, focus statement or story idea.",
+          "detailCount": 3
+        },
+        "continues": "g5.u8.w3.write",
+        "autoChecks": [
+          {
+            "label": "At least 5 paragraphs (start each on a new line)",
+            "kind": "minParagraphs",
+            "value": 5
+          },
+          {
+            "label": "At least 10 sentences",
+            "kind": "minSentences",
+            "value": 10
+          },
+          {
+            "label": "At least 3 linking words (first, in addition, as a result…)",
+            "kind": "countWords",
+            "words": [
+              "first",
+              "in addition",
+              "most importantly",
+              "as a result",
+              "for example",
+              "because",
+              "furthermore",
+              "consequently"
+            ],
+            "min": 3
+          },
+          {
+            "label": "A concluding phrase (For all these reasons, In conclusion…)",
+            "kind": "countWords",
+            "words": [
+              "for all these reasons",
+              "in conclusion",
+              "therefore"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "My writing has a strong beginning, middle and end.",
+          "I revised for ideas and organization.",
+          "I edited for grammar, punctuation and spelling."
+        ]
+      },
+      "review": {
+        "id": "g5.u8.w4.review",
+        "kind": "review",
+        "title": "Unit 8 Review",
+        "standards": [
+          "L.5.1",
+          "L.5.2",
+          "W.5.5"
+        ],
+        "rule": "This review mixes the whole year: commas, grammar, the writing process and editing.",
+        "examples": [
+          {
+            "ok": true,
+            "text": "Yes, Ms. Rivera, I have finished my essay, and I'm proud of it!"
+          }
+        ],
+        "questions": [
+          {
+            "id": "g5.u8.w4.review.q1",
+            "type": "fix",
+            "prompt": "Add the comma.",
+            "sentence": "Finally the rain stopped.",
+            "answers": [
+              "Finally, the rain stopped."
+            ],
+            "why": "Put a comma after an introductory word.",
+            "reviewOf": "g5.u8.w1.d1"
+          },
+          {
+            "id": "g5.u8.w4.review.q2",
+            "type": "fix",
+            "prompt": "Add the comma and the question mark.",
+            "sentence": "You're joining the club aren't you",
+            "answers": [
+              "You're joining the club, aren't you?"
+            ],
+            "why": "Comma before the tag, question mark at the end.",
+            "reviewOf": "g5.u8.w1.d2"
+          },
+          {
+            "id": "g5.u8.w4.review.q3",
+            "type": "choose",
+            "prompt": "Pick the pair.",
+            "sentence": "___ the drums ___ the flute is my favorite.",
+            "blanks": [
+              {
+                "options": [
+                  "Neither",
+                  "Either"
+                ],
+                "answer": 0
+              },
+              {
+                "options": [
+                  "nor",
+                  "or"
+                ],
+                "answer": 0
+              }
+            ],
+            "why": "Neither goes with nor.",
+            "reviewOf": "g5.u8.w2.d1"
+          },
+          {
+            "id": "g5.u8.w4.review.q4",
+            "type": "choose",
+            "prompt": "Pick the helping verbs.",
+            "sentence": "By tomorrow, we ___ finished the mural.",
+            "blanks": [
+              {
+                "options": [
+                  "will have",
+                  "had"
+                ],
+                "answer": 0
+              }
+            ],
+            "why": "It will be finished by a future time.",
+            "reviewOf": "g5.u8.w2.d2"
+          },
+          {
+            "id": "g5.u8.w4.review.q5",
+            "type": "mc",
+            "prompt": "Which one is a revising task?",
+            "options": [
+              "Moving a paragraph so the order makes sense",
+              "Fixing a spelling mistake"
+            ],
+            "answer": 0,
+            "why": "Revising improves organization and ideas.",
+            "reviewOf": "g5.u8.w3.d3"
+          },
+          {
+            "id": "g5.u8.w4.review.q6",
+            "type": "fix",
+            "prompt": "Edit the homophone.",
+            "sentence": "The cold weather will effect the game.",
+            "answers": [
+              "The cold weather will affect the game."
+            ],
+            "why": "The verb is affect.",
+            "reviewOf": "g5.u8.w4.d3"
+          }
+        ]
+      }
+    }
+  ]
+}
