@@ -1,0 +1,1402 @@
+{
+  "schemaVersion": 1,
+  "grade": 5,
+  "unit": 2,
+  "id": "g5.u2",
+  "title": "Opinion Essays",
+  "weeks": [
+    {
+      "id": "g5.u2.w1",
+      "number": 5,
+      "theme": "Commas in a Series",
+      "lessons": [
+        {
+          "id": "g5.u2.w1.d1",
+          "kind": "practice",
+          "title": "Commas Between Items",
+          "standards": [
+            "L.5.2a"
+          ],
+          "rule": "Use commas to separate three or more items in a series: We packed apples, cheese, and crackers. The comma before 'and' (the serial comma) is optional, but be consistent. Don't put a comma before the first item or after the last one.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "We packed apples, cheese, and crackers."
+            },
+            {
+              "ok": false,
+              "text": "We packed, apples, cheese, and crackers,"
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u2.w1.d1.q1",
+              "type": "fix",
+              "prompt": "Add commas to the series.",
+              "sentence": "Mars Venus and Mercury are rocky planets.",
+              "answers": [
+                "Mars, Venus, and Mercury are rocky planets.",
+                "Mars, Venus and Mercury are rocky planets."
+              ],
+              "why": "Put a comma after each item before the last one."
+            },
+            {
+              "id": "g5.u2.w1.d1.q2",
+              "type": "mc",
+              "prompt": "Which sentence is correct?",
+              "options": [
+                "We need, flour, sugar, and eggs.",
+                "We need flour, sugar, and eggs."
+              ],
+              "answer": 1,
+              "why": "No comma goes before the first item."
+            },
+            {
+              "id": "g5.u2.w1.d1.q3",
+              "type": "mc",
+              "prompt": "Using a serial comma, how many commas does 'red white and blue' need?",
+              "options": [
+                "Two",
+                "One",
+                "Three"
+              ],
+              "answer": 0,
+              "why": "Red, white, and blue: one after red and one after white."
+            },
+            {
+              "id": "g5.u2.w1.d1.q4",
+              "type": "mc",
+              "prompt": "Which sentence needs NO commas?",
+              "options": [
+                "I like cats and dogs.",
+                "I like cats dogs and birds."
+              ],
+              "answer": 0,
+              "why": "Two items don't need a comma."
+            },
+            {
+              "id": "g5.u2.w1.d1.q5",
+              "type": "fix",
+              "prompt": "Take out the extra comma after the last item.",
+              "sentence": "We saw zebras, lions, and giraffes, at the zoo.",
+              "answers": [
+                "We saw zebras, lions, and giraffes at the zoo."
+              ],
+              "why": "No comma goes after the last item."
+            },
+            {
+              "id": "g5.u2.w1.d1.q6",
+              "type": "mc",
+              "prompt": "What is the partner of 'whether'?",
+              "options": [
+                "or",
+                "nor",
+                "and"
+              ],
+              "answer": 0,
+              "why": "Whether goes with or.",
+              "reviewOf": "g5.u1.w4.d3"
+            }
+          ]
+        },
+        {
+          "id": "g5.u2.w1.d2",
+          "kind": "practice",
+          "title": "Series of Phrases",
+          "standards": [
+            "L.5.2a"
+          ],
+          "rule": "A series can be made of longer phrases, not just single words. Use commas to separate them: We hiked up the trail, crossed the stream, and ate lunch by the lake. Keep the items parallel.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "We hiked up the trail, crossed the stream, and ate lunch by the lake."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u2.w1.d2.q1",
+              "type": "fix",
+              "prompt": "Add commas to the series of actions.",
+              "sentence": "We swept the floor washed the dishes and folded the laundry.",
+              "answers": [
+                "We swept the floor, washed the dishes, and folded the laundry.",
+                "We swept the floor, washed the dishes and folded the laundry."
+              ],
+              "why": "Each action is an item in the series."
+            },
+            {
+              "id": "g5.u2.w1.d2.q2",
+              "type": "mc",
+              "prompt": "Which sentence correctly separates a series of phrases?",
+              "options": [
+                "The cat ran under the bed, behind the couch, and into the closet.",
+                "The cat ran under the bed behind the couch and, into the closet."
+              ],
+              "answer": 0,
+              "why": "Commas go between the phrases."
+            },
+            {
+              "id": "g5.u2.w1.d2.q3",
+              "type": "fix",
+              "prompt": "Add commas to the series.",
+              "sentence": "Before school I eat breakfast brush my teeth and pack my bag.",
+              "answers": [
+                "Before school I eat breakfast, brush my teeth, and pack my bag.",
+                "Before school, I eat breakfast, brush my teeth, and pack my bag.",
+                "Before school I eat breakfast, brush my teeth and pack my bag.",
+                "Before school, I eat breakfast, brush my teeth and pack my bag."
+              ],
+              "why": "Commas separate the three actions."
+            },
+            {
+              "id": "g5.u2.w1.d2.q4",
+              "type": "mc",
+              "prompt": "Which series is parallel?",
+              "options": [
+                "running, jumping, and swimming",
+                "running, jumped, and to swim"
+              ],
+              "answer": 0,
+              "why": "All three items are the same kind of word."
+            },
+            {
+              "id": "g5.u2.w1.d2.q5",
+              "type": "fix",
+              "prompt": "Make the series parallel.",
+              "sentence": "I like reading, drawing, and to bake.",
+              "answers": [
+                "I like reading, drawing, and baking."
+              ],
+              "why": "'Baking' matches 'reading' and 'drawing'."
+            },
+            {
+              "id": "g5.u2.w1.d2.q6",
+              "type": "fix",
+              "prompt": "Add commas to the series.",
+              "sentence": "Bring pencils erasers and glue.",
+              "answers": [
+                "Bring pencils, erasers, and glue.",
+                "Bring pencils, erasers and glue."
+              ],
+              "why": "Put a comma after each item before the last one.",
+              "reviewOf": "g5.u2.w1.d1"
+            }
+          ]
+        },
+        {
+          "id": "g5.u2.w1.d3",
+          "kind": "practice",
+          "title": "Avoiding Comma Mistakes",
+          "standards": [
+            "L.5.2a"
+          ],
+          "rule": "Don't put a comma between only two items (salt and pepper), between a subject and its verb, or before the first item in a list. A series needs three or more items.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "We need salt and pepper."
+            },
+            {
+              "ok": false,
+              "text": "My best friend and I, love soccer."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u2.w1.d3.q1",
+              "type": "fix",
+              "prompt": "Take out the comma between two items.",
+              "sentence": "We need salt, and pepper.",
+              "answers": [
+                "We need salt and pepper."
+              ],
+              "why": "Two items don't need a comma."
+            },
+            {
+              "id": "g5.u2.w1.d3.q2",
+              "type": "fix",
+              "prompt": "Take out the comma between the subject and the verb.",
+              "sentence": "My best friend and I, love soccer.",
+              "answers": [
+                "My best friend and I love soccer."
+              ],
+              "why": "Never separate a subject from its verb with a comma."
+            },
+            {
+              "id": "g5.u2.w1.d3.q3",
+              "type": "mc",
+              "prompt": "Which sentence is correct?",
+              "options": [
+                "The kit includes, glue, paper, and scissors.",
+                "The kit includes glue, paper, and scissors."
+              ],
+              "answer": 1,
+              "why": "No comma goes before the first item."
+            },
+            {
+              "id": "g5.u2.w1.d3.q4",
+              "type": "mc",
+              "prompt": "Which sentence needs commas?",
+              "options": [
+                "We visited Paris and Rome.",
+                "We visited Paris Rome and Madrid."
+              ],
+              "answer": 1,
+              "why": "Three items need commas between them."
+            },
+            {
+              "id": "g5.u2.w1.d3.q5",
+              "type": "mc",
+              "prompt": "Why is 'The tall, boy laughed' wrong?",
+              "options": [
+                "A comma doesn't go between an adjective and its noun.",
+                "It needs more commas.",
+                "Nothing is wrong."
+              ],
+              "answer": 0,
+              "why": "'Tall boy' should stay together."
+            },
+            {
+              "id": "g5.u2.w1.d3.q6",
+              "type": "fix",
+              "prompt": "Make the series parallel.",
+              "sentence": "Our dog likes running, jumping, and to swim.",
+              "answers": [
+                "Our dog likes running, jumping, and swimming."
+              ],
+              "why": "'Swimming' matches the other -ing words.",
+              "reviewOf": "g5.u2.w1.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g5.u2.w1.write",
+        "title": "Three Things I'd Bring to Space",
+        "standards": [
+          "W.5.2",
+          "L.5.2a"
+        ],
+        "prompt": "Imagine you're going to live on a space station for a year. Plan first. Then write at least 5 sentences about what you'd bring and why, with at least 2 sentences that use commas in a series.",
+        "sample": "If I lived on the space station for a year, I would bring three important things. First, I would pack my sketchbook, colored pencils, and a sharpener. I would draw Earth, the moon, and the stars outside the window. I would also bring photos of my family, my dog, and my best friend. Finally, I would bring my favorite book to read when I felt homesick.",
+        "plan": {
+          "topicPrompt": "Write a topic sentence that says you're going to space and what you'd bring.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 5 sentences",
+            "kind": "minSentences",
+            "value": 5
+          },
+          {
+            "label": "A series with commas (x, y, and z)",
+            "kind": "regex",
+            "pattern": "\\w+, [\\w ]+, (and|or) \\w+"
+          }
+        ],
+        "selfChecks": [
+          "I used commas between three or more items.",
+          "I didn't put commas between only two items.",
+          "The items in each series are parallel."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g5.u2.w2",
+      "number": 6,
+      "theme": "Opinion Essays",
+      "lessons": [
+        {
+          "id": "g5.u2.w2.d1",
+          "kind": "practice",
+          "title": "A Clear Opinion",
+          "standards": [
+            "W.5.1a"
+          ],
+          "rule": "A strong opinion essay begins with an introduction that hooks the reader, gives some context, and ends with a clear claim: one sentence that states your opinion and hints at your reasons.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Every school should have a garden because gardens teach science, healthy eating and teamwork."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u2.w2.d1.q1",
+              "type": "mc",
+              "prompt": "Which is the strongest claim?",
+              "options": [
+                "Schools should have gardens because they teach science, health and teamwork.",
+                "Gardens are nice.",
+                "Some schools have gardens."
+              ],
+              "answer": 0,
+              "why": "It states a clear opinion and hints at the reasons."
+            },
+            {
+              "id": "g5.u2.w2.d1.q2",
+              "type": "mc",
+              "prompt": "What is context in an introduction?",
+              "options": [
+                "Background that helps the reader understand the topic",
+                "The last sentence",
+                "A list of sources"
+              ],
+              "answer": 0,
+              "why": "Context sets up the claim."
+            },
+            {
+              "id": "g5.u2.w2.d1.q3",
+              "type": "mc",
+              "prompt": "Which hook would work for an essay about screen time?",
+              "options": [
+                "Many kids spend more time with screens than they spend outdoors.",
+                "Screens.",
+                "This is my essay."
+              ],
+              "answer": 0,
+              "why": "A surprising point makes readers want to keep going."
+            },
+            {
+              "id": "g5.u2.w2.d1.q4",
+              "type": "order",
+              "prompt": "Put the introduction in order.",
+              "items": [
+                "Imagine a school lunch that came from your own schoolyard.",
+                "Some schools already grow vegetables in outdoor gardens.",
+                "Every school should have a garden because gardens teach science, healthy eating and teamwork."
+              ],
+              "why": "Hook, then context, then the claim."
+            },
+            {
+              "id": "g5.u2.w2.d1.q5",
+              "type": "mc",
+              "prompt": "Which claim is too vague?",
+              "options": [
+                "Gardens are kind of good, I guess.",
+                "Every school should have a garden."
+              ],
+              "answer": 0,
+              "why": "It doesn't commit to a clear opinion."
+            },
+            {
+              "id": "g5.u2.w2.d1.q6",
+              "type": "fix",
+              "prompt": "Take out the comma between two items.",
+              "sentence": "I packed a hat, and sunscreen.",
+              "answers": [
+                "I packed a hat and sunscreen."
+              ],
+              "why": "Two items don't need a comma.",
+              "reviewOf": "g5.u2.w1.d3"
+            }
+          ]
+        },
+        {
+          "id": "g5.u2.w2.d2",
+          "kind": "practice",
+          "title": "Logically Ordered Reasons",
+          "standards": [
+            "W.5.1b"
+          ],
+          "rule": "Order your reasons so they build on each other. One common plan saves your strongest reason for last, so the reader remembers it. You can also order reasons by time, by importance, or from general to specific.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "First… In addition… Most importantly…"
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u2.w2.d2.q1",
+              "type": "mc",
+              "prompt": "Where should your strongest reason usually go?",
+              "options": [
+                "Last, so the reader remembers it",
+                "Hidden in the middle",
+                "In the title"
+              ],
+              "answer": 0,
+              "why": "Ending strong leaves a lasting impression."
+            },
+            {
+              "id": "g5.u2.w2.d2.q2",
+              "type": "mc",
+              "prompt": "Which reason does NOT support 'Schools should start later'?",
+              "options": [
+                "Students would get more sleep.",
+                "Students might focus better in the morning.",
+                "Buses are yellow."
+              ],
+              "answer": 2,
+              "why": "The color of buses has nothing to do with start times."
+            },
+            {
+              "id": "g5.u2.w2.d2.q3",
+              "type": "order",
+              "prompt": "Put these reasons in order from least to most important.",
+              "items": [
+                "Later start times would make mornings less rushed.",
+                "Students would be on time more often.",
+                "Most importantly, well-rested students learn and remember more."
+              ],
+              "why": "Build up to the strongest reason."
+            },
+            {
+              "id": "g5.u2.w2.d2.q4",
+              "type": "mc",
+              "prompt": "Why should reasons be in a logical order?",
+              "options": [
+                "It makes the argument easier to follow and more convincing.",
+                "It makes the essay longer.",
+                "It doesn't matter."
+              ],
+              "answer": 0,
+              "why": "A clear order helps readers follow your thinking."
+            },
+            {
+              "id": "g5.u2.w2.d2.q5",
+              "type": "mc",
+              "prompt": "Which words signal your strongest reason?",
+              "options": [
+                "Most importantly",
+                "For example",
+                "However"
+              ],
+              "answer": 0,
+              "why": "'Most importantly' tells the reader this reason matters most."
+            },
+            {
+              "id": "g5.u2.w2.d2.q6",
+              "type": "mc",
+              "prompt": "Which sentence is a clear claim?",
+              "options": [
+                "Our town should build a skate park because it gives kids a safe place to exercise.",
+                "Skate parks."
+              ],
+              "answer": 0,
+              "why": "It states an opinion and hints at a reason.",
+              "reviewOf": "g5.u2.w2.d1"
+            }
+          ]
+        },
+        {
+          "id": "g5.u2.w2.d3",
+          "kind": "practice",
+          "title": "Supporting Reasons with Facts",
+          "standards": [
+            "W.5.1b"
+          ],
+          "rule": "Back up each reason with facts and details: numbers, examples, ideas from experts, or things you have observed. Choose support that clearly connects to the reason.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Reason: Gardens teach science. Support: Students measure plant growth and test the soil every week."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u2.w2.d3.q1",
+              "type": "mc",
+              "prompt": "Reason: 'Gardens teach science.' Which is the best support?",
+              "options": [
+                "Students measure plant growth and test the soil every week.",
+                "Gardens are green.",
+                "My cousin likes carrots."
+              ],
+              "answer": 0,
+              "why": "It shows real science happening in the garden."
+            },
+            {
+              "id": "g5.u2.w2.d3.q2",
+              "type": "mc",
+              "prompt": "Which detail is a fact?",
+              "options": [
+                "Plants need sunlight to make food.",
+                "Plants are the best thing ever."
+              ],
+              "answer": 0,
+              "why": "It can be proven. 'The best' is an opinion."
+            },
+            {
+              "id": "g5.u2.w2.d3.q3",
+              "type": "mc",
+              "prompt": "Reason: 'Recess helps students learn.' Which support connects best?",
+              "options": [
+                "Many teachers notice that students focus better after recess.",
+                "Recess has swings."
+              ],
+              "answer": 0,
+              "why": "It connects recess to learning."
+            },
+            {
+              "id": "g5.u2.w2.d3.q4",
+              "type": "combine",
+              "prompt": "Connect the reason and its support. Start the second sentence with 'For example,'.",
+              "sentences": [
+                "Gardens encourage healthy eating.",
+                "Students are more likely to taste vegetables they grew."
+              ],
+              "hint": "Use For example,",
+              "answers": [
+                "Gardens encourage healthy eating. For example, students are more likely to taste vegetables they grew."
+              ],
+              "why": "'For example' shows the second sentence supports the first."
+            },
+            {
+              "id": "g5.u2.w2.d3.q5",
+              "type": "mc",
+              "prompt": "Why use facts instead of only opinions as support?",
+              "options": [
+                "Facts make reasons convincing.",
+                "Facts are boring.",
+                "Facts are shorter."
+              ],
+              "answer": 0,
+              "why": "Readers trust reasons backed by facts."
+            },
+            {
+              "id": "g5.u2.w2.d3.q6",
+              "type": "mc",
+              "prompt": "Which words signal your strongest reason?",
+              "options": [
+                "Most importantly",
+                "Meanwhile"
+              ],
+              "answer": 0,
+              "why": "'Most importantly' highlights your best reason.",
+              "reviewOf": "g5.u2.w2.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g5.u2.w2.write",
+        "title": "School Gardens: Plan",
+        "standards": [
+          "W.5.1a"
+        ],
+        "prompt": "Plan an opinion essay that answers: Should every school have a garden? In your plan, write your claim and 3 reasons in a logical order. Then write your introduction: a hook, some context and your claim.",
+        "sample": "Imagine a school lunch that came from your own schoolyard. Some schools already grow lettuce, tomatoes and herbs in outdoor gardens. I believe every school should have a garden because gardens teach science, encourage healthy eating and build teamwork.",
+        "plan": {
+          "topicPrompt": "Write your claim: should every school have a garden? Give your opinion and hint at your reasons.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 3 sentences",
+            "kind": "minSentences",
+            "value": 3
+          },
+          {
+            "label": "A claim (I believe, I think, should…)",
+            "kind": "countWords",
+            "words": [
+              "I believe",
+              "I think",
+              "should",
+              "in my opinion"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "My introduction hooks the reader and gives context.",
+          "My claim is clear and hints at my reasons.",
+          "My reasons are in a logical order."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g5.u2.w3",
+      "number": 7,
+      "theme": "Opinion Essays",
+      "lessons": [
+        {
+          "id": "g5.u2.w3.d1",
+          "kind": "practice",
+          "title": "Linking Words (consequently, specifically)",
+          "standards": [
+            "W.5.1c"
+          ],
+          "rule": "Linking words, phrases and clauses connect your opinion and reasons. Consequently and as a result show effects. Specifically and for instance introduce examples. In addition and furthermore add reasons. On the other hand shows a contrast.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The garden needs daily watering. Consequently, students take turns caring for it."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u2.w3.d1.q1",
+              "type": "choose",
+              "prompt": "Pick the linking word.",
+              "sentence": "The garden needs daily watering. ___, students take turns caring for it.",
+              "blanks": [
+                {
+                  "options": [
+                    "Consequently",
+                    "Specifically"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Taking turns is the effect, so use consequently."
+            },
+            {
+              "id": "g5.u2.w3.d1.q2",
+              "type": "choose",
+              "prompt": "Pick the linking word.",
+              "sentence": "Gardens teach many subjects. ___, students practice measuring in math.",
+              "blanks": [
+                {
+                  "options": [
+                    "Specifically",
+                    "Consequently"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Measuring is a specific example."
+            },
+            {
+              "id": "g5.u2.w3.d1.q3",
+              "type": "choose",
+              "prompt": "Pick the linking word.",
+              "sentence": "Gardens teach science. ___, they encourage healthy eating.",
+              "blanks": [
+                {
+                  "options": [
+                    "Furthermore",
+                    "On the other hand"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Healthy eating is an added reason."
+            },
+            {
+              "id": "g5.u2.w3.d1.q4",
+              "type": "mc",
+              "prompt": "Which linking phrase shows a contrast?",
+              "options": [
+                "On the other hand",
+                "As a result",
+                "For instance"
+              ],
+              "answer": 0,
+              "why": "'On the other hand' introduces a different side."
+            },
+            {
+              "id": "g5.u2.w3.d1.q5",
+              "type": "mc",
+              "prompt": "Which linking phrase shows an effect?",
+              "options": [
+                "As a result",
+                "Specifically",
+                "In addition"
+              ],
+              "answer": 0,
+              "why": "'As a result' tells what happened because of something."
+            },
+            {
+              "id": "g5.u2.w3.d1.q6",
+              "type": "mc",
+              "prompt": "Which detail is a fact?",
+              "options": [
+                "Tomato plants need plenty of sunlight.",
+                "Tomatoes are the tastiest food."
+              ],
+              "answer": 0,
+              "why": "It can be checked. 'Tastiest' is an opinion.",
+              "reviewOf": "g5.u2.w2.d3"
+            }
+          ]
+        },
+        {
+          "id": "g5.u2.w3.d2",
+          "kind": "practice",
+          "title": "Varying Transitions",
+          "standards": [
+            "W.5.1c"
+          ],
+          "rule": "Using the same transition again and again sounds dull. Vary them: instead of Also, Also, Also, try In addition, Furthermore and Another reason. You can also use transitional clauses: Because gardens need care, students learn responsibility.",
+          "examples": [
+            {
+              "ok": false,
+              "text": "Also, gardens teach science. Also, they build teamwork."
+            },
+            {
+              "ok": true,
+              "text": "Gardens teach science. In addition, they build teamwork."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u2.w3.d2.q1",
+              "type": "mc",
+              "prompt": "Which list of transitions is the most varied?",
+              "options": [
+                "First, In addition, Most importantly",
+                "Also, Also, Also",
+                "And, And, And"
+              ],
+              "answer": 0,
+              "why": "Each transition is different and shows order."
+            },
+            {
+              "id": "g5.u2.w3.d2.q2",
+              "type": "mc",
+              "prompt": "Which one is a transitional clause?",
+              "options": [
+                "Because gardens need daily care,",
+                "For example,",
+                "Also,"
+              ],
+              "answer": 0,
+              "why": "It has a subject and a verb, and it connects ideas."
+            },
+            {
+              "id": "g5.u2.w3.d2.q3",
+              "type": "mc",
+              "prompt": "'Also, gardens teach science. Also, they build teamwork.' What could replace the second 'Also'?",
+              "options": [
+                "In addition",
+                "Also",
+                "And"
+              ],
+              "answer": 0,
+              "why": "'In addition' adds a reason without repeating."
+            },
+            {
+              "id": "g5.u2.w3.d2.q4",
+              "type": "mc",
+              "prompt": "Which word could replace 'So' in a formal essay?",
+              "options": [
+                "Therefore",
+                "Like",
+                "Anyway"
+              ],
+              "answer": 0,
+              "why": "'Therefore' is a formal way to show a result."
+            },
+            {
+              "id": "g5.u2.w3.d2.q5",
+              "type": "combine",
+              "prompt": "Combine the sentences with a transitional clause that starts with 'Since'.",
+              "sentences": [
+                "Students care for the plants every day.",
+                "They learn responsibility."
+              ],
+              "hint": "Use Since …,",
+              "answers": [
+                "Since students care for the plants every day, they learn responsibility."
+              ],
+              "why": "The 'since' clause comes first, so a comma follows it."
+            },
+            {
+              "id": "g5.u2.w3.d2.q6",
+              "type": "choose",
+              "prompt": "Pick the linking word.",
+              "sentence": "The bus broke down. ___, we were late.",
+              "blanks": [
+                {
+                  "options": [
+                    "Consequently",
+                    "Specifically"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Being late was the effect.",
+              "reviewOf": "g5.u2.w3.d1"
+            }
+          ]
+        },
+        {
+          "id": "g5.u2.w3.d3",
+          "kind": "practice",
+          "title": "Strong Conclusions",
+          "standards": [
+            "W.5.1d"
+          ],
+          "rule": "A strong conclusion restates the claim in fresh words, briefly reminds the reader of the reasons, and ends with a memorable final thought, such as a call to action or a look at the future.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "For all these reasons, school gardens are worth every seed. Let's dig in this spring!"
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u2.w3.d3.q1",
+              "type": "mc",
+              "prompt": "Which conclusion is the strongest?",
+              "options": [
+                "For all these reasons, school gardens are worth every seed. Let's dig in this spring!",
+                "Gardens. The end.",
+                "My essay is over."
+              ],
+              "answer": 0,
+              "why": "It restates the claim and ends with a call to action."
+            },
+            {
+              "id": "g5.u2.w3.d3.q2",
+              "type": "mc",
+              "prompt": "Which sentence restates 'Schools should have gardens' in fresh words?",
+              "options": [
+                "Every school deserves a place where students can grow food and grow as learners.",
+                "Schools should have gardens."
+              ],
+              "answer": 0,
+              "why": "Same claim, new words."
+            },
+            {
+              "id": "g5.u2.w3.d3.q3",
+              "type": "mc",
+              "prompt": "Which ending looks to the future?",
+              "options": [
+                "Imagine how much healthier students could be if every school had a garden.",
+                "I like gardens."
+              ],
+              "answer": 0,
+              "why": "It asks the reader to picture what could happen."
+            },
+            {
+              "id": "g5.u2.w3.d3.q4",
+              "type": "mc",
+              "prompt": "What should a conclusion NOT include?",
+              "options": [
+                "A brand-new reason",
+                "A restated claim",
+                "A final thought"
+              ],
+              "answer": 0,
+              "why": "New reasons need support, so they belong in the body."
+            },
+            {
+              "id": "g5.u2.w3.d3.q5",
+              "type": "order",
+              "prompt": "Put the conclusion in order.",
+              "items": [
+                "In conclusion, every school should have a garden.",
+                "Gardens teach science, encourage healthy eating and build teamwork.",
+                "Let's ask our principal to start one this spring!"
+              ],
+              "why": "Restate, remind, then a final thought."
+            },
+            {
+              "id": "g5.u2.w3.d3.q6",
+              "type": "mc",
+              "prompt": "Which transition sounds the most formal?",
+              "options": [
+                "Therefore",
+                "So yeah"
+              ],
+              "answer": 0,
+              "why": "'Therefore' fits formal writing.",
+              "reviewOf": "g5.u2.w3.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g5.u2.w3.write",
+        "title": "School Gardens: Draft",
+        "standards": [
+          "W.5.1b",
+          "W.5.1c",
+          "W.5.1d"
+        ],
+        "prompt": "Keep building your garden essay. Your plan and introduction are here. Add a body paragraph for each reason with facts and details, use varied linking words, and write a strong conclusion. Start each paragraph on a new line.",
+        "sample": "Imagine a school lunch that came from your own schoolyard. Some schools already grow lettuce, tomatoes and herbs in outdoor gardens. I believe every school should have a garden because gardens teach science, encourage healthy eating and build teamwork.\nFirst, gardens teach science in a hands-on way. Students measure how fast plants grow, test the soil and learn how bees pollinate flowers. Consequently, science becomes something they can see and touch.\nIn addition, gardens encourage healthy eating. Students are more likely to taste vegetables they grew themselves. For instance, many kids who refuse spinach at home will happily try it from the garden.\nMost importantly, gardens build teamwork. Because a garden needs daily care, students must share jobs like watering and weeding.\nFor all these reasons, every school should have a garden. Let's ask our principal to plant one this spring!",
+        "plan": {
+          "topicPrompt": "Write your claim: should every school have a garden? Give your opinion and hint at your reasons.",
+          "detailCount": 3
+        },
+        "continues": "g5.u2.w2.write",
+        "autoChecks": [
+          {
+            "label": "At least 5 paragraphs (start each on a new line)",
+            "kind": "minParagraphs",
+            "value": 5
+          },
+          {
+            "label": "At least 10 sentences",
+            "kind": "minSentences",
+            "value": 10
+          },
+          {
+            "label": "At least 3 linking words (in addition, consequently, for instance…)",
+            "kind": "countWords",
+            "words": [
+              "first",
+              "in addition",
+              "furthermore",
+              "most importantly",
+              "consequently",
+              "for instance",
+              "specifically",
+              "as a result",
+              "because",
+              "therefore"
+            ],
+            "min": 3
+          },
+          {
+            "label": "A concluding phrase (For all these reasons, In conclusion…)",
+            "kind": "countWords",
+            "words": [
+              "for all these reasons",
+              "in conclusion",
+              "therefore"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "Each reason has its own paragraph with facts and details.",
+          "I used varied linking words.",
+          "My conclusion restates my claim and ends with a final thought."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g5.u2.w4",
+      "number": 8,
+      "theme": "Revising Opinions",
+      "lessons": [
+        {
+          "id": "g5.u2.w4.d1",
+          "kind": "practice",
+          "title": "Revising for Evidence",
+          "standards": [
+            "W.5.1b",
+            "W.5.5"
+          ],
+          "rule": "When you revise, check every reason. Does it have specific evidence? Is the evidence accurate and connected to the reason? Replace vague support, like 'lots of people agree', with specific facts and examples.",
+          "examples": [
+            {
+              "ok": false,
+              "text": "We grew a lot of stuff."
+            },
+            {
+              "ok": true,
+              "text": "Our class grew 40 pounds of vegetables last spring."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u2.w4.d1.q1",
+              "type": "mc",
+              "prompt": "Which evidence is the most specific?",
+              "options": [
+                "Our class grew 40 pounds of vegetables last spring.",
+                "We grew a lot of stuff."
+              ],
+              "answer": 0,
+              "why": "Exact numbers are more convincing."
+            },
+            {
+              "id": "g5.u2.w4.d1.q2",
+              "type": "mc",
+              "prompt": "Which support is vague and should be revised?",
+              "options": [
+                "Everyone knows gardens are good.",
+                "Students at our school ate 30 garden salads in May."
+              ],
+              "answer": 0,
+              "why": "'Everyone knows' isn't evidence."
+            },
+            {
+              "id": "g5.u2.w4.d1.q3",
+              "type": "mc",
+              "prompt": "Reason: 'Gardens reduce waste.' Which evidence connects best?",
+              "options": [
+                "Our cafeteria composts food scraps to feed the garden soil.",
+                "Gardens have flowers."
+              ],
+              "answer": 0,
+              "why": "Composting shows how waste is reduced."
+            },
+            {
+              "id": "g5.u2.w4.d1.q4",
+              "type": "mc",
+              "prompt": "What should you do with a reason that has no evidence?",
+              "options": [
+                "Add a fact or example, or cut the reason",
+                "Leave it alone",
+                "Repeat it louder"
+              ],
+              "answer": 0,
+              "why": "Every reason needs support."
+            },
+            {
+              "id": "g5.u2.w4.d1.q5",
+              "type": "fix",
+              "prompt": "Make it specific. Replace 'A lot of kids' with 'Twenty-five students'.",
+              "sentence": "A lot of kids helped plant the garden.",
+              "answers": [
+                "Twenty-five students helped plant the garden."
+              ],
+              "why": "A specific number makes the evidence stronger."
+            },
+            {
+              "id": "g5.u2.w4.d1.q6",
+              "type": "mc",
+              "prompt": "What should a conclusion NOT include?",
+              "options": [
+                "A brand-new reason",
+                "A final thought"
+              ],
+              "answer": 0,
+              "why": "New reasons belong in the body.",
+              "reviewOf": "g5.u2.w3.d3"
+            }
+          ]
+        },
+        {
+          "id": "g5.u2.w4.d2",
+          "kind": "practice",
+          "title": "Revising Transitions",
+          "standards": [
+            "W.5.1c",
+            "W.5.5"
+          ],
+          "rule": "Read your essay and find every transition. Are they varied? Does each one show the right relationship: adding, contrasting, showing a result or giving an example? Swap any that are repeated or confusing.",
+          "examples": [
+            {
+              "ok": false,
+              "text": "Gardens teach science. However, they teach math too."
+            },
+            {
+              "ok": true,
+              "text": "Gardens teach science. In addition, they teach math."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u2.w4.d2.q1",
+              "type": "mc",
+              "prompt": "Which transition fits? 'The garden needed water. ___, we installed a rain barrel.'",
+              "options": [
+                "Therefore",
+                "For instance",
+                "On the other hand"
+              ],
+              "answer": 0,
+              "why": "Installing the barrel was a result of needing water."
+            },
+            {
+              "id": "g5.u2.w4.d2.q2",
+              "type": "mc",
+              "prompt": "Which word is the wrong transition? 'Gardens teach science. However, they teach math too.'",
+              "options": [
+                "However",
+                "they",
+                "teach"
+              ],
+              "answer": 0,
+              "why": "'However' shows contrast, but this idea adds on. Use 'In addition'."
+            },
+            {
+              "id": "g5.u2.w4.d2.q3",
+              "type": "choose",
+              "prompt": "Pick the transition.",
+              "sentence": "Gardens take work. ___, the rewards are worth it.",
+              "blanks": [
+                {
+                  "options": [
+                    "However",
+                    "For instance"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "The rewards contrast with the hard work."
+            },
+            {
+              "id": "g5.u2.w4.d2.q4",
+              "type": "mc",
+              "prompt": "How often should you use the same transition in a short essay?",
+              "options": [
+                "Usually just once",
+                "In every sentence",
+                "At least five times"
+              ],
+              "answer": 0,
+              "why": "Variety keeps writing interesting."
+            },
+            {
+              "id": "g5.u2.w4.d2.q5",
+              "type": "mc",
+              "prompt": "Which transition introduces an example?",
+              "options": [
+                "For instance",
+                "Therefore",
+                "On the other hand"
+              ],
+              "answer": 0,
+              "why": "'For instance' means for example."
+            },
+            {
+              "id": "g5.u2.w4.d2.q6",
+              "type": "fix",
+              "prompt": "Add commas to the series.",
+              "sentence": "We planted beans peas and squash.",
+              "answers": [
+                "We planted beans, peas, and squash.",
+                "We planted beans, peas and squash."
+              ],
+              "why": "Put a comma after each item before the last one.",
+              "reviewOf": "g5.u2.w1.d1"
+            }
+          ]
+        },
+        {
+          "id": "g5.u2.w4.d3",
+          "kind": "practice",
+          "title": "Editing",
+          "standards": [
+            "W.5.5",
+            "L.5.2a"
+          ],
+          "rule": "Edit last. Check capitals, commas in a series and after introductory words, complete sentences, subject-verb agreement, spelling, and correlative conjunction pairs.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "After school, we watered the beans, peppers, and tomatoes."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u2.w4.d3.q1",
+              "type": "fix",
+              "prompt": "Edit the commas.",
+              "sentence": "After school we watered the beans peppers and tomatoes.",
+              "answers": [
+                "After school, we watered the beans, peppers, and tomatoes.",
+                "After school, we watered the beans, peppers and tomatoes.",
+                "After school we watered the beans, peppers, and tomatoes.",
+                "After school we watered the beans, peppers and tomatoes."
+              ],
+              "why": "Commas separate the three vegetables."
+            },
+            {
+              "id": "g5.u2.w4.d3.q2",
+              "type": "fix",
+              "prompt": "Edit the verb.",
+              "sentence": "The students in our class waters the garden daily.",
+              "answers": [
+                "The students in our class water the garden daily."
+              ],
+              "why": "The subject is 'students', which is plural, so use water."
+            },
+            {
+              "id": "g5.u2.w4.d3.q3",
+              "type": "fix",
+              "prompt": "Edit the fragment.",
+              "sentence": "Gardens help students. Because they learn responsibility.",
+              "answers": [
+                "Gardens help students because they learn responsibility."
+              ],
+              "why": "Take out the period and make 'because' small."
+            },
+            {
+              "id": "g5.u2.w4.d3.q4",
+              "type": "fix",
+              "prompt": "Edit the pair.",
+              "sentence": "Neither the rain or the heat stopped us.",
+              "answers": [
+                "Neither the rain nor the heat stopped us."
+              ],
+              "why": "Neither goes with nor."
+            },
+            {
+              "id": "g5.u2.w4.d3.q5",
+              "type": "fix",
+              "prompt": "Edit the capitals.",
+              "sentence": "our garden club meets on tuesdays in april.",
+              "answers": [
+                "Our garden club meets on Tuesdays in April."
+              ],
+              "why": "Capitalize the first word, days and months."
+            },
+            {
+              "id": "g5.u2.w4.d3.q6",
+              "type": "fix",
+              "prompt": "Add the comma after the dependent clause.",
+              "sentence": "Although the soil was dry the seeds sprouted.",
+              "answers": [
+                "Although the soil was dry, the seeds sprouted."
+              ],
+              "why": "The dependent clause comes first, so put a comma after it.",
+              "reviewOf": "g5.u1.w1.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g5.u2.w4.write",
+        "title": "School Gardens: Final",
+        "standards": [
+          "W.5.1",
+          "W.5.4",
+          "W.5.5"
+        ],
+        "prompt": "Revise and edit your garden essay. Make your evidence specific, vary your transitions and use the editing checklist. When it's your best work, tap I'm finished.",
+        "sample": "Imagine a school lunch that came from your own schoolyard. Some schools already grow lettuce, tomatoes and herbs in outdoor gardens. I believe every school should have a garden because gardens teach science, encourage healthy eating and build teamwork.\nFirst, gardens teach science in a hands-on way. Students measure how fast plants grow, test the soil and watch bees pollinate squash flowers. Consequently, science becomes something they can see and touch.\nIn addition, gardens encourage healthy eating. Students are more likely to taste vegetables they grew themselves. For instance, last spring our class grew and ate twelve heads of lettuce.\nMost importantly, gardens build teamwork. Because a garden needs daily care, students must share jobs like watering, weeding and harvesting.\nFor all these reasons, every school deserves a garden where students can grow and learn. Let's ask our principal to plant one this spring!",
+        "plan": {
+          "topicPrompt": "Write your claim: should every school have a garden? Give your opinion and hint at your reasons.",
+          "detailCount": 3
+        },
+        "continues": "g5.u2.w3.write",
+        "autoChecks": [
+          {
+            "label": "At least 5 paragraphs (start each on a new line)",
+            "kind": "minParagraphs",
+            "value": 5
+          },
+          {
+            "label": "At least 10 sentences",
+            "kind": "minSentences",
+            "value": 10
+          },
+          {
+            "label": "At least 3 linking words (in addition, consequently, for instance…)",
+            "kind": "countWords",
+            "words": [
+              "first",
+              "in addition",
+              "furthermore",
+              "most importantly",
+              "consequently",
+              "for instance",
+              "specifically",
+              "as a result",
+              "because",
+              "therefore"
+            ],
+            "min": 3
+          },
+          {
+            "label": "A concluding phrase (For all these reasons, In conclusion…)",
+            "kind": "countWords",
+            "words": [
+              "for all these reasons",
+              "in conclusion",
+              "therefore"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "My evidence is specific and connected to my reasons.",
+          "My transitions are varied and show the right relationships.",
+          "I edited for commas, verbs, fragments and capitals."
+        ]
+      },
+      "review": {
+        "id": "g5.u2.w4.review",
+        "kind": "review",
+        "title": "Unit 2 Review",
+        "standards": [
+          "L.5.2a",
+          "W.5.1a",
+          "W.5.1b",
+          "W.5.1c"
+        ],
+        "rule": "This review mixes all of Unit 2: commas in a series, claims, ordered reasons, evidence, linking words and conclusions.",
+        "examples": [
+          {
+            "ok": true,
+            "text": "I believe our town should build a library, a pool, and a skate park because they bring families together."
+          }
+        ],
+        "questions": [
+          {
+            "id": "g5.u2.w4.review.q1",
+            "type": "fix",
+            "prompt": "Add commas to the series.",
+            "sentence": "Lions tigers and leopards are big cats.",
+            "answers": [
+              "Lions, tigers, and leopards are big cats.",
+              "Lions, tigers and leopards are big cats."
+            ],
+            "why": "Put a comma after each item before the last one.",
+            "reviewOf": "g5.u2.w1.d1"
+          },
+          {
+            "id": "g5.u2.w4.review.q2",
+            "type": "fix",
+            "prompt": "Take out the comma between two items.",
+            "sentence": "We packed sandwiches, and juice.",
+            "answers": [
+              "We packed sandwiches and juice."
+            ],
+            "why": "Two items don't need a comma.",
+            "reviewOf": "g5.u2.w1.d3"
+          },
+          {
+            "id": "g5.u2.w4.review.q3",
+            "type": "mc",
+            "prompt": "Which is the strongest claim?",
+            "options": [
+              "Our school should start a recycling club because it saves resources and teaches responsibility.",
+              "Recycling is a thing."
+            ],
+            "answer": 0,
+            "why": "It states a clear opinion and hints at reasons.",
+            "reviewOf": "g5.u2.w2.d1"
+          },
+          {
+            "id": "g5.u2.w4.review.q4",
+            "type": "mc",
+            "prompt": "Reason: 'Reading builds vocabulary.' Which is the best support?",
+            "options": [
+              "Kids who read every day meet many new words each week.",
+              "Books are fun."
+            ],
+            "answer": 0,
+            "why": "It explains how reading builds vocabulary.",
+            "reviewOf": "g5.u2.w2.d3"
+          },
+          {
+            "id": "g5.u2.w4.review.q5",
+            "type": "choose",
+            "prompt": "Pick the linking word.",
+            "sentence": "The field was flooded. ___, the game was canceled.",
+            "blanks": [
+              {
+                "options": [
+                  "Consequently",
+                  "Specifically"
+                ],
+                "answer": 0
+              }
+            ],
+            "why": "The canceled game was the effect.",
+            "reviewOf": "g5.u2.w3.d1"
+          },
+          {
+            "id": "g5.u2.w4.review.q6",
+            "type": "mc",
+            "prompt": "Which evidence is the most specific?",
+            "options": [
+              "Our class collected 200 cans for the food bank.",
+              "We collected tons of stuff."
+            ],
+            "answer": 0,
+            "why": "An exact number is stronger evidence.",
+            "reviewOf": "g5.u2.w4.d1"
+          }
+        ]
+      }
+    }
+  ]
+}
