@@ -1,0 +1,1386 @@
+{
+  "schemaVersion": 1,
+  "grade": 5,
+  "unit": 4,
+  "id": "g5.u4",
+  "title": "Informative Essays",
+  "weeks": [
+    {
+      "id": "g5.u4.w1",
+      "number": 13,
+      "theme": "Introductory Commas",
+      "lessons": [
+        {
+          "id": "g5.u4.w1.d1",
+          "kind": "practice",
+          "title": "After Introductory Words",
+          "standards": [
+            "L.5.2b"
+          ],
+          "rule": "Put a comma after an introductory word that begins a sentence, such as Yes, No, Well, However, First, Finally or Unfortunately: However, the storm passed quickly.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "However, the storm passed quickly."
+            },
+            {
+              "ok": false,
+              "text": "However the storm passed quickly."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u4.w1.d1.q1",
+              "type": "fix",
+              "prompt": "Add the comma.",
+              "sentence": "Unfortunately the museum was closed.",
+              "answers": [
+                "Unfortunately, the museum was closed."
+              ],
+              "why": "Put a comma after the introductory word."
+            },
+            {
+              "id": "g5.u4.w1.d1.q2",
+              "type": "fix",
+              "prompt": "Add the comma.",
+              "sentence": "Finally we reached the top of the hill.",
+              "answers": [
+                "Finally, we reached the top of the hill."
+              ],
+              "why": "Put a comma after the introductory word."
+            },
+            {
+              "id": "g5.u4.w1.d1.q3",
+              "type": "mc",
+              "prompt": "Which sentence is correct?",
+              "options": [
+                "However, the rain stopped.",
+                "However the rain, stopped."
+              ],
+              "answer": 0,
+              "why": "The comma goes right after the introductory word."
+            },
+            {
+              "id": "g5.u4.w1.d1.q4",
+              "type": "tap",
+              "prompt": "Tap the word that should have a comma after it.",
+              "sentence": "Surprisingly the turtle won the race.",
+              "answer": [
+                0
+              ],
+              "why": "'Surprisingly' introduces the sentence, so a comma follows it."
+            },
+            {
+              "id": "g5.u4.w1.d1.q5",
+              "type": "mc",
+              "prompt": "Which introductory word needs a comma after it?",
+              "options": [
+                "Meanwhile",
+                "The",
+                "Dogs"
+              ],
+              "answer": 0,
+              "why": "'Meanwhile' introduces the sentence."
+            },
+            {
+              "id": "g5.u4.w1.d1.q6",
+              "type": "choose",
+              "prompt": "Pick the verb.",
+              "sentence": "If I ___ a fish, I would live in a coral reef.",
+              "blanks": [
+                {
+                  "options": [
+                    "were",
+                    "was"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Imaginary conditions use were.",
+              "reviewOf": "g5.u3.w4.d3"
+            }
+          ]
+        },
+        {
+          "id": "g5.u4.w1.d2",
+          "kind": "practice",
+          "title": "After Introductory Phrases",
+          "standards": [
+            "L.5.2b"
+          ],
+          "rule": "Put a comma after an introductory phrase, such as a long prepositional phrase or a phrase that starts with an -ing or -ed verb: After a long day at the beach, we were sleepy. Covered in mud, the dog ran inside.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "After a long day at the beach, we were sleepy."
+            },
+            {
+              "ok": true,
+              "text": "Covered in mud, the dog ran inside."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u4.w1.d2.q1",
+              "type": "fix",
+              "prompt": "Add the comma.",
+              "sentence": "After a long day at the beach we were sleepy.",
+              "answers": [
+                "After a long day at the beach, we were sleepy."
+              ],
+              "why": "Put a comma after the introductory phrase."
+            },
+            {
+              "id": "g5.u4.w1.d2.q2",
+              "type": "fix",
+              "prompt": "Add the comma.",
+              "sentence": "Covered in mud the dog ran inside.",
+              "answers": [
+                "Covered in mud, the dog ran inside."
+              ],
+              "why": "Put a comma after the introductory phrase."
+            },
+            {
+              "id": "g5.u4.w1.d2.q3",
+              "type": "fix",
+              "prompt": "Add the comma.",
+              "sentence": "Running toward the finish line Maya smiled.",
+              "answers": [
+                "Running toward the finish line, Maya smiled."
+              ],
+              "why": "Put a comma after the introductory phrase."
+            },
+            {
+              "id": "g5.u4.w1.d2.q4",
+              "type": "mc",
+              "prompt": "Which sentence is correct?",
+              "options": [
+                "In the middle of the night, an owl hooted.",
+                "In the middle, of the night an owl hooted."
+              ],
+              "answer": 0,
+              "why": "The comma goes after the whole phrase."
+            },
+            {
+              "id": "g5.u4.w1.d2.q5",
+              "type": "mc",
+              "prompt": "Where does the comma go after an introductory phrase?",
+              "options": [
+                "Right after the phrase",
+                "Before the phrase",
+                "In the middle of the phrase"
+              ],
+              "answer": 0,
+              "why": "It separates the phrase from the rest of the sentence."
+            },
+            {
+              "id": "g5.u4.w1.d2.q6",
+              "type": "fix",
+              "prompt": "Add the comma.",
+              "sentence": "Yes we can help with the bake sale.",
+              "answers": [
+                "Yes, we can help with the bake sale."
+              ],
+              "why": "Put a comma after an introductory word like Yes.",
+              "reviewOf": "g5.u4.w1.d1"
+            }
+          ]
+        },
+        {
+          "id": "g5.u4.w1.d3",
+          "kind": "practice",
+          "title": "After Introductory Clauses",
+          "standards": [
+            "L.5.2b"
+          ],
+          "rule": "Put a comma after an introductory dependent clause, one that starts with a word like when, because, although, if, since or after: When the bell rang, students lined up. If the clause comes at the end, you usually don't need a comma.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "When the bell rang, students lined up."
+            },
+            {
+              "ok": true,
+              "text": "Students lined up when the bell rang."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u4.w1.d3.q1",
+              "type": "fix",
+              "prompt": "Add the comma.",
+              "sentence": "When the lights went out we lit candles.",
+              "answers": [
+                "When the lights went out, we lit candles."
+              ],
+              "why": "Put a comma after the introductory clause."
+            },
+            {
+              "id": "g5.u4.w1.d3.q2",
+              "type": "fix",
+              "prompt": "Add the comma.",
+              "sentence": "Although the test was hard Kai felt confident.",
+              "answers": [
+                "Although the test was hard, Kai felt confident."
+              ],
+              "why": "Put a comma after the introductory clause."
+            },
+            {
+              "id": "g5.u4.w1.d3.q3",
+              "type": "mc",
+              "prompt": "Which sentence does NOT need a comma?",
+              "options": [
+                "We lit candles when the lights went out.",
+                "When the lights went out we lit candles."
+              ],
+              "answer": 0,
+              "why": "The clause comes at the end, so no comma is needed."
+            },
+            {
+              "id": "g5.u4.w1.d3.q4",
+              "type": "mc",
+              "prompt": "Which sentence is correct?",
+              "options": [
+                "Because it was raining, the game was postponed.",
+                "Because it was raining the game, was postponed."
+              ],
+              "answer": 0,
+              "why": "The comma goes after the whole clause."
+            },
+            {
+              "id": "g5.u4.w1.d3.q5",
+              "type": "fix",
+              "prompt": "Add the comma.",
+              "sentence": "If you finish early you may read quietly.",
+              "answers": [
+                "If you finish early, you may read quietly."
+              ],
+              "why": "Put a comma after the introductory clause."
+            },
+            {
+              "id": "g5.u4.w1.d3.q6",
+              "type": "fix",
+              "prompt": "Add the comma.",
+              "sentence": "Before the concert the band warmed up.",
+              "answers": [
+                "Before the concert, the band warmed up."
+              ],
+              "why": "Put a comma after the introductory phrase.",
+              "reviewOf": "g5.u4.w1.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g5.u4.w1.write",
+        "title": "My Morning, Step by Step",
+        "standards": [
+          "W.5.2",
+          "L.5.2b"
+        ],
+        "prompt": "Explain your morning routine step by step. Plan first. Then write at least 6 sentences. Start at least 4 of them with an introductory word, phrase or clause followed by a comma.",
+        "sample": "My mornings follow the same routine every school day. First, I turn off my alarm and stretch. After brushing my teeth, I get dressed in the clothes I picked the night before. When I get to the kitchen, Dad usually has oatmeal ready. Before I leave, I double-check my backpack for my homework. Finally, I grab my lunch and run to the bus stop.",
+        "plan": {
+          "topicPrompt": "Write a topic sentence about your morning routine.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 6 sentences",
+            "kind": "minSentences",
+            "value": 6
+          },
+          {
+            "label": "A sentence that starts with an introductory part and a comma",
+            "kind": "regex",
+            "pattern": "(^|[.!?] )[A-Z][A-Za-z' ]*, "
+          }
+        ],
+        "selfChecks": [
+          "I put a comma after each introductory word, phrase or clause.",
+          "My steps are in order.",
+          "A reader could follow my routine."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g5.u4.w2",
+      "number": 14,
+      "theme": "Informative Essays",
+      "lessons": [
+        {
+          "id": "g5.u4.w2.d1",
+          "kind": "practice",
+          "title": "A Clear Focus",
+          "standards": [
+            "W.5.2a"
+          ],
+          "rule": "An informative essay introduces a topic and states a clear focus: the main idea the essay will explain. A clear focus keeps every paragraph on track.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The Grand Canyon formed over millions of years as the Colorado River carved through layers of rock."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u4.w2.d1.q1",
+              "type": "mc",
+              "prompt": "Which focus statement is the clearest?",
+              "options": [
+                "The Grand Canyon formed over millions of years as the Colorado River carved through layers of rock.",
+                "The Grand Canyon is big.",
+                "Canyons."
+              ],
+              "answer": 0,
+              "why": "It tells exactly what the essay will explain."
+            },
+            {
+              "id": "g5.u4.w2.d1.q2",
+              "type": "mc",
+              "prompt": "What does a focus statement do?",
+              "options": [
+                "It tells the main idea the essay will explain.",
+                "It gives your opinion.",
+                "It ends the essay."
+              ],
+              "answer": 0,
+              "why": "It guides the whole essay."
+            },
+            {
+              "id": "g5.u4.w2.d1.q3",
+              "type": "mc",
+              "prompt": "Which detail is OFF focus in an essay about how volcanoes form?",
+              "options": [
+                "My uncle visited Hawaii and bought a hat.",
+                "Magma rises through cracks in Earth's crust."
+              ],
+              "answer": 0,
+              "why": "Buying a hat isn't about how volcanoes form."
+            },
+            {
+              "id": "g5.u4.w2.d1.q4",
+              "type": "mc",
+              "prompt": "Which is the best hook for an essay about coral reefs?",
+              "options": [
+                "Coral reefs look like rocks, but they are built by tiny living animals.",
+                "This is about reefs."
+              ],
+              "answer": 0,
+              "why": "A surprising fact grabs attention."
+            },
+            {
+              "id": "g5.u4.w2.d1.q5",
+              "type": "order",
+              "prompt": "Put the introduction in order.",
+              "items": [
+                "Deep in the ocean, some fish make their own light.",
+                "This glow is called bioluminescence.",
+                "This essay explains how and why sea creatures glow."
+              ],
+              "why": "Hook, then the topic, then the focus."
+            },
+            {
+              "id": "g5.u4.w2.d1.q6",
+              "type": "fix",
+              "prompt": "Add the comma.",
+              "sentence": "Since the bridge was icy we drove slowly.",
+              "answers": [
+                "Since the bridge was icy, we drove slowly."
+              ],
+              "why": "Put a comma after the introductory clause.",
+              "reviewOf": "g5.u4.w1.d3"
+            }
+          ]
+        },
+        {
+          "id": "g5.u4.w2.d2",
+          "kind": "practice",
+          "title": "Grouping Information Logically",
+          "standards": [
+            "W.5.2a"
+          ],
+          "rule": "Group related information into paragraphs, and put the paragraphs in a logical order: by time (first to last), by cause and effect, by comparing and contrasting, or from most to least important.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Time order: egg, caterpillar, chrysalis, butterfly."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u4.w2.d2.q1",
+              "type": "mc",
+              "prompt": "Which order fits an essay about how a butterfly develops?",
+              "options": [
+                "Time order",
+                "Most to least important",
+                "Compare and contrast"
+              ],
+              "answer": 0,
+              "why": "A life cycle happens in time order."
+            },
+            {
+              "id": "g5.u4.w2.d2.q2",
+              "type": "mc",
+              "prompt": "Which order fits an essay about why a river flooded?",
+              "options": [
+                "Cause and effect",
+                "Alphabetical order",
+                "Random order"
+              ],
+              "answer": 0,
+              "why": "It explains causes and their effects."
+            },
+            {
+              "id": "g5.u4.w2.d2.q3",
+              "type": "mc",
+              "prompt": "Which order fits an essay about frogs and toads?",
+              "options": [
+                "Compare and contrast",
+                "Time order",
+                "Cause and effect"
+              ],
+              "answer": 0,
+              "why": "It shows how they are alike and different."
+            },
+            {
+              "id": "g5.u4.w2.d2.q4",
+              "type": "mc",
+              "prompt": "Which fact belongs in a paragraph about how volcanoes erupt?",
+              "options": [
+                "Pressure builds until magma bursts out.",
+                "Volcanoes appear in many movies."
+              ],
+              "answer": 0,
+              "why": "It explains the eruption."
+            },
+            {
+              "id": "g5.u4.w2.d2.q5",
+              "type": "order",
+              "prompt": "Put the paragraphs about the water cycle in order.",
+              "items": [
+                "Evaporation: the sun heats water, which rises as vapor.",
+                "Condensation: the vapor cools and forms clouds.",
+                "Precipitation: water falls as rain or snow.",
+                "Collection: the water gathers in oceans and lakes."
+              ],
+              "why": "The water cycle goes in time order."
+            },
+            {
+              "id": "g5.u4.w2.d2.q6",
+              "type": "mc",
+              "prompt": "Which is the clearest focus statement?",
+              "options": [
+                "Hurricanes form over warm ocean water and can cause serious damage.",
+                "Weather is interesting."
+              ],
+              "answer": 0,
+              "why": "It names exactly what the essay will explain.",
+              "reviewOf": "g5.u4.w2.d1"
+            }
+          ]
+        },
+        {
+          "id": "g5.u4.w2.d3",
+          "kind": "practice",
+          "title": "Headings and Formatting",
+          "standards": [
+            "W.5.2a"
+          ],
+          "rule": "Headings, bold words, lists, diagrams and captions help readers find and understand information. A heading names the topic of a section. A caption explains a picture.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Heading: How Geysers Erupt"
+            },
+            {
+              "ok": true,
+              "text": "Caption: Old Faithful sprays hot water high into the air."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u4.w2.d3.q1",
+              "type": "mc",
+              "prompt": "Which is the best heading for a section about how geysers erupt?",
+              "options": [
+                "How Geysers Erupt",
+                "Hot Stuff!",
+                "Section"
+              ],
+              "answer": 0,
+              "why": "It names the topic clearly."
+            },
+            {
+              "id": "g5.u4.w2.d3.q2",
+              "type": "mc",
+              "prompt": "What is a caption?",
+              "options": [
+                "Words that explain a picture",
+                "The title of a book",
+                "The last sentence of an essay"
+              ],
+              "answer": 0,
+              "why": "A caption sits under a picture and explains it."
+            },
+            {
+              "id": "g5.u4.w2.d3.q3",
+              "type": "mc",
+              "prompt": "Why might a writer use a bulleted list?",
+              "options": [
+                "To show several items clearly",
+                "To hide information",
+                "To tell a story"
+              ],
+              "answer": 0,
+              "why": "Lists are easy to scan."
+            },
+            {
+              "id": "g5.u4.w2.d3.q4",
+              "type": "fix",
+              "prompt": "Fix the capitals in the heading.",
+              "sentence": "where glaciers are found",
+              "answers": [
+                "Where Glaciers Are Found"
+              ],
+              "why": "Headings follow title rules. 'Are' is a verb, so it gets a capital."
+            },
+            {
+              "id": "g5.u4.w2.d3.q5",
+              "type": "mc",
+              "prompt": "Which would best show the parts of a volcano?",
+              "options": [
+                "A labeled diagram",
+                "A poem",
+                "A long paragraph"
+              ],
+              "answer": 0,
+              "why": "A diagram shows the parts at a glance."
+            },
+            {
+              "id": "g5.u4.w2.d3.q6",
+              "type": "mc",
+              "prompt": "Which order fits an essay explaining how a seed becomes a tree?",
+              "options": [
+                "Time order",
+                "Compare and contrast"
+              ],
+              "answer": 0,
+              "why": "Growth happens step by step over time.",
+              "reviewOf": "g5.u4.w2.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g5.u4.w2.write",
+        "title": "A Natural Wonder: Plan",
+        "standards": [
+          "W.5.2a"
+        ],
+        "prompt": "Choose a natural wonder, like a volcano, a canyon, a waterfall, a coral reef or glowing sea creatures. Plan your focus statement and 3 subtopics in a logical order. Then write your introduction: a hook and your focus statement.",
+        "sample": "Deep in the ocean, some fish make their own light. This glow is called bioluminescence, and it is one of nature's most amazing wonders. This essay explains what bioluminescence is, how sea creatures use it, and why it matters.",
+        "plan": {
+          "topicPrompt": "Write a focus statement about a natural wonder and what your essay will explain.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 3 sentences",
+            "kind": "minSentences",
+            "value": 3
+          },
+          {
+            "label": "A focus statement (This essay explains…)",
+            "kind": "countWords",
+            "words": [
+              "this essay",
+              "this report",
+              "explains",
+              "will learn"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "My introduction has a hook.",
+          "My focus statement tells what the essay will explain.",
+          "My subtopics are in a logical order."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g5.u4.w3",
+      "number": 15,
+      "theme": "Informative Essays",
+      "lessons": [
+        {
+          "id": "g5.u4.w3.d1",
+          "kind": "practice",
+          "title": "Facts, Definitions and Quotations",
+          "standards": [
+            "W.5.2b"
+          ],
+          "rule": "Develop each subtopic with facts, definitions, concrete details, quotations and examples. When you quote an expert or a text, use quotation marks and name the source.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Bioluminescence is light made by a living thing."
+            },
+            {
+              "ok": true,
+              "text": "The marine biologist explained, \"Many deep-sea animals can make light.\""
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u4.w3.d1.q1",
+              "type": "mc",
+              "prompt": "Which sentence develops the topic with a definition?",
+              "options": [
+                "Bioluminescence is light made by a living thing.",
+                "Bioluminescence is cool."
+              ],
+              "answer": 0,
+              "why": "It explains what the word means."
+            },
+            {
+              "id": "g5.u4.w3.d1.q2",
+              "type": "fix",
+              "prompt": "Add the comma and quotation marks.",
+              "sentence": "The marine biologist explained Many deep-sea animals can make light.",
+              "answers": [
+                "The marine biologist explained, \"Many deep-sea animals can make light.\""
+              ],
+              "why": "Comma after 'explained', with the exact words in quotation marks."
+            },
+            {
+              "id": "g5.u4.w3.d1.q3",
+              "type": "mc",
+              "prompt": "Which is a concrete detail?",
+              "options": [
+                "An anglerfish dangles a glowing lure in front of its mouth.",
+                "Some fish are interesting."
+              ],
+              "answer": 0,
+              "why": "You can picture exactly what it describes."
+            },
+            {
+              "id": "g5.u4.w3.d1.q4",
+              "type": "mc",
+              "prompt": "Which source is the most reliable for a science essay?",
+              "options": [
+                "An aquarium's science website",
+                "A cartoon about fish",
+                "A rumor"
+              ],
+              "answer": 0,
+              "why": "Aquarium scientists check their facts."
+            },
+            {
+              "id": "g5.u4.w3.d1.q5",
+              "type": "fix",
+              "prompt": "Add the comma after the source.",
+              "sentence": "According to the aquarium guide fireflies also glow.",
+              "answers": [
+                "According to the aquarium guide, fireflies also glow."
+              ],
+              "why": "Put a comma after the source."
+            },
+            {
+              "id": "g5.u4.w3.d1.q6",
+              "type": "mc",
+              "prompt": "What is a caption?",
+              "options": [
+                "Words that explain a picture",
+                "A heading"
+              ],
+              "answer": 0,
+              "why": "A caption explains a picture.",
+              "reviewOf": "g5.u4.w2.d3"
+            }
+          ]
+        },
+        {
+          "id": "g5.u4.w3.d2",
+          "kind": "practice",
+          "title": "Linking Words (in contrast, especially)",
+          "standards": [
+            "W.5.2c"
+          ],
+          "rule": "Link ideas within and across categories. In contrast and however show differences. Especially and in particular point to an important example. Similarly shows a likeness. As a result shows effects.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Most fish live near the surface. In contrast, anglerfish live in the deep sea."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u4.w3.d2.q1",
+              "type": "choose",
+              "prompt": "Pick the linking words.",
+              "sentence": "Most fish live near the surface. ___, anglerfish live in the deep sea.",
+              "blanks": [
+                {
+                  "options": [
+                    "In contrast",
+                    "Similarly"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "The two facts are different, so use in contrast."
+            },
+            {
+              "id": "g5.u4.w3.d2.q2",
+              "type": "choose",
+              "prompt": "Pick the linking word.",
+              "sentence": "Many animals glow, ___ deep-sea creatures.",
+              "blanks": [
+                {
+                  "options": [
+                    "especially",
+                    "in contrast"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Deep-sea creatures are an important example."
+            },
+            {
+              "id": "g5.u4.w3.d2.q3",
+              "type": "choose",
+              "prompt": "Pick the linking word.",
+              "sentence": "Fireflies glow to find mates. ___, some fish glow to attract partners.",
+              "blanks": [
+                {
+                  "options": [
+                    "Similarly",
+                    "However"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "The two facts are alike, so use similarly."
+            },
+            {
+              "id": "g5.u4.w3.d2.q4",
+              "type": "mc",
+              "prompt": "Which phrase points to an important example?",
+              "options": [
+                "in particular",
+                "in contrast",
+                "as a result"
+              ],
+              "answer": 0,
+              "why": "'In particular' points to one special example."
+            },
+            {
+              "id": "g5.u4.w3.d2.q5",
+              "type": "mc",
+              "prompt": "Which phrase shows an effect?",
+              "options": [
+                "As a result",
+                "Similarly",
+                "Especially"
+              ],
+              "answer": 0,
+              "why": "'As a result' tells what happened because of something."
+            },
+            {
+              "id": "g5.u4.w3.d2.q6",
+              "type": "mc",
+              "prompt": "Which is a concrete detail?",
+              "options": [
+                "Some jellyfish glow blue-green when touched.",
+                "Jellyfish are neat."
+              ],
+              "answer": 0,
+              "why": "You can picture exactly what happens.",
+              "reviewOf": "g5.u4.w3.d1"
+            }
+          ]
+        },
+        {
+          "id": "g5.u4.w3.d3",
+          "kind": "practice",
+          "title": "Precise Language",
+          "standards": [
+            "W.5.2d"
+          ],
+          "rule": "Use precise language and domain-specific vocabulary to explain a topic clearly: say predator, not bad animal; erupt, not go off. Define terms the reader may not know.",
+          "examples": [
+            {
+              "ok": false,
+              "text": "The volcano did a big boom thing."
+            },
+            {
+              "ok": true,
+              "text": "The volcano erupted, sending lava down its slopes."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u4.w3.d3.q1",
+              "type": "mc",
+              "prompt": "Which word is more precise for a science essay?",
+              "options": [
+                "predator",
+                "bad guy",
+                "thing"
+              ],
+              "answer": 0,
+              "why": "'Predator' is the scientific word for an animal that hunts."
+            },
+            {
+              "id": "g5.u4.w3.d3.q2",
+              "type": "mc",
+              "prompt": "Which sentence uses topic vocabulary correctly?",
+              "options": [
+                "The volcano erupted, sending lava down its slopes.",
+                "The volcano did a big boom thing."
+              ],
+              "answer": 0,
+              "why": "'Erupted' and 'lava' are precise words."
+            },
+            {
+              "id": "g5.u4.w3.d3.q3",
+              "type": "choose",
+              "prompt": "Pick the precise word.",
+              "sentence": "Animals that hunt other animals are called ___.",
+              "blanks": [
+                {
+                  "options": [
+                    "predators",
+                    "prey"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Predators hunt. Prey are hunted."
+            },
+            {
+              "id": "g5.u4.w3.d3.q4",
+              "type": "fix",
+              "prompt": "Replace 'go off' with 'erupt'.",
+              "sentence": "Scientists study when volcanoes might go off.",
+              "answers": [
+                "Scientists study when volcanoes might erupt."
+              ],
+              "why": "'Erupt' is the precise word."
+            },
+            {
+              "id": "g5.u4.w3.d3.q5",
+              "type": "mc",
+              "prompt": "What should you do when you use a word readers may not know?",
+              "options": [
+                "Define it",
+                "Skip it",
+                "Write it in all capitals"
+              ],
+              "answer": 0,
+              "why": "Definitions help readers understand."
+            },
+            {
+              "id": "g5.u4.w3.d3.q6",
+              "type": "choose",
+              "prompt": "Pick the linking words.",
+              "sentence": "The forest was quiet. ___, the river was loud.",
+              "blanks": [
+                {
+                  "options": [
+                    "In contrast",
+                    "Similarly"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Quiet and loud are different.",
+              "reviewOf": "g5.u4.w3.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g5.u4.w3.write",
+        "title": "A Natural Wonder: Draft",
+        "standards": [
+          "W.5.2b",
+          "W.5.2c",
+          "W.5.2d"
+        ],
+        "prompt": "Keep building your natural wonder essay. Your plan and introduction are here. Add a body paragraph for each subtopic with facts, definitions and at least one quotation or named source. Use linking words and precise vocabulary. Start each paragraph on a new line.",
+        "sample": "Deep in the ocean, some fish make their own light. This glow is called bioluminescence, and it is one of nature's most amazing wonders. This essay explains what bioluminescence is, how sea creatures use it, and why it matters.\nBioluminescence is light made by a living thing. Animals create it with a chemical reaction inside their bodies, so the light is cool, not hot. According to the aquarium's science guide, many deep-sea creatures can glow.\nAnimals use their light in different ways. Some, especially anglerfish, dangle a glowing lure to attract prey. In contrast, some squid release a cloud of glowing ink to confuse predators and escape.\nSimilarly, some animals glow to find a mate. Fireflies flash patterns of light on summer nights, and certain fish signal partners in the dark ocean.\nAs you can see, bioluminescence helps animals hunt, hide and communicate in the dark.",
+        "plan": {
+          "topicPrompt": "Write a focus statement about a natural wonder and what your essay will explain.",
+          "detailCount": 3
+        },
+        "continues": "g5.u4.w2.write",
+        "autoChecks": [
+          {
+            "label": "At least 4 paragraphs (start each on a new line)",
+            "kind": "minParagraphs",
+            "value": 4
+          },
+          {
+            "label": "At least 9 sentences",
+            "kind": "minSentences",
+            "value": 9
+          },
+          {
+            "label": "At least 2 linking words (in contrast, especially, similarly…)",
+            "kind": "countWords",
+            "words": [
+              "in contrast",
+              "especially",
+              "similarly",
+              "as a result",
+              "however",
+              "in particular",
+              "for example",
+              "according to"
+            ],
+            "min": 2
+          },
+          {
+            "label": "A concluding phrase (In conclusion, As you can see…)",
+            "kind": "countWords",
+            "words": [
+              "as you can see",
+              "in conclusion",
+              "overall"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "Each subtopic has its own paragraph with facts and definitions.",
+          "I named a source or used a quotation.",
+          "I used linking words and precise vocabulary."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g5.u4.w4",
+      "number": 16,
+      "theme": "Revising Informative Writing",
+      "lessons": [
+        {
+          "id": "g5.u4.w4.d1",
+          "kind": "practice",
+          "title": "Strong Conclusions",
+          "standards": [
+            "W.5.2e"
+          ],
+          "rule": "An informative conclusion sums up the main points and connects them to the focus. It can end by telling why the topic matters or what readers might wonder about next.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Bioluminescence lets animals survive in total darkness, which makes the deep sea one of Earth's most surprising places."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u4.w4.d1.q1",
+              "type": "mc",
+              "prompt": "Which conclusion is the strongest?",
+              "options": [
+                "Bioluminescence lets animals survive in total darkness, which makes the deep sea one of Earth's most surprising places.",
+                "That's all about glowing.",
+                "The end."
+              ],
+              "answer": 0,
+              "why": "It sums up and leaves the reader with a big idea."
+            },
+            {
+              "id": "g5.u4.w4.d1.q2",
+              "type": "mc",
+              "prompt": "What should an informative conclusion do?",
+              "options": [
+                "Sum up the main points and connect them to the focus",
+                "Add a new subtopic",
+                "Give only your opinion"
+              ],
+              "answer": 0,
+              "why": "It wraps up what the essay taught."
+            },
+            {
+              "id": "g5.u4.w4.d1.q3",
+              "type": "mc",
+              "prompt": "Which ending tells why the topic matters?",
+              "options": [
+                "Scientists study glowing animals to help develop new medical tools.",
+                "Glow."
+              ],
+              "answer": 0,
+              "why": "It connects the topic to real life."
+            },
+            {
+              "id": "g5.u4.w4.d1.q4",
+              "type": "mc",
+              "prompt": "Which phrase can start a conclusion?",
+              "options": [
+                "In conclusion",
+                "For example",
+                "In contrast"
+              ],
+              "answer": 0,
+              "why": "'In conclusion' signals the ending."
+            },
+            {
+              "id": "g5.u4.w4.d1.q5",
+              "type": "order",
+              "prompt": "Put the conclusion in order.",
+              "items": [
+                "In conclusion, bioluminescence is a remarkable adaptation.",
+                "Animals use it to hunt, hide and communicate.",
+                "Scientists are still discovering new glowing creatures today."
+              ],
+              "why": "Restate the focus, sum up, then a final thought."
+            },
+            {
+              "id": "g5.u4.w4.d1.q6",
+              "type": "mc",
+              "prompt": "Which word is more precise?",
+              "options": [
+                "erupt",
+                "go off"
+              ],
+              "answer": 0,
+              "why": "'Erupt' is the scientific word.",
+              "reviewOf": "g5.u4.w3.d3"
+            }
+          ]
+        },
+        {
+          "id": "g5.u4.w4.d2",
+          "kind": "practice",
+          "title": "Revising for Clarity",
+          "standards": [
+            "W.5.5"
+          ],
+          "rule": "Read your essay as if you knew nothing about the topic. Is every idea clear? Define confusing terms, add any missing steps, cut repeated ideas, and make sure every pronoun clearly points to the right noun.",
+          "examples": [
+            {
+              "ok": false,
+              "text": "It makes it so it can do that."
+            },
+            {
+              "ok": true,
+              "text": "The light, made by a chemical reaction, helps the fish find food."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u4.w4.d2.q1",
+              "type": "mc",
+              "prompt": "Which sentence is clearer?",
+              "options": [
+                "The light, made by a chemical reaction, helps the fish find food.",
+                "It makes it so it can do that."
+              ],
+              "answer": 0,
+              "why": "It names exactly what does what."
+            },
+            {
+              "id": "g5.u4.w4.d2.q2",
+              "type": "mc",
+              "prompt": "What should you do with a sentence that repeats an earlier idea?",
+              "options": [
+                "Cut it or combine it",
+                "Repeat it again",
+                "Make it longer"
+              ],
+              "answer": 0,
+              "why": "Repeated ideas slow readers down."
+            },
+            {
+              "id": "g5.u4.w4.d2.q3",
+              "type": "mc",
+              "prompt": "In 'The squid chased the fish until it escaped,' what is unclear?",
+              "options": [
+                "Who escaped",
+                "The verb",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "'It' could mean the squid or the fish."
+            },
+            {
+              "id": "g5.u4.w4.d2.q4",
+              "type": "fix",
+              "prompt": "Make it clear. Replace 'it' with 'the fish'.",
+              "sentence": "The squid chased the fish until it escaped.",
+              "answers": [
+                "The squid chased the fish until the fish escaped."
+              ],
+              "why": "Now the reader knows who escaped."
+            },
+            {
+              "id": "g5.u4.w4.d2.q5",
+              "type": "mc",
+              "prompt": "A reader asks, 'What is a lure?' What should the writer add?",
+              "options": [
+                "A definition",
+                "Another heading",
+                "An exclamation point"
+              ],
+              "answer": 0,
+              "why": "Define words readers may not know."
+            },
+            {
+              "id": "g5.u4.w4.d2.q6",
+              "type": "fix",
+              "prompt": "Add the comma.",
+              "sentence": "When the sun sets the fireflies come out.",
+              "answers": [
+                "When the sun sets, the fireflies come out."
+              ],
+              "why": "Put a comma after the introductory clause.",
+              "reviewOf": "g5.u4.w1.d3"
+            }
+          ]
+        },
+        {
+          "id": "g5.u4.w4.d3",
+          "kind": "practice",
+          "title": "Editing",
+          "standards": [
+            "W.5.5",
+            "L.5.2b"
+          ],
+          "rule": "Edit for commas after introductory elements and in a series, correct verb tenses, quotation marks, capitals in headings and names, and the spelling of topic words.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "In the darkest parts of the ocean, many animals glow."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u4.w4.d3.q1",
+              "type": "fix",
+              "prompt": "Edit the comma.",
+              "sentence": "In the darkest parts of the ocean many animals glow.",
+              "answers": [
+                "In the darkest parts of the ocean, many animals glow."
+              ],
+              "why": "Put a comma after the introductory phrase."
+            },
+            {
+              "id": "g5.u4.w4.d3.q2",
+              "type": "fix",
+              "prompt": "Edit the verb.",
+              "sentence": "Scientists have discover new glowing fish every year.",
+              "answers": [
+                "Scientists have discovered new glowing fish every year."
+              ],
+              "why": "After have, use the past participle: discovered."
+            },
+            {
+              "id": "g5.u4.w4.d3.q3",
+              "type": "fix",
+              "prompt": "Edit the heading.",
+              "sentence": "how animals use light",
+              "answers": [
+                "How Animals Use Light"
+              ],
+              "why": "Headings follow title rules."
+            },
+            {
+              "id": "g5.u4.w4.d3.q4",
+              "type": "fix",
+              "prompt": "Edit the quotation.",
+              "sentence": "The guide said \"fireflies use light to talk\".",
+              "answers": [
+                "The guide said, \"Fireflies use light to talk.\""
+              ],
+              "why": "Comma after 'said', a capital F and the period inside."
+            },
+            {
+              "id": "g5.u4.w4.d3.q5",
+              "type": "fix",
+              "prompt": "Edit the series.",
+              "sentence": "Animals glow to hunt hide and communicate.",
+              "answers": [
+                "Animals glow to hunt, hide, and communicate.",
+                "Animals glow to hunt, hide and communicate."
+              ],
+              "why": "Commas separate the items in a series."
+            },
+            {
+              "id": "g5.u4.w4.d3.q6",
+              "type": "fix",
+              "prompt": "Fix the verb.",
+              "sentence": "Divers have saw glowing jellyfish.",
+              "answers": [
+                "Divers have seen glowing jellyfish."
+              ],
+              "why": "After have, use seen.",
+              "reviewOf": "g5.u3.w1.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g5.u4.w4.write",
+        "title": "A Natural Wonder: Final",
+        "standards": [
+          "W.5.2",
+          "W.5.2e",
+          "W.5.5"
+        ],
+        "prompt": "Revise and edit your natural wonder essay. Strengthen your conclusion, make every idea clear, define confusing terms, and edit commas, verbs, quotations and headings. When it's your best work, tap I'm finished.",
+        "sample": "Deep in the ocean, some fish make their own light. This glow is called bioluminescence, and it is one of nature's most amazing wonders. This essay explains what bioluminescence is, how sea creatures use it, and why it matters.\nBioluminescence is light made by a living thing. Animals create it with a chemical reaction inside their bodies, so the light is cool, not hot. According to the aquarium's science guide, many deep-sea creatures can glow.\nAnimals use their light in different ways. Some, especially anglerfish, dangle a glowing lure, a bright bait that hangs in front of their mouths, to attract prey. In contrast, some squid release a cloud of glowing ink to confuse predators and escape.\nSimilarly, some animals glow to find a mate. Fireflies flash patterns of light on summer nights, and certain fish signal partners in the dark ocean.\nIn conclusion, bioluminescence helps animals hunt, hide and communicate in places where sunlight never reaches. Scientists are still discovering new glowing creatures today.",
+        "plan": {
+          "topicPrompt": "Write a focus statement about a natural wonder and what your essay will explain.",
+          "detailCount": 3
+        },
+        "continues": "g5.u4.w3.write",
+        "autoChecks": [
+          {
+            "label": "At least 4 paragraphs (start each on a new line)",
+            "kind": "minParagraphs",
+            "value": 4
+          },
+          {
+            "label": "At least 9 sentences",
+            "kind": "minSentences",
+            "value": 9
+          },
+          {
+            "label": "At least 2 linking words (in contrast, especially, similarly…)",
+            "kind": "countWords",
+            "words": [
+              "in contrast",
+              "especially",
+              "similarly",
+              "as a result",
+              "however",
+              "in particular",
+              "for example",
+              "according to"
+            ],
+            "min": 2
+          },
+          {
+            "label": "A concluding phrase (In conclusion, As you can see…)",
+            "kind": "countWords",
+            "words": [
+              "as you can see",
+              "in conclusion",
+              "overall"
+            ],
+            "min": 1
+          }
+        ],
+        "selfChecks": [
+          "My conclusion sums up and connects to my focus.",
+          "Every idea is clear, and I defined hard words.",
+          "I edited commas, verbs, quotations and headings."
+        ]
+      },
+      "review": {
+        "id": "g5.u4.w4.review",
+        "kind": "review",
+        "title": "Unit 4 Review",
+        "standards": [
+          "L.5.2b",
+          "W.5.2a",
+          "W.5.2b",
+          "W.5.2c",
+          "W.5.2d"
+        ],
+        "rule": "This review mixes all of Unit 4: commas after introductory elements, focus, grouping, headings, evidence, linking words, precise language and conclusions.",
+        "examples": [
+          {
+            "ok": true,
+            "text": "In contrast to most fish, anglerfish make their own light."
+          }
+        ],
+        "questions": [
+          {
+            "id": "g5.u4.w4.review.q1",
+            "type": "fix",
+            "prompt": "Add the comma.",
+            "sentence": "However the experiment worked.",
+            "answers": [
+              "However, the experiment worked."
+            ],
+            "why": "Put a comma after the introductory word.",
+            "reviewOf": "g5.u4.w1.d1"
+          },
+          {
+            "id": "g5.u4.w4.review.q2",
+            "type": "fix",
+            "prompt": "Add the comma.",
+            "sentence": "Because the river flooded the trail closed.",
+            "answers": [
+              "Because the river flooded, the trail closed."
+            ],
+            "why": "Put a comma after the introductory clause.",
+            "reviewOf": "g5.u4.w1.d3"
+          },
+          {
+            "id": "g5.u4.w4.review.q3",
+            "type": "mc",
+            "prompt": "Which order fits an essay explaining how a tornado forms?",
+            "options": [
+              "Time order",
+              "Alphabetical order"
+            ],
+            "answer": 0,
+            "why": "Formation happens step by step.",
+            "reviewOf": "g5.u4.w2.d2"
+          },
+          {
+            "id": "g5.u4.w4.review.q4",
+            "type": "mc",
+            "prompt": "Which is the best heading for a section about what bats eat?",
+            "options": [
+              "What Bats Eat",
+              "Bats!!!"
+            ],
+            "answer": 0,
+            "why": "It names the topic clearly.",
+            "reviewOf": "g5.u4.w2.d3"
+          },
+          {
+            "id": "g5.u4.w4.review.q5",
+            "type": "choose",
+            "prompt": "Pick the linking words.",
+            "sentence": "Owls hunt at night. ___, hawks hunt during the day.",
+            "blanks": [
+              {
+                "options": [
+                  "In contrast",
+                  "Similarly"
+                ],
+                "answer": 0
+              }
+            ],
+            "why": "Night and day are different.",
+            "reviewOf": "g5.u4.w3.d2"
+          },
+          {
+            "id": "g5.u4.w4.review.q6",
+            "type": "mc",
+            "prompt": "Which word is more precise for a science essay?",
+            "options": [
+              "habitat",
+              "place thing"
+            ],
+            "answer": 0,
+            "why": "'Habitat' is the scientific word for an animal's home.",
+            "reviewOf": "g5.u4.w3.d3"
+          }
+        ]
+      }
+    }
+  ]
+}
