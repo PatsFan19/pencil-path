@@ -66,6 +66,9 @@ struct ProfilePickerView: View {
             }
             .padding(16)
             .readableWidth()
+
+            GrownUpsButton()
+                .padding(.bottom, 24)
         }
         .background(Theme.background.ignoresSafeArea())
         .navigationBarHidden(true)

@@ -24,6 +24,10 @@ struct Profile: Codable, Identifiable, Equatable {
     var activeDays: [String] = []
     /// Unit IDs already celebrated, so the celebration shows once.
     var celebratedUnits: [String] = []
+    /// Suggested starting unit per grade ("3": 4), set by a placement check. Optional so older files still load.
+    var startUnits: [String: Int]?
+
+    func startUnit(grade: Int) -> Int { startUnits?[String(grade)] ?? 1 }
 
     var totalStars: Int { lessons.values.reduce(0) { $0 + $1.bestStars } }
 }

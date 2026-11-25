@@ -120,6 +120,30 @@ final class ProgressStore: ObservableObject {
         }
     }
 
+    /// Parent area: clears stars, writing, streak and placement for one writer. Name, grade and avatar stay.
+    func resetProgress(profileID: UUID) {
+        updateProfile(profileID) { p in
+            p.lessons = [:]
+            p.writing = [:]
+            p.activeDays = []
+            p.celebratedUnits = []
+            p.startUnits = nil
+        }
+    }
+
+    func setGrade(profileID: UUID, grade: Int) {
+        updateProfile(profileID) { $0.grade = grade }
+    }
+
+    /// Saves a placement suggestion. Pass nil to go back to starting at Unit 1.
+    func setStartUnit(profileID: UUID, grade: Int, unit: Int?) {
+        updateProfile(profileID) { p in
+            var units = p.startUnits ?? [:]
+            units[String(grade)] = unit
+            p.startUnits = units.isEmpty ? nil : units
+        }
+    }
+
     func markCelebrated(profileID: UUID, unitID: String) {
         updateProfile(profileID) { p in
             if !p.celebratedUnits.contains(unitID) { p.celebratedUnits.append(unitID) }
@@ -141,4 +165,11 @@ extension Profile {
     }
 
     func stars(_ lessonID: String) -> Int { lessons[lessonID]?.bestStars ?? 0 }
+
+    /// The recommended next step: the first unfinished step at or after the placement start unit,
+    /// falling back to any unfinished step earlier in the grade.
+    func nextStep(in steps: [PathStep], grade: Int) -> PathStep? {
+        let start = startUnit(grade: grade)
+        return steps.first { $0.unitNumber >= start && !isComplete($0) } ?? steps.first { !isComplete($0) }
+    }
 }
