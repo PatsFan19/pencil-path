@@ -1,0 +1,1476 @@
+{
+  "schemaVersion": 1,
+  "grade": 5,
+  "unit": 3,
+  "id": "g5.u3",
+  "title": "Perfect Tenses",
+  "weeks": [
+    {
+      "id": "g5.u3.w1",
+      "number": 9,
+      "theme": "Present Perfect",
+      "lessons": [
+        {
+          "id": "g5.u3.w1.d1",
+          "kind": "practice",
+          "title": "has/have + Past Participle",
+          "standards": [
+            "L.5.1b"
+          ],
+          "rule": "The present perfect tense tells about an action that happened at some unknown time in the past, or that started in the past and is still going on. Form it with has or have plus the past participle: I have finished. She has lived here for years.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "We have visited the museum three times."
+            },
+            {
+              "ok": true,
+              "text": "Maya has played piano since she was six."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u3.w1.d1.q1",
+              "type": "choose",
+              "prompt": "Pick the helping verb.",
+              "sentence": "We ___ already eaten lunch.",
+              "blanks": [
+                {
+                  "options": [
+                    "have",
+                    "has"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Use have with we."
+            },
+            {
+              "id": "g5.u3.w1.d1.q2",
+              "type": "choose",
+              "prompt": "Pick the helping verb.",
+              "sentence": "My brother ___ grown two inches this year.",
+              "blanks": [
+                {
+                  "options": [
+                    "has",
+                    "have"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "My brother is one person, so use has."
+            },
+            {
+              "id": "g5.u3.w1.d1.q3",
+              "type": "mc",
+              "prompt": "Which sentence is in the present perfect?",
+              "options": [
+                "I have finished my homework.",
+                "I finished my homework.",
+                "I will finish my homework."
+              ],
+              "answer": 0,
+              "why": "Have plus the past participle 'finished'."
+            },
+            {
+              "id": "g5.u3.w1.d1.q4",
+              "type": "fix",
+              "prompt": "Add the helping verb 'have'.",
+              "sentence": "They lived in Ohio since 2020.",
+              "answers": [
+                "They have lived in Ohio since 2020."
+              ],
+              "why": "'Since 2020' means it's still going on, so use the present perfect."
+            },
+            {
+              "id": "g5.u3.w1.d1.q5",
+              "type": "tap",
+              "prompt": "Tap the 2 words that make the present perfect verb.",
+              "sentence": "Our class has planted ten trees.",
+              "answer": [
+                2,
+                3
+              ],
+              "why": "'has planted' is has plus the past participle."
+            },
+            {
+              "id": "g5.u3.w1.d1.q6",
+              "type": "fix",
+              "prompt": "Add commas to the series.",
+              "sentence": "We saw owls hawks and falcons.",
+              "answers": [
+                "We saw owls, hawks, and falcons.",
+                "We saw owls, hawks and falcons."
+              ],
+              "why": "Put a comma after each item before the last one.",
+              "reviewOf": "g5.u2.w1.d1"
+            }
+          ]
+        },
+        {
+          "id": "g5.u3.w1.d2",
+          "kind": "practice",
+          "title": "Irregular Past Participles",
+          "standards": [
+            "L.5.1b"
+          ],
+          "rule": "Regular verbs form the past participle with -ed: walk, walked, has walked. Irregular verbs change: see, saw, has seen. Go, went, has gone. Write, wrote, has written. Know, knew, has known. Take, took, has taken.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "I have seen that movie twice."
+            },
+            {
+              "ok": false,
+              "text": "I have saw that movie twice."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u3.w1.d2.q1",
+              "type": "choose",
+              "prompt": "Pick the past participle.",
+              "sentence": "I have ___ that movie twice.",
+              "blanks": [
+                {
+                  "options": [
+                    "saw",
+                    "seen"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "After have, use seen."
+            },
+            {
+              "id": "g5.u3.w1.d2.q2",
+              "type": "choose",
+              "prompt": "Pick the past participle.",
+              "sentence": "She has ___ three chapters.",
+              "blanks": [
+                {
+                  "options": [
+                    "wrote",
+                    "written"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "After has, use written."
+            },
+            {
+              "id": "g5.u3.w1.d2.q3",
+              "type": "fix",
+              "prompt": "Fix the verb.",
+              "sentence": "We have went to that beach before.",
+              "answers": [
+                "We have gone to that beach before."
+              ],
+              "why": "After have, use gone."
+            },
+            {
+              "id": "g5.u3.w1.d2.q4",
+              "type": "mc",
+              "prompt": "What is the past participle of 'take'?",
+              "options": [
+                "taken",
+                "took",
+                "taked"
+              ],
+              "answer": 0,
+              "why": "Take, took, has taken."
+            },
+            {
+              "id": "g5.u3.w1.d2.q5",
+              "type": "choose",
+              "prompt": "Pick the past participle.",
+              "sentence": "The river has ___ over its banks.",
+              "blanks": [
+                {
+                  "options": [
+                    "rose",
+                    "risen"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "Rise, rose, has risen."
+            },
+            {
+              "id": "g5.u3.w1.d2.q6",
+              "type": "choose",
+              "prompt": "Pick the helping verb.",
+              "sentence": "The twins ___ finished their project.",
+              "blanks": [
+                {
+                  "options": [
+                    "have",
+                    "has"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Twins' is plural, so use have.",
+              "reviewOf": "g5.u3.w1.d1"
+            }
+          ]
+        },
+        {
+          "id": "g5.u3.w1.d3",
+          "kind": "practice",
+          "title": "When to Use It",
+          "standards": [
+            "L.5.1b",
+            "L.5.1c"
+          ],
+          "rule": "Use the simple past for an action at a specific, finished time: I visited Paris last year. Use the present perfect when the time isn't named or the action continues to now: I have visited Paris. I have lived here for three years. Clue words: since, for, already, yet, ever, never.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Last year, I visited my grandma. I have visited her many times."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u3.w1.d3.q1",
+              "type": "choose",
+              "prompt": "Pick the verb.",
+              "sentence": "I ___ my grandma yesterday.",
+              "blanks": [
+                {
+                  "options": [
+                    "visited",
+                    "have visited"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Yesterday' is a specific, finished time, so use the simple past."
+            },
+            {
+              "id": "g5.u3.w1.d3.q2",
+              "type": "choose",
+              "prompt": "Pick the verb.",
+              "sentence": "I ___ my grandma many times.",
+              "blanks": [
+                {
+                  "options": [
+                    "visited",
+                    "have visited"
+                  ],
+                  "answer": 1
+                }
+              ],
+              "why": "No specific time is named, so use the present perfect."
+            },
+            {
+              "id": "g5.u3.w1.d3.q3",
+              "type": "mc",
+              "prompt": "Which clue word often goes with the present perfect?",
+              "options": [
+                "since",
+                "yesterday",
+                "last week"
+              ],
+              "answer": 0,
+              "why": "'Since' connects the past to now."
+            },
+            {
+              "id": "g5.u3.w1.d3.q4",
+              "type": "fix",
+              "prompt": "Fix the tense. 'Last summer' is a finished time.",
+              "sentence": "Last summer we have camped at the lake.",
+              "answers": [
+                "Last summer we camped at the lake."
+              ],
+              "why": "A specific past time uses the simple past."
+            },
+            {
+              "id": "g5.u3.w1.d3.q5",
+              "type": "mc",
+              "prompt": "Which sentence is correct?",
+              "options": [
+                "Have you ever seen a shooting star?",
+                "Did you ever saw a shooting star?"
+              ],
+              "answer": 0,
+              "why": "'Have you ever' goes with the past participle 'seen'."
+            },
+            {
+              "id": "g5.u3.w1.d3.q6",
+              "type": "mc",
+              "prompt": "What is the past participle of 'eat'?",
+              "options": [
+                "eaten",
+                "ate",
+                "eated"
+              ],
+              "answer": 0,
+              "why": "Eat, ate, has eaten.",
+              "reviewOf": "g5.u3.w1.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g5.u3.w1.write",
+        "title": "Things I Have Learned",
+        "standards": [
+          "W.5.3",
+          "L.5.1b"
+        ],
+        "prompt": "Write about things you have learned or done since you started school. Plan first. Then write at least 6 sentences with at least 4 present perfect verbs (has or have + past participle).",
+        "sample": "I have learned so much since kindergarten. I have read more than a hundred chapter books. My handwriting has gotten much neater, and I have memorized my multiplication facts. I have also made friends who make every day fun. My teachers have shown me how to solve problems on my own. I can't wait to see what I will learn next!",
+        "plan": {
+          "topicPrompt": "Write a topic sentence about how much you have learned or grown.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 6 sentences",
+            "kind": "minSentences",
+            "value": 6
+          },
+          {
+            "label": "At least 4 has or have verbs",
+            "kind": "countWords",
+            "words": [
+              "has",
+              "have"
+            ],
+            "min": 4
+          }
+        ],
+        "selfChecks": [
+          "I used has or have with a past participle.",
+          "I spelled irregular past participles correctly.",
+          "My details show how I have grown."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g5.u3.w2",
+      "number": 10,
+      "theme": "Past Perfect",
+      "lessons": [
+        {
+          "id": "g5.u3.w2.d1",
+          "kind": "practice",
+          "title": "had + Past Participle",
+          "standards": [
+            "L.5.1b"
+          ],
+          "rule": "The past perfect tense tells about an action that was finished before another past action. Form it with had plus the past participle: By the time we arrived, the movie had started.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "By the time we arrived, the movie had started."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u3.w2.d1.q1",
+              "type": "choose",
+              "prompt": "Pick the helping verb.",
+              "sentence": "When we got to the station, the train ___ already left.",
+              "blanks": [
+                {
+                  "options": [
+                    "had",
+                    "has"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Leaving happened before we got there, so use had."
+            },
+            {
+              "id": "g5.u3.w2.d1.q2",
+              "type": "mc",
+              "prompt": "Which sentence is in the past perfect?",
+              "options": [
+                "She had finished her chores before dinner.",
+                "She finishes her chores.",
+                "She has finished her chores."
+              ],
+              "answer": 0,
+              "why": "Had plus the past participle 'finished'."
+            },
+            {
+              "id": "g5.u3.w2.d1.q3",
+              "type": "fix",
+              "prompt": "Add 'had' to make it past perfect.",
+              "sentence": "We realized we forgotten the tickets.",
+              "answers": [
+                "We realized we had forgotten the tickets."
+              ],
+              "why": "Forgetting happened before realizing, so use had forgotten."
+            },
+            {
+              "id": "g5.u3.w2.d1.q4",
+              "type": "tap",
+              "prompt": "Tap the 2 words that make the past perfect verb.",
+              "sentence": "The snow had melted by noon.",
+              "answer": [
+                2,
+                3
+              ],
+              "why": "'had melted' is had plus the past participle."
+            },
+            {
+              "id": "g5.u3.w2.d1.q5",
+              "type": "choose",
+              "prompt": "Pick the verb.",
+              "sentence": "By the time I woke up, Dad ___ breakfast.",
+              "blanks": [
+                {
+                  "options": [
+                    "had made",
+                    "has made"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Making breakfast happened before I woke up."
+            },
+            {
+              "id": "g5.u3.w2.d1.q6",
+              "type": "choose",
+              "prompt": "Pick the verb.",
+              "sentence": "We ___ at that park last Saturday.",
+              "blanks": [
+                {
+                  "options": [
+                    "played",
+                    "have played"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Last Saturday' is a specific time, so use the simple past.",
+              "reviewOf": "g5.u3.w1.d3"
+            }
+          ]
+        },
+        {
+          "id": "g5.u3.w2.d2",
+          "kind": "practice",
+          "title": "Which Happened First?",
+          "standards": [
+            "L.5.1b",
+            "L.5.1c"
+          ],
+          "rule": "In a sentence with two past actions, the past perfect marks the one that happened FIRST. 'The game had ended when it started to rain.' The game ended first, then it rained.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The game had ended when it started to rain."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u3.w2.d2.q1",
+              "type": "mc",
+              "prompt": "What happened first?",
+              "sentence": "When Jada arrived, the party had begun.",
+              "options": [
+                "The party began.",
+                "Jada arrived."
+              ],
+              "answer": 0,
+              "why": "'Had begun' marks the earlier action."
+            },
+            {
+              "id": "g5.u3.w2.d2.q2",
+              "type": "mc",
+              "prompt": "What happened first?",
+              "sentence": "I had studied, so I felt ready for the test.",
+              "options": [
+                "Studying",
+                "Feeling ready"
+              ],
+              "answer": 0,
+              "why": "'Had studied' marks the earlier action."
+            },
+            {
+              "id": "g5.u3.w2.d2.q3",
+              "type": "choose",
+              "prompt": "Pick the verb.",
+              "sentence": "The plants ___ because no one had watered them.",
+              "blanks": [
+                {
+                  "options": [
+                    "wilted",
+                    "had wilted"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Not watering happened first (had watered). Wilting came after, so use the simple past."
+            },
+            {
+              "id": "g5.u3.w2.d2.q4",
+              "type": "combine",
+              "prompt": "Combine the sentences with 'after'. Use the past perfect for the first action.",
+              "sentences": [
+                "We finished dinner.",
+                "We played a board game."
+              ],
+              "hint": "Use After we had …,",
+              "answers": [
+                "After we had finished dinner, we played a board game.",
+                "We played a board game after we had finished dinner."
+              ],
+              "why": "Dinner happened first, so it gets the past perfect."
+            },
+            {
+              "id": "g5.u3.w2.d2.q5",
+              "type": "mc",
+              "prompt": "Which verb shows the earlier action? 'Luis had practiced for weeks, so he won.'",
+              "options": [
+                "had practiced",
+                "won"
+              ],
+              "answer": 0,
+              "why": "The practice came before the win."
+            },
+            {
+              "id": "g5.u3.w2.d2.q6",
+              "type": "choose",
+              "prompt": "Pick the helping verb.",
+              "sentence": "By noon, we ___ hiked five miles.",
+              "blanks": [
+                {
+                  "options": [
+                    "had",
+                    "have"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "The hiking was finished before noon.",
+              "reviewOf": "g5.u3.w2.d1"
+            }
+          ]
+        },
+        {
+          "id": "g5.u3.w2.d3",
+          "kind": "practice",
+          "title": "Past Perfect in Stories",
+          "standards": [
+            "L.5.1c",
+            "W.5.3"
+          ],
+          "rule": "Writers use the past perfect to flash back to an earlier event while telling a story in the past: Sam stared at the old bike. His grandfather had ridden it across the country.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "Sam stared at the old bike. His grandfather had ridden it across the country."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u3.w2.d3.q1",
+              "type": "mc",
+              "prompt": "Which pair of sentences flashes back to an earlier time?",
+              "options": [
+                "Mia smiled at the trophy. She had practiced every day for a year.",
+                "Mia smiled at the trophy. She will practice tomorrow."
+              ],
+              "answer": 0,
+              "why": "'Had practiced' takes us back before the trophy."
+            },
+            {
+              "id": "g5.u3.w2.d3.q2",
+              "type": "choose",
+              "prompt": "Pick the helping verb.",
+              "sentence": "Leo opened the box. Someone ___ filled it with old letters.",
+              "blanks": [
+                {
+                  "options": [
+                    "had",
+                    "has"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "The box was filled long before Leo opened it."
+            },
+            {
+              "id": "g5.u3.w2.d3.q3",
+              "type": "mc",
+              "prompt": "Why do writers use the past perfect in a story told in the past?",
+              "options": [
+                "To show something happened even earlier",
+                "To show the future",
+                "To end the story"
+              ],
+              "answer": 0,
+              "why": "It signals a flashback."
+            },
+            {
+              "id": "g5.u3.w2.d3.q4",
+              "type": "fix",
+              "prompt": "Fix the verb to show the earlier event.",
+              "sentence": "Ava found the necklace that she has lost last spring.",
+              "answers": [
+                "Ava found the necklace that she had lost last spring."
+              ],
+              "why": "Losing it happened before finding it, so use had lost."
+            },
+            {
+              "id": "g5.u3.w2.d3.q5",
+              "type": "order",
+              "prompt": "Put the events in the order they really happened.",
+              "items": [
+                "Grandpa planted the oak tree.",
+                "The oak tree grew tall.",
+                "Years later, I climbed the oak tree Grandpa had planted."
+              ],
+              "why": "Planting came first, then growing, then climbing."
+            },
+            {
+              "id": "g5.u3.w2.d3.q6",
+              "type": "mc",
+              "prompt": "What happened first?",
+              "sentence": "The bus had left when we reached the corner.",
+              "options": [
+                "The bus left.",
+                "We reached the corner."
+              ],
+              "answer": 0,
+              "why": "'Had left' marks the earlier action.",
+              "reviewOf": "g5.u3.w2.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g5.u3.w2.write",
+        "title": "Before the Bell Rang",
+        "standards": [
+          "W.5.3",
+          "L.5.1b",
+          "L.5.1c"
+        ],
+        "prompt": "Write about a morning when a lot had already happened before the school bell rang. Plan first. Then write at least 6 sentences with at least 3 past perfect verbs (had + past participle).",
+        "sample": "By the time the bell rang, I had already had a wild morning. My alarm had failed, so I woke up late. Our dog had chewed one of my sneakers, and I couldn't find the other. Dad had made pancakes, but I had no time to eat them. I ran to the bus stop, but the bus had already left. Luckily, Mom drove me, and I slid into my seat just in time.",
+        "plan": {
+          "topicPrompt": "Write one sentence about a morning when a lot had happened before the school bell rang.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 6 sentences",
+            "kind": "minSentences",
+            "value": 6
+          },
+          {
+            "label": "At least 3 had verbs",
+            "kind": "countWords",
+            "words": [
+              "had"
+            ],
+            "min": 3
+          }
+        ],
+        "selfChecks": [
+          "I used had plus a past participle for earlier events.",
+          "My events are in an order that makes sense.",
+          "My story shows a busy morning."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g5.u3.w3",
+      "number": 11,
+      "theme": "Future Perfect",
+      "lessons": [
+        {
+          "id": "g5.u3.w3.d1",
+          "kind": "practice",
+          "title": "will have + Past Participle",
+          "standards": [
+            "L.5.1b"
+          ],
+          "rule": "The future perfect tense tells about an action that will be finished before a certain time in the future. Form it with will have plus the past participle: By June, I will have read twenty books.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "By June, I will have read twenty books."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u3.w3.d1.q1",
+              "type": "choose",
+              "prompt": "Pick the helping verbs.",
+              "sentence": "By next Friday, we ___ finished the project.",
+              "blanks": [
+                {
+                  "options": [
+                    "will have",
+                    "had"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "It will be done before a future time."
+            },
+            {
+              "id": "g5.u3.w3.d1.q2",
+              "type": "mc",
+              "prompt": "Which sentence is in the future perfect?",
+              "options": [
+                "By noon, the snow will have melted.",
+                "The snow melted.",
+                "The snow has melted."
+              ],
+              "answer": 0,
+              "why": "Will have plus the past participle 'melted'."
+            },
+            {
+              "id": "g5.u3.w3.d1.q3",
+              "type": "fix",
+              "prompt": "Add 'have'.",
+              "sentence": "By the end of the year, I will learned to swim.",
+              "answers": [
+                "By the end of the year, I will have learned to swim."
+              ],
+              "why": "The future perfect needs will have."
+            },
+            {
+              "id": "g5.u3.w3.d1.q4",
+              "type": "tap",
+              "prompt": "Tap the 3 words that make the future perfect verb.",
+              "sentence": "By sunset, we will have reached the summit.",
+              "answer": [
+                3,
+                4,
+                5
+              ],
+              "why": "'will have reached' is the future perfect."
+            },
+            {
+              "id": "g5.u3.w3.d1.q5",
+              "type": "mc",
+              "prompt": "Which phrase often goes with the future perfect?",
+              "options": [
+                "By next summer",
+                "Yesterday",
+                "Right now"
+              ],
+              "answer": 0,
+              "why": "'By' a future time is the clue."
+            },
+            {
+              "id": "g5.u3.w3.d1.q6",
+              "type": "choose",
+              "prompt": "Pick the helping verb.",
+              "sentence": "When I opened the fridge, someone ___ eaten my sandwich!",
+              "blanks": [
+                {
+                  "options": [
+                    "had",
+                    "has"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "The eating happened before I opened the fridge.",
+              "reviewOf": "g5.u3.w2.d3"
+            }
+          ]
+        },
+        {
+          "id": "g5.u3.w3.d2",
+          "kind": "practice",
+          "title": "Planning Ahead",
+          "standards": [
+            "L.5.1b",
+            "L.5.1c"
+          ],
+          "rule": "The future perfect is great for goals and deadlines. It looks back from a point in the future: By the time I'm in sixth grade, I will have learned three new songs.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "By June, I will have saved twenty dollars."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u3.w3.d2.q1",
+              "type": "mc",
+              "prompt": "Which sentence states a goal with the future perfect?",
+              "options": [
+                "By June, I will have saved twenty dollars.",
+                "I saved twenty dollars.",
+                "I am saving money."
+              ],
+              "answer": 0,
+              "why": "It tells what will be finished by June."
+            },
+            {
+              "id": "g5.u3.w3.d2.q2",
+              "type": "choose",
+              "prompt": "Pick the verb.",
+              "sentence": "By the time the guests arrive, we ___ the table.",
+              "blanks": [
+                {
+                  "options": [
+                    "will have set",
+                    "had set"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "The table will be set before the guests arrive."
+            },
+            {
+              "id": "g5.u3.w3.d2.q3",
+              "type": "mc",
+              "prompt": "What does 'By 8:00, the bakery will have sold all the bread' mean?",
+              "options": [
+                "The bread will be gone before 8:00.",
+                "The bread was sold yesterday.",
+                "The bakery sells bread at 8:00."
+              ],
+              "answer": 0,
+              "why": "The selling will be finished by 8:00."
+            },
+            {
+              "id": "g5.u3.w3.d2.q4",
+              "type": "fix",
+              "prompt": "Fix the verb.",
+              "sentence": "By next week, the workers will has finished the bridge.",
+              "answers": [
+                "By next week, the workers will have finished the bridge."
+              ],
+              "why": "The future perfect always uses will have."
+            },
+            {
+              "id": "g5.u3.w3.d2.q5",
+              "type": "mc",
+              "prompt": "Which time phrase fits the future perfect?",
+              "options": [
+                "by the end of the month",
+                "last month",
+                "every month"
+              ],
+              "answer": 0,
+              "why": "It names a future deadline."
+            },
+            {
+              "id": "g5.u3.w3.d2.q6",
+              "type": "choose",
+              "prompt": "Pick the helping verbs.",
+              "sentence": "By tonight, the paint ___ dried.",
+              "blanks": [
+                {
+                  "options": [
+                    "will have",
+                    "has had"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Drying will be finished by tonight.",
+              "reviewOf": "g5.u3.w3.d1"
+            }
+          ]
+        },
+        {
+          "id": "g5.u3.w3.d3",
+          "kind": "practice",
+          "title": "Perfect Tense Review",
+          "standards": [
+            "L.5.1b"
+          ],
+          "rule": "Present perfect: has or have + past participle (I have finished). Past perfect: had + past participle (I had finished before dinner). Future perfect: will have + past participle (I will have finished by noon).",
+          "examples": [
+            {
+              "ok": true,
+              "text": "I have finished. I had finished before dinner. I will have finished by noon."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u3.w3.d3.q1",
+              "type": "mc",
+              "prompt": "Which tense is this?",
+              "sentence": "She has visited Mexico twice.",
+              "options": [
+                "Present perfect",
+                "Past perfect",
+                "Future perfect"
+              ],
+              "answer": 0,
+              "why": "Has plus visited."
+            },
+            {
+              "id": "g5.u3.w3.d3.q2",
+              "type": "mc",
+              "prompt": "Which tense is this?",
+              "sentence": "By Friday, we will have read the whole book.",
+              "options": [
+                "Present perfect",
+                "Past perfect",
+                "Future perfect"
+              ],
+              "answer": 2,
+              "why": "Will have plus read."
+            },
+            {
+              "id": "g5.u3.w3.d3.q3",
+              "type": "mc",
+              "prompt": "Which tense is this?",
+              "sentence": "The movie had ended before we arrived.",
+              "options": [
+                "Present perfect",
+                "Past perfect",
+                "Future perfect"
+              ],
+              "answer": 1,
+              "why": "Had plus ended."
+            },
+            {
+              "id": "g5.u3.w3.d3.q4",
+              "type": "choose",
+              "prompt": "Pick the helping verb.",
+              "sentence": "I ___ never ridden a horse, but I'd like to.",
+              "blanks": [
+                {
+                  "options": [
+                    "have",
+                    "had"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "It's true up to now, so use the present perfect."
+            },
+            {
+              "id": "g5.u3.w3.d3.q5",
+              "type": "choose",
+              "prompt": "Pick the helping verb.",
+              "sentence": "Before the race, Kai ___ trained for months.",
+              "blanks": [
+                {
+                  "options": [
+                    "had",
+                    "will have"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "The training happened before the race in the past."
+            },
+            {
+              "id": "g5.u3.w3.d3.q6",
+              "type": "fix",
+              "prompt": "Fix the verb.",
+              "sentence": "Have you ever ate sushi?",
+              "answers": [
+                "Have you ever eaten sushi?"
+              ],
+              "why": "After have, use eaten.",
+              "reviewOf": "g5.u3.w1.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g5.u3.w3.write",
+        "title": "By the End of the Year",
+        "standards": [
+          "W.5.3",
+          "L.5.1b"
+        ],
+        "prompt": "Write about goals you will have reached by the end of the school year. Plan first. Then write at least 6 sentences with at least 3 future perfect verbs (will have + past participle).",
+        "sample": "By the end of this school year, I will have accomplished three big goals. First, I will have read at least forty books, including a few long fantasy series. I will also have learned to play five songs on the guitar. By June, my friends and I will have finished building our robot for the science fair. I know these goals will take hard work. When summer comes, I will have plenty to be proud of.",
+        "plan": {
+          "topicPrompt": "Write a topic sentence about what you hope to accomplish by the end of the year.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 6 sentences",
+            "kind": "minSentences",
+            "value": 6
+          },
+          {
+            "label": "At least 3 future perfect verbs (will have…)",
+            "kind": "countWords",
+            "words": [
+              "will have",
+              "will also have"
+            ],
+            "min": 3
+          }
+        ],
+        "selfChecks": [
+          "I used will have plus a past participle.",
+          "I named the time each goal will be finished.",
+          "My goals are clear and specific."
+        ]
+      },
+      "review": null
+    },
+    {
+      "id": "g5.u3.w4",
+      "number": 12,
+      "theme": "Tense for Time and Sequence",
+      "lessons": [
+        {
+          "id": "g5.u3.w4.d1",
+          "kind": "practice",
+          "title": "Showing Time",
+          "standards": [
+            "L.5.1c"
+          ],
+          "rule": "Verb tenses tell readers WHEN things happen. Use the past (walked) for finished actions, the present (walk) for now or always, and the future (will walk) for later. Perfect and progressive tenses add more detail about time.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "The pyramids were built long ago. Today, visitors explore them. Tomorrow, my class will study them."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u3.w4.d1.q1",
+              "type": "mc",
+              "prompt": "Which verb shows something happening right now?",
+              "options": [
+                "is reading",
+                "read",
+                "had read"
+              ],
+              "answer": 0,
+              "why": "The present progressive shows right now."
+            },
+            {
+              "id": "g5.u3.w4.d1.q2",
+              "type": "choose",
+              "prompt": "Pick the verb.",
+              "sentence": "Every morning, the sun ___ in the east.",
+              "blanks": [
+                {
+                  "options": [
+                    "rises",
+                    "rose"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Something that always happens uses the present tense."
+            },
+            {
+              "id": "g5.u3.w4.d1.q3",
+              "type": "choose",
+              "prompt": "Pick the verb.",
+              "sentence": "Next summer, my cousins ___ us.",
+              "blanks": [
+                {
+                  "options": [
+                    "will visit",
+                    "visited"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Next summer' is the future."
+            },
+            {
+              "id": "g5.u3.w4.d1.q4",
+              "type": "mc",
+              "prompt": "Why is the verb in the past tense?",
+              "sentence": "The ancient Egyptians built huge pyramids.",
+              "options": [
+                "It happened long ago.",
+                "It's happening now.",
+                "It will happen."
+              ],
+              "answer": 0,
+              "why": "The pyramids were finished long ago."
+            },
+            {
+              "id": "g5.u3.w4.d1.q5",
+              "type": "choose",
+              "prompt": "Pick the verb.",
+              "sentence": "Right now, the band ___ on stage.",
+              "blanks": [
+                {
+                  "options": [
+                    "is playing",
+                    "played"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "'Right now' calls for the present progressive."
+            },
+            {
+              "id": "g5.u3.w4.d1.q6",
+              "type": "mc",
+              "prompt": "Which tense is this?",
+              "sentence": "I have just finished my essay.",
+              "options": [
+                "Present perfect",
+                "Past perfect"
+              ],
+              "answer": 0,
+              "why": "Have plus finished.",
+              "reviewOf": "g5.u3.w3.d3"
+            }
+          ]
+        },
+        {
+          "id": "g5.u3.w4.d2",
+          "kind": "practice",
+          "title": "Showing Sequence",
+          "standards": [
+            "L.5.1c"
+          ],
+          "rule": "Use tenses together to show the order of events. The past perfect shows what happened before another past event: We had eaten lunch before we left. Keep the main story in one tense, and shift only to show a different time.",
+          "examples": [
+            {
+              "ok": true,
+              "text": "After we had packed the car, we drove to the lake."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u3.w4.d2.q1",
+              "type": "mc",
+              "prompt": "Which sentence shows the correct sequence?",
+              "options": [
+                "After we had packed the car, we drove to the lake.",
+                "After we pack the car, we had drove to the lake."
+              ],
+              "answer": 0,
+              "why": "Packing came first, so it gets the past perfect."
+            },
+            {
+              "id": "g5.u3.w4.d2.q2",
+              "type": "choose",
+              "prompt": "Pick the verb.",
+              "sentence": "I ___ my homework before I went outside.",
+              "blanks": [
+                {
+                  "options": [
+                    "had finished",
+                    "will finish"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Homework came first, in the past."
+            },
+            {
+              "id": "g5.u3.w4.d2.q3",
+              "type": "order",
+              "prompt": "Put the sentences in time order.",
+              "items": [
+                "Mia had studied the map.",
+                "She led the hikers up the trail.",
+                "By evening, they will have reached the cabin."
+              ],
+              "why": "Past perfect, then past, then future perfect."
+            },
+            {
+              "id": "g5.u3.w4.d2.q4",
+              "type": "mc",
+              "prompt": "'By the time Dad got home, I had cleaned my room.' Which happened first?",
+              "options": [
+                "I cleaned my room.",
+                "Dad got home."
+              ],
+              "answer": 0,
+              "why": "'Had cleaned' marks the earlier event."
+            },
+            {
+              "id": "g5.u3.w4.d2.q5",
+              "type": "fix",
+              "prompt": "Fix the verb to show the earlier event.",
+              "sentence": "The show already started when we found our seats.",
+              "answers": [
+                "The show had already started when we found our seats."
+              ],
+              "why": "The show started first, so use had started."
+            },
+            {
+              "id": "g5.u3.w4.d2.q6",
+              "type": "choose",
+              "prompt": "Pick the verb.",
+              "sentence": "Plants ___ sunlight to grow.",
+              "blanks": [
+                {
+                  "options": [
+                    "need",
+                    "needed"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "A fact that is always true uses the present tense.",
+              "reviewOf": "g5.u3.w4.d1"
+            }
+          ]
+        },
+        {
+          "id": "g5.u3.w4.d3",
+          "kind": "practice",
+          "title": "States and Conditions",
+          "standards": [
+            "L.5.1c"
+          ],
+          "rule": "Verbs can also show conditions: what would or could happen. If it rains, we will stay inside (likely). If I had wings, I would fly (imaginary). In imaginary conditions, use were for every subject: If I were a bird…",
+          "examples": [
+            {
+              "ok": true,
+              "text": "If it rains, we will stay inside."
+            },
+            {
+              "ok": true,
+              "text": "If I were a bird, I would fly over the ocean."
+            }
+          ],
+          "questions": [
+            {
+              "id": "g5.u3.w4.d3.q1",
+              "type": "choose",
+              "prompt": "Pick the verb.",
+              "sentence": "If it snows tomorrow, school ___ closed.",
+              "blanks": [
+                {
+                  "options": [
+                    "will be",
+                    "would be"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "It's a real possibility, so use will."
+            },
+            {
+              "id": "g5.u3.w4.d3.q2",
+              "type": "choose",
+              "prompt": "Pick the verb.",
+              "sentence": "If I ___ an astronaut, I would explore Mars.",
+              "blanks": [
+                {
+                  "options": [
+                    "were",
+                    "was"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "Imaginary conditions use were."
+            },
+            {
+              "id": "g5.u3.w4.d3.q3",
+              "type": "mc",
+              "prompt": "Which sentence describes something imaginary?",
+              "options": [
+                "If I had a dragon, I would ride it to school.",
+                "If you hurry, you will catch the bus."
+              ],
+              "answer": 0,
+              "why": "Having a dragon isn't real, so it uses would."
+            },
+            {
+              "id": "g5.u3.w4.d3.q4",
+              "type": "fix",
+              "prompt": "Use 'were' for an imaginary condition.",
+              "sentence": "If I was the principal, I would make recess longer.",
+              "answers": [
+                "If I were the principal, I would make recess longer."
+              ],
+              "why": "Imaginary conditions use were for every subject."
+            },
+            {
+              "id": "g5.u3.w4.d3.q5",
+              "type": "choose",
+              "prompt": "Pick the verb.",
+              "sentence": "If you water the seeds, they ___.",
+              "blanks": [
+                {
+                  "options": [
+                    "will grow",
+                    "would have grew"
+                  ],
+                  "answer": 0
+                }
+              ],
+              "why": "It's a real possibility, so use will grow."
+            },
+            {
+              "id": "g5.u3.w4.d3.q6",
+              "type": "fix",
+              "prompt": "Fix the verb to show the earlier event.",
+              "sentence": "We realized we forgot our tickets at home.",
+              "answers": [
+                "We realized we had forgotten our tickets at home."
+              ],
+              "why": "Forgetting happened before realizing.",
+              "reviewOf": "g5.u3.w2.d2"
+            }
+          ]
+        }
+      ],
+      "writing": {
+        "id": "g5.u3.w4.write",
+        "title": "A Timeline of My Life",
+        "standards": [
+          "W.5.3",
+          "L.5.1c"
+        ],
+        "prompt": "Write a short timeline of your life: the past, the present and the future. Plan first. Then write at least 7 sentences using past, present and future tenses and at least one perfect tense to show time and sequence.",
+        "sample": "My life so far has been an adventure. I was born in a small town near the ocean. Before I turned five, my family had moved to the city. Now I live in an apartment with my parents and my little brother. I play soccer every Saturday and draw comics after school. Next year, I will start middle school. By the time I am twenty, I will have traveled to at least three countries.",
+        "plan": {
+          "topicPrompt": "Write a topic sentence that introduces the timeline of your life.",
+          "detailCount": 3
+        },
+        "autoChecks": [
+          {
+            "label": "At least 7 sentences",
+            "kind": "minSentences",
+            "value": 7
+          },
+          {
+            "label": "A future verb (will…)",
+            "kind": "countWords",
+            "words": [
+              "will"
+            ],
+            "min": 1
+          },
+          {
+            "label": "A perfect tense (has, have, had or will have + verb)",
+            "kind": "regex",
+            "pattern": "\\b(has|have|had) [a-z]+\\b"
+          }
+        ],
+        "selfChecks": [
+          "I used tenses that show when each event happened.",
+          "I used a perfect tense to show sequence.",
+          "My timeline moves clearly from past to future."
+        ]
+      },
+      "review": {
+        "id": "g5.u3.w4.review",
+        "kind": "review",
+        "title": "Unit 3 Review",
+        "standards": [
+          "L.5.1b",
+          "L.5.1c"
+        ],
+        "rule": "This review mixes all of Unit 3: present, past and future perfect tenses, and using tenses to show time, sequence and conditions.",
+        "examples": [
+          {
+            "ok": true,
+            "text": "By the time we had eaten dinner, the sun had set. Tomorrow, we will have finished our project."
+          }
+        ],
+        "questions": [
+          {
+            "id": "g5.u3.w4.review.q1",
+            "type": "choose",
+            "prompt": "Pick the helping verb.",
+            "sentence": "We ___ seen that play twice.",
+            "blanks": [
+              {
+                "options": [
+                  "have",
+                  "has"
+                ],
+                "answer": 0
+              }
+            ],
+            "why": "Use have with we.",
+            "reviewOf": "g5.u3.w1.d1"
+          },
+          {
+            "id": "g5.u3.w4.review.q2",
+            "type": "fix",
+            "prompt": "Fix the verb.",
+            "sentence": "She has wrote a poem.",
+            "answers": [
+              "She has written a poem."
+            ],
+            "why": "After has, use written.",
+            "reviewOf": "g5.u3.w1.d2"
+          },
+          {
+            "id": "g5.u3.w4.review.q3",
+            "type": "mc",
+            "prompt": "What happened first?",
+            "sentence": "When we arrived, the game had started.",
+            "options": [
+              "The game started.",
+              "We arrived."
+            ],
+            "answer": 0,
+            "why": "'Had started' marks the earlier event.",
+            "reviewOf": "g5.u3.w2.d2"
+          },
+          {
+            "id": "g5.u3.w4.review.q4",
+            "type": "choose",
+            "prompt": "Pick the helping verbs.",
+            "sentence": "By Monday, I ___ finished the book.",
+            "blanks": [
+              {
+                "options": [
+                  "will have",
+                  "had"
+                ],
+                "answer": 0
+              }
+            ],
+            "why": "It will be done before a future time.",
+            "reviewOf": "g5.u3.w3.d1"
+          },
+          {
+            "id": "g5.u3.w4.review.q5",
+            "type": "choose",
+            "prompt": "Pick the verb.",
+            "sentence": "If I ___ taller, I could reach the shelf.",
+            "blanks": [
+              {
+                "options": [
+                  "were",
+                  "am"
+                ],
+                "answer": 0
+              }
+            ],
+            "why": "Imaginary conditions use were.",
+            "reviewOf": "g5.u3.w4.d3"
+          },
+          {
+            "id": "g5.u3.w4.review.q6",
+            "type": "choose",
+            "prompt": "Pick the verb.",
+            "sentence": "Last year, our class ___ a play.",
+            "blanks": [
+              {
+                "options": [
+                  "performed",
+                  "has performed"
+                ],
+                "answer": 0
+              }
+            ],
+            "why": "'Last year' is a specific time, so use the simple past.",
+            "reviewOf": "g5.u3.w1.d3"
+          }
+        ]
+      }
+    }
+  ]
+}
