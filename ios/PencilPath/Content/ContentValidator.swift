@@ -36,6 +36,10 @@ enum ContentValidator {
         for url in files {
             let name = url.lastPathComponent
             guard let data = try? Data(contentsOf: url) else { problems.append("\(name): can't read file"); continue }
+            if name.hasPrefix("placement-") {
+                problems += validatePlacement(data: data, file: name)
+                continue
+            }
             problems += checkKeys(data: data, file: name)
             do {
                 units.append((name, try JSONDecoder().decode(UnitContent.self, from: data)))
@@ -143,10 +147,18 @@ enum ContentValidator {
         if l.standards.isEmpty { bad(l.id, "needs at least one standard code") }
         for s in l.standards where !isStandardCode(s) { bad(l.id, "\"\(s)\" is not a standard code like L.3.2a") }
         if l.questions.count != questionsPerLesson { bad(l.id, "has \(l.questions.count) questions, needs exactly \(questionsPerLesson)") }
+        problems += validate(questions: l.questions, ownerID: l.id, file: file)
+        return problems
+    }
 
-        for (qi, q) in l.questions.enumerated() {
+    /// Checks shared by lessons and placement checks: IDs, prompts, "why" text and each type's answer data.
+    static func validate(questions: [Question], ownerID: String, file: String) -> [String] {
+        var problems: [String] = []
+        func bad(_ where_: String, _ msg: String) { problems.append("\(file): \(where_): \(msg)") }
+
+        for (qi, q) in questions.enumerated() {
             let at = q.id
-            if q.id != "\(l.id).q\(qi + 1)" { bad(at, "question id should be \(l.id).q\(qi + 1)") }
+            if q.id != "\(ownerID).q\(qi + 1)" { bad(at, "question id should be \(ownerID).q\(qi + 1)") }
             if q.prompt.isBlank { bad(at, "prompt is empty") }
             if q.why.isBlank { bad(at, "needs a \"why\" explanation") }
             // Leftover authoring marks (like *word* for tap answers) must never reach a child's screen.
@@ -247,6 +259,30 @@ enum ContentValidator {
         for warning in WritingChecker.warnings(w.sample) {
             bad("sample triggers the warning \"\(warning)\"")
         }
+        return problems
+    }
+
+    /// A placement check: 10 questions, each tagged with the unit (1–8) it samples, in unit order.
+    static func validatePlacement(data: Data, file: String) -> [String] {
+        let check: PlacementCheck
+        do {
+            check = try JSONDecoder().decode(PlacementCheck.self, from: data)
+        } catch {
+            return ["\(file): doesn't match the placement schema: \(describe(error))"]
+        }
+        var problems: [String] = []
+        func bad(_ msg: String) { problems.append("\(file): \(check.id): \(msg)") }
+        if check.schemaVersion != 1 { bad("schemaVersion must be 1") }
+        if !ContentLibrary.supportedGrades.contains(check.grade) { bad("grade must be 3, 4 or 5") }
+        if check.id != "p\(check.grade)" { bad("id should be p\(check.grade)") }
+        if file != "placement-g\(check.grade).json" { bad("file should be named placement-g\(check.grade).json") }
+        if check.title.isBlank { bad("title is empty") }
+        if check.items.count != PlacementCheck.questionCount { bad("has \(check.items.count) questions, needs \(PlacementCheck.questionCount)") }
+        let units = check.items.map(\.unit)
+        if units.contains(where: { !(1...8).contains($0) }) { bad("every item needs a unit from 1 to 8") }
+        if units != units.sorted() { bad("items should go in unit order") }
+        if Set(units) != Set(1...8) { bad("every unit 1–8 needs at least one question") }
+        problems += validate(questions: check.items.map(\.question), ownerID: check.id, file: file)
         return problems
     }
 

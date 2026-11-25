@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "grade": 4,
+  "id": "p4",
+  "title": "Grade 4 Placement Check",
+  "items": [
+    {
+      "unit": 1,
+      "question": {
+        "id": "p4.q1",
+        "type": "mc",
+        "prompt": "Which one is a fragment?",
+        "options": [
+          "Before the sun came up.",
+          "The roosters crowed loudly."
+        ],
+        "answer": 0,
+        "why": "'Before the sun came up' doesn't finish the thought."
+      }
+    },
+    {
+      "unit": 2,
+      "question": {
+        "id": "p4.q2",
+        "type": "choose",
+        "prompt": "Pick the relative pronoun.",
+        "sentence": "The scientist ___ discovered the comet gave a talk.",
+        "blanks": [
+          {
+            "options": [
+              "who",
+              "which"
+            ],
+            "answer": 0
+          }
+        ],
+        "why": "A scientist is a person, so use who."
+      }
+    },
+    {
+      "unit": 2,
+      "question": {
+        "id": "p4.q3",
+        "type": "mc",
+        "prompt": "Which is the best opinion statement?",
+        "options": [
+          "I believe every school should have a library dog.",
+          "Dogs are animals.",
+          "Some schools."
+        ],
+        "answer": 0,
+        "why": "It clearly states what the writer thinks should happen."
+      }
+    },
+    {
+      "unit": 3,
+      "question": {
+        "id": "p4.q4",
+        "type": "choose",
+        "prompt": "Pick the verb.",
+        "sentence": "The cat ___ on my homework right now!",
+        "blanks": [
+          {
+            "options": [
+              "is sitting",
+              "sat"
+            ],
+            "answer": 0
+          }
+        ],
+        "why": "'Right now' calls for the present progressive."
+      }
+    },
+    {
+      "unit": 4,
+      "question": {
+        "id": "p4.q5",
+        "type": "mc",
+        "prompt": "Which sentence gives a definition?",
+        "options": [
+          "Lava is melted rock that flows from a volcano.",
+          "Lava is scary."
+        ],
+        "answer": 0,
+        "why": "It explains what lava is."
+      }
+    },
+    {
+      "unit": 4,
+      "question": {
+        "id": "p4.q6",
+        "type": "choose",
+        "prompt": "Pick the linking words.",
+        "sentence": "Cactuses store water. ___, they can survive long dry spells.",
+        "blanks": [
+          {
+            "options": [
+              "As a result",
+              "However"
+            ],
+            "answer": 0
+          }
+        ],
+        "why": "Surviving dry spells is a result of storing water."
+      }
+    },
+    {
+      "unit": 5,
+      "question": {
+        "id": "p4.q7",
+        "type": "mc",
+        "prompt": "Which phrase is in the right order?",
+        "options": [
+          "two fluffy white clouds",
+          "white fluffy two clouds"
+        ],
+        "answer": 0,
+        "why": "Number, then opinion, then color."
+      }
+    },
+    {
+      "unit": 6,
+      "question": {
+        "id": "p4.q8",
+        "type": "fix",
+        "prompt": "Add quotation marks and a comma.",
+        "sentence": "Look at the moon said Hana.",
+        "answers": [
+          "\"Look at the moon,\" said Hana.",
+          "\"Look at the moon!\" said Hana."
+        ],
+        "why": "Hana's exact words go inside quotation marks, with a comma or exclamation point inside."
+      }
+    },
+    {
+      "unit": 7,
+      "question": {
+        "id": "p4.q9",
+        "type": "choose",
+        "prompt": "Pick the right word for each blank.",
+        "sentence": "I'm ___ tired ___ walk ___ more miles.",
+        "blanks": [
+          {
+            "options": [
+              "to",
+              "too",
+              "two"
+            ],
+            "answer": 1
+          },
+          {
+            "options": [
+              "to",
+              "too",
+              "two"
+            ],
+            "answer": 0
+          },
+          {
+            "options": [
+              "to",
+              "too",
+              "two"
+            ],
+            "answer": 2
+          }
+        ],
+        "why": "Too means more than enough, to comes before a verb, and two is the number."
+      }
+    },
+    {
+      "unit": 8,
+      "question": {
+        "id": "p4.q10",
+        "type": "fix",
+        "prompt": "Add commas to the series.",
+        "sentence": "We saw owls hawks and eagles.",
+        "answers": [
+          "We saw owls, hawks, and eagles.",
+          "We saw owls, hawks and eagles."
+        ],
+        "why": "Put a comma after each item before the last one."
+      }
+    }
+  ]
+}

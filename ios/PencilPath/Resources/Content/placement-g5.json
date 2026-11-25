@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "grade": 5,
+  "id": "p5",
+  "title": "Grade 5 Placement Check",
+  "items": [
+    {
+      "unit": 1,
+      "question": {
+        "id": "p5.q1",
+        "type": "choose",
+        "prompt": "Pick the conjunction.",
+        "sentence": "I wanted to go, ___ I had a fever.",
+        "blanks": [
+          {
+            "options": [
+              "but",
+              "so"
+            ],
+            "answer": 0
+          }
+        ],
+        "why": "Having a fever contrasts with wanting to go."
+      }
+    },
+    {
+      "unit": 2,
+      "question": {
+        "id": "p5.q2",
+        "type": "fix",
+        "prompt": "Add commas to the series.",
+        "sentence": "Lions tigers and leopards are big cats.",
+        "answers": [
+          "Lions, tigers, and leopards are big cats.",
+          "Lions, tigers and leopards are big cats."
+        ],
+        "why": "Put a comma after each item before the last one."
+      }
+    },
+    {
+      "unit": 2,
+      "question": {
+        "id": "p5.q3",
+        "type": "mc",
+        "prompt": "Reason: 'Reading builds vocabulary.' Which is the best support?",
+        "options": [
+          "Kids who read every day meet many new words each week.",
+          "Books are fun."
+        ],
+        "answer": 0,
+        "why": "It explains how reading builds vocabulary."
+      }
+    },
+    {
+      "unit": 3,
+      "question": {
+        "id": "p5.q4",
+        "type": "choose",
+        "prompt": "Pick the helping verb.",
+        "sentence": "We ___ seen that play twice.",
+        "blanks": [
+          {
+            "options": [
+              "have",
+              "has"
+            ],
+            "answer": 0
+          }
+        ],
+        "why": "Use have with we."
+      }
+    },
+    {
+      "unit": 4,
+      "question": {
+        "id": "p5.q5",
+        "type": "fix",
+        "prompt": "Add the comma.",
+        "sentence": "However the experiment worked.",
+        "answers": [
+          "However, the experiment worked."
+        ],
+        "why": "Put a comma after the introductory word."
+      }
+    },
+    {
+      "unit": 4,
+      "question": {
+        "id": "p5.q6",
+        "type": "mc",
+        "prompt": "Which is the best heading for a section about what bats eat?",
+        "options": [
+          "What Bats Eat",
+          "Bats!!!"
+        ],
+        "answer": 0,
+        "why": "It names the topic clearly."
+      }
+    },
+    {
+      "unit": 5,
+      "question": {
+        "id": "p5.q7",
+        "type": "fix",
+        "prompt": "Fix the tense shift.",
+        "sentence": "Last week we painted the fence and wash the car.",
+        "answers": [
+          "Last week we painted the fence and washed the car."
+        ],
+        "why": "'Last week' is past, so use washed."
+      }
+    },
+    {
+      "unit": 6,
+      "question": {
+        "id": "p5.q8",
+        "type": "fix",
+        "prompt": "Add the comma.",
+        "sentence": "Yes the library is open today.",
+        "answers": [
+          "Yes, the library is open today."
+        ],
+        "why": "Put a comma after yes."
+      }
+    },
+    {
+      "unit": 7,
+      "question": {
+        "id": "p5.q9",
+        "type": "mc",
+        "prompt": "Which title belongs in quotation marks?",
+        "options": [
+          "a short story",
+          "a novel"
+        ],
+        "answer": 0,
+        "why": "Short works go in quotation marks."
+      }
+    },
+    {
+      "unit": 8,
+      "question": {
+        "id": "p5.q10",
+        "type": "fix",
+        "prompt": "Add the comma.",
+        "sentence": "Finally the rain stopped.",
+        "answers": [
+          "Finally, the rain stopped."
+        ],
+        "why": "Put a comma after an introductory word."
+      }
+    }
+  ]
+}

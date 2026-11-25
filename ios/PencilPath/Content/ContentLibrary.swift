@@ -33,6 +33,9 @@ final class ContentLibrary: ObservableObject {
     /// Files that failed to decode, with the reason. Empty in a healthy build; the validator test checks it.
     let loadErrors: [String]
 
+    /// Placement checks by grade.
+    private(set) var placements: [Int: PlacementCheck] = [:]
+
     private var lessonsByID: [String: Lesson] = [:]
     private var writingByID: [String: WritingChallenge] = [:]
     private var stepsByGrade: [Int: [PathStep]] = [:]
@@ -48,13 +51,28 @@ final class ContentLibrary: ObservableObject {
             }
         }
         units = loaded.sorted { ($0.grade, $0.unit) < ($1.grade, $1.unit) }
-        loadErrors = errors
+        var placementErrors: [String] = []
+        for url in ContentLibrary.placementFiles(in: bundle) {
+            do {
+                let check = try JSONDecoder().decode(PlacementCheck.self, from: Data(contentsOf: url))
+                placements[check.grade] = check
+            } catch {
+                placementErrors.append("\(url.lastPathComponent): \(error)")
+            }
+        }
+        loadErrors = errors + placementErrors
         index()
     }
 
     static func contentFiles(in bundle: Bundle) -> [URL] {
         (bundle.urls(forResourcesWithExtension: "json", subdirectory: nil) ?? [])
             .filter { $0.lastPathComponent.range(of: "^g[0-9]+-u[0-9]+\\.json$", options: .regularExpression) != nil }
+            .sorted { $0.lastPathComponent < $1.lastPathComponent }
+    }
+
+    static func placementFiles(in bundle: Bundle) -> [URL] {
+        (bundle.urls(forResourcesWithExtension: "json", subdirectory: nil) ?? [])
+            .filter { $0.lastPathComponent.hasPrefix("placement-g") }
             .sorted { $0.lastPathComponent < $1.lastPathComponent }
     }
 

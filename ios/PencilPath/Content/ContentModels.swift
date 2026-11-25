@@ -148,3 +148,34 @@ struct Question: Decodable, Identifiable, Hashable {
         (sentence ?? "").split(separator: " ", omittingEmptySubsequences: true).map(String.init)
     }
 }
+
+// MARK: - Placement checks (placement-g3.json …)
+
+/// An optional 10-question check per grade. Each question samples one unit; the first unit with a
+/// missed question is the suggested place to start.
+struct PlacementCheck: Decodable, Identifiable {
+    static let questionCount = 10
+
+    let schemaVersion: Int
+    let grade: Int
+    let id: String
+    let title: String
+    let items: [PlacementItem]
+
+    /// The lowest unit with a missed question, or nil when everything was right.
+    func suggestedUnit(missedQuestionIDs: [String]) -> Int? {
+        items.filter { missedQuestionIDs.contains($0.question.id) }.map(\.unit).min()
+    }
+
+    /// The questions as a lesson, so the normal lesson runner and question views can play it.
+    var asLesson: Lesson {
+        Lesson(id: id, kind: .practice, title: title, standards: [],
+               rule: "Answer 10 questions from across grade \(grade). Do your best and don't worry about mistakes. Your answers help find the best place to start.",
+               examples: [], questions: items.map(\.question))
+    }
+}
+
+struct PlacementItem: Decodable {
+    let unit: Int
+    let question: Question
+}

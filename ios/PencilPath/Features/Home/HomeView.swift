@@ -19,7 +19,7 @@ struct HomeView: View {
     private func content(_ profile: Profile) -> some View {
         let grade = browsingGrade ?? profile.grade
         let steps = library.steps(grade: grade)
-        let next = steps.first { !profile.isComplete($0) }
+        let next = profile.nextStep(in: steps, grade: grade)
 
         return ScrollView {
             VStack(alignment: .leading, spacing: 22) {
@@ -33,6 +33,19 @@ struct HomeView: View {
                         .foregroundColor(Theme.good)
                 }
                 gradePicker(selected: grade)
+                if let check = library.placements[grade], !steps.contains(where: profile.isComplete) {
+                    NavigationLink(destination: PlacementView(check: check, profileID: profile.id)) {
+                        Label("Not sure where to start? Take the 10-question placement check.", systemImage: "map.fill")
+                            .font(Theme.font(.body, weight: .bold))
+                            .foregroundColor(Theme.ink)
+                            .multilineTextAlignment(.leading)
+                            .frame(maxWidth: .infinity, minHeight: Theme.tapSize, alignment: .leading)
+                            .padding(.horizontal, 14)
+                            .background(RoundedRectangle(cornerRadius: 14).fill(Theme.chip))
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityIdentifier("placementLink")
+                }
                 if steps.isEmpty {
                     Text("Grade \(grade) lessons are on the way.")
                         .font(Theme.font(.title3))
@@ -43,6 +56,9 @@ struct HomeView: View {
                         UnitSection(unit: unit, profile: profile, nextID: next?.id)
                     }
                 }
+                GrownUpsButton()
+                    .frame(maxWidth: .infinity)
+                    .padding(.top, 8)
             }
             .padding(16)
             .readableWidth()

@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "grade": 3,
+  "id": "p3",
+  "title": "Grade 3 Placement Check",
+  "items": [
+    {
+      "unit": 1,
+      "question": {
+        "id": "p3.q1",
+        "type": "fix",
+        "prompt": "Fix the sentence. Add capitals and an end mark.",
+        "sentence": "on tuesday maria and i went to the library",
+        "answers": [
+          "On Tuesday Maria and I went to the library.",
+          "On Tuesday Maria and I went to the library!",
+          "On Tuesday, Maria and I went to the library."
+        ],
+        "why": "'On' starts the sentence, Tuesday is a day, Maria is a name, and 'I' is always a capital. A telling sentence ends with a period."
+      }
+    },
+    {
+      "unit": 2,
+      "question": {
+        "id": "p3.q2",
+        "type": "choose",
+        "prompt": "Pick the right plural for each blank.",
+        "sentence": "The ___ found two ___ under the porch.",
+        "blanks": [
+          {
+            "options": [
+              "puppies",
+              "puppys"
+            ],
+            "answer": 0
+          },
+          {
+            "options": [
+              "mouses",
+              "mice"
+            ],
+            "answer": 1
+          }
+        ],
+        "why": "Puppy changes the y to i and adds -es. Mouse changes to mice."
+      }
+    },
+    {
+      "unit": 2,
+      "question": {
+        "id": "p3.q3",
+        "type": "tap",
+        "prompt": "Tap the abstract noun.",
+        "sentence": "The firefighter showed great courage.",
+        "answer": [
+          4
+        ],
+        "why": "You can't touch courage. It's an idea."
+      }
+    },
+    {
+      "unit": 3,
+      "question": {
+        "id": "p3.q4",
+        "type": "tap",
+        "prompt": "Tap the adverb.",
+        "sentence": "The owl hooted softly.",
+        "answer": [
+          3
+        ],
+        "why": "'softly' tells how the owl hooted."
+      }
+    },
+    {
+      "unit": 4,
+      "question": {
+        "id": "p3.q5",
+        "type": "choose",
+        "prompt": "Pick the verb that matches.",
+        "sentence": "The ducks ___ in the pond.",
+        "blanks": [
+          {
+            "options": [
+              "swim",
+              "swims"
+            ],
+            "answer": 0
+          }
+        ],
+        "why": "More than one duck, so no -s: swim."
+      }
+    },
+    {
+      "unit": 4,
+      "question": {
+        "id": "p3.q6",
+        "type": "mc",
+        "prompt": "Which sentence is correct?",
+        "options": [
+          "Me and Tia ate lunch.",
+          "Tia and I ate lunch."
+        ],
+        "answer": 1,
+        "why": "We did the eating, so use I, and name Tia first."
+      }
+    },
+    {
+      "unit": 5,
+      "question": {
+        "id": "p3.q7",
+        "type": "fix",
+        "prompt": "Add a comma before the joining word.",
+        "sentence": "The dog barked and the cat hid.",
+        "answers": [
+          "The dog barked, and the cat hid."
+        ],
+        "why": "It joins two complete sentences, so put a comma before 'and'."
+      }
+    },
+    {
+      "unit": 6,
+      "question": {
+        "id": "p3.q8",
+        "type": "fix",
+        "prompt": "Fix the title.",
+        "sentence": "the mystery of the missing sock",
+        "answers": [
+          "The Mystery of the Missing Sock"
+        ],
+        "why": "Capitalize the first word and the important words. 'of' and 'the' stay small."
+      }
+    },
+    {
+      "unit": 7,
+      "question": {
+        "id": "p3.q9",
+        "type": "fix",
+        "prompt": "Add quotation marks around the spoken words.",
+        "sentence": "Pass the salt, said Grandpa.",
+        "answers": [
+          "\"Pass the salt,\" said Grandpa."
+        ],
+        "why": "Grandpa's exact words go inside the quotation marks, with the comma."
+      }
+    },
+    {
+      "unit": 8,
+      "question": {
+        "id": "p3.q10",
+        "type": "mc",
+        "prompt": "Add -ing to swim.",
+        "options": [
+          "swiming",
+          "swimming",
+          "swimeing"
+        ],
+        "answer": 1,
+        "why": "Double the m before -ing: swimming."
+      }
+    }
+  ]
+}
