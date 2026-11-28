@@ -6,6 +6,13 @@
 	<!-- The app uses no encryption, so App Store Connect won't ask about export compliance on every upload. -->
 	<key>ITSAppUsesNonExemptEncryption</key>
 	<false/>
+	<!-- Bundled fonts (SIL Open Font License, files unmodified; licenses in Resources/Fonts). -->
+	<key>UIAppFonts</key>
+	<array>
+		<string>Andika-Regular.ttf</string>
+		<string>Andika-Bold.ttf</string>
+		<string>Grandstander-Variable.ttf</string>
+	</array>
 	<key>UILaunchScreen</key>
 	<dict>
 		<key>UIColorName</key>

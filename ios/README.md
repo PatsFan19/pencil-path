@@ -55,7 +55,8 @@ PencilPath/
     Placement/    optional 10-question check per grade that suggests a starting unit
     Parent/       parental gate, parent area (progress, needs practice, writing, settings),
                   progress report and PDF export
-  Resources/      lesson JSON, asset catalog, PrivacyInfo.xcprivacy
+  Resources/      lesson JSON, asset catalog, PrivacyInfo.xcprivacy, and Fonts/ (Andika and
+                  Grandstander, unmodified, under the SIL Open Font License; licenses included)
 ```
 
 The Xcode project uses folder-synced groups. A new Swift or JSON file added to these folders is built automatically; no project-file edits needed.

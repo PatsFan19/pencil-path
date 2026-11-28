@@ -19,8 +19,23 @@ enum Theme {
     static let starOff = dynamic(0xCCD5E3, 0x3E5049)
 
     /// Rounded system type that follows Dynamic Type.
+    /// Andika for reading text (designed for early readers) and Grandstander for heavy headings,
+    /// matching the website. Both scale with Dynamic Type. If a bundled font can't load, falls back to
+    /// the rounded system font.
     static func font(_ style: Font.TextStyle, weight: Font.Weight = .regular) -> Font {
-        .system(style, design: .rounded).weight(weight)
+        if weight == .heavy || weight == .black {
+            return BundledFonts.display(style, name: BundledFonts.displayExtraBold, weight: weight)
+        }
+        let bold = weight == .bold || weight == .semibold
+        guard let name = bold ? BundledFonts.bodyBold : BundledFonts.body else {
+            return .system(style, design: .rounded).weight(weight)
+        }
+        return .custom(name, size: BundledFonts.baseSize(style), relativeTo: style)
+    }
+
+    /// The playful display face for big buttons and headings (Grandstander Bold).
+    static func display(_ style: Font.TextStyle) -> Font {
+        BundledFonts.display(style, name: BundledFonts.displayBold, weight: .bold)
     }
 
     /// Minimum tap size for kids (Apple's minimum is 44 pt).
@@ -42,6 +57,43 @@ extension UIColor {
     }
 }
 
+/// Names of the fonts bundled in Resources/Fonts, checked once at launch.
+enum BundledFonts {
+    static let body = available("Andika")
+    static let bodyBold = available("Andika-Bold")
+    // Grandstander is one variable font; iOS exposes its weights as named styles.
+    static let displayBold = available("GrandstanderRoman-Bold")
+    static let displayExtraBold = available("GrandstanderRoman-ExtraBold")
+
+    static var allLoaded: Bool { [body, bodyBold, displayBold, displayExtraBold].allSatisfy { $0 != nil } }
+
+    private static func available(_ name: String) -> String? {
+        UIFont(name: name, size: 12) != nil ? name : nil
+    }
+
+    static func display(_ style: Font.TextStyle, name: String?, weight: Font.Weight) -> Font {
+        guard let name else { return .system(style, design: .rounded).weight(weight) }
+        return .custom(name, size: baseSize(style), relativeTo: style)
+    }
+
+    /// Apple's default sizes for each text style; Dynamic Type scales from these.
+    static func baseSize(_ style: Font.TextStyle) -> CGFloat {
+        switch style {
+        case .largeTitle: return 34
+        case .title: return 28
+        case .title2: return 22
+        case .title3: return 20
+        case .headline, .body: return 17
+        case .callout: return 16
+        case .subheadline: return 15
+        case .footnote: return 13
+        case .caption: return 12
+        case .caption2: return 11
+        @unknown default: return 17
+        }
+    }
+}
+
 // MARK: - Buttons
 
 /// Big yellow pencil button for the main action on a screen.
@@ -51,7 +103,7 @@ struct PencilButtonStyle: ButtonStyle {
 
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
-            .font(Theme.font(.title3, weight: .bold))
+            .font(Theme.display(.title3))
             .multilineTextAlignment(.center)
             .foregroundColor(ghost ? Theme.ink : Theme.pencilInk)
             .padding(.horizontal, 24)

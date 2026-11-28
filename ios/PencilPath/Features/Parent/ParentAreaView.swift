@@ -33,6 +33,9 @@ struct ParentAreaView: View {
                     Text("Pencil Path works offline and collects no data. Progress is saved only on this device.")
                         .font(Theme.font(.footnote))
                         .foregroundColor(Theme.soft)
+                    Text("Fonts: Andika by SIL International and Grandstander by the Grandstander Project Authors, both under the SIL Open Font License 1.1.")
+                        .font(Theme.font(.footnote))
+                        .foregroundColor(Theme.soft)
                 }
             }
             .listStyle(.insetGrouped)
