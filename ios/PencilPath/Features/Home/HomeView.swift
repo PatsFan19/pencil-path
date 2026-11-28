@@ -8,6 +8,9 @@ struct HomeView: View {
     @EnvironmentObject private var library: ContentLibrary
     /// The grade being browsed. Starts at the writer's grade; switching here doesn't change the profile.
     @State private var browsingGrade: Int?
+    /// The lesson being shown. Navigation lives here, not inside the cards, so rebuilding the card grid
+    /// (for example when the text size changes) can never pop a child out of a lesson.
+    @State private var openStep: PathStep?
     @Environment(\.horizontalSizeClass) private var sizeClass
     @Environment(\.sizeCategory) private var sizeCategory
 
@@ -54,7 +57,7 @@ struct HomeView: View {
                         .padding(.vertical, 20)
                 } else {
                     ForEach(library.units(grade: grade)) { unit in
-                        UnitSection(unit: unit, profile: profile, nextID: next?.id)
+                        UnitSection(unit: unit, profile: profile, nextID: next?.id) { openStep = $0 }
                     }
                 }
                 GrownUpsButton()
@@ -66,6 +69,15 @@ struct HomeView: View {
         }
         .background(Theme.background.ignoresSafeArea())
         .navigationBarHidden(true)
+        .background(
+            NavigationLink(
+                destination: Group {
+                    if let step = openStep { StepView(start: step, profileID: profile.id) }
+                },
+                isActive: Binding(get: { openStep != nil }, set: { if !$0 { openStep = nil } }),
+                label: { EmptyView() })
+            .hidden()
+        )
     }
 
     private func header(_ profile: Profile) -> some View {
@@ -127,7 +139,7 @@ struct HomeView: View {
     }
 
     private func nextCard(_ step: PathStep, profile: Profile) -> some View {
-        NavigationLink(destination: StepView(start: step, profileID: profile.id)) {
+        Button { openStep = step } label: {
             VStack(alignment: .leading, spacing: 8) {
                 Eyebrow("Next lesson · Week \(step.weekNumber), \(step.dayLabel)", color: Theme.pencilInk.opacity(0.8))
                 Text(step.title)
@@ -187,6 +199,7 @@ private struct UnitSection: View {
     let unit: UnitContent
     let profile: Profile
     let nextID: String?
+    let onOpen: (PathStep) -> Void
     @EnvironmentObject private var library: ContentLibrary
     @Environment(\.sizeCategory) private var sizeCategory
 
@@ -212,7 +225,7 @@ private struct UnitSection: View {
                     .accessibilityAddTraits(.isHeader)
                     LazyVGrid(columns: columns, spacing: 10) {
                         ForEach(library.steps(unitID: unit.id).filter { $0.weekID == week.id }) { step in
-                            DayCard(step: step, profile: profile, isNext: step.id == nextID)
+                            DayCard(step: step, profile: profile, isNext: step.id == nextID, onOpen: onOpen)
                         }
                     }
                     // Lazy grids keep old row heights when the text size changes while the app is open,
@@ -228,9 +241,10 @@ private struct DayCard: View {
     let step: PathStep
     let profile: Profile
     let isNext: Bool
+    let onOpen: (PathStep) -> Void
 
     var body: some View {
-        NavigationLink(destination: StepView(start: step, profileID: profile.id)) {
+        Button { onOpen(step) } label: {
             VStack(alignment: .leading, spacing: 6) {
                 Eyebrow(step.dayLabel)
                 Text(step.title)
