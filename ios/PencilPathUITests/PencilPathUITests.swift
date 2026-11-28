@@ -159,15 +159,23 @@ final class PencilPathUITests: XCTestCase {
         try audit("home")
         app.buttons["nextLesson"].tap()
         XCTAssertTrue(app.buttons["startQuestions"].waitForExistence(timeout: 5))
+        sleep(1)
         try audit("rule")
         app.buttons["startQuestions"].tap()
+        sleep(1)
         try audit("question")
         app.navigationBars.buttons.element(boundBy: 0).tap()
         let card = app.buttons["g3.u1.w1.write"]
         XCTAssertTrue(card.waitForExistence(timeout: 5))
+        var tries = 0
+        while !card.isHittable && tries < 10 { app.swipeUp(); tries += 1 }
         card.tap()
         XCTAssertTrue(app.textViews["writingEditor"].waitForExistence(timeout: 5))
+        sleep(1)
         try audit("writing")
+        // The audit changes the text size while it runs. The child must still be in the writing
+        // challenge afterward, not popped back to the home screen.
+        XCTAssertTrue(app.textViews["writingEditor"].exists, "changing the text size must not leave the lesson")
     }
 
     func testWritingChallenge() {

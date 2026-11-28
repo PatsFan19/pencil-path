@@ -1,3 +1,4 @@
+import SwiftUI
 import XCTest
 @testable import PencilPath
 
@@ -15,6 +16,32 @@ final class ParentAndPlacementTests: XCTestCase {
     }
 
     private func makeStore() -> ProgressStore { ProgressStore(fileURL: dir.appendingPathComponent("p.json")) }
+
+    // MARK: Fonts
+
+    func testBundledFontsLoad() {
+        XCTAssertNotNil(BundledFonts.body, "Andika")
+        XCTAssertNotNil(BundledFonts.bodyBold, "Andika Bold")
+        XCTAssertNotNil(BundledFonts.displayBold, "Grandstander Bold")
+        XCTAssertNotNil(BundledFonts.displayExtraBold, "Grandstander ExtraBold")
+        XCTAssertNotNil(appBundle.url(forResource: "OFL-Andika", withExtension: "txt"), "license ships with the font")
+        XCTAssertNotNil(appBundle.url(forResource: "OFL-Grandstander", withExtension: "txt"), "license ships with the font")
+    }
+
+    // MARK: Wrapping layout
+
+    func testFlowLayoutWrapsRowsAndMeasuresHeight() {
+        let s = CGSize(width: 40, height: 20)
+        let one = FlowLayout<EmptyView>.arrange(sizes: [s, s, s], width: 200, spacing: 10)
+        XCTAssertEqual(one.points.map(\.y), [0, 0, 0], "fits on one row")
+        XCTAssertEqual(one.height, 20, "no extra empty row")
+        let two = FlowLayout<EmptyView>.arrange(sizes: [s, s, s], width: 100, spacing: 10)
+        XCTAssertEqual(two.points, [CGPoint(x: 0, y: 0), CGPoint(x: 50, y: 0), CGPoint(x: 0, y: 30)])
+        XCTAssertEqual(two.height, 50)
+        let wide = FlowLayout<EmptyView>.arrange(sizes: [CGSize(width: 300, height: 20)], width: 100, spacing: 10)
+        XCTAssertEqual(wide.points, [.zero], "an item wider than the row still starts at the left")
+        XCTAssertEqual(FlowLayout<EmptyView>.arrange(sizes: [], width: 100, spacing: 10).height, 0)
+    }
 
     // MARK: Parental gate
 
