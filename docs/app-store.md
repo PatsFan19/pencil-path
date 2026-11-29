@@ -91,7 +91,7 @@ The app doesn't use UserDefaults, so no reason is declared for it.
    - My Apps → + → New App: iOS, name "Pencil Path", primary language English (U.S.), your bundle ID, and a SKU such as `pencilpath-ios`.
 3. **Publish the privacy policy**
    - Commit and push `privacy.html`. Check that it loads at the URL above before you submit.
-   - Fill in your contact email in it first. It currently says `[your contact email]`.
+   - Contact: the policy points questions to the GitHub issues page, so no email is published. You can add an email later if you want one.
 4. **App information**
    - Add the subtitle, the category, and **Kids → Ages 9–11**.
    - Add the privacy policy URL and the support URL.
