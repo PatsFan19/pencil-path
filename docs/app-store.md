@@ -86,9 +86,9 @@ The app doesn't use UserDefaults, so no reason is declared for it.
 
 1. **Signing**
    - In Xcode, open `ios/PencilPath.xcodeproj`, select the **PencilPath** target → Signing & Capabilities, and choose your team. This sets `DEVELOPMENT_TEAM`.
-   - Change the bundle ID from `com.example.pencilpath` to your own, for example `com.yourname.pencilpath`. Update the test targets too (`….tests`, `….uitests`) so they match your prefix.
+   - Bundle ID: `io.github.patsfan19.pencilpath` (already set, with `.tests` and `.uitests` for the test targets).
 2. **App Store Connect record**
-   - My Apps → + → New App: iOS, name "Pencil Path", primary language English (U.S.), your bundle ID, and a SKU such as `pencilpath-ios`.
+   - My Apps → + → New App: iOS, name "Pencil Path", primary language English (U.S.), bundle ID `io.github.patsfan19.pencilpath`, and a SKU such as `pencilpath-ios`.
 3. **Publish the privacy policy**
    - Commit and push `privacy.html`. Check that it loads at the URL above before you submit.
    - Contact: the policy points questions to the GitHub issues page, so no email is published. You can add an email later if you want one.

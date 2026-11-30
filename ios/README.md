@@ -4,7 +4,7 @@ A native SwiftUI app for grades 3–5 writing practice. It works fully offline: 
 
 - **Minimum iOS:** 15.0 (iPhone 6s and SE 1st gen and later; iPad Air 2, iPad mini 4 and iPad 5th gen and later)
 - **Built with:** Xcode 26.6
-- **Bundle ID:** `com.example.pencilpath` (placeholder: change it before submitting)
+- **Bundle ID:** `io.github.patsfan19.pencilpath` (tests: `.tests`, `.uitests`)
 - **Signing:** automatic, with `DEVELOPMENT_TEAM` left blank. Pick your team under Signing & Capabilities.
 
 ## Build and run
