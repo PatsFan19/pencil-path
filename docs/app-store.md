@@ -70,6 +70,7 @@ App Store Connect currently needs one iPhone set and one iPad set. Smaller sizes
 |---|---|---|
 | iPhone 6.9-inch | 1320 × 2868 | iPhone 17 Pro Max simulator |
 | iPad 13-inch | 2064 × 2752 | iPad Pro 13-inch (M5) simulator |
+| iPhone 6.5-inch (if App Store Connect asks for it) | 1284 × 2778 | resized from the 6.9-inch set (`iPhone65-…` files) |
 
 Run `ios/scripts/store-screenshots.sh`. It captures 4 screens (home, a lesson rule, a question with feedback, a writing challenge) on both devices with a clean 9:41 status bar, saved in `ios/store-screenshots/` (git-ignored). You can upload 1 to 10 per device. Consider adding the parent area and the placement check by hand if you want more.
 

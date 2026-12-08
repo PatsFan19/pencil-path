@@ -14,4 +14,8 @@ for DEVICE in "iPhone 17 Pro Max" "iPad Pro 13-inch (M5)"; do
     -destination "platform=iOS Simulator,name=$DEVICE" \
     -only-testing:PencilPathUITests/StoreScreenshotTests test 2>&1 | grep -E "passed|failed|error:" || true
 done
+# The iPhone 6.5" slot in App Store Connect accepts only 1284 x 2778, so make a copy of each iPhone shot at that size.
+for f in "$OUT"/iPhone17ProMax-*.png; do
+  [ -f "$f" ] && sips -z 2778 1284 "$f" --out "$OUT/iPhone65-${f##*/iPhone17ProMax-}" >/dev/null
+done
 echo "Screenshots saved in $OUT"
