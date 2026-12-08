@@ -1,10 +1,10 @@
 #!/bin/sh
-# Captures App Store screenshots on the two required sizes: a 6.9-inch iPhone and a 13-inch iPad.
+# Captures App Store screenshots: 6.3-inch iPhone ("iPhone with Dynamic Island, medium display"), 6.9-inch iPhone, 13-inch iPad.
 # Usage: ios/scripts/store-screenshots.sh [output-folder]   (default: ios/store-screenshots)
 set -e
 cd "$(dirname "$0")/.."
 OUT="$(cd "${1:-store-screenshots}" 2>/dev/null && pwd || (mkdir -p "${1:-store-screenshots}" && cd "${1:-store-screenshots}" && pwd))"
-for DEVICE in "iPhone 17 Pro Max" "iPad Pro 13-inch (M5)"; do
+for DEVICE in "iPhone 17 Pro" "iPhone 17 Pro Max" "iPad Pro 13-inch (M5)"; do
   echo "Capturing on $DEVICE..."
   # Clean status bar for the App Store: 9:41, full battery, full signal.
   xcrun simctl boot "$DEVICE" 2>/dev/null || true

@@ -68,6 +68,7 @@ App Store Connect currently needs one iPhone set and one iPad set. Smaller sizes
 
 | Display | Required size (portrait) | Captured on |
 |---|---|---|
+| iPhone with Dynamic Island, medium display (6.3-inch) | 1206 × 2622 | iPhone 17 Pro simulator (`iPhone17Pro-…` files) |
 | iPhone 6.9-inch | 1320 × 2868 | iPhone 17 Pro Max simulator |
 | iPad 13-inch | 2064 × 2752 | iPad Pro 13-inch (M5) simulator |
 | iPhone 6.5-inch (if App Store Connect asks for it) | 1284 × 2778 | resized from the 6.9-inch set (`iPhone65-…` files) |
