@@ -4,15 +4,15 @@ Everything for the App Store listing, plus the steps only you can do. Character 
 
 ## Listing text
 
-**App name** (30 max): `Pencil Path`
+**App name** (30 max, 20 used): `Pencil Path: Writing`. Plain "Pencil Path" was taken. The home screen still shows "Pencil Path".
 
-**Subtitle** (30 max, 28 used): `Writing practice, grades 3–5`
+**Subtitle** (30 max, 28 used): `Grammar practice, grades 3–5`
 
 **Promotional text** (170 max, 160 used; can be changed any time without a new version):
 > Short, friendly writing lessons for grades 3 to 5. Learn grammar, punctuation and spelling, then write real paragraphs, stories and essays. No ads, no accounts.
 
-**Keywords** (100 max, 97 used; commas, no spaces):
-`writing,grammar,punctuation,spelling,kids,homeschool,essay,sentences,commas,capitals,practice,ELA`
+**Keywords** (100 max, 97 used; commas, no spaces; words already in the name or subtitle are left out because Apple searches those anyway):
+`punctuation,spelling,kids,homeschool,essay,sentences,commas,capitals,ELA,paragraph,homework,story`
 
 **Description** (4,000 max):
 
@@ -88,7 +88,7 @@ The app doesn't use UserDefaults, so no reason is declared for it.
    - In Xcode, open `ios/PencilPath.xcodeproj`, select the **PencilPath** target → Signing & Capabilities, and choose your team. This sets `DEVELOPMENT_TEAM`.
    - Bundle ID: `io.github.patsfan19.pencilpath` (already set, with `.tests` and `.uitests` for the test targets).
 2. **App Store Connect record**
-   - My Apps → + → New App: iOS, name "Pencil Path", primary language English (U.S.), bundle ID `io.github.patsfan19.pencilpath`, and a SKU such as `pencilpath-ios`.
+   - My Apps → + → New App: iOS, name "Pencil Path: Writing", primary language English (U.S.), bundle ID `io.github.patsfan19.pencilpath`, and a SKU such as `pencilpath-ios`.
 3. **Publish the privacy policy**
    - Commit and push `privacy.html`. Check that it loads at the URL above before you submit.
    - Contact: the policy points questions to the GitHub issues page, so no email is published. You can add an email later if you want one.
